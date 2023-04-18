@@ -12,6 +12,7 @@
   "dependencies": {
     "@headlessui/react": "^1.7.14",
     "@heroicons/react": "^2.0.17",
+    "@netlify/plugin-nextjs": "^4.35.0",
     "autoprefixer": "10.4.14",
     "eslint": "^8.38.0",
     "eslint-config-next": "13.3.0",
