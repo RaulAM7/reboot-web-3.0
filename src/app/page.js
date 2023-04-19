@@ -1,7 +1,7 @@
 
 export default function Home () {
   return (
-    <main>
+    <main className="min-h-[200px]">
       Welcome to Reboot
     </main>
   )

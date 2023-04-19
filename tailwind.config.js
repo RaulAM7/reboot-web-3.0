@@ -7,7 +7,8 @@ module.exports = {
     extend: {
       colors: {
         primary: 'hsl(176, 73%, 55%)',
-        seconday: 'hsl(245, 100%, 79%)'
+        seconday: 'hsl(245, 100%, 79%)',
+        black: 'hsl(174, 56%, 4%)'
       }
     },
     fontFamily: {

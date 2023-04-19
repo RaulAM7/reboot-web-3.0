@@ -5,23 +5,14 @@ import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 import Image from 'next/image'
 import Button from '@/components/Button.js'
 
-const navigation = [
-  { name: 'Cursos', href: '#', current: true },
-  { name: 'Equipo', href: '#', current: false },
-  { name: 'Talent', href: '#', current: false },
-  { name: 'Contacto', href: '#', current: false }
-]
+import { I18N, classNames } from '@/i18n'
 
-function classNames (...classes) {
-  return classes.filter(Boolean).join(' ')
-}
-
-export default function Example () {
+export default function NavBar () {
   return (
     <Disclosure as="nav" className="bg-gray-800">
       {({ open }) => (
         <>
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="wrapper">
             <div className="flex h-16 justify-between">
               <div className="flex">
                 <div className="-ml-2 mr-2 flex items-center md:hidden">
@@ -45,12 +36,14 @@ export default function Example () {
                     height="50"
                     alt="Reboot Academy Logo"
                     width="200"
+                    priority
                   />
                   <Image
                     className="hidden h-8 w-auto lg:block"
                     src="logo_reboot.svg"
                     width="200"
                     height="50"
+                    priority
                     alt="Reboot Academy Logo"
                   />
                 </div>
@@ -58,7 +51,7 @@ export default function Example () {
 
               <div className="flex items-center">
                  <div className="hidden md:ml-6 md:flex md:items-center md:space-x-4 md:mr-6">
-                  {navigation.map((item) => (
+                  {I18N.navigation.map((item) => (
                     <a
                       key={item.name}
                       href={item.href}
@@ -86,7 +79,7 @@ export default function Example () {
 
           <Disclosure.Panel className="md:hidden">
             <div className="space-y-1 px-2 pb-3 pt-2 sm:px-3">
-              {navigation.map((item) => (
+              {I18N.navigation.map((item) => (
                 <Disclosure.Button
                   key={item.name}
                   as="a"

@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Centers content for large screens */
+.wrapper {
+  @apply mx-auto max-w-7xl max-sm:px-0 lg:px-8;
+}
+
+.social_icon {
+  @apply h-24 flex items-center w-28 justify-center ;
+  img {
+    width: 42px;
+    height: 42px;
+    color: white;
+  }
+}

@@ -1,5 +1,6 @@
-import './globals.css'
+import './globals.scss'
 import NavBar from '@/components/NavBar.js'
+import Footer from '@/components/Footer.js'
 
 export const metadata = {
   title: 'Reboot Academy',
@@ -13,6 +14,8 @@ export default function RootLayout ({ children }) {
         <NavBar />
 
         {children}
+
+        <Footer />
       </body>
     </html>
   )
