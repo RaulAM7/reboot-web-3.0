@@ -1,8 +1,11 @@
+import PageHeader from '@/app/sections/page_header.js'
+import PageSubHeader from '@/app/sections/page_subheader.js'
 
 export default function Home () {
   return (
-    <main className="min-h-[200px]">
-      Welcome to Reboot
-    </main>
+    <>
+      <PageHeader />
+      <PageSubHeader />
+    </>
   )
 }

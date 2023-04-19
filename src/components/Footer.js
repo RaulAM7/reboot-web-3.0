@@ -36,7 +36,7 @@ export default function Footer () {
         </div>
 
         {/* SOCIAL ICONS */}
-        <div className='flex flex-row border-t'>
+        <div className='flex flex-row max-md:border-t'>
           <div className='border-x social_icon'>
             <a href={I18N.footer.social.instagram.url} target='_blank' className='flex align-middle'>
               <Image
@@ -83,7 +83,7 @@ export default function Footer () {
         </div>
       </div>
 
-      {/* SiteMap */}
+      {/* SiteMap, FAQ, COPYRIGHT */}
       <div className='wrapper flex flex-col md:flex-row content-stretch justify-between items-stretch'>
         {/* SITEMAP */}
         <div className='border-b md:border-r grow'>
@@ -107,7 +107,7 @@ export default function Footer () {
         </div>
 
         {/* COPYRIGHT */}
-        <div className='grow'>
+        <div className='border-b grow'>
           <div className='py-6 md:px-10 max-md:ml-4'>
             <div className='font-bold pb-4'>&copy; {I18N.footer.copyright.title}</div>
             <a className='block pb-4'>{I18N.footer.copyright.terms}</a>

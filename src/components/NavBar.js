@@ -9,7 +9,7 @@ import { I18N, classNames } from '@/i18n'
 
 export default function NavBar () {
   return (
-    <Disclosure as="nav" className="bg-gray-800">
+    <Disclosure as="nav" className="bg-transparent">
       {({ open }) => (
         <>
           <div className="wrapper">
