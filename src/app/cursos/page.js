@@ -1,9 +1,11 @@
-import PageHeader from '@/sections/page_header'
+import CursosHeader from '@/sections/cursos_header'
+import CursosAdvantages from '@/sections/cursos_advantages'
 
 export default function Cursos () {
   return (
     <>
-      <PageHeader />
+      <CursosHeader />
+      <CursosAdvantages />
     </>
   )
 }

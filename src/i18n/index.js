@@ -119,6 +119,19 @@ export const I18N = {
       terms: 'Términos y Condiciones',
       privacy: 'Politica de Privacidad'
     }
+  },
+  cursos: {
+    heading: {},
+    ventajas: [
+      { icon: 'practica', text: '100% Práctica' },
+      { icon: 'conocimiento', text: 'Sin conocimientos previos' },
+      { icon: 'actualizado', text: 'Contenido actualizado al mercado' },
+      { icon: 'red', text: 'Preparación + Red de contratación' },
+      { icon: 'profesorado', text: 'Profesorado profesional' },
+      { icon: 'proyectos', text: 'Enseñanza por proyectos' },
+      { icon: 'acelerada', text: 'Formación acelerada' },
+      { icon: 'reboot', text: 'Experiencia Reboot' }
+    ]
   }
 }
 
