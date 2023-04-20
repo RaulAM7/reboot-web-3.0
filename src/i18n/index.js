@@ -74,6 +74,14 @@ export const I18N = {
       photo: 'https://randomuser.me/api/portraits/women/5.jpg'
     }
   ],
+  whyReboot: [
+    'Se parte de la revolución tecnologica',
+    'Elige la forma que mejor se adapta a ti',
+    'Te apoyamos en tu carrera',
+    'Aprenderás lo que realmente importa',
+    'No necesitas conocimientos previos',
+    'Profesores con experiencia internacional'
+  ],
   footer: {
     social: {
       instagram: {
