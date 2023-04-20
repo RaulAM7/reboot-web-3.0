@@ -2,6 +2,10 @@
 @tailwind components;
 @tailwind utilities;
 
+body, html {
+  overflow-x: hidden;
+}
+
 /* Centers content for large screens */
 .wrapper {
   @apply mx-auto max-w-7xl max-sm:px-0 lg:px-8;
