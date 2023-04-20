@@ -14,13 +14,13 @@ export default function PageHeader () {
               <Button text="Pide cita" light></Button>
             </div>
           </div>
-          <div className='invisible lg:visible'>
+          <div className='hidden lg:block'>
             <img src="page_header1.jpeg" alt="" width="250" height="250" className='absolute  right-10 top-10' />
             <img src="page_header2.jpeg" alt="" width="250" height="250" className='absolute  right-[350px] top-[200px]' />
           </div>
         </div>
       </main>
-      <div className='absolute invisible lg:visible text-white text-[350px] left-[50%] font-black top-[300px] z-50 -translate-x-1/2 noselect'>
+      <div className='absolute hidden lg:block text-white text-[350px] left-[50%] font-black top-[300px] z-50 -translate-x-1/2 noselect'>
         <span className='text-primary'>Reboot</span><span className='text-secondary'>.academy</span>
       </div>
     </>

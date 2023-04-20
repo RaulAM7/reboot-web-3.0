@@ -44,28 +44,34 @@ export const I18N = {
   },
   testimonials: [
     {
-      name: 'Rafael Toledo',
-      position: 'Desarrollador Web Full-Stack',
-      testimony: 'Reboot ha supuesto para mí un aprendizaje acelerado no sólo a nivel técnico sino también a nivel personal. Nunca había visto nada sobre programación, y al principio me parecía un reto enorme. Lo cierto es que con la ayuda y el apoyo de todos los profesores y compañeros he tenido una experiencia buenísima. Ahora me veo preparado para afrontar nuevos retos a nivel profesional.',
-      photo: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80'
+      name: 'Luisa Hernández',
+      position: 'Desarrolladora Full-Stack',
+      testimony: 'Reboot Academy fue una experiencia increíble. Aprendí mucho sobre el desarrollo web full-stack y los instructores fueron increíblemente conocedores y serviciales. El plan de estudios estaba bien estructurado y cubrió todos los temas clave. Definitivamente recomendaría este curso a cualquiera que busque impulsar su carrera en el desarrollo web.',
+      photo: 'https://randomuser.me/api/portraits/women/1.jpg'
     },
     {
-      name: 'Patricia Santana',
-      position: 'Desarrolladora Web Full-Stack',
-      testimony: 'Reboot ha supuesto para mí un aprendizaje acelerado no sólo a nivel técnico sino también a nivel personal. Nunca había visto nada sobre programación, y al principio me parecía un reto enorme. Lo cierto es que con la ayuda y el apoyo de todos los profesores y compañeros he tenido una experiencia buenísima. Ahora me veo preparado para afrontar nuevos retos a nivel profesional.',
-      photo: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80'
+      name: 'Carlos Sánchez',
+      position: 'Ingeniero de Software',
+      testimony: 'Quedé impresionado por la calidad de la instrucción en Reboot Academy. Los instructores no solo eran expertos en su campo, sino también excelentes maestros. Fueron capaces de explicar conceptos complejos de una manera fácil de entender. Los proyectos prácticos fueron desafiantes pero también muy divertidos. Me siento seguro en mi capacidad para construir aplicaciones web full-stack gracias a este curso.',
+      photo: 'https://randomuser.me/api/portraits/men/2.jpg'
     },
     {
-      name: 'David Cabello',
-      position: 'Desarrollador Web Full-Stack',
-      testimony: 'Reboot ha supuesto para mí un aprendizaje acelerado no sólo a nivel técnico sino también a nivel personal. Nunca había visto nada sobre programación, y al principio me parecía un reto enorme. Lo cierto es que con la ayuda y el apoyo de todos los profesores y compañeros he tenido una experiencia buenísima. Ahora me veo preparado para afrontar nuevos retos a nivel profesional.',
-      photo: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80'
+      name: 'Valeria Gutiérrez',
+      position: 'Desarrolladora Web',
+      testimony: 'Reboot Academy superó mis expectativas. El plan de estudios fue completo y cubrió desde el desarrollo front-end hasta la programación back-end. Los instructores fueron pacientes, serviciales y realmente se preocuparon por nuestro éxito. La comunidad de estudiantes también fue genial, pudimos aprender de cada uno y apoyarnos mutuamente. Recomendaría este curso a cualquier persona que busque un curso completo de desarrollo web full-stack.',
+      photo: 'https://randomuser.me/api/portraits/women/3.jpg'
     },
     {
-      name: 'Adrián Velazquez',
-      position: 'Desarrollador Web Full-Stack',
-      testimony: 'Reboot ha supuesto para mí un aprendizaje acelerado no sólo a nivel técnico sino también a nivel personal. Nunca había visto nada sobre programación, y al principio me parecía un reto enorme. Lo cierto es que con la ayuda y el apoyo de todos los profesores y compañeros he tenido una experiencia buenísima. Ahora me veo preparado para afrontar nuevos retos a nivel profesional.',
-      photo: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80'
+      name: 'Juan Pérez',
+      position: 'Ingeniero de Desarrollo Full-Stack',
+      testimony: 'Reboot Academy fue una excelente inversión en mi carrera. El curso me proporcionó las habilidades y conocimientos necesarios para construir aplicaciones web full-stack desde cero. Los instructores siempre estuvieron disponibles para responder preguntas y brindar orientación. El curso fue rápido pero manejable, y ahora me siento seguro en mi capacidad para enfrentar cualquier proyecto de desarrollo web. ¡Gracias, Reboot Academy!',
+      photo: 'https://randomuser.me/api/portraits/men/4.jpg'
+    },
+    {
+      name: 'Ana Torres',
+      position: 'Desarrolladora Front-End',
+      testimony: 'Estaba muy impresionada con el plan de estudios en Reboot Academy. Cubrió todos los temas esenciales para el desarrollo web full-stack y brindó muchas oportunidades para la práctica práctica. Los instructores eran muy conocedores y pacientes, y brindaron comentarios individualizados para ayudarme a mejorar mis habilidades. ¡Recomendaría altamente este curso a cualquier persona que busque aprender desarrollo web!',
+      photo: 'https://randomuser.me/api/portraits/women/5.jpg'
     }
   ],
   footer: {
