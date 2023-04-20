@@ -1,9 +1,9 @@
 export const I18N = {
   navigation: [
-    { name: 'Cursos', href: '#', current: true },
-    { name: 'Equipo', href: '#', current: false },
-    { name: 'Talent', href: '#', current: false },
-    { name: 'Contacto', href: '#', current: false }
+    { name: 'Cursos', href: '/cursos', current: true },
+    { name: 'Equipo', href: '/equipo', current: false },
+    { name: 'Talent', href: '/talent', current: false },
+    { name: 'Contacto', href: '/contacto', current: false }
   ],
   bootcamps: {
     title: 'Nuestros Bootcamps',

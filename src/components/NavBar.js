@@ -4,11 +4,15 @@ import { Disclosure } from '@headlessui/react'
 import { v4 as id } from 'uuid'
 import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 import Image from 'next/image'
+import Link from 'next/link'
 import Button from '@/components/Button.js'
 
 import { I18N, classNames } from '@/i18n'
+import { usePathname } from 'next/navigation'
 
 export default function NavBar () {
+  const current = usePathname()
+
   return (
     <Disclosure as="nav" className="bg-transparent">
       {({ open }) => (
@@ -31,41 +35,43 @@ export default function NavBar () {
                 </div>
                 {/* LOGO REBOOT */}
                 <div className="flex flex-shrink-0 items-center">
-                  <Image
-                    className="block h-8 w-auto lg:hidden"
-                    src="logo_reboot.svg"
-                    height="50"
-                    alt="Reboot Academy Logo"
-                    width="200"
-                    priority
-                  />
-                  <Image
-                    className="hidden h-8 w-auto lg:block"
-                    src="logo_reboot.svg"
-                    width="200"
-                    height="50"
-                    priority
-                    alt="Reboot Academy Logo"
-                  />
+                  <Link href="/">
+                    <Image
+                      className="block h-8 w-auto lg:hidden"
+                      src="logo_reboot.svg"
+                      height="50"
+                      alt="Reboot Academy Logo"
+                      width="200"
+                      priority
+                    />
+                    <Image
+                      className="hidden h-8 w-auto lg:block"
+                      src="logo_reboot.svg"
+                      width="200"
+                      height="50"
+                      priority
+                      alt="Reboot Academy Logo"
+                    />
+                  </Link>
                 </div>
               </div>
 
               <div className="flex items-center">
                  <div className="hidden md:ml-6 md:flex md:items-center md:space-x-4 md:mr-6">
                   {I18N.navigation.map((item) => (
-                    <a
+                    <Link
                       key={id()}
                       href={item.href}
                       className={classNames(
-                        item.current
+                        item.href === current
                           ? 'text-white fo  nt-bold'
                           : 'text-gray-300 hover:bg-gray-700 hover:text-white',
                         'rounded-md px-3 py-2 text-sm font-medium'
                       )}
-                      aria-current={item.current ? 'page' : undefined}
+                      aria-current={item.href === current ? 'page' : undefined}
                     >
                       {item.name}
-                    </a>
+                    </Link>
                   ))}
                 </div>
                 <div className="flex-shrink-0">
@@ -83,13 +89,13 @@ export default function NavBar () {
               {I18N.navigation.map((item) => (
                 <Disclosure.Button
                   key={id()}
-                  as="a"
+                  as="Link"
                   href={item.href}
                   className={classNames(
-                    item.current ? 'bg-gray-900 text-white' : 'text-gray-300 hover:bg-gray-700 hover:text-white',
+                    item.href === current ? 'bg-gray-900 text-white' : 'text-gray-300 hover:bg-gray-700 hover:text-white',
                     'block rounded-md px-3 py-2 text-base font-medium'
                   )}
-                  aria-current={item.current ? 'page' : undefined}
+                  aria-current={item.href === current ? 'page' : undefined}
                 >
                   {item.name}
                 </Disclosure.Button>

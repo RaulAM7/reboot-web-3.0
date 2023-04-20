@@ -1,7 +1,9 @@
+import PageHeader from '@/sections/page_header'
+
 export default function Cursos () {
   return (
     <>
-      <h1>Cursos</h1>
+      <PageHeader />
     </>
   )
 }

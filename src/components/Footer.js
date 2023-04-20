@@ -1,5 +1,6 @@
 import { v4 as id } from 'uuid'
 import Image from 'next/image'
+import Link from 'next/link'
 import Button from '@/components/Button.js'
 import { I18N } from '@/i18n'
 
@@ -91,9 +92,9 @@ export default function Footer () {
           <div className='py-6 max-md:ml-4'>
             <div className='font-bold pb-2'>{I18N.footer.sitemap.title}</div>
             {I18N.footer.sitemap.bootcamps.map(bootcamp => (
-               <a href={bootcamp.url} key={id()} className='block font-[300] py-2'>
+               <Link href={bootcamp.url} key={id()} className='block font-[300] py-2'>
                 {bootcamp.text}
-              </a>
+              </Link>
             ))}
           </div>
         </div>
