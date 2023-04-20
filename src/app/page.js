@@ -1,6 +1,7 @@
-import PageHeader from '@/app/sections/page_header.js'
-import PageSubHeader from '@/app/sections/page_subheader.js'
-import PageBootcamps from '@/app/sections/page_bootcamps.js'
+import PageHeader from '@/sections/page_header.js'
+import PageSubHeader from '@/sections/page_subheader.js'
+import PageBootcamps from '@/sections/page_bootcamps.js'
+import PageTestimonials from '@/sections/page_testimonials.js'
 
 export default function Home () {
   return (
@@ -8,6 +9,7 @@ export default function Home () {
       <PageHeader />
       <PageSubHeader />
       <PageBootcamps />
+      <PageTestimonials />
     </>
   )
 }
