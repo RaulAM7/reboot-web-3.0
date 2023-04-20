@@ -1,7 +1,11 @@
-export default function Button ({ className, text, light }) {
-  className += light
-    ? ' bg-white'
-    : ' bg-primary'
+export default function Button ({ className, text, light, secondary }) {
+  if (light) {
+    className += ' bg-white'
+  } else if (secondary) {
+    className += ' bg-secondary'
+  } else {
+    className += ' bg-primary'
+  }
 
   return (
     <button

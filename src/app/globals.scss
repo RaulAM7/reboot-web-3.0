@@ -30,3 +30,12 @@ background-image: linear-gradient(310deg,
       hsl(187deg 61% 8%) 13%,
       hsl(180deg 56% 4%) 43%);
 }
+
+.noselect {
+  -webkit-touch-callout: none; /* iOS Safari */
+  -webkit-user-select: none;   /* Safari */
+  -khtml-user-select: none;  /* Konqueror HTML */
+  -moz-user-select: none; /* Old versions of Firefox */
+  -ms-user-select: none; /* Internet Explorer/Edge */
+  user-select: none;
+}

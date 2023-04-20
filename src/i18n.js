@@ -5,7 +5,43 @@ export const I18N = {
     { name: 'Talent', href: '#', current: false },
     { name: 'Contacto', href: '#', current: false }
   ],
-
+  bootcamps: {
+    title: 'Nuestros Bootcamps',
+    courses: [
+      {
+        title: 'Desarrollo web full-stack',
+        editions: [
+          'Mayo 2023',
+          'Septiembre 2023'
+        ],
+        url: '#',
+        mode: 'Full-time / Streaming',
+        duration: '6 meses',
+        gratis: false
+      },
+      {
+        title: 'Desarrollo web full-stack & mobile',
+        editions: [
+          'Mayo 2023',
+          'Septiembre 2023'
+        ],
+        url: '#',
+        mode: 'Full-time / Presenciual',
+        duration: '6 meses',
+        gratis: true
+      },
+      {
+        title: 'Digital Product Design',
+        editions: [
+          'Septiembre 2023'
+        ],
+        url: '#',
+        mode: 'Full-time / Streaming',
+        duration: '6 meses',
+        gratis: false
+      }
+    ]
+  },
   footer: {
     social: {
       instagram: {

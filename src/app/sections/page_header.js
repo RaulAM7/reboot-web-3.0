@@ -20,7 +20,7 @@ export default function PageHeader () {
           </div>
         </div>
       </main>
-      <div className='absolute invisible lg:visible text-white text-[350px] left-[50%] font-black top-[300px] z-50 -translate-x-1/2'>
+      <div className='absolute invisible lg:visible text-white text-[350px] left-[50%] font-black top-[300px] z-50 -translate-x-1/2 noselect'>
         <span className='text-primary'>Reboot</span><span className='text-secondary'>.academy</span>
       </div>
     </>
