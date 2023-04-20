@@ -1,6 +1,7 @@
 'use client'
 
 import { Disclosure } from '@headlessui/react'
+import { v4 as id } from 'uuid'
 import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 import Image from 'next/image'
 import Button from '@/components/Button.js'
@@ -53,7 +54,7 @@ export default function NavBar () {
                  <div className="hidden md:ml-6 md:flex md:items-center md:space-x-4 md:mr-6">
                   {I18N.navigation.map((item) => (
                     <a
-                      key={item.name}
+                      key={id()}
                       href={item.href}
                       className={classNames(
                         item.current
@@ -81,7 +82,7 @@ export default function NavBar () {
             <div className="space-y-1 px-2 pb-3 pt-2 sm:px-3">
               {I18N.navigation.map((item) => (
                 <Disclosure.Button
-                  key={item.name}
+                  key={id()}
                   as="a"
                   href={item.href}
                   className={classNames(

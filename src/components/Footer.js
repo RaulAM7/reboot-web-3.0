@@ -1,3 +1,4 @@
+import { v4 as id } from 'uuid'
 import Image from 'next/image'
 import Button from '@/components/Button.js'
 import { I18N } from '@/i18n'
@@ -25,7 +26,7 @@ export default function Footer () {
         <div className='uppercase grow flex flex-col md:flex-row gap-y-2 max-md:my-4'>
           {I18N.navigation.map((item) => (
               <a
-                key={item.name}
+                key={id()}
                 href={item.href}
                 className="text-white rounded-md pr-5 py-2 text-sm font-medium text-left"
                 aria-current={item.current ? 'page' : undefined}
@@ -89,8 +90,8 @@ export default function Footer () {
         <div className='border-b md:border-r grow'>
           <div className='py-6 max-md:ml-4'>
             <div className='font-bold pb-2'>{I18N.footer.sitemap.title}</div>
-            {I18N.footer.sitemap.bootcamps.map((bootcamp, idx) => (
-               <a href={bootcamp.url} key={idx} className='block font-[300] py-2'>
+            {I18N.footer.sitemap.bootcamps.map(bootcamp => (
+               <a href={bootcamp.url} key={id()} className='block font-[300] py-2'>
                 {bootcamp.text}
               </a>
             ))}
