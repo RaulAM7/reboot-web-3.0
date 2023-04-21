@@ -121,7 +121,13 @@ export const I18N = {
     }
   },
   cursos: {
-    heading: {},
+    heading: {
+      titleBlue: 'Bootcamps',
+      titleWhite: 'Formación acelerada',
+      desc: 'Fórmate en las profesiones más demandadas del mundo y consigue tu primer empleo como Desarrollador/a Web Full-Stack con el método Bootcamp de formación acelerada, intensiva y práctica, sin necesidad de conocimientos previos.',
+      buttonText: 'Escoge tu bootcamp',
+      imgSrc: 'page_header1.jpeg'
+    },
     ventajas: [
       { icon: 'practica', text: '100% Práctica' },
       { icon: 'conocimiento', text: 'Sin conocimientos previos' },
