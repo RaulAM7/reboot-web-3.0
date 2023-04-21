@@ -8,7 +8,8 @@ module.exports = {
       colors: {
         primary: 'hsl(176, 73%, 55%)',
         secondary: 'hsl(245, 100%, 79%)',
-        black: 'hsl(174, 56%, 4%)'
+        black: 'hsl(174, 56%, 4%)',
+        creme: 'hsl(40, 39%, 95%)'
       }
     },
     fontFamily: {

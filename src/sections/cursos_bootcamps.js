@@ -25,7 +25,7 @@ export default function CursosBootcamps () {
 
   return (
     <>
-      <Heading text='Nuestros Bootcamps' />
+      <Heading text={ I18N.bootcamps.title } />
       <div className='bg-white w-full'>
         <div className='wrapper flex flex-wrap sm-max:gap-10 justify-start px-6 lg:p-0'>
           { showCourses() }
