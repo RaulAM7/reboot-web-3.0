@@ -26,7 +26,7 @@ export const I18N = {
           'Septiembre 2023'
         ],
         url: '#',
-        mode: 'Full-time / Presenciual',
+        mode: 'Full-time / Presencial',
         duration: '6 meses',
         gratis: true
       },

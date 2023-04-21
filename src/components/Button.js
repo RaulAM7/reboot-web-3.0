@@ -1,6 +1,8 @@
-export default function Button ({ className, text, light, secondary }) {
+export default function Button ({ className, text, light, black, secondary }) {
   if (light) {
     className += ' bg-white'
+  } else if (black) {
+    className += ' bg-black text-white'
   } else if (secondary) {
     className += ' bg-secondary'
   } else {

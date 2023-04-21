@@ -15,11 +15,11 @@ export default function HorizontalCard ({ icon, text }) {
   const Icon = showIcon()
   return (
     <>
-      <div className="flex border border-black h-[80px] w-[350px] lg:w-[385px] mx-auto my-2 lg:m-2 leading-[80px]">
-        <div className="bg-black h-[79px] w-[79px] flex text-primary">
-            <Icon className='h-[30px] m-auto'/>
+      <div className="flex border border-black h-[80px]">
+        <div className="bg-black h-[79px] min-w-[79px] flex justify-center items-center text-primary">
+            <Icon className='h-[30px]'/>
         </div>
-        <div className="pl-[24px]">
+        <div className="flex items-center pl-3">
           { text }
         </div>
       </div>

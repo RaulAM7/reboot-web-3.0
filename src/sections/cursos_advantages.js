@@ -14,7 +14,7 @@ export default function CursosAdvantages () {
       <Heading text="Ventajas" />
 
       <div className='bg-white w-full'>
-        <div className='wrapper flex flex-wrap justify-start p-6'>
+        <div className='wrapper grid grid-cols-1 md:grid-cols-3 gap-x-4 gap-y-4 p-6'>
           { showAdvantages() }
         </div>
       </div>
