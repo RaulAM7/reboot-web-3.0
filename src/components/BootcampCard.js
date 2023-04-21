@@ -1,20 +1,32 @@
 import Badge from './Badge'
 import Button from './Button'
 
-export default function BootcampCard ({ title, dates, type, location, duration }) {
+export default function BootcampCard ({ title, editions, mode, duration, gratis }) {
+  function showEditions () {
+    return editions
+      ? (editions.length > 1
+          ? `${editions[0]} - ${editions[1]}`
+          : editions[0])
+      : 'Pendientes de confirmar'
+  }
+
   return (
-    <div className='p-4 w-full lg:w-1/2'>
-      <div className='text-black text-4xl font-extrabold'>{ title }</div>
-      <div className='my-8 text-2xl'><span className='font-bold'>Fecha:</span>  {dates}</div>
+    <div className='p-8 w-full lg:w-1/2 border-b lg:even:border-l'>
+      <div className='text-black text-4xl font-extrabold lg:h-16'>{ title }</div>
+      <div className='my-8 text-2xl'>
+        <span className='font-bold'>Fecha: </span>
+        { showEditions() }
+        { gratis && <span className='text-primary'> &nbsp; GRATIS</span>}
+      </div>
       <div>
         text
       </div>
       <div className='mt-8'>
         <Badge text='JavaScript' />
       </div>
-      <div className='mt-8 flex flex-wrap sm:justify-between height-[40px] text-xl'>
-        <div className='text-secondary base leading-[40px]'>
-          { type } / { location } / { duration }
+      <div className='mt-8 flex flex-wrap sm:justify-between'>
+        <div className='text-secondary max-sm:w-full flex items-center'>
+          { mode } / { duration }
         </div>
         <div className='mt-4 sm:mt-0'>
           <Button secondary text="Más Info" />
