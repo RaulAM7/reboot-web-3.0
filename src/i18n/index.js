@@ -160,7 +160,7 @@ export const I18N = {
         name: 'Fer Martín',
         position: 'FUNDADOR Y DIRECTOR',
         clases: 'Desarrollo web',
-        img: 'instructors/fer.png',
+        img: '/instructors/fer.png',
         info: [
           'Emprendedor y tecnólogo con más de 20 años de experiencia en lugares como Europa, Singapur, Japón y Hong Kong. Ha desempeñado roles como CTO, Development Lead, Project Manager, Product Manager o Consultor de Innovación para organizaciones como PCCW Solutions, Citibank, General Assembly, EMC, NTT Research Labs y Telefónica I + D.',
           'Elegido presidente de la Confederación Española de Junior Empresas, ha participado en la creación y el desarrollo exitoso de múltiples startups de Internet, móviles y de e-commerce.',
@@ -206,7 +206,7 @@ export const I18N = {
         name: 'Alfonso García',
         position: 'PROFESOR DE TECH',
         clases: 'Desarrollo Web',
-        img: 'instructors/fon.jpg',
+        img: '/instructors/fon.jpg',
         info: [
           'Desarrollador web con casi 20 años de experiencia a sus espaldas, es CEO y co-fundador de Sirokko Open Source Solutions, una pequeña empresa de desarrollo de software, en la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter. Durante este tiempo ha liderado y desarrollado más de 100 proyectos de diversas casuísticas y diversos sectores.',
           'Entre sus clientes destacan empresas como Lopesan, Pronatec, CIB o Ardent, el Ministerio de Turismo de Ecuador, PROEXCA, la ULPGC o colegios profesionales como el Colegio Oficial de Arquirectos de Gran Canaria y el Colegio Oficial de Veterinarios de Las Palmas. Actualmente, centra su trabajo en enseñar e introducir a los nuevos desarrolladores en el mundo real del desarrollador.',
@@ -240,7 +240,7 @@ export const I18N = {
         name: 'Álvaro García',
         position: 'DESARROLLADOR WEB Y PROFESOR DE TECH',
         clases: 'Desarrollo web',
-        img: 'instructors/alvaro.png',
+        img: '/instructors/alvaro.png',
         info: [
           'Álvaro es Ingeniero Técnico en Informática de Sistemas. Consultor en diferentes agencias boutique participando en proyectos de desarrollo corporativo con tecnologías LAMP. Experiencia como asesor tecnológico freelance de multiples empresas.',
           'Durante diez años fue responsable del departamento de informática de The British School of Gran Canaria. Responsable de infraestructura de telecomunicaciones, Learning Management Systems, desarrollo web, etc.',
@@ -266,7 +266,7 @@ export const I18N = {
         name: 'Juan Antonio León',
         position: 'DESARROLLADOR WEB Y ASISTENTE DE TECH',
         clases: 'Desarrollo web',
-        img: 'instructors/juanantonio.jpeg',
+        img: '/instructors/juanantonio.jpeg',
         info: [
           'Después de 4 años trabajando en el sector eléctrico, decidió afrontar un nuevo reto y reorientar su carrera hacia el mundo de la programación.',
           'Ahora es desarrollador Full Stack, con conocimientos de tecnologías como Node, Vue, MongoDB, etc.',
@@ -291,7 +291,7 @@ export const I18N = {
       {
         name: 'Ale Cabrera',
         position: 'PROFESOR DE NEGOCIO',
-        img: 'instructors/ale.png',
+        img: '/instructors/ale.png',
         info: [
           "Desde hace unos años y hasta hoy, Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Comenzó su carrera profesional en una startup de software en Berlín. Más tarde se unió a la 'Academia de Ventas' de Cisco Systems en Amsterdam. Cuando Webex fue comprada por Cisco en 2007, profundizó en la importancia del Software como Modelo de Servicio y comenzó su andadura en Google, en Madrid, para vender las soluciones de Google Cloud. Más adelante, Ale desarrolló las ventas de Google Apps en distribuidores de gran escala en Dublín. A la misma vez formó parte del programa de Marketing Digital de Google en la Universidad de Duke. Además, ha sido director de un extenso equipo de especialistas en ventas y consultores técnicos en Microsoft, responsables de la creación de soluciones digitales y mejores prácticas de adopción en torno a la colaboración, la movilidad y la seguridad cibernética."
         ],
@@ -330,7 +330,7 @@ export const I18N = {
       {
         name: 'Antonio Guadalupi',
         position: 'PROFESOR DE MARKETING',
-        img: 'instructors/antonio.png',
+        img: '/instructors/antonio.png',
         info: [
           'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales trabajando para Multinacionales, es el fundador de Markitella, una empresa de consultoría de marketing centrada en la estrategia, la planificación y el marketing digital para ayudar a organizaciones a crear y desarrollar su estrategia de marketing digital. Antes de Markitella, Antonio trabajó para compañías multinacionales como AXA y Kraft Foods, ayudando a organizar su estrategia y acciones de marketing. Además, es miembro de la organización del Nomad City.'
         ],
@@ -369,7 +369,7 @@ export const I18N = {
       {
         name: 'Fermín Monzón',
         position: 'PROFESOR DE NEGOCIO',
-        img: 'instructors/fermin.png',
+        img: '/instructors/fermin.png',
         info: [
           "Como ingeniero industrial especializado en Marketing y Management, complementó su formación con habilidades de emprendedor Lean Startup y Machine Learning en bootcamps impartidos por el Massachusets Institute of Technology. Durante sus 13 años en el Grupo Domingo Alonso dirigió diferentes áreas hasta su responsabilidad en la nueva “Digital Transformation Office”, donde lideró innovadores proyectos 'digitales': Digital Showrooms, Ecommerce platforms, Smart Mobility… empleando metodologías ágiles de diseño y desarrollo."
         ],
@@ -396,7 +396,7 @@ export const I18N = {
       {
         name: 'Romina Ojeda',
         position: 'CO-FUNDADORA Y DIRECTORA',
-        img: 'instructors/romi.png',
+        img: '/instructors/romi.png',
         info: [
           'Licenciada en Farmacia, Máster Medical Science Liaison y Doctora en Medicina. Tras 12 años de experiencia en el mundo del marketing y ventas, ha sido gestora de grandes cuentas, consultora, formadora de equipos, emprendedora y ha participado en multitud de lanzamientos para productos y servicios médicos y tecnológicos.',
           "Como directora creativa y amante de las soluciones innovadoras, tiene como objetivo llegar al corazón de todos aquellos que quieran 'reiniciar su vida' y comenzar un feliz y exitoso camino en el mundo tecnológico."
@@ -432,7 +432,7 @@ export const I18N = {
       {
         name: 'Nisa Santana',
         position: 'Responsable de RRHH y Administración',
-        img: 'instructors/nisa.png',
+        img: '/instructors/nisa.png',
         info: [
           'Con experiencia en diferentes ambitos laborales, como Relaciones Publicas, RR.HH, administracion y departamento financiero y contable, Nisa es ahora la responsable del departamento de RR.HH, Administración y Facturacion de Reboot Academy, además de formar parte del equipo de Marketing.'
         ],
@@ -455,7 +455,7 @@ export const I18N = {
       {
         name: 'Silvia Langa',
         position: 'PROFESORA DE DISEÑO UX/UI',
-        img: 'instructors/silvia.jpg',
+        img: '/instructors/silvia.jpg',
         info: [
           'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.'
         ],
@@ -502,7 +502,7 @@ export const I18N = {
       {
         name: 'Bentagai Umpiérrez',
         position: 'PROFESOR DE DISEÑO UX/UI',
-        img: 'instructors/bentagai.png',
+        img: '/instructors/bentagai.png',
         info: [
           'Es, ante todo, un diseñador gráfico que programa y un programador que diseña. Enfocado en proyectos de desarrollo web y diseño digital, usa el lenguaje computacional para explorar la combinación entre tecnología y comunicación visual, con el objetivo de crear experiencias digitales cautivadoras, marcas y productos accesibles centrados en las personas. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.'
         ],

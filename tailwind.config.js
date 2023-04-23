@@ -17,5 +17,7 @@ module.exports = {
       serif: ['Darker Grotesque', 'sans-serif']
     }
   },
-  plugins: []
+  plugins: [
+    require('@tailwindcss/forms')
+  ]
 }
