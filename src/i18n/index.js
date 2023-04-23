@@ -158,7 +158,7 @@ export const I18N = {
     members: [
       {
         name: 'Fer Martín',
-        position: 'FUNDADOR Y DIRECTOR',
+        position: 'Fundador y Director',
         clases: 'Desarrollo web',
         img: '/instructors/fer.png',
         info: [
@@ -168,35 +168,35 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: 'instructors/logos/all-reboot.png',
+            logo: '/instructors/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: 'instructors/logos/fer-ironhack.png',
+            logo: '/instructors/logos/fer-ironhack.png',
             name: 'ironhack'
           },
           {
-            logo: 'instructors/logos/fer-conector.png',
+            logo: '/instructors/logos/fer-conector.png',
             name: 'conector'
           },
           {
-            logo: 'instructors/logos/fer-citi.png',
+            logo: '/instructors/logos/fer-citi.png',
             name: 'city'
           },
           {
-            logo: 'instructors/logos/fer-EMC.jpeg',
+            logo: '/instructors/logos/fer-EMC.jpeg',
             name: 'emc'
           },
           {
-            logo: 'instructors/logos/fer-ga.jpeg',
+            logo: '/instructors/logos/fer-ga.jpeg',
             name: 'ga'
           },
           {
-            logo: 'instructors/logos/fer-ntt.png',
+            logo: '/instructors/logos/fer-ntt.png',
             name: 'ntt'
           },
           {
-            logo: 'instructors/logos/fer-telefonica.jpeg',
+            logo: '/instructors/logos/fer-telefonica.jpeg',
             name: 'telefonica'
           }
         ],
@@ -204,7 +204,7 @@ export const I18N = {
       },
       {
         name: 'Alfonso García',
-        position: 'PROFESOR DE TECH',
+        position: 'Profesor De Tech',
         clases: 'Desarrollo Web',
         img: '/instructors/fon.jpg',
         info: [
@@ -214,23 +214,23 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: 'instructors/logos/all-reboot.png',
+            logo: '/instructors/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: 'instructors/logos/foncho-sirokko.png',
+            logo: '/instructors/logos/foncho-sirokko.png',
             name: 'sirokko'
           },
           {
-            logo: 'instructors/logos/foncho-ceje.png',
+            logo: '/instructors/logos/foncho-ceje.png',
             name: 'ceje'
           },
           {
-            logo: 'instructors/logos/foncho-excelencia.png',
+            logo: '/instructors/logos/foncho-excelencia.png',
             name: 'excelencia'
           },
           {
-            logo: 'instructors/logos/foncho-ulpgc.png',
+            logo: '/instructors/logos/foncho-ulpgc.png',
             name: 'ulpgc'
           }
         ],
@@ -238,7 +238,7 @@ export const I18N = {
       },
       {
         name: 'Álvaro García',
-        position: 'DESARROLLADOR WEB Y PROFESOR DE TECH',
+        position: 'Desarrollador Web y Profesor De Tech',
         clases: 'Desarrollo web',
         img: '/instructors/alvaro.png',
         info: [
@@ -248,15 +248,15 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: 'instructors/logos/all-reboot.png',
+            logo: '/instructors/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: 'instructors/logos/alvaro-bsgc.png',
+            logo: '/instructors/logos/alvaro-bsgc.png',
             name: 'bsgc'
           },
           {
-            logo: 'instructors/logos/alvaro-icc.jpeg',
+            logo: '/instructors/logos/alvaro-icc.jpeg',
             name: 'icc'
           }
         ],
@@ -264,7 +264,7 @@ export const I18N = {
       },
       {
         name: 'Juan Antonio León',
-        position: 'DESARROLLADOR WEB Y ASISTENTE DE TECH',
+        position: 'Desarrollador Web y Asistente De Tech',
         clases: 'Desarrollo web',
         img: '/instructors/juanantonio.jpeg',
         info: [
@@ -274,15 +274,15 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: 'instructors/logos/all-reboot.png',
+            logo: '/instructors/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: 'instructors/logos/juanantonio-ip.jpg',
+            logo: '/instructors/logos/juanantonio-ip.jpg',
             name: 'IP'
           },
           {
-            logo: 'instructors/logos/juanantonio-moellercanarias.jpg',
+            logo: '/instructors/logos/juanantonio-moellercanarias.jpg',
             name: 'Moeller Canarias'
           }
         ],
@@ -290,38 +290,38 @@ export const I18N = {
       },
       {
         name: 'Ale Cabrera',
-        position: 'PROFESOR DE NEGOCIO',
+        position: 'Profesor de Negocio',
         img: '/instructors/ale.png',
         info: [
           "Desde hace unos años y hasta hoy, Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Comenzó su carrera profesional en una startup de software en Berlín. Más tarde se unió a la 'Academia de Ventas' de Cisco Systems en Amsterdam. Cuando Webex fue comprada por Cisco en 2007, profundizó en la importancia del Software como Modelo de Servicio y comenzó su andadura en Google, en Madrid, para vender las soluciones de Google Cloud. Más adelante, Ale desarrolló las ventas de Google Apps en distribuidores de gran escala en Dublín. A la misma vez formó parte del programa de Marketing Digital de Google en la Universidad de Duke. Además, ha sido director de un extenso equipo de especialistas en ventas y consultores técnicos en Microsoft, responsables de la creación de soluciones digitales y mejores prácticas de adopción en torno a la colaboración, la movilidad y la seguridad cibernética."
         ],
         imgList: [
           {
-            logo: 'instructors/logos/all-reboot.png',
+            logo: '/instructors/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: 'instructors/logos/alecabrera-google.png',
+            logo: '/instructors/logos/alecabrera-google.png',
             name: 'google'
           },
           {
-            logo: 'instructors/logos/alecabrera-microsoft.png',
+            logo: '/instructors/logos/alecabrera-microsoft.png',
             name: 'microsoft'
           },
           {
-            logo: 'instructors/logos/alecabrera-cisco.png',
+            logo: '/instructors/logos/alecabrera-cisco.png',
             name: 'cisco'
           },
           {
-            logo: 'instructors/logos/alecabrera-duke.jpeg',
+            logo: '/instructors/logos/alecabrera-duke.jpeg',
             name: 'duke'
           },
           {
-            logo: 'instructors/logos/alecabrera-esade.jpeg',
+            logo: '/instructors/logos/alecabrera-esade.jpeg',
             name: 'esade'
           },
           {
-            logo: 'instructors/logos/alecabrera-sun.png',
+            logo: '/instructors/logos/alecabrera-sun.png',
             name: 'sun'
           }
         ],
@@ -329,38 +329,38 @@ export const I18N = {
       },
       {
         name: 'Antonio Guadalupi',
-        position: 'PROFESOR DE MARKETING',
+        position: 'Profesor de Marketing',
         img: '/instructors/antonio.png',
         info: [
           'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales trabajando para Multinacionales, es el fundador de Markitella, una empresa de consultoría de marketing centrada en la estrategia, la planificación y el marketing digital para ayudar a organizaciones a crear y desarrollar su estrategia de marketing digital. Antes de Markitella, Antonio trabajó para compañías multinacionales como AXA y Kraft Foods, ayudando a organizar su estrategia y acciones de marketing. Además, es miembro de la organización del Nomad City.'
         ],
         imgList: [
           {
-            logo: 'instructors/logos/all-reboot.png',
+            logo: '/instructors/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: 'instructors/logos/antonio-markitella.png',
+            logo: '/instructors/logos/antonio-markitella.png',
             name: 'markitella'
           },
           {
-            logo: 'instructors/logos/antonio-automatiking.jpg',
+            logo: '/instructors/logos/antonio-automatiking.jpg',
             name: 'automatiking'
           },
           {
-            logo: 'instructors/logos/antonio-axa.png',
+            logo: '/instructors/logos/antonio-axa.png',
             name: 'axa'
           },
           {
-            logo: 'instructors/logos/antonio-kraft.png',
+            logo: '/instructors/logos/antonio-kraft.png',
             name: 'kraft'
           },
           {
-            logo: 'instructors/logos/antonio-citi.jpg',
+            logo: '/instructors/logos/antonio-citi.jpg',
             name: 'citi'
           },
           {
-            logo: 'instructors/logos/antonio-nomadcity.png',
+            logo: '/instructors/logos/antonio-nomadcity.png',
             name: 'nomadcity'
           }
         ],
@@ -368,26 +368,26 @@ export const I18N = {
       },
       {
         name: 'Fermín Monzón',
-        position: 'PROFESOR DE NEGOCIO',
+        position: 'Profesor de Negocio',
         img: '/instructors/fermin.png',
         info: [
           "Como ingeniero industrial especializado en Marketing y Management, complementó su formación con habilidades de emprendedor Lean Startup y Machine Learning en bootcamps impartidos por el Massachusets Institute of Technology. Durante sus 13 años en el Grupo Domingo Alonso dirigió diferentes áreas hasta su responsabilidad en la nueva “Digital Transformation Office”, donde lideró innovadores proyectos 'digitales': Digital Showrooms, Ecommerce platforms, Smart Mobility… empleando metodologías ágiles de diseño y desarrollo."
         ],
         imgList: [
           {
-            logo: 'instructors/logos/all-reboot.png',
+            logo: '/instructors/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: 'instructors/logos/fermin-domingoalonso.png',
+            logo: '/instructors/logos/fermin-domingoalonso.png',
             name: 'domingoalonso'
           },
           {
-            logo: 'instructors/logos/fermin-mit.png',
+            logo: '/instructors/logos/fermin-mit.png',
             name: 'mit'
           },
           {
-            logo: 'instructors/logos/fermin-alisio.png',
+            logo: '/instructors/logos/fermin-alisio.png',
             name: 'alisio'
           }
         ],
@@ -395,7 +395,7 @@ export const I18N = {
       },
       {
         name: 'Romina Ojeda',
-        position: 'CO-FUNDADORA Y DIRECTORA',
+        position: 'Co-Fundadora y Directora',
         img: '/instructors/romi.png',
         info: [
           'Licenciada en Farmacia, Máster Medical Science Liaison y Doctora en Medicina. Tras 12 años de experiencia en el mundo del marketing y ventas, ha sido gestora de grandes cuentas, consultora, formadora de equipos, emprendedora y ha participado en multitud de lanzamientos para productos y servicios médicos y tecnológicos.',
@@ -403,27 +403,27 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: 'instructors/logos/all-reboot.png',
+            logo: '/instructors/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: 'instructors/logos/romina-brillpharma.jpg',
+            logo: '/instructors/logos/romina-brillpharma.jpg',
             name: 'brillpharma'
           },
           {
-            logo: 'instructors/logos/romina-cofares.jpg',
+            logo: '/instructors/logos/romina-cofares.jpg',
             name: 'cofares'
           },
           {
-            logo: 'instructors/logos/romina-enformate.png',
+            logo: '/instructors/logos/romina-enformate.png',
             name: 'enformate'
           },
           {
-            logo: 'instructors/logos/romina-madaus.png',
+            logo: '/instructors/logos/romina-madaus.png',
             name: 'madaus'
           },
           {
-            logo: 'instructors/logos/romina-menarini.png',
+            logo: '/instructors/logos/romina-menarini.png',
             name: 'menarini'
           }
         ],
@@ -431,22 +431,22 @@ export const I18N = {
       },
       {
         name: 'Nisa Santana',
-        position: 'Responsable de RRHH y Administración',
+        position: 'Responsable RRHH y Administración',
         img: '/instructors/nisa.png',
         info: [
           'Con experiencia en diferentes ambitos laborales, como Relaciones Publicas, RR.HH, administracion y departamento financiero y contable, Nisa es ahora la responsable del departamento de RR.HH, Administración y Facturacion de Reboot Academy, además de formar parte del equipo de Marketing.'
         ],
         imgList: [
           {
-            logo: 'instructors/logos/all-reboot.png',
+            logo: '/instructors/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: 'instructors/logos/nisa-concilium.jpg',
+            logo: '/instructors/logos/nisa-concilium.jpg',
             name: 'concilium'
           },
           {
-            logo: 'instructors/logos/nisa-hecansa.png',
+            logo: '/instructors/logos/nisa-hecansa.png',
             name: 'hecansa'
           }
         ],
@@ -454,85 +454,85 @@ export const I18N = {
       },
       {
         name: 'Silvia Langa',
-        position: 'PROFESORA DE DISEÑO UX/UI',
+        position: 'Profesora de Diseño UX/UI',
         img: '/instructors/silvia.jpg',
         info: [
           'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.'
         ],
         imgList: [
           {
-            logo: 'instructors/logos/all-reboot.png',
+            logo: '/instructors/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: 'instructors/logos/silvia-slv.png',
+            logo: '/instructors/logos/silvia-slv.png',
             name: 'slv'
           },
           {
-            logo: 'instructors/logos/silvia-guindastudio.png',
+            logo: '/instructors/logos/silvia-guindastudio.png',
             name: 'guindastudio'
           },
           {
-            logo: 'instructors/logos/silvia-nomo.png',
+            logo: '/instructors/logos/silvia-nomo.png',
             name: 'nomo'
           },
           {
-            logo: 'instructors/logos/silvia-innocells.png',
+            logo: '/instructors/logos/silvia-innocells.png',
             name: 'innocells'
           },
           {
-            logo: 'instructors/logos/silvia-thewallery.png',
+            logo: '/instructors/logos/silvia-thewallery.png',
             name: 'thewallery'
           },
           {
-            logo: 'instructors/logos/silvia-privalia.png',
+            logo: '/instructors/logos/silvia-privalia.png',
             name: 'privalia'
           },
           {
-            logo: 'instructors/logos/silvia-tedxyouth.png',
+            logo: '/instructors/logos/silvia-tedxyouth.png',
             name: 'tedxyouth'
           },
           {
-            logo: 'instructors/logos/silvia-elisava.png',
+            logo: '/instructors/logos/silvia-elisava.png',
             name: 'elisava'
           }
         ],
-        pageTeamDesign: true
+        tags: ['instructor', 'design']
       },
       {
         name: 'Bentagai Umpiérrez',
-        position: 'PROFESOR DE DISEÑO UX/UI',
+        position: 'Profesor de Diseño UX/UI',
         img: '/instructors/bentagai.png',
         info: [
           'Es, ante todo, un diseñador gráfico que programa y un programador que diseña. Enfocado en proyectos de desarrollo web y diseño digital, usa el lenguaje computacional para explorar la combinación entre tecnología y comunicación visual, con el objetivo de crear experiencias digitales cautivadoras, marcas y productos accesibles centrados en las personas. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.'
         ],
         imgList: [
           {
-            logo: 'instructors/logos/all-reboot.png',
+            logo: '/instructors/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: 'instructors/logos/bentagai-bioderma.png',
+            logo: '/instructors/logos/bentagai-bioderma.png',
             name: 'bioderma'
           },
           {
-            logo: 'instructors/logos/bentagai-dbarcelona.png',
+            logo: '/instructors/logos/bentagai-dbarcelona.png',
             name: 'diputación barcelona'
           },
           {
-            logo: 'instructors/logos/bentagai-fjb.png',
+            logo: '/instructors/logos/bentagai-fjb.png',
             name: 'fundacion jaume bofill'
           },
           {
-            logo: 'instructors/logos/bentagai-labasad.png',
+            logo: '/instructors/logos/bentagai-labasad.png',
             name: 'labasad'
           },
           {
-            logo: 'instructors/logos/bentagai-pajara.png',
+            logo: '/instructors/logos/bentagai-pajara.png',
             name: 'pajara'
           },
           {
-            logo: 'instructors/logos/bentagai-uterque.png',
+            logo: '/instructors/logos/bentagai-uterque.png',
             name: 'uterqüe'
           }
         ],
