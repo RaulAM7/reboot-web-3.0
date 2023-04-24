@@ -4,7 +4,7 @@ import Button from '@/components/Button.js'
 export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, imgSrc, imgSrcArr, courseMode }) {
   return (
     <>
-      <div className='gradient absolute w-screen h-[100vh] md:h-[1150px] -z-10 top-0'></div>
+      <div className='gradient absolute w-screen h-[100vh] md:h-[1000px] -z-10 top-0'></div>
 
       <main>
         <div className="wrapper flex flex-col justify-between gap-10 lg:flex-row py-10">
