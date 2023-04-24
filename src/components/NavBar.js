@@ -38,7 +38,7 @@ export default function NavBar () {
                   <Link href="/">
                     <Image
                       className="block h-8 w-auto lg:hidden"
-                      src="logo_reboot.svg"
+                      src="/logo_reboot.svg"
                       height="50"
                       alt="Reboot Academy Logo"
                       width="200"
@@ -46,7 +46,7 @@ export default function NavBar () {
                     />
                     <Image
                       className="hidden h-8 w-auto lg:block"
-                      src="logo_reboot.svg"
+                      src="/logo_reboot.svg"
                       width="200"
                       height="50"
                       priority

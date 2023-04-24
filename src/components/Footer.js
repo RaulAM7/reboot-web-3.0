@@ -12,7 +12,7 @@ export default function Footer () {
         <div className='flex justify-between py-4 flex-col md:flex-row'>
           <Image
             className="block h-8 w-auto"
-            src="logo_reboot.svg"
+            src="/logo_reboot.svg"
             height="50"
             alt="Reboot Academy Logo"
             width="200"
@@ -42,7 +42,7 @@ export default function Footer () {
           <div className='border-x social_icon'>
             <a href={I18N.footer.social.instagram.url} target='_blank' className='flex align-middle'>
               <Image
-                src="social_instagram.svg"
+                src="/social_instagram.svg"
                 height="50"
                 alt={I18N.footer.social.instagram.text}
                 width="200"
@@ -53,7 +53,7 @@ export default function Footer () {
           <div className='border-x social_icon'>
             <a href={I18N.footer.social.whatsapp.url}>
               <Image
-                src="social_whatsapp.svg"
+                src="/social_whatsapp.svg"
                 height="50"
                 alt={I18N.footer.social.whatsapp.text}
                 width="200"
@@ -64,7 +64,7 @@ export default function Footer () {
           <div className='border-x social_icon'>
             <a href={I18N.footer.social.tiktok.url}>
               <Image
-                src="social_tiktok.svg"
+                src="/social_tiktok.svg"
                 height="50"
                 alt={I18N.footer.social.tiktok.text}
                 width="200"
@@ -75,7 +75,7 @@ export default function Footer () {
           <div className='border-l social_icon'>
             <a href={I18N.footer.social.linkedin.url}>
               <Image
-                src="social_linkedin.svg"
+                src="/social_linkedin.svg"
                 height="50"
                 alt={I18N.footer.social.linkedin.text}
                 width="200"

@@ -126,7 +126,7 @@ export const I18N = {
       titleWhite: 'Formación acelerada',
       desc: 'Fórmate en las profesiones más demandadas del mundo y consigue tu primer empleo como Desarrollador/a Web Full-Stack con el método Bootcamp de formación acelerada, intensiva y práctica, sin necesidad de conocimientos previos.',
       buttonText: 'Escoge tu bootcamp',
-      imgSrcArr: ['page_header1.jpeg', 'page_header1.jpeg']
+      imgSrcArr: ['/page_header1.jpeg', '/page_header1.jpeg']
     },
     advantages: {
       title: 'Ventajas',
@@ -152,7 +152,7 @@ export const I18N = {
     heading: {
       titleBlue: 'Bootcamp',
       buttonText: 'Descargar programa',
-      imgSrc: 'page_header1.jpeg'
+      imgSrc: '/page_header1.jpeg'
     },
     tabs: ['Detalles', 'Contenidos', 'Profesores', 'Salidas', 'Admisión', 'Financiación']
   },
@@ -161,7 +161,7 @@ export const I18N = {
       titleBlue: 'Equipo',
       titleWhite: 'Reboot',
       desc: 'Todos nuestros instructores tienen una extensa experiencia internacional en los contenidos que enseñamos en Reboot Academy. Comparten la pasión de ayudar a los estudiantes a conseguir sus metas, dentro y fuera del aula.',
-      imgSrc: 'page_header1.jpeg'
+      imgSrc: '/page_header1.jpeg'
     },
     members: [
       {
