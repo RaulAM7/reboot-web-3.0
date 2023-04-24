@@ -197,6 +197,10 @@ export const I18N = {
       titleBlue: 'Bootcamp',
       buttonText: 'Descargar programa',
       imgSrc: '/page_header1.jpeg'
+    },
+    tabs: ['Detalles', 'Contenidos', 'Profesores', 'Salidas', 'Admisión', 'Financiación'],
+    upcoming: {
+      title: 'Próximas ediciones'
     }
   },
   team: {
