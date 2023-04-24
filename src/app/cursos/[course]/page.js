@@ -17,7 +17,7 @@ export default function Curso ({ params }) {
           titleWhite={ course.title }
           courseMode={ course.mode }/>
       }
-      <CourseInfo tabs={I18N.curso.tabs} />
+      <CourseInfo course={course} />
       <CourseUpcoming title={I18N.curso.upcoming.title} course={course} />
       <CourseFAQ title={I18N.curso.faq.title} />
     </>
