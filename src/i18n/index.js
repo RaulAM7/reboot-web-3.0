@@ -17,7 +17,51 @@ export const I18N = {
         url: 'rb-11',
         mode: 'Full-time / Streaming',
         duration: '6 meses',
-        gratis: false
+        gratis: false,
+        info: {
+          detalles: {
+            text: 'Bienvenido a detalles',
+            items: [
+              {
+                text: 'Streaming (Clases en directo)',
+                icon: '/icon.png'
+              },
+              {
+                text: '6 meses',
+                icon: '/icon.png'
+              },
+              {
+                text: 'Lunes a jueves: 18:00-21:00 (GMT)',
+                icon: '/icon.png'
+              },
+              {
+                text: 'Grupos reducidos',
+                icon: '/icon.png'
+              },
+              {
+                text: 'Método Bootcamp',
+                icon: '/icon.png'
+              },
+              {
+                text: 'Tech 70% + Diseño 20% + Negocio 10%',
+                icon: '/icon.png'
+              },
+              {
+                text: 'Portfolio: 3 proyectos',
+                icon: '/icon.png'
+              },
+              {
+                text: '6.800€',
+                icon: '/icon.png'
+              }
+            ]
+          },
+          contenidos: { text: 'Bienvenido a la info de contenidos' },
+          profesores: { text: 'Bienvenido a la info de profesores' },
+          salidas: { text: 'Bienvenido a la info de salidas' },
+          admision: { text: 'Bienvenido a la info de admision' },
+          financiación: { text: 'Bienvenido a la info de financiación' }
+        }
       },
       {
         title: 'Desarrollo web full-stack & mobile',
@@ -153,8 +197,7 @@ export const I18N = {
       titleBlue: 'Bootcamp',
       buttonText: 'Descargar programa',
       imgSrc: '/page_header1.jpeg'
-    },
-    tabs: ['Detalles', 'Contenidos', 'Profesores', 'Salidas', 'Admisión', 'Financiación']
+    }
   },
   team: {
     heading: {
@@ -981,4 +1024,8 @@ export const I18N = {
 
 export function classNames (...classes) {
   return classes.filter(Boolean).join(' ')
+}
+
+export function capitalize (str) {
+  return str.charAt(0).toUpperCase() + str.slice(1).toLowerCase()
 }

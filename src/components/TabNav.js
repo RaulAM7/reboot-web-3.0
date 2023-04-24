@@ -2,24 +2,24 @@ import { v4 as id } from 'uuid'
 import { useContext } from 'react'
 import { CourseContext } from '@/sections/course_info'
 
-export default function TabNav ({ items }) {
-  const { section, setSection } = useContext(CourseContext)
-
-  function showStyles (current, idx) {
-    const styles = 'px-6  py-4 border border-black text-3xl font-bold'
-
-    return (current === idx ? `${styles} bg-black text-primary` : `${styles} bg-creme text-black`)
-  }
-
-  function handleClick (idx) {
-    setSection(idx)
-  }
+export default function TabNav ({ tabs }) {
+  const { currentTab, setCurrentTab } = useContext(CourseContext)
 
   return (
-    <div className='flex'>
-      {items && items.map((item, idx) => (
-        <div key={id()} className={showStyles(section, idx)} onClick={() => handleClick(idx)}>
-          { item }
+    <div className='flex justify-stretch'>
+      {tabs && tabs.map((tabName, idx) => (
+        <div
+          key={id()}
+          className={
+            `grow px-6 py-4 border border-black text-3xl font-bold ${
+            currentTab === idx
+              ? 'bg-black text-primary'
+              : 'bg-creme text-black'
+            }`
+          }
+          onClick={() => setCurrentTab(idx)}
+        >
+          { tabName }
         </div>
       ))}
     </div>

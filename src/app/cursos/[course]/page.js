@@ -10,12 +10,9 @@ export default function Curso ({ params }) {
   return (
     <>
       {course &&
-        <TopHeader
-          {...I18N.curso.heading}
-          titleWhite={ course.title }
-          courseMode={ course.mode }/>
-     }
-      <CourseInfo tabs={I18N.curso.tabs} />
+        <TopHeader {...I18N.curso.heading} titleWhite={course.title} courseMode={course.mode} />}
+
+      <CourseInfo course={course} />
     </>
   )
 }
