@@ -1,6 +1,7 @@
+import ImageCarousel from './ImageCarousel'
 import Button from '@/components/Button.js'
 
-export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, imgSrc }) {
+export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, imgSrc, imgSrcArr }) {
   return (
     <>
       <div className='gradient absolute w-screen h-[100vh] md:h-[1150px] lg:h-[580px] -z-10 top-0'></div>
@@ -23,9 +24,9 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, im
             }
           </div>
 
-          {imgSrc &&
-            <img src={imgSrc} alt="" className='' />
-          }
+          { imgSrc && <img src={imgSrc} alt="Reboot Academy" className='' />}
+
+          { imgSrcArr?.length > 0 && <ImageCarousel images={imgSrcArr} /> }
         </div>
       </main>
     </>
