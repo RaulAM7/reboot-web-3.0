@@ -1,7 +1,8 @@
+import Link from 'next/link'
 import Badge from './Badge'
 import Button from './Button'
 
-export default function BootcampCard ({ title, editions, mode, duration, gratis }) {
+export default function BootcampCard ({ title, editions, mode, duration, gratis, url }) {
   function showEditions () {
     return editions
       ? (editions.length > 1
@@ -29,7 +30,9 @@ export default function BootcampCard ({ title, editions, mode, duration, gratis 
           { mode } / { duration }
         </div>
         <div className='mt-4 sm:mt-0'>
-          <Button secondary text="Más Info" />
+          <Link href={`/cursos/${url}`}>
+            <Button secondary text="Más Info" />
+          </Link>
         </div>
       </div>
     </div>

@@ -14,7 +14,7 @@ export const I18N = {
           'Mayo 2023',
           'Septiembre 2023'
         ],
-        url: '#',
+        url: 'rb-11',
         mode: 'Full-time / Streaming',
         duration: '6 meses',
         gratis: false
@@ -25,7 +25,7 @@ export const I18N = {
           'Mayo 2023',
           'Septiembre 2023'
         ],
-        url: '#',
+        url: 'rb-12',
         mode: 'Full-time / Presencial',
         duration: '6 meses',
         gratis: true
@@ -35,7 +35,7 @@ export const I18N = {
         editions: [
           'Septiembre 2023'
         ],
-        url: '#',
+        url: 'ux-ui-01',
         mode: 'Full-time / Streaming',
         duration: '6 meses',
         gratis: false
@@ -147,6 +147,14 @@ export const I18N = {
     faq: {
       title: 'Preguntas Frecuentes'
     }
+  },
+  curso: {
+    heading: {
+      titleBlue: 'Bootcamp',
+      buttonText: 'Descargar programa',
+      imgSrc: 'page_header1.jpeg'
+    },
+    tabs: ['Detalles', 'Contenidos', 'Profesores', 'Salidas', 'Admisión', 'Financiación']
   },
   team: {
     heading: {

@@ -16,7 +16,7 @@ export default function AnimatedCarousel ({ items }) {
     const scrollStep = 1
 
     const handleScroll = () => {
-      if (autoScroll) {
+      if (autoScroll && containerRef && containerRef.current) {
         containerRef.current.scrollLeft += scrollStep
 
         if (containerRef.current.scrollLeft + containerRef.current.clientWidth >= containerRef.current.scrollWidth) {

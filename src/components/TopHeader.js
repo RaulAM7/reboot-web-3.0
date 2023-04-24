@@ -1,10 +1,10 @@
 import ImageCarousel from './ImageCarousel'
 import Button from '@/components/Button.js'
 
-export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, imgSrc, imgSrcArr }) {
+export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, imgSrc, imgSrcArr, courseMode }) {
   return (
     <>
-      <div className='gradient absolute w-screen h-[100vh] md:h-[1150px] lg:h-[580px] -z-10 top-0'></div>
+      <div className='gradient absolute w-screen h-[100vh] md:h-[1150px] -z-10 top-0'></div>
 
       <main>
         <div className="wrapper flex flex-col justify-between gap-10 lg:flex-row py-10">
@@ -28,6 +28,14 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, im
 
           { imgSrcArr?.length > 0 && <ImageCarousel images={imgSrcArr} /> }
         </div>
+
+        {courseMode &&
+          <div className='flex justify-end'>
+            <div className='flex items-center w-full lg:w-3/4 h-16 lg:h-32 pl-2 bg-black text-secondary text-4xl lg:text-5xl'>
+              {courseMode}
+            </div>
+          </div>
+        }
       </main>
     </>
   )
