@@ -201,6 +201,9 @@ export const I18N = {
     tabs: ['Detalles', 'Contenidos', 'Profesores', 'Salidas', 'Admisión', 'Financiación'],
     upcoming: {
       title: 'Próximas ediciones'
+    },
+    faq: {
+      title: 'Preguntas frecuentes'
     }
   },
   team: {
