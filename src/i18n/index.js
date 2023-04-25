@@ -64,21 +64,21 @@ export const I18N = {
                   title: 'Introduccion JS y Front-End',
                   content: [
                     'Familiarizate con herramientas de desarrollo mientras aprendes los fundamentos del desarrollo web moderno (HTML/CSS). Aprende a desarrollar diseños web responsive, usables, útiles y atractivos. Solidifica tu conocimiento de JavaScript mientras aprendes los fundamentos de Algoritmia, Estructuras de Datos y Control de Versiones.',
-                    'Proyecto del alumno: después de un mes a tope con los nuevos conocimientos, los alumnos realizan un videojuego en el navegador usando solamente JavaScript, CSS y el DOM, pero sobretodo usando la creatividad de cada uno para hacer algo divertido y entretenido'
+                    '<strong>Proyecto del alumno:</strong> después de un mes a tope con los nuevos conocimientos, los alumnos realizan un videojuego en el navegador usando solamente JavaScript, CSS y el DOM, pero sobretodo usando la creatividad de cada uno para hacer algo divertido y entretenido'
                   ]
                 },
                 {
                   title: 'Backend',
                   content: [
                     'Este módulo te enseñará cómo crear tus propios servidores web con NPM, SQL y Express. Integra tu aplicación con bases de datos SQL (MySQL y Sequelize). Aprende los fundamentos del diseño de APIs. Añade autenticación para tus usuarios con email/password o sus redes sociales.',
-                    'Proyecto del alumno: ¿Qué sería una aplicación web sin su base de datos? Como segunda prueba nuestros alumnos desarrollaran una base de datos como las que te pueden pedir las empresas hoy en dia, haciendo el manejo de varias tablas y múltiples documentos'
+                    '<strong>Proyecto del alumno:</strong> ¿Qué sería una aplicación web sin su base de datos? Como segunda prueba nuestros alumnos desarrollaran una base de datos como las que te pueden pedir las empresas hoy en dia, haciendo el manejo de varias tablas y múltiples documentos'
                   ]
                 },
                 {
                   title: 'Full-Stack',
                   content: [
                     'Aprende ReactJS para crear páginas web basadas en componentes que se comunican con servidores usando APIs. Añade funcionalidades a tu aplicación como autenticación y más. En este módulo crearás aplicaciones impresionantes usando Google Material Design y Material UI.',
-                    'Proyecto del alumno: Para finalizar, una vez aprendidos todas las piezas del puzzle, los alumnos crearán una aplicación web desde 0 como proyecto final usando todas las herramientas aprendidas durante el curso demostrando lo que son capaces de hacer'
+                    '<strong>Proyecto del alumno:</strong> Para finalizar, una vez aprendidos todas las piezas del puzzle, los alumnos crearán una aplicación web desde 0 como proyecto final usando todas las herramientas aprendidas durante el curso demostrando lo que son capaces de hacer'
                   ]
                 }
               ]
