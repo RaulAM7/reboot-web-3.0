@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { I18N } from '@/i18n'
 import CookiesSection from './CookiesSection'
 import CookiesTable from './CookiesTable'
+import Button from '@/components/Button'
 
 function Cookies () {
   const [cookies] = useState(I18N.legal[0].cookies)
@@ -18,7 +19,7 @@ function Cookies () {
       <section>
         <CookiesTable cookieTypes={cookies.cookies} />
       </section>
-
+      <Button className="mb-8" text="Gestionar Cookies"></Button>
     </div>
   )
 }

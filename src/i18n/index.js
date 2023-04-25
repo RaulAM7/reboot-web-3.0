@@ -1780,7 +1780,7 @@ export const I18N = {
   }]
 }
 
-export function classNames(...classes) {
+export function classNames (...classes) {
   return classes.filter(Boolean).join(' ')
 }
 

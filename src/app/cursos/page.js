@@ -6,7 +6,7 @@ import CursosFAQ from '@/sections/cursos_faq'
 
 import { I18N } from '@/i18n'
 
-export default function Cursos() {
+export default function Cursos () {
   return (
     <>
       <TopHeader {...I18N.cursos.heading} />

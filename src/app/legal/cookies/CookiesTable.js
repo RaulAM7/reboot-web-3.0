@@ -2,8 +2,8 @@
 import React from 'react'
 import { v4 as id } from 'uuid'
 
-function CookiesTable({ cookieTypes }) {
-  function generateTableRows() {
+function CookiesTable ({ cookieTypes }) {
+  function generateTableRows () {
     const rowElements = cookieTypes.map(cookie => {
       return (
         <tr className=" border-transparent border-b-black/60 border-2  " key={id()}>
