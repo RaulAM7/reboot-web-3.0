@@ -115,7 +115,46 @@ export const I18N = {
             }
           },
           profesores: { text: 'Bienvenido a la info de profesores' },
-          salidas: { text: 'Bienvenido a la info de salidas' },
+          salidas: {
+            items: [
+              {
+                icon: 'code-bracket',
+                header: 'Especializaciones profesionales',
+                text: [
+                  'Si bien el Bootcamp Full-Stack se centra en el Desarrollo Web, las sólidas bases que aprenderás en el curso hacen que una especialización posterior sea más sencilla y efectiva. Algunas opciones para especializarte después del Bootcamp incluyen',
+                  `<ul>
+                    <li>AI Engineer(Data science, Machine learning, Artificial intelligence)</li>
+                    <li>Infrastructure Engineer(DevOps)</li>
+                    <li>IOT, Robótica, Domótica</li>
+                    <li>Desktop / Mobile Development Engineer.</li>
+                  </ul>`
+                ]
+              },
+              {
+                icon: 'chat-bubble-left-right',
+                header: '¿Dónde podré trabajar?',
+                text: [
+                  '2022 ha confirmado la tendencia creciente de una demanda Global de desarrolladores/as que permite, no sólo la posibilidad de trabajar para una empresa o cliente en cualquier parte del mundo, sino que también desde cualquier parte del mundo.',
+                  'Gran parte de nuestro alumnado ha optado por esta modalidad de trabajo en remoto, a veces incluso combinándolo con el espíritu de Nómadas Digitales, haciendo del mundo su oficina.'
+                ]
+              },
+              {
+                icon: 'arrow-top-right-on-square',
+                header: '¿Qué podré hacer al terminar?',
+                text: [
+                  'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica. Estos son algunos de los puestos de trabajo que han conseguido alumnos y alumnas del Bootcamp:',
+                  `
+                  <ul>
+                    <li>Desarrollador Web(Front - end, Back - end, Full - Stack)</li>
+                    <li>Ingeniero de Software </li>
+                    <li>Desarrollador de Apps Móviles</li>
+                    <li>Analista de Software</li>
+                    <li>Quality Assurance</li>
+                    <li>Diseñador UX / UI</li>
+                  </ul>`]
+              }
+            ]
+          },
           admision: { text: 'Bienvenido a la info de admision' },
           financiación: { text: 'Bienvenido a la info de financiación' }
         }
@@ -232,14 +271,14 @@ export const I18N = {
     advantages: {
       title: 'Ventajas',
       advantages: [
-        { icon: 'practica', text: '100% Práctica' },
-        { icon: 'conocimiento', text: 'Sin conocimientos previos' },
-        { icon: 'actualizado', text: 'Contenido actualizado al mercado' },
-        { icon: 'red', text: 'Preparación + Red de contratación' },
-        { icon: 'profesorado', text: 'Profesorado profesional' },
-        { icon: 'proyectos', text: 'Enseñanza por proyectos' },
-        { icon: 'acelerada', text: 'Formación acelerada' },
-        { icon: 'reboot', text: 'Experiencia Reboot' }
+        { icon: 'computer-desktop', text: '100% Práctica' },
+        { icon: 'book-open', text: 'Sin conocimientos previos' },
+        { icon: 'arrow-path', text: 'Contenido actualizado al mercado' },
+        { icon: 'globe-alt', text: 'Preparación + Red de contratación' },
+        { icon: 'user-plus', text: 'Profesorado profesional' },
+        { icon: 'code-bracket', text: 'Enseñanza por proyectos' },
+        { icon: 'chat-bubble-left-right', text: 'Formación acelerada' },
+        { icon: 'power-icon', text: 'Experiencia Reboot' }
       ]
     },
     companies: {

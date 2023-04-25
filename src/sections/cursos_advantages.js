@@ -5,17 +5,17 @@ import Heading from '../components/Heading'
 import { I18N } from '@/i18n'
 
 export default function CursosAdvantages () {
-  function showAdvantages () {
-    return I18N.cursos.advantages.advantages.map(v => <HorizontalCard key={id()} icon={v.icon} text={v.text} />)
-  }
+  const { advantages, title } = I18N.cursos.advantages
 
   return (
     <>
-      <Heading text={ I18N.cursos.advantages.title } />
+      <Heading text={ title } />
 
       <div className='bg-white w-full'>
         <div className='wrapper grid grid-cols-1 md:grid-cols-3 gap-x-4 gap-y-4 p-6'>
-          { showAdvantages() }
+          {advantages.map(ventaja =>
+            <HorizontalCard key={id()} icon={ventaja.icon} text={ventaja.text} />
+          )}
         </div>
       </div>
     </>
