@@ -36,14 +36,14 @@ export default function Footer () {
         {/* NAVBAR */}
         <div className='uppercase grow flex flex-col md:flex-row gap-y-2 max-md:my-4'>
           {I18N.navigation.map((item) => (
-              <a
-                key={id()}
-                href={item.href}
-                className="text-white rounded-md pr-5 py-2 text-sm font-medium text-left"
-                aria-current={item.current ? 'page' : undefined}
-              >
-                {item.name}
-              </a>
+            <a
+              key={id()}
+              href={item.href}
+              className="text-white rounded-md pr-5 py-2 text-sm font-medium text-left"
+              aria-current={item.current ? 'page' : undefined}
+            >
+              {item.name}
+            </a>
           ))}
         </div>
 
@@ -102,7 +102,7 @@ export default function Footer () {
           <div className='py-6 max-md:ml-4'>
             <div className='font-bold text-lg pb-2'>{I18N.footer.sitemap.title}</div>
             {I18N.footer.sitemap.bootcamps.map(bootcamp => (
-               <Link href={bootcamp.url} key={id()} className='block font-[300] py-2'>
+              <Link href={bootcamp.url} key={id()} className='block font-[300] py-2'>
                 {bootcamp.text}
               </Link>
             ))}
@@ -123,10 +123,16 @@ export default function Footer () {
           <div className='py-6 md:px-10 max-md:ml-4'>
             <div className='font-bold pb-4'><Link href="/legal/secure_data">&copy; {I18N.footer.copyright.title}</Link></div>
             <a className='block pb-4'>{I18N.footer.copyright.terms}</a>
-            <a className='block'>{I18N.footer.copyright.privacy}</a>
+            <a className='block pb-4'>
+              {I18N.footer.copyright.privacy}
+            </a>
+            <Link className='block pb-4' href={'/legal/cookies'}>
+              Cookies
+            </Link>
+
           </div>
         </div>
       </div>
-    </footer>
+    </footer >
   )
 }

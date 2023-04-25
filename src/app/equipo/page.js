@@ -1,3 +1,4 @@
+/* eslint-disable space-before-function-paren */
 'use client'
 
 import TopHeader from '@/components/TopHeader'
@@ -6,7 +7,7 @@ import { I18N, classNames, capitalize, shuffle } from '@/i18n'
 import { useState } from 'react'
 import { v4 as id } from 'uuid'
 
-function getUniqueTags (objects) {
+function getUniqueTags(objects) {
   const uniqueTags = new Set()
 
   for (const obj of objects) {
@@ -19,7 +20,11 @@ function getUniqueTags (objects) {
 
   return [
     { name: 'ALL', href: '#', current: true },
-    ...Array.from(uniqueTags).map(tag => ({ name: tag, href: '#', current: false }))
+    ...Array.from(uniqueTags).map((tag) => ({
+      name: tag,
+      href: '#',
+      current: false
+    }))
   ]
 }
 Array.prototype.shuffle = shuffle
@@ -35,11 +40,9 @@ export default function Team () {
 
   return (
     <>
-      <TopHeader
-        {...I18N.team.heading}
-      />
+      <TopHeader {...I18N.team.heading} />
 
-      <div className='bg-white pt-2 pb-96'>
+      <div className="bg-white pt-2 pb-96">
         <div className="border-b border-gray-300 pb-5 sm:pb-0 ">
           <div className="mt-3 sm:mt-4">
             {/* TAB SELECTOR - MOBILE  */}
@@ -52,7 +55,9 @@ export default function Team () {
                 value={filter}
               >
                 {tabs.map((tab, idx) => (
-                  <option key={id()} value={idx}>{capitalize(tab.name)}</option>
+                  <option key={id()} value={idx}>
+                    {capitalize(tab.name)}
+                  </option>
                 ))}
               </select>
             </div>
@@ -81,8 +86,8 @@ export default function Team () {
         </div>
 
         <div className="wrapper">
-          <div className='bg-white w-full'>
-            <div className='wrapper flex flex-wrap sm-max:gap-10 justify-start px-6 lg:p-0'>
+          <div className="bg-white w-full">
+            <div className="wrapper flex flex-wrap sm-max:gap-10 justify-start px-6 lg:p-0">
               {tabs[filter].name === 'ALL'
                 ? members
                   .map(member => (
@@ -97,9 +102,8 @@ export default function Team () {
               }
             </div>
           </div>
-
         </div>
-      </div >
+      </div>
     </>
   )
 }

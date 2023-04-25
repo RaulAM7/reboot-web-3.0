@@ -7,16 +7,16 @@ import CourseUpcoming from '@/sections/course_upcoming'
 import CourseFAQ from '@/sections/course_faq'
 
 export default function Curso ({ params }) {
-  const [course] = I18N.bootcamps.courses.filter(c => c.url === params.course)
+  const [course] = I18N.bootcamps.courses.filter((c) => c.url === params.course)
 
   return (
     <>
-      {course &&
+      {course && (
         <TopHeader
           {...I18N.curso.heading}
           titleWhite={ course.title }
           courseMode={ course.mode }/>
-      }
+      )}
       <CourseInfo course={course} />
       <CourseUpcoming title={I18N.curso.upcoming.title} course={course} />
       <CourseFAQ title={I18N.curso.faq.title} />
