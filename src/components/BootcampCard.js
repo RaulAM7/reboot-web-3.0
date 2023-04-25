@@ -12,19 +12,19 @@ export default function BootcampCard ({ title, editions, mode, duration, gratis,
   }
 
   return (
-    <div className='p-8 w-full lg:w-1/2 border-b lg:even:border-l'>
-      <div className='text-black text-4xl font-extrabold lg:h-16'>{ title }</div>
-      <div className='my-8 text-2xl'>
+    <div className='p-8 w-full lg:w-1/2 border-b lg:even:border-l bootcampCard'>
+      <h2 className='text-black  text-4xl font-extrabold lg:h-16'>{ title }</h2>
+      <h3 className='my-8 text-2xl'>
         <span className='font-bold'>Fecha: </span>
         { showEditions() }
         { gratis && <span className='text-primary'> &nbsp; GRATIS</span>}
-      </div>
-      <div>
+      </h3>
+      <h3>
         text
-      </div>
-      <div className='mt-8'>
+      </h3>
+      <h3 className='mt-8'>
         <Badge text='JavaScript' />
-      </div>
+      </h3>
       <div className='mt-8 flex flex-wrap sm:justify-between'>
         <div className='text-secondary max-sm:w-full flex items-center'>
           { mode } / { duration }

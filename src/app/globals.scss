@@ -58,3 +58,13 @@ background-image: linear-gradient(310deg,
     border-bottom: 0;
   }
 }
+
+.bootcampCard:hover {
+  @apply bg-black;
+  h2, h3, span {
+    @apply text-white;
+  }
+  #badge {
+    @apply ring-white;
+  }
+}
