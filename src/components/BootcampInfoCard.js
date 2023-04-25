@@ -2,7 +2,7 @@ import Button from './Button'
 
 export default function BootcampInfoCard () {
   return (
-    <div className='hidden lg:block p-8 w-full lg:w-1/2 bg-primary'>
+    <div className='hidden lg:flex flex-col p-8 w-full lg:w-1/2 bg-primary'>
       <div className='text-black text-4xl font-extrabold'>
         Te ayudamos a escoger el bootcamp que más te representa.
       </div>
