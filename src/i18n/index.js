@@ -56,7 +56,64 @@ export const I18N = {
               }
             ]
           },
-          contenidos: { text: 'Bienvenido a la info de contenidos' },
+          contenidos: {
+            tech: {
+              text: 'Aprende a diseñar profesionalmente desde cero cualquier página web. Dominarás las mismas herramientas que usan los mejores equipos de desarrollo del mundo. Aprenderás cómo trabajar con bases de datos, añadir autenticación segura, procesar pagos, crear galerías, mapas, conectar tu aplicación con APIs y muchas cosas más.',
+              bloques: [
+                {
+                  title: 'Introduccion JS y Front-End',
+                  content: [
+                    'Familiarizate con herramientas de desarrollo mientras aprendes los fundamentos del desarrollo web moderno (HTML/CSS). Aprende a desarrollar diseños web responsive, usables, útiles y atractivos. Solidifica tu conocimiento de JavaScript mientras aprendes los fundamentos de Algoritmia, Estructuras de Datos y Control de Versiones.',
+                    'Proyecto del alumno: después de un mes a tope con los nuevos conocimientos, los alumnos realizan un videojuego en el navegador usando solamente JavaScript, CSS y el DOM, pero sobretodo usando la creatividad de cada uno para hacer algo divertido y entretenido'
+                  ]
+                },
+                {
+                  title: 'Backend',
+                  content: [
+                    'Este módulo te enseñará cómo crear tus propios servidores web con NPM, SQL y Express. Integra tu aplicación con bases de datos SQL (MySQL y Sequelize). Aprende los fundamentos del diseño de APIs. Añade autenticación para tus usuarios con email/password o sus redes sociales.',
+                    'Proyecto del alumno: ¿Qué sería una aplicación web sin su base de datos? Como segunda prueba nuestros alumnos desarrollaran una base de datos como las que te pueden pedir las empresas hoy en dia, haciendo el manejo de varias tablas y múltiples documentos'
+                  ]
+                },
+                {
+                  title: 'Full-Stack',
+                  content: [
+                    'Aprende ReactJS para crear páginas web basadas en componentes que se comunican con servidores usando APIs. Añade funcionalidades a tu aplicación como autenticación y más. En este módulo crearás aplicaciones impresionantes usando Google Material Design y Material UI.',
+                    'Proyecto del alumno: Para finalizar, una vez aprendidos todas las piezas del puzzle, los alumnos crearán una aplicación web desde 0 como proyecto final usando todas las herramientas aprendidas durante el curso demostrando lo que son capaces de hacer'
+                  ]
+                }
+              ]
+            },
+            diseño: {
+              text: 'Nuestro módulo de diseño integra dos increíbles disciplinas que te ayudarán a destacar como ingeniero web. La primera es Diseño de Experiencias de Usuario (UX), que te enseñará a diseñar con empatía hacia tus usuarios para identificar la mejor solución de cualquier problema relacionado con el diseño de productos/servicios. La segunda disciplina es Diseño de Interfaces (UI), que enseña todas las herramientas y procesos para crear preciosas y usables interfaces que tus usuarios amarán.',
+              bloques: [
+                {
+                  title: 'Design Thinking & User Experience',
+                  content: ['El primer bloque se centra en aprender UX para crear productos/servicios que tus usuarios amarán y hacen el mundo un poco mejor. Incluye técnicas de investigación de usuario, análisis de tareas, diseño de servicios, patrones de diseño, heurísticas de diseño y un taller completo de Design Thinking.']
+                },
+                {
+                  title: 'User Interface Design',
+                  content: ['Empezando por el análisis de la arquitectura de la información, transformarás tu investigación en un diseño usable, bien pensado y responsivo que testear con usuarios reales para asegurarse que cumple todos tus objetivos. Incluye: Flujos de usuario, Layouts, Grids, Figma, Mapas de Sitio y técnicas de testeo de usuarios.']
+                },
+                {
+                  title: 'Interaction Design',
+                  content: ['Domina el arte de la creación de Guías de Estilo para dirigir tus diseños basados en componentes. Aprende teoría del color, tipografía, iconografía e ilustración. Crea aplicaciones para iOS usando las Guías de Interfaces Humanas de Apple, y aplicaciones Android siguiendo la especificación de Material Design de Google. Haz brillar tus diseños con preciosas micro y macro interacciones y animaciones. Realiza tests de usabilidad y aplica Data-driven UX para mejorar tus diseños. Aprende cómo comunicarte asertivamente con desarrolladores y clientes. Vende tus diseños.']
+                }
+              ]
+            },
+            negocio: {
+              text: 'El módulo de negocio te dotará de las habilidades necesarias para entender, diseñar y mejorar modelos de negocio en cualquier organización en la que trabajes. Aprende qué te hace único y cómo sobresalir entregando productos con bajo coste y altos beneficios. Innova diseñando Productos Mínimos Viables (MVP). Aprende a hacer crecer tu negocio con estrategias de Marketing Online.',
+              bloques: [
+                {
+                  title: 'Marketing Digital',
+                  content: ['Es módulo del curso se centra en cómo construir embudos de ventas efectivos mediante marketing digital. Aprenderás cómo la optimización en motores de búsqueda (SEO), campañas de marketing (SEM) y A/B testing te ayudarán a darle visibilidad de tus proyectos. Aprenderás el poder de analíticas y cómo trabajar con indicadores clave (KPI) para lanzar y afinar campañas que aumenten tus ingresos']
+                },
+                {
+                  title: 'Impulsa tu Potencial',
+                  content: ['En este bloque aprenderán habilidades de comunicación y ventas esenciales que les permitirán expresarse y persuadir con eficacia. Exploraremos la gestión de su carrera y el trabajo remoto, proporcionándoles herramientas para el éxito en sus trayectorias profesionales. Aprenderán a establecer y alcanzar metas ambiciosas con OKR y a construir una marca personal única que les distinguirá en el mercado laboral. ¡Estamos ansiosos por verlos crecer y triunfar en esta etapa!']
+                }
+              ]
+            }
+          },
           profesores: { text: 'Bienvenido a la info de profesores' },
           salidas: { text: 'Bienvenido a la info de salidas' },
           admision: { text: 'Bienvenido a la info de admision' },

@@ -11,7 +11,7 @@ export default function TabNav ({ tabs }) {
         <div
           key={id()}
           className={
-            `grow px-6 py-4 border border-black text-3xl font-bold ${
+            `grow px-6 py-4 border border-black lg:text-3xl font-normal capitalize ${
             currentTab === idx
               ? 'bg-black text-primary'
               : 'bg-creme text-black'
