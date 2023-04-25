@@ -9,9 +9,24 @@ export default function CourseInfoDetails ({ items }) {
   const contenidos = items[tabs[currentTab]]
 
   return (
-    <div className='bg-white grid grid-cols-6 py-6'>
+    <div className='bg-white sm:grid sm:grid-cols-6 py-6'>
       {/* TABS */}
-      <div className='flex flex-col gap-3 col-span-1'>
+      <div className='sm:hidden mb-6'>
+        <select
+          onChange={(e) => setCurrentTab(e.target.value)}
+          className='bg-primary w-full text-xl font-semibold'>
+          {tabs.map((tab, idx) =>
+            <option
+              key={id()}
+              value={idx}
+            >
+              { tab.charAt(0).toUpperCase() + tab.slice(1).toLowerCase() }
+            </option>
+          )}
+        </select>
+      </div>
+
+      <div className='hidden sm:flex sm:flex-col gap-3 col-span-1'>
         {tabs.map((tab, idx) =>
           <div
             key={id()}
@@ -29,10 +44,10 @@ export default function CourseInfoDetails ({ items }) {
       </div>
 
       {/* CONTENT */}
-      <div className='col-span-5 px-8'>
-        <p className='text-2xl font-light'>{contenidos.text}</p>
+      <div className='col-span-5 sm:px-8'>
+        <p className='text-lg sm:text-2xl font-light'>{contenidos.text}</p>
         {contenidos.bloques.map((bloque, idx) =>
-          <div className='mt-10' key={id()}>
+          <div className='mt-4 sm:mt-8' key={id()}>
             <div className='text-primary text-xl font-medium'>Block 0{ idx + 1 }</div>
             <div className='text-black text-xl font-semibold'>{bloque.title}</div>
             {bloque.content.map(parrafo =>
