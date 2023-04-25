@@ -1,5 +1,7 @@
 'use client'
 
+import { useState, useEffect } from 'react'
+
 import { Disclosure } from '@headlessui/react'
 import { v4 as id } from 'uuid'
 import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
@@ -11,14 +13,24 @@ import { I18N, classNames } from '@/i18n'
 import { usePathname } from 'next/navigation'
 
 export default function NavBar () {
+  const [isLegal, setIsLegal] = useState(false)
   const current = usePathname()
+
+  useEffect(() => {
+    function checkLegal () {
+      if (current.includes('/legal')) {
+        setIsLegal(true)
+      }
+    }
+    checkLegal()
+  }, [current])
 
   return (
     <Disclosure as="nav" className="bg-transparent">
       {({ open }) => (
         <>
-          <div className="wrapper">
-            <div className="flex h-16 justify-between">
+          <div className={isLegal ? 'bg-black max-width-full' : 'wrapper'}>
+            <div className={`${isLegal ? 'wrapper' : ''} flex h-16 justify-between`}>
               <div className="flex">
                 <div className="-ml-2 mr-2 flex items-center md:hidden">
                   {/* Mobile menu button */}

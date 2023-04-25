@@ -15,8 +15,8 @@ export default function PageHeader () {
             </div>
           </div>
           <div className='hidden lg:block'>
-            <img src="page_header1.jpeg" alt="" width="250" height="250" className='absolute  right-10 top-10' />
-            <img src="page_header2.jpeg" alt="" width="250" height="250" className='absolute  right-[350px] top-[200px]' />
+            <img src="/page_header1.jpeg" alt="" width="250" height="250" className='absolute  right-10 top-10' />
+            <img src="/page_header2.jpeg" alt="" width="250" height="250" className='absolute  right-[350px] top-[200px]' />
           </div>
         </div>
       </main>

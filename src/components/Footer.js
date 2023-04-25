@@ -111,7 +111,7 @@ export default function Footer () {
         {/* COPYRIGHT */}
         <div className='md:border-b grow'>
           <div className='py-6 md:px-10 max-md:ml-4'>
-            <div className='font-bold pb-4'>&copy; {I18N.footer.copyright.title}</div>
+            <div className='font-bold pb-4'><Link href="/legal/secure_data">&copy; {I18N.footer.copyright.title}</Link></div>
             <a className='block pb-4'>{I18N.footer.copyright.terms}</a>
             <a className='block'>{I18N.footer.copyright.privacy}</a>
           </div>
