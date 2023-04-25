@@ -1,69 +1,10 @@
 'use client'
 
-import { useRef, useState } from 'react'
 import { I18N } from '@/i18n'
-import { v4 as id } from 'uuid'
+import CardList from '@/components/CardList'
 
 export default function PageWhyReboot () {
-  const containerRef = useRef(null)
-  const [isMouseDown, setIsMouseDown] = useState(false)
-  const [startX, setStartX] = useState(0)
-  const [scrollLeft, setScrollLeft] = useState(0)
-
-  const handleMouseDown = (e) => {
-    setIsMouseDown(true)
-    containerRef.current.style.cursor = 'grabbing'
-    setStartX(e.pageX - containerRef.current.offsetLeft)
-    setScrollLeft(containerRef.current.scrollLeft)
-  }
-
-  const handleMouseLeave = () => {
-    setIsMouseDown(false)
-    containerRef.current.style.cursor = 'grab'
-  }
-
-  const handleMouseUp = () => {
-    setIsMouseDown(false)
-    containerRef.current.style.cursor = 'grab'
-  }
-
-  const handleMouseMove = (e) => {
-    if (!isMouseDown) return
-    e.preventDefault()
-    const x = e.pageX - containerRef.current.offsetLeft
-    const scrollX = (x - startX) * 2
-    containerRef.current.scrollLeft = scrollLeft - scrollX
-  }
-
   return (
-    <div className="wrapper">
-      <h2 className='text-3xl text-center font-extrabold my-12'>¿Por qué Reboot?</h2>
-
-      {/* View for Mobile -- Carousel  */}
-      <div
-        ref={containerRef}
-        onMouseDown={handleMouseDown}
-        onMouseLeave={handleMouseLeave}
-        onMouseUp={handleMouseUp}
-        onMouseMove={handleMouseMove}
-        className='md:hidden max-md:flex flex-row overflow-x-auto gap-3 hideScrollBars pl-6'>
-        {I18N.whyReboot.map((why, idx) => (
-          <div key={id()} className='bg-black text-white p-6 mb-6 min-w-[250px] noselect cursor-grab'>
-            <span className='block text-secondary font-black text-3xl mb-3'>{idx + 1}</span>
-            <span className='font-semibold'>{why}</span>
-          </div>
-        ))}
-      </div>
-
-      {/* View for MD and LG  */}
-      <div className='hidden max-lg:mx-6 md:grid grid-cols-3 gap-x-4 gap-y-4 mb-12'>
-        {I18N.whyReboot.map((why, idx) => (
-          <div key={id()} className='bg-black text-white p-6'>
-            <span className='block text-secondary font-black text-3xl mb-3'>{idx + 1}</span>
-            <span className='font-semibold lg:text-xl'>{why}</span>
-          </div>
-        ))}
-      </div>
-    </div>
+    <CardList cards={ I18N.whyReboot } />
   )
 }

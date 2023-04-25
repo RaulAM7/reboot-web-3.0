@@ -1,6 +1,7 @@
 import CourseInfoDetails from '@/sections/course/CourseInfoDetail.js'
 import CourseInfoContenidos from '@/sections/course/CourseInfoContenidos.js'
 import CourseInfoSalidas from '@/sections/course/CourseInfoSalidas.js'
+import CourseInfoAdmissions from '@/sections/course/CourseInfoAdmissions.js'
 
 export default function SectionInfo ({ name, info }) {
   return (
@@ -8,6 +9,7 @@ export default function SectionInfo ({ name, info }) {
       {name === 'detalles' && <CourseInfoDetails items={ info.items } /> }
       {name === 'contenidos' && <CourseInfoContenidos items={ info } /> }
       {name === 'salidas' && <CourseInfoSalidas items={ info } /> }
+      {name === 'admision' && <CourseInfoAdmissions items={ info } /> }
     </div>
   )
 }

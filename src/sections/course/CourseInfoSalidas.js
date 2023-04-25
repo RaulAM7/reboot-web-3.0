@@ -3,7 +3,6 @@ import DOMPurify from 'dompurify'
 import Icon from '@/components/Icon'
 
 export default function CursosCourseSalidas ({ items }) {
-  console.log(items.items)
   return (
     <>
       <div className='bg-white'>

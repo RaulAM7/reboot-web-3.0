@@ -155,7 +155,34 @@ export const I18N = {
               }
             ]
           },
-          admision: { text: 'Bienvenido a la info de admision' },
+          admision: {
+            items: [
+              {
+                title: 'Aplica',
+                text: 'Cuando te inscribas en esta web al bootcamp que deseas hacer, el equipo de admisiones te llamará para conocerte y valorar contigo tu candidatura.'
+              },
+              {
+                title: 'Entrevista personal',
+                text: 'Validaremos contigo si encajas con la filosofía del programa y si finalmente es o no una buena opción para tus objetivos personales.'
+              },
+              {
+                title: 'Entrevista técnica',
+                text: 'Sin necesidad de conocimientos previos, te enfrentarás a una divertida prueba técnica donde evaluaremos tus habilidades lógicas y tu sensación al terminarla. ¡Para programar hay que disfrutar programando!'
+              },
+              {
+                title: 'Aceptación y reserva de plaza',
+                text: 'Si tus entrevistas son exitosas y tu ilusión cada vez es mayor, podrás reservar tu plaza realizando el pago del depósito, y así te daremos la bienvenida oficial a la familia Reboot.'
+              },
+              {
+                title: 'Prework',
+                text: 'Te daremos acceso a un curso básico para que vayas preparándote a tu ritmo o refrescando conceptos antes de comenzar el bootcamp, así nos aseguraremos de que todos los alumnos comienzan con los mismos conocimientos.'
+              },
+              {
+                title: '¡Empezamos!',
+                text: 'Prepárate para iniciar un crecimiento profesional y personal que no tiene fin. Bienvenido a una experiencia transformadora. ¡Comenzamos!'
+              }
+            ]
+          },
           financiación: { text: 'Bienvenido a la info de financiación' }
         }
       },
@@ -215,12 +242,12 @@ export const I18N = {
     }
   ],
   whyReboot: [
-    'Se parte de la revolución tecnologica',
-    'Elige la forma que mejor se adapta a ti',
-    'Te apoyamos en tu carrera',
-    'Aprenderás lo que realmente importa',
-    'No necesitas conocimientos previos',
-    'Profesores con experiencia internacional'
+    { title: 'Se parte de la revolución tecnologica' },
+    { title: 'Elige la forma que mejor se adapta a ti' },
+    { title: 'Te apoyamos en tu carrera' },
+    { title: 'Aprenderás lo que realmente importa' },
+    { title: 'No necesitas conocimientos previos' },
+    { title: 'Profesores con experiencia internacional' }
   ],
   footer: {
     social: {
