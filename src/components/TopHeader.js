@@ -10,7 +10,7 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, im
         <div className="wrapper flex flex-col justify-between gap-10 lg:flex-row py-10">
           <div className='w-96 min-w-[400px] text-white'>
 
-            <h1 className='text-6xl sm:text-7xl leading-[65px] my-2'>
+            <h1 className='text-6xl sm:text-7xl leading-[65px]'>
               <span className='text-primary block mb-2'>{titleBlue}</span>
               {titleWhite}
             </h1>
