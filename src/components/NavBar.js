@@ -32,35 +32,25 @@ export default function NavBar () {
           <div className={isLegal ? 'bg-black max-width-full' : 'wrapper'}>
             <div className={`${isLegal ? 'wrapper' : ''} flex h-16 justify-between`}>
               <div className="flex">
+                {/* Mobile menu button */}
                 <div className="-ml-2 mr-2 flex items-center md:hidden">
-                  {/* Mobile menu button */}
                   <Disclosure.Button className="inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white">
                     <span className="sr-only">Open main menu</span>
                     {open
-                      ? (
-                      <XMarkIcon className="block h-6 w-6" aria-hidden="true" />
-                        )
-                      : (
-                      <Bars3Icon className="block h-6 w-6" aria-hidden="true" />
-                        )}
+                      ? <XMarkIcon className="block h-6 w-6" aria-hidden="true" />
+                      : <Bars3Icon className="block h-6 w-6" aria-hidden="true" />
+                    }
                   </Disclosure.Button>
                 </div>
+
                 {/* LOGO REBOOT */}
                 <div className="flex flex-shrink-0 items-center">
                   <Link href="/">
                     <Image
-                      className="block h-8 w-auto lg:hidden"
+                      className="block h-8 w-auto"
                       src="/logo_reboot.svg"
                       height="50"
-                      alt="Reboot Academy Logo"
                       width="200"
-                      priority
-                    />
-                    <Image
-                      className="hidden h-8 w-auto lg:block"
-                      src="/logo_reboot.svg"
-                      width="200"
-                      height="50"
                       priority
                       alt="Reboot Academy Logo"
                     />
@@ -69,16 +59,16 @@ export default function NavBar () {
               </div>
 
               <div className="flex items-center">
-                 <div className="hidden md:ml-6 md:flex md:items-center md:space-x-4 md:mr-6">
+                <div className="hidden md:flex ml-6  items-center space-x-4 mr-6">
                   {I18N.navigation.map((item) => (
                     <Link
                       key={id()}
                       href={item.href}
                       className={classNames(
                         item.href === current
-                          ? 'text-white fo  nt-bold'
-                          : 'text-gray-300 hover:bg-gray-700 hover:text-white',
-                        'rounded-md px-3 py-2 text-sm font-medium'
+                          ? 'text-primary font-bold border-b-[1px] border-primary'
+                          : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white',
+                        'px-3 py-2 text-sm font-medium'
                       )}
                       aria-current={item.href === current ? 'page' : undefined}
                     >
@@ -86,11 +76,9 @@ export default function NavBar () {
                     </Link>
                   ))}
                 </div>
-                <div className="flex-shrink-0">
-                  <Button text="Inscribete"/>
-                </div>
-                <div className="hidden md:ml-4 md:flex md:flex-shrink-0 md:items-center">
 
+                <div className="flex-shrink-0">
+                  <Button text="Inscribete" />
                 </div>
               </div>
             </div>
@@ -99,10 +87,9 @@ export default function NavBar () {
           <Disclosure.Panel className="md:hidden">
             <div className="space-y-1 px-2 pb-3 pt-2 sm:px-3">
               {I18N.navigation.map((item) => (
-                <Disclosure.Button
-                  key={id()}
-                  as="Link"
+                <Link
                   href={item.href}
+                  key={id()}
                   className={classNames(
                     item.href === current ? 'bg-gray-900 text-white' : 'text-gray-300 hover:bg-gray-700 hover:text-white',
                     'block rounded-md px-3 py-2 text-base font-medium'
@@ -110,7 +97,7 @@ export default function NavBar () {
                   aria-current={item.href === current ? 'page' : undefined}
                 >
                   {item.name}
-                </Disclosure.Button>
+                </Link>
               ))}
             </div>
           </Disclosure.Panel>
