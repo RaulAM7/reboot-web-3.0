@@ -183,7 +183,19 @@ export const I18N = {
               }
             ]
           },
-          financiacion: { text: 'Bienvenido a la info de financiación' }
+          financiacion: {
+            photo: '/course-financiacion.png',
+            isa: {
+              title: 'ISA BCAS',
+              subtitle: 'Estudia ahora y paga después',
+              text: 'Accede a la formación del Bootcamp con Reboot Academy y no pagues nada hasta que encuentres trabajo. Bcas asume el coste total del Bootcamp, únicamente tendrás que abonar el importe de la reserva. Hasta que no trabajes no pagarás nada.'
+            },
+            becas: {
+              title: 'Becas',
+              text: 'Nuestras becas son limitadas, nuestro equipo de admisiones valorará tu candidatura.',
+              discount: 'Women in Tech: -2300€ | Enero: -1800€ | Febrero: -1600€ | Noviembre y Diciembre: -2000€'
+            }
+          }
         }
       },
       {
