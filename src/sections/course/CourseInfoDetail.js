@@ -6,9 +6,9 @@ export default function CourseInfoDetails ({ items }) {
       { items.map(item => (
         <div
           key={id()}
-          className='border-b last:border-0 flex py-6 courseInfoDetail'
+          className='border-b last:border-0 flex items-center py-6 courseInfoDetail'
         >
-          <ComputerDesktopIcon width={24} height={24}/>
+          <ComputerDesktopIcon width={24} height={24} className='text-primary'/>
           <p className='text-2xl font-thin tracking-wider pl-3'>{item.text}</p>
         </div>
       ))
