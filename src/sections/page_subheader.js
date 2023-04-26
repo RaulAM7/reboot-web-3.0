@@ -23,7 +23,7 @@ export default function PageSubHeader () {
 
         {/* IMAGE RIGHT */}
         <div className="w-[100%] max-lg:h-[250px] lg:flex-1" style={{
-          backgroundImage: 'url(page_header1.jpeg)',
+          backgroundImage: 'url(/page_header1.jpeg)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}>

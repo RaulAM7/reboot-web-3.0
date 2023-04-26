@@ -33,7 +33,7 @@ export default function TeamCard ({ tags, linkedinUrl, name, position, info, img
 
         <a href={linkedinUrl}>
           <Image
-            src="social_linkedin_black.svg"
+            src="/social_linkedin_black.svg"
             height="20"
             alt="Linkedin Profile"
             width="20"

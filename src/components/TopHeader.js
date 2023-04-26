@@ -24,7 +24,15 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, im
             }
           </div>
 
-          { imgSrc && <img src={imgSrc} alt="Reboot Academy" className='' />}
+          { imgSrc &&
+            <div className='md:max-lg:max-h-[300px]' style={{
+              backgroundImage: `url(${imgSrc})`,
+              backgroundSize: 'cover',
+              backgroundPosition: 'center'
+            }}>
+              <img src={imgSrc} alt="Reboot Academy" className='object-cover' />
+            </div>
+          }
 
           { imgSrcArr?.length > 0 && <ImageCarousel images={imgSrcArr} /> }
         </div>

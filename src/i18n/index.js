@@ -114,7 +114,7 @@ export const I18N = {
               ]
             }
           },
-          profesores: { text: 'Bienvenido a la info de profesores' },
+          profesores: ['Fer Martín', 'Alfonso García', 'Álvaro García', 'Juan Antonio León', 'Iratze Eizaguirre', 'Yeray García', 'Silvia Langa', 'Bentagai Umpiérrez', 'Antonio Guadalupi', 'Ale Cabrera'],
           salidas: {
             items: [
               {
@@ -183,7 +183,7 @@ export const I18N = {
               }
             ]
           },
-          financiación: { text: 'Bienvenido a la info de financiación' }
+          financiacion: { text: 'Bienvenido a la info de financiación' }
         }
       },
       {
@@ -342,6 +342,7 @@ export const I18N = {
         position: 'Fundador y Director',
         clases: 'Desarrollo web',
         img: '/instructors/fer.png',
+        summary: 'Emprendedor y tecnólogo con más de 20 años de experiencia en todo el mundo. Ha desempeñado roles como CTO, Development Lead, Project Manager, Product Manager para organizaciones como PCCW Solutions, Citibank, General Assembly, EMC, NTT Research Labs y Telefónica I + D.',
         info: [
           'Emprendedor y tecnólogo con más de 20 años de experiencia en lugares como Europa, Singapur, Japón y Hong Kong. Ha desempeñado roles como CTO, Development Lead, Project Manager, Product Manager o Consultor de Innovación para organizaciones como PCCW Solutions, Citibank, General Assembly, EMC, NTT Research Labs y Telefónica I + D.',
           'Elegido presidente de la Confederación Española de Junior Empresas, ha participado en la creación y el desarrollo exitoso de múltiples startups de Internet, móviles y de e-commerce.',
@@ -388,6 +389,7 @@ export const I18N = {
         position: 'Profesor De Tech',
         clases: 'Desarrollo Web',
         img: '/instructors/fon.jpg',
+        summary: 'Desarrollador web con más de 20 años de experiencia a sus espaldas. CEO y co-fundador de Sirokko Open Source Solutions, una empresa de desarrollo de softwareen la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter.',
         info: [
           'Desarrollador web con casi 20 años de experiencia a sus espaldas, es CEO y co-fundador de Sirokko Open Source Solutions, una pequeña empresa de desarrollo de software, en la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter. Durante este tiempo ha liderado y desarrollado más de 100 proyectos de diversas casuísticas y diversos sectores.',
           'Entre sus clientes destacan empresas como Lopesan, Pronatec, CIB o Ardent, el Ministerio de Turismo de Ecuador, PROEXCA, la ULPGC o colegios profesionales como el Colegio Oficial de Arquirectos de Gran Canaria y el Colegio Oficial de Veterinarios de Las Palmas. Actualmente, centra su trabajo en enseñar e introducir a los nuevos desarrolladores en el mundo real del desarrollador.',
@@ -422,6 +424,7 @@ export const I18N = {
         position: 'Desarrollador Web y Profesor De Tech',
         clases: 'Desarrollo web',
         img: '/instructors/alvaro.png',
+        summary: 'Ingeniero Técnico en Informática de Sistemas. Consultor en diferentes agencias boutique participando en proyectos de desarrollo con tecnologías LAMP, MERN y MEVN. Experiencia como asesor tecnológico freelance de multiples empresas.',
         info: [
           'Álvaro es Ingeniero Técnico en Informática de Sistemas. Consultor en diferentes agencias boutique participando en proyectos de desarrollo corporativo con tecnologías LAMP. Experiencia como asesor tecnológico freelance de multiples empresas.',
           'Durante diez años fue responsable del departamento de informática de The British School of Gran Canaria. Responsable de infraestructura de telecomunicaciones, Learning Management Systems, desarrollo web, etc.',
@@ -448,6 +451,7 @@ export const I18N = {
         position: 'Desarrollador Web y Asistente De Tech',
         clases: 'Desarrollo web',
         img: '/instructors/juanantonio.jpeg',
+        summary: 'Después de trabajar en el sector eléctrico decidió afrontar un nuevo reto y reorientar su carrera hacia el mundo de la programación. Ahora es desarrollador Full Stack, con conocimientos de tecnologías como Node, MongoDB, MySQL, Vue, React, etc.',
         info: [
           'Después de 4 años trabajando en el sector eléctrico, decidió afrontar un nuevo reto y reorientar su carrera hacia el mundo de la programación.',
           'Ahora es desarrollador Full Stack, con conocimientos de tecnologías como Node, Vue, MongoDB, etc.',
@@ -473,6 +477,7 @@ export const I18N = {
         name: 'Ale Cabrera',
         position: 'Profesor de Negocio',
         img: '/instructors/ale.png',
+        summary: 'Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Ha trabajado y dirigido equipos de venta para grandes empresas como Google o Microsoft.',
         info: [
           "Desde hace unos años y hasta hoy, Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Comenzó su carrera profesional en una startup de software en Berlín. Más tarde se unió a la 'Academia de Ventas' de Cisco Systems en Amsterdam. Cuando Webex fue comprada por Cisco en 2007, profundizó en la importancia del Software como Modelo de Servicio y comenzó su andadura en Google, en Madrid, para vender las soluciones de Google Cloud. Más adelante, Ale desarrolló las ventas de Google Apps en distribuidores de gran escala en Dublín. A la misma vez formó parte del programa de Marketing Digital de Google en la Universidad de Duke. Además, ha sido director de un extenso equipo de especialistas en ventas y consultores técnicos en Microsoft, responsables de la creación de soluciones digitales y mejores prácticas de adopción en torno a la colaboración, la movilidad y la seguridad cibernética."
         ],
@@ -512,6 +517,7 @@ export const I18N = {
         name: 'Antonio Guadalupi',
         position: 'Profesor de Marketing',
         img: '/instructors/antonio.png',
+        summary: 'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales, es el fundador de Markitella, una empresa de consultoría en estrategia de marketing digital. Antonio ha ayudado a organizar las acciones de marketing en compañías como AXA y Kraft Foods.',
         info: [
           'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales trabajando para Multinacionales, es el fundador de Markitella, una empresa de consultoría de marketing centrada en la estrategia, la planificación y el marketing digital para ayudar a organizaciones a crear y desarrollar su estrategia de marketing digital. Antes de Markitella, Antonio trabajó para compañías multinacionales como AXA y Kraft Foods, ayudando a organizar su estrategia y acciones de marketing. Además, es miembro de la organización del Nomad City.'
         ],
@@ -551,6 +557,7 @@ export const I18N = {
         name: 'Fermín Monzón',
         position: 'Profesor de Negocio',
         img: '/instructors/fermin.png',
+        summary: 'Ingeniero industrial especializado en Marketing y Management, complementó su formación con habilidades de Lean Startup y Machine Learning en el MIT. Durante sus 13 años en el Grupo Domingo Alonso lideró diferentes proyectos digitales de innovación.',
         info: [
           "Como ingeniero industrial especializado en Marketing y Management, complementó su formación con habilidades de emprendedor Lean Startup y Machine Learning en bootcamps impartidos por el Massachusets Institute of Technology. Durante sus 13 años en el Grupo Domingo Alonso dirigió diferentes áreas hasta su responsabilidad en la nueva “Digital Transformation Office”, donde lideró innovadores proyectos 'digitales': Digital Showrooms, Ecommerce platforms, Smart Mobility… empleando metodologías ágiles de diseño y desarrollo."
         ],
@@ -637,6 +644,7 @@ export const I18N = {
         name: 'Silvia Langa',
         position: 'Profesora de Diseño UX/UI',
         img: '/instructors/silvia.jpg',
+        summary: 'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
         info: [
           'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.'
         ],
@@ -684,6 +692,7 @@ export const I18N = {
         name: 'Bentagai Umpiérrez',
         position: 'Profesor de Diseño UX/UI',
         img: '/instructors/bentagai.png',
+        summary: 'Diseñador gráfico que programa y un programador que diseña. Enfocado en proyectos de desarrollo web y diseño digital, usa el lenguaje computacional para explorar la combinación entre tecnología y comunicación visual, con el objetivo de crear experiencias digitales.',
         info: [
           'Es, ante todo, un diseñador gráfico que programa y un programador que diseña. Enfocado en proyectos de desarrollo web y diseño digital, usa el lenguaje computacional para explorar la combinación entre tecnología y comunicación visual, con el objetivo de crear experiencias digitales cautivadoras, marcas y productos accesibles centrados en las personas. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.'
         ],
