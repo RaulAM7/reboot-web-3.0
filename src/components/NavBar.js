@@ -25,8 +25,12 @@ export default function NavBar () {
     checkLegal()
   }, [current])
 
+  const checkForm = () => {
+    return current.includes('/applyForm')
+  }
+
   return (
-    <Disclosure as="nav" className="bg-transparent">
+    <Disclosure as="nav" className={`bg-transparent none ${checkForm() ? 'hidden' : ''}`}>
       {({ open }) => (
         <>
           <div className={isLegal ? 'bg-black max-width-full' : 'wrapper'}>
@@ -78,7 +82,9 @@ export default function NavBar () {
                 </div>
 
                 <div className="flex-shrink-0">
-                  <Button text="Inscribete" />
+                  <Link href="/applyForm">
+                    <Button text="Inscribete" />
+                  </Link>
                 </div>
               </div>
             </div>

@@ -16,7 +16,7 @@ export default function PageHeader ({ title, text, button1, button2 }) {
           {/* TEXT LEFT */}
           <div className='w-96 md:w-[36rem] text-white py-16 md:py-10'>
             <h1 className='text-6xl md:text-7xl leading-[65px]'>{title}</h1>
-            {text.map(p =>
+            {text && text.map(p =>
               <h2
                 key={id()}
                 className='text-md md:text-lg mt-6 mr-14 font-thin'>
