@@ -7,7 +7,7 @@ module.exports = {
     extend: {
       colors: {
         primary: 'hsl(176, 73%, 55%)',
-        secondary: 'hsl(245, 100%, 79%)',
+        secondary: 'hsl(220, 98%, 74%)',
         black: 'hsl(174, 56%, 4%)',
         creme: 'hsl(40, 39%, 95%)'
       }

@@ -11,14 +11,20 @@ export default function ImageCarousel ({ images }) {
 
   return (
     <>
-      <div className='relative'>
-        <div className='h-8 w-8 absolute bottom-4 right-14 z-10 border-2 border-white bg-white/80 rounded-full p-1' onClick={prevItem} >
+      <div
+        className='relative lg:w-[50%]
+          h-[250px] md:h-[440px] lg:h-[430px]'
+        style={{
+          backgroundImage: `url(${images[index]})`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center'
+        }}>
+        <div className='h-8 w-8 absolute top-4 right-14 z-10 border-2 border-white bg-white/80 rounded-full p-1' onClick={prevItem} >
           <ArrowLeftIcon />
         </div>
-        <div className='h-8 w-8 absolute bottom-4 right-4 z-10 border-2 border-white bg-white/80 rounded-full p-1' onClick={nextItem} >
+        <div className='h-8 w-8 absolute top-4 right-4 z-10 border-2 border-white bg-white/80 rounded-full p-1' onClick={nextItem} >
           <ArrowRightIcon />
         </div>
-        <img src={ images[index] } alt='Reboot Academy' />
       </div>
     </>
   )

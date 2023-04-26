@@ -35,6 +35,12 @@ background-image: linear-gradient(310deg,
       hsl(180deg 56% 4%) 43%);
 }
 
+.font-nueu-machina {
+  font-family: 'PP Neue Machina';
+  src: url('/fonts/PPNeueMachina-PlainUltrabold.otf');
+  font-weight: 800;
+}
+
 .noselect {
   -webkit-touch-callout: none; /* iOS Safari */
   -webkit-user-select: none;   /* Safari */

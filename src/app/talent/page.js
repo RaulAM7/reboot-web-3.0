@@ -1,6 +1,6 @@
 import PageHeader from '@/sections/page_header'
 
-export default function Cursos () {
+export default function Talent () {
   return (
     <>
       <PageHeader />

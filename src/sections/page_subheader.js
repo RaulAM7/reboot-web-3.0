@@ -6,10 +6,12 @@ export default function PageSubHeader () {
       <div className="wrapper flex flex-col lg:flex-row lg:h-[600px]">
 
         {/* TEXT LEFT */}
-        <div className="px-6 py-6 lg:px-0 lg:pb-56 lg:pt-36 lg:flex-1">
-          <div className="mx-auto max-w-2xl lg:mx-0">
+        <div className="py-6 pl-0 pr-4
+          lg:pb-56 lg:pt-36 lg:flex-1">
+          <div className="max-w-2xl lg:mx-0">
 
-            <h1 className="mt-6 text-4xl sm:mt-10 sm:text-5xl font-bold tracking-tight text-gray-900">
+            <h1 className="font-bold tracking-tight text-gray-900 mt-6
+              text-4xl sm:text-5xl">
               From amateur to professional in tech & design
             </h1>
             <p className="mt-6 text-lg leading-7 text-gray-600">

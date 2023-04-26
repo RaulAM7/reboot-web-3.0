@@ -1,15 +1,26 @@
 import ImageCarousel from './ImageCarousel'
 import Button from '@/components/Button.js'
+import NavBar from '@/components/NavBar.js'
 
 export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, imgSrc, imgSrcArr, courseMode }) {
+  // Main div and gradient have same height
+  const fixedHeight = () => {
+    return courseMode
+      ? 'h-[750px] md:h-[850px] lg:h-[600px]'
+      : 'h-[850px] md:h-[1050px] lg:h-[600px]'
+  }
+
   return (
-    <>
-      <div className='gradient absolute w-screen h-[100vh] md:h-[1000px] -z-10 top-0'></div>
+    <div className={fixedHeight()}>
 
-      <main>
-        <div className="wrapper flex flex-col justify-between gap-10 lg:flex-row py-10">
-          <div className='w-96 min-w-[400px] text-white'>
+      <NavBar />
 
+      <div className={`gradient absolute w-screen -z-10 top-0 ${fixedHeight()}`}></div>
+
+      <main className=''>
+        <div className="wrapper flex flex-col justify-between lg:gap-10 lg:flex-row py-10">
+          {/* TEXT LEFT */}
+          <div className='w-96 min-w-[400px] text-white grow mb-16'>
             <h1 className='text-6xl sm:text-7xl leading-[65px]'>
               <span className='text-primary block mb-2'>{titleBlue}</span>
               {titleWhite}
@@ -24,27 +35,30 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, im
             }
           </div>
 
-          { imgSrc &&
-            <div className='md:max-lg:max-h-[300px]' style={{
+          <div className='w-[100%] max-lg:h-[250px]'>
+            {/* SINGLE IMAGE */}
+            {imgSrc && <div className="w-[100%] h-[100%] max-lg:h-[250px] lg:flex-1" style={{
               backgroundImage: `url(${imgSrc})`,
               backgroundSize: 'cover',
               backgroundPosition: 'center'
-            }}>
-              <img src={imgSrc} alt="Reboot Academy" className='object-cover' />
-            </div>
-          }
+            }} />
+            }
 
-          { imgSrcArr?.length > 0 && <ImageCarousel images={imgSrcArr} /> }
-        </div>
+            {/* IMAGE CAROUSEL */}
+            { imgSrcArr?.length > 0 && <ImageCarousel images={imgSrcArr} /> }
 
-        {courseMode &&
-          <div className='flex justify-end'>
-            <div className='flex items-center w-full lg:w-3/4 h-16 lg:h-32 pl-2 bg-black text-secondary text-4xl lg:text-5xl'>
-              {courseMode}
-            </div>
+            {courseMode &&
+              <div className='font-black  bg-black text-secondary flex items-center
+                h-16 md:h-20 lg:h-20
+                pl-2 lg:pl-6
+                text-2xl lg:text-4xl
+                lg:-ml-[200px]'>
+                {courseMode}
+              </div>
+            }
           </div>
-        }
+        </div>
       </main>
-    </>
+    </div>
   )
 }
