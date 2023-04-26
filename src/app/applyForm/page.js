@@ -168,7 +168,7 @@ export default function ApplyForm () {
         </h3>
 
         <h2 className='text-white text-center text-xl mt-10'>En qué curso quieres participar?*</h2>
-        <div className='mt-5 flex flex-col space-y-1 lg:flex-row lg: space-y-0 justify-around'>
+        <div className='mt-5 flex flex-col space-y-1 lg:flex-row lg:space-y-0 justify-around'>
           {renderBootcamps()}
         </div>
 
