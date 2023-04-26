@@ -2,26 +2,16 @@ import Badge from './Badge'
 import Image from 'next/image'
 import { v4 as id } from 'uuid'
 
-// name: string;
-// position: string;
-// img: string;
-// info:
-// imgList: {
-//   logo: string;
-//   name: string;
-// }
-// tags:
-
-export default function TeamCard ({ tags, linkedinUrl, name, position, info, imgList, photoUrl }) {
+export default function TeamCard ({ tags, linkedinUrl, name, position, info, imgList, img }) {
   return (
     <div className='p-8 w-full lg:w-1/2 border-b lg:even:border-l flex flex-col justify-between'>
       {/* photo */}
       <div className='h-[265px] relative w-[265px] mb-4'>
         <Image
-          src={photoUrl}
+          src={img}
           fill
           alt={name}
-          className=' object-cover'
+          className=' object-cover object-top'
         />
       </div>
 
@@ -31,7 +21,7 @@ export default function TeamCard ({ tags, linkedinUrl, name, position, info, img
           <Badge key={id()} text={tag} className="mr-2 mb-2 capitalize"/>
         ))}
 
-        <a href={linkedinUrl}>
+        <a href={linkedinUrl} target="_blank">
           <Image
             src="/social_linkedin_black.svg"
             height="20"

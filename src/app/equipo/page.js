@@ -2,7 +2,7 @@
 
 import TopHeader from '@/components/TopHeader'
 import TeamCard from '@/components/TeamCard'
-import { I18N, classNames, capitalize } from '@/i18n'
+import { I18N, classNames, capitalize, shuffle } from '@/i18n'
 import { useState } from 'react'
 import { v4 as id } from 'uuid'
 
@@ -22,6 +22,7 @@ function getUniqueTags (objects) {
     ...Array.from(uniqueTags).map(tag => ({ name: tag, href: '#', current: false }))
   ]
 }
+Array.prototype.shuffle = shuffle
 
 export default function Team () {
   const members = I18N.team.members
@@ -43,9 +44,6 @@ export default function Team () {
           <div className="mt-3 sm:mt-4">
             {/* TAB SELECTOR - MOBILE  */}
             <div className="sm:hidden">
-              <label htmlFor="current-tab" className="sr-only text-white">
-                Select a tab
-              </label>
               <select
                 id="current-tab"
                 name="current-tab"
@@ -88,12 +86,13 @@ export default function Team () {
               {tabs[filter].name === 'ALL'
                 ? members
                   .map(member => (
-                    <TeamCard key={id()} name={member.name} linkedinUrl="#" tags={ member.tags} photoUrl={member.img} info={member.info} position={member.position} imgList={member.imgList}/>
+                    <TeamCard key={id()} {...member} />
                   ))
                 : members
                   .filter(member => member.tags?.includes(tabs[filter].name))
+                  .shuffle()
                   .map(member => (
-                    <TeamCard key={id()} name={member.name} linkedinUrl="#" tags={member.tags} photoUrl={member.img} info={member.info} position={member.position} imgList={member.imgList} />
+                    <TeamCard key={id()} {...member} />
                   ))
               }
             </div>

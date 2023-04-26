@@ -547,6 +547,44 @@ export const I18N = {
     },
     members: [
       {
+        name: 'Romina Ojeda',
+        position: 'Co-Fundadora y Directora',
+        img: '/instructors/romi2.jpeg',
+        info: [
+          'Tras 12 años de experiencia en el mundo del marketing y ventas, ha sido gestora de grandes cuentas, consultora, formadora de equipos, emprendedora y ha participado en multitud de lanzamientos para productos y servicios médicos y tecnológicos.',
+          'Asimismo, es mentora en Inspira STEAM Canarias, un programa en el que los estudiantes reciben 6 sesiones de acompañamiento por mentoras que tienen profesiones STEAM(Science, Tecnology, Engineer, Arts o Math), con el objetivo de crear un espacio de reflexión y acompañamiento para alentar a los chicos y chicas a estudiar la profesión que les apasione con independencia de los sesgo de género o estereotipos.',
+          'Como directora creativa y amante de las soluciones innovadoras, tiene como objetivo llegar al corazón de todos aquellos que quieran "reiniciar su vida" y comenzar un feliz y exitoso camino en el mundo tecnológico.'
+        ],
+        imgList: [
+          {
+            logo: '/instructors/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/instructors/logos/romina-brillpharma.jpg',
+            name: 'brillpharma'
+          },
+          {
+            logo: '/instructors/logos/romina-cofares.jpg',
+            name: 'cofares'
+          },
+          {
+            logo: '/instructors/logos/romina-enformate.png',
+            name: 'enformate'
+          },
+          {
+            logo: '/instructors/logos/romina-madaus.png',
+            name: 'madaus'
+          },
+          {
+            logo: '/instructors/logos/romina-menarini.png',
+            name: 'menarini'
+          }
+        ],
+        tags: ['management', 'founder'],
+        linkedinUrl: 'https://www.linkedin.com/in/romina-ojeda-brito/'
+      },
+      {
         name: 'Fer Martín',
         position: 'Fundador y Director',
         clases: 'Desarrollo web',
@@ -591,7 +629,8 @@ export const I18N = {
             name: 'telefonica'
           }
         ],
-        tags: ['instructor', 'tech', 'founder']
+        tags: ['instructor', 'tech', 'founder'],
+        linkedinUrl: 'https://www.linkedin.com/in/fermartin/'
       },
       {
         name: 'Alfonso García',
@@ -626,11 +665,12 @@ export const I18N = {
             name: 'ulpgc'
           }
         ],
-        tags: ['instructor', 'tech']
+        tags: ['instructor', 'tech'],
+        linkedinUrl: 'https://www.linkedin.com/in/foncho/'
       },
       {
         name: 'Álvaro García',
-        position: 'Desarrollador Web y Profesor De Tech',
+        position: 'Profesor De Tech',
         clases: 'Desarrollo web',
         img: '/instructors/alvaro.png',
         summary: 'Ingeniero Técnico en Informática de Sistemas. Consultor en diferentes agencias boutique participando en proyectos de desarrollo con tecnologías LAMP, MERN y MEVN. Experiencia como asesor tecnológico freelance de multiples empresas.',
@@ -653,11 +693,12 @@ export const I18N = {
             name: 'icc'
           }
         ],
-        tags: ['instructor', 'tech']
+        tags: ['instructor', 'tech'],
+        linkedinUrl: 'https://www.linkedin.com/in/alvaro-garc%C3%ADa-fern%C3%A1ndez-94837710/'
       },
       {
         name: 'Juan Antonio León',
-        position: 'Desarrollador Web y Asistente De Tech',
+        position: 'Profesor De Tech',
         clases: 'Desarrollo web',
         img: '/instructors/juanantonio.jpeg',
         summary: 'Después de trabajar en el sector eléctrico decidió afrontar un nuevo reto y reorientar su carrera hacia el mundo de la programación. Ahora es desarrollador Full Stack, con conocimientos de tecnologías como Node, MongoDB, MySQL, Vue, React, etc.',
@@ -680,7 +721,8 @@ export const I18N = {
             name: 'Moeller Canarias'
           }
         ],
-        tags: ['instructor', 'tech']
+        tags: ['instructor', 'tech'],
+        linkedinUrl: 'https://www.linkedin.com/in/juan-antonio-leon-ojeda/'
       },
       {
         name: 'Ale Cabrera',
@@ -720,7 +762,8 @@ export const I18N = {
             name: 'sun'
           }
         ],
-        tags: ['instructor', 'business']
+        tags: ['instructor', 'business'],
+        linkedinUrl: 'https://www.linkedin.com/in/cabreraale/'
       },
       {
         name: 'Antonio Guadalupi',
@@ -760,7 +803,8 @@ export const I18N = {
             name: 'nomadcity'
           }
         ],
-        tags: ['instructor', 'business']
+        tags: ['instructor', 'business'],
+        linkedinUrl: 'https://www.linkedin.com/in/antonio-guadalupi/'
       },
       {
         name: 'Fermín Monzón',
@@ -788,50 +832,18 @@ export const I18N = {
             name: 'alisio'
           }
         ],
-        tags: ['instructor', 'business', 'founder']
+        tags: ['instructor', 'business', 'founder'],
+        linkedinUrl: 'https://www.linkedin.com/in/ferminmonzon/'
       },
-      {
-        name: 'Romina Ojeda',
-        position: 'Co-Fundadora y Directora',
-        img: '/instructors/romi.png',
-        info: [
-          'Licenciada en Farmacia, Máster Medical Science Liaison y Doctora en Medicina. Tras 12 años de experiencia en el mundo del marketing y ventas, ha sido gestora de grandes cuentas, consultora, formadora de equipos, emprendedora y ha participado en multitud de lanzamientos para productos y servicios médicos y tecnológicos.',
-          "Como directora creativa y amante de las soluciones innovadoras, tiene como objetivo llegar al corazón de todos aquellos que quieran 'reiniciar su vida' y comenzar un feliz y exitoso camino en el mundo tecnológico."
-        ],
-        imgList: [
-          {
-            logo: '/instructors/logos/all-reboot.png',
-            name: 'reboot'
-          },
-          {
-            logo: '/instructors/logos/romina-brillpharma.jpg',
-            name: 'brillpharma'
-          },
-          {
-            logo: '/instructors/logos/romina-cofares.jpg',
-            name: 'cofares'
-          },
-          {
-            logo: '/instructors/logos/romina-enformate.png',
-            name: 'enformate'
-          },
-          {
-            logo: '/instructors/logos/romina-madaus.png',
-            name: 'madaus'
-          },
-          {
-            logo: '/instructors/logos/romina-menarini.png',
-            name: 'menarini'
-          }
-        ],
-        tags: ['management', 'founder']
-      },
+
       {
         name: 'Nisa Santana',
         position: 'Responsable RRHH y Administración',
         img: '/instructors/nisa.png',
         info: [
-          'Con experiencia en diferentes ambitos laborales, como Relaciones Publicas, RR.HH, administracion y departamento financiero y contable, Nisa es ahora la responsable del departamento de RR.HH, Administración y Facturacion de Reboot Academy, además de formar parte del equipo de Marketing.'
+          'Posee una amplia experiencia en la implementación y supervisión de políticas y procedimientos de recursos humanos: selección y reclutamiento de personal, relaciones laborales, capacitación y desarrollo, entre otros.',
+          'Asimismo, tiene conocimientos especializados en el área contable y financiera(impuestos, auditorías, contabilidad de costos, etcétera).Gracias a su perfil profesional, puede coordinar ambas áreas para garantizar una gestión integral y eficiente de los recursos de la empresa. ',
+          'Comunicación efectiva, habilidad para trabajar con números y sistemas financieros y muy buena organización. '
         ],
         imgList: [
           {
@@ -847,7 +859,8 @@ export const I18N = {
             name: 'hecansa'
           }
         ],
-        tags: ['management', 'administration']
+        tags: ['management', 'administration'],
+        linkedinUrl: 'https://www.linkedin.com/in/nisa-santana-socorro-1365101b0/'
       },
       {
         name: 'Silvia Langa',
@@ -855,7 +868,9 @@ export const I18N = {
         img: '/instructors/silvia.jpg',
         summary: 'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
         info: [
-          'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.'
+          'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
+          'Jefa de Diseño en Innocells, Venture Builder del Banco Sabadell y desarrolló Nomo Banking. Durante su carrera, ha creado trabajos relevantes para marcas globales como IDEO, H&M, Designit UK, Banco Sabadell, Cynergy Connect, SCPF, Mr John Sample, 080 Fashion Week Bcn, Gencat, Loctite, Privalia y Vente Privée.',
+          'Ha sido líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.'
         ],
         imgList: [
           {
@@ -895,15 +910,116 @@ export const I18N = {
             name: 'elisava'
           }
         ],
-        tags: ['instructor', 'design']
+        tags: ['instructor', 'design'],
+        linkedinUrl: 'https://www.linkedin.com/in/silvialanga/'
+      },
+      {
+        name: 'Arantza Montero',
+        position: 'Profesora de Diseño UX/UI',
+        img: '/instructors/arantza.jpeg',
+        summary: 'Gracias a sus años de experiencia, ha conseguido trabajar en diferentes áreas como banca, cultura, salud, automoción y más con diferentes marcas, incluyendo: La Caixa, Banc Sabadell, MNAC, OSHA & CEDEFOP (Por la Comisión Europea), Novartis, Moventia, Privalia, Decathlon, Sanytol y muchos más.',
+        info: [
+          'Gracias a sus años de experiencia, ha conseguido trabajar en diferentes áreas como banca, cultura, salud, automoción y más con diferentes marcas, incluyendo: La Caixa, Banc Sabadell, MNAC, OSHA & CEDEFOP (Por la Comisión Europea), Novartis, Moventia, Privalia, Decathlon, Sanytol y muchos más.'
+        ],
+        imgList: [
+          {
+            logo: '/instructors/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/instructors/logos/silvia-slv.png',
+            name: 'slv'
+          },
+          {
+            logo: '/instructors/logos/silvia-guindastudio.png',
+            name: 'guindastudio'
+          },
+          {
+            logo: '/instructors/logos/silvia-nomo.png',
+            name: 'nomo'
+          },
+          {
+            logo: '/instructors/logos/silvia-innocells.png',
+            name: 'innocells'
+          },
+          {
+            logo: '/instructors/logos/silvia-thewallery.png',
+            name: 'thewallery'
+          },
+          {
+            logo: '/instructors/logos/silvia-privalia.png',
+            name: 'privalia'
+          },
+          {
+            logo: '/instructors/logos/silvia-tedxyouth.png',
+            name: 'tedxyouth'
+          },
+          {
+            logo: '/instructors/logos/silvia-elisava.png',
+            name: 'elisava'
+          }
+        ],
+        tags: ['instructor', 'design'],
+        linkedinUrl: 'https://www.linkedin.com/in/arantza-montero/'
+      },
+      {
+        name: 'Ivan Bruque',
+        position: 'Profesor de Diseño UX/UI',
+        img: '/instructors/ivan.jpeg',
+        summary: 'Posee una sólida formación tecnológica, centrada en crear y ofrecer grandes productos y experiencias a los clientes de forma ágil. Actualmente, es jefe de tecnología en Nomo Bank, Iván tiene una larga trayectoria liderando equipos en empresas como Mitto, Innocells, Billy Mobile, TedX o UPC.',
+        info: [
+          'Posee una sólida formación tecnológica, centrada en crear y ofrecer grandes productos y experiencias a los clientes de forma ágil. Actualmente, es jefe de tecnología en Nomo Bank, Iván tiene una larga trayectoria liderando equipos en empresas como Mitto, Innocells, Billy Mobile, TedX o UPC.',
+          'Especializado en Figma, Mixpanel, Google Analytics, Metabase o Tableau, y en lenguajes de programación, como Node.js, Java, React, React Native or SQL, entre otros.'
+        ],
+        imgList: [
+          {
+            logo: '/instructors/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/instructors/logos/silvia-slv.png',
+            name: 'slv'
+          },
+          {
+            logo: '/instructors/logos/silvia-guindastudio.png',
+            name: 'guindastudio'
+          },
+          {
+            logo: '/instructors/logos/silvia-nomo.png',
+            name: 'nomo'
+          },
+          {
+            logo: '/instructors/logos/silvia-innocells.png',
+            name: 'innocells'
+          },
+          {
+            logo: '/instructors/logos/silvia-thewallery.png',
+            name: 'thewallery'
+          },
+          {
+            logo: '/instructors/logos/silvia-privalia.png',
+            name: 'privalia'
+          },
+          {
+            logo: '/instructors/logos/silvia-tedxyouth.png',
+            name: 'tedxyouth'
+          },
+          {
+            logo: '/instructors/logos/silvia-elisava.png',
+            name: 'elisava'
+          }
+        ],
+        tags: ['instructor', 'design'],
+        linkedinUrl: 'https://www.linkedin.com/in/ibruque/'
       },
       {
         name: 'Bentagai Umpiérrez',
         position: 'Profesor de Diseño UX/UI',
         img: '/instructors/bentagai.png',
-        summary: 'Diseñador gráfico que programa y un programador que diseña. Enfocado en proyectos de desarrollo web y diseño digital, usa el lenguaje computacional para explorar la combinación entre tecnología y comunicación visual, con el objetivo de crear experiencias digitales.',
+        summary: 'Diseñador UX/UI con más de XX año de experiencia. Enfocado en proyectos de desarrollo web y diseño digital. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.',
         info: [
-          'Es, ante todo, un diseñador gráfico que programa y un programador que diseña. Enfocado en proyectos de desarrollo web y diseño digital, usa el lenguaje computacional para explorar la combinación entre tecnología y comunicación visual, con el objetivo de crear experiencias digitales cautivadoras, marcas y productos accesibles centrados en las personas. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.'
+          'Diseñador UX/UI con más de XX año de experiencia. Enfocado en proyectos de desarrollo web y diseño digital. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.',
+          'Enfocado en proyectos de desarrollo web y diseño digital, usa el lenguaje computacional para explorar la combinación entre tecnología y comunicación visual, con el objetivo de crear experiencias digitales cautivadoras, marcas y productos accesibles centrados en las personas.'
         ],
         imgList: [
           {
@@ -935,12 +1051,96 @@ export const I18N = {
             name: 'uterqüe'
           }
         ],
-        tags: ['instructor', 'design']
+        tags: ['instructor', 'design'],
+        linkedinUrl: 'https://www.linkedin.com/in/bentagai/'
+      },
+      {
+        name: 'Iratze Eizaguirre',
+        position: 'Profesora De Tech',
+        img: '/instructors/iratze.jpg',
+        summary: 'Habiendo dedicado prácticamente toda su vida a la enseñanza, siempre tuvo muy clara la importancia del aprendizaje continuo y la capacidad de adaptación en un mundo tan cambiante. Considera fundamental el desarrollo del espíritu crítico y el autoaprendizaje.',
+        info: [
+          'Habiendo dedicado prácticamente toda su vida a la enseñanza, siempre tuvo muy clara la importancia del aprendizaje continuo y la capacidad de adaptación en un mundo tan cambiante. Considera fundamental el desarrollo del espíritu crítico y el autoaprendizaje.',
+          'Su capacidad de análisis y razonamiento lógico junto con el afán de superación y su gusto por la enseñanza constituyen los pilares que le han permitido abrirse paso hasta aquí y ayudar a otros Rebooters a iniciar su propio camino.'
+        ],
+        imgList: [
+          {
+            logo: '/instructors/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/instructors/logos/bentagai-bioderma.png',
+            name: 'bioderma'
+          },
+          {
+            logo: '/instructors/logos/bentagai-dbarcelona.png',
+            name: 'diputación barcelona'
+          },
+          {
+            logo: '/instructors/logos/bentagai-fjb.png',
+            name: 'fundacion jaume bofill'
+          },
+          {
+            logo: '/instructors/logos/bentagai-labasad.png',
+            name: 'labasad'
+          },
+          {
+            logo: '/instructors/logos/bentagai-pajara.png',
+            name: 'pajara'
+          },
+          {
+            logo: '/instructors/logos/bentagai-uterque.png',
+            name: 'uterqüe'
+          }
+        ],
+        tags: ['instructor', 'tech'],
+        linkedinUrl: 'https://www.linkedin.com/in/iratze-eizaguirre/'
+      },
+      {
+        name: 'Yeray Peñate',
+        position: 'Profesor De Tech',
+        img: '/instructors/yeray.jpg',
+        summary: 'Con más de 20 años de experiencia administrando redes y sistemas informáticos decide reorientar su carrera profesional y centrarse en el área de la programación web con tecnologías como React, Vue, Node, Mongo, SQL, JavaScript, PHP, entre otras.',
+        info: [
+          'Con más de 20 años de experiencia administrando redes y sistemas informáticos decide reorientar su carrera profesional y centrarse en el área de la programación web con tecnologías como React, Vue, Node, Mongo, SQL, JavaScript, PHP, entre otras.',
+          'Apasionado de las tecnologías está en constante evolución tratando de mejorar y aprender nuevas tecnologías para seguir creciendo.'
+        ],
+        imgList: [
+          {
+            logo: '/instructors/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/instructors/logos/bentagai-bioderma.png',
+            name: 'bioderma'
+          },
+          {
+            logo: '/instructors/logos/bentagai-dbarcelona.png',
+            name: 'diputación barcelona'
+          },
+          {
+            logo: '/instructors/logos/bentagai-fjb.png',
+            name: 'fundacion jaume bofill'
+          },
+          {
+            logo: '/instructors/logos/bentagai-labasad.png',
+            name: 'labasad'
+          },
+          {
+            logo: '/instructors/logos/bentagai-pajara.png',
+            name: 'pajara'
+          },
+          {
+            logo: '/instructors/logos/bentagai-uterque.png',
+            name: 'uterqüe'
+          }
+        ],
+        tags: ['instructor', 'tech'],
+        linkedinUrl: 'https://www.linkedin.com/in/yeraype%C3%B1ate/'
       }
 
     ]
   },
-
   faqs: [
     {
       title: '¿Por qué elegir Reboot Academy?',
@@ -1235,4 +1435,23 @@ export function classNames (...classes) {
 
 export function capitalize (str) {
   return str.charAt(0).toUpperCase() + str.slice(1).toLowerCase()
+}
+
+export function shuffle () {
+  let currentIndex = this.length
+  let temporaryValue, randomIndex
+
+  // While there remain elements to shuffle
+  while (currentIndex !== 0) {
+    // Pick a remaining element
+    randomIndex = Math.floor(Math.random() * currentIndex)
+    currentIndex -= 1
+
+    // Swap it with the current element
+    temporaryValue = this[currentIndex]
+    this[currentIndex] = this[randomIndex]
+    this[randomIndex] = temporaryValue
+  }
+
+  return this
 }
