@@ -3,10 +3,10 @@ import Heading from '@/components/Heading.js'
 import Button from '@/components/Button.js'
 import { I18N } from '@/i18n'
 
-export default function PageBootcamps () {
+export default function PageBootcamps ({ title, masInfo, ediciones }) {
   return (
     <>
-      <Heading text="Nuestros Bootcamps" />
+      <Heading text={title} />
 
       <div className='my-0'>
         {I18N.bootcamps.courses.map(bootcamp => (
@@ -14,11 +14,11 @@ export default function PageBootcamps () {
             <div className='wrapper'>
               <div className='flex justify-between'>
                 <h3 className='text-2xl font-semibold'>{bootcamp.title}</h3>
-                <Button text="Mas info" secondary></Button>
+                <Button text={masInfo} secondary></Button>
               </div>
               <div className='flex justify-between mt-2'>
                 <p>
-                  <span className='font-semibold'>Ediciones: </span>
+                  <span className='font-semibold'>{ediciones}: </span>
                   {bootcamp.editions
                     .map((edition, idx, arr) => (
                       <>

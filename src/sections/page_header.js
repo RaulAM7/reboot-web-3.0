@@ -1,7 +1,8 @@
 import Button from '@/components/Button.js'
 import NavBar from '@/components/NavBar.js'
+import { v4 as id } from 'uuid'
 
-export default function PageHeader () {
+export default function PageHeader ({ title, text, button1, button2 }) {
   return (
     <div className='h-[720px] md:h-[700px] lg:h-[700px]'>
       <NavBar />
@@ -13,12 +14,19 @@ export default function PageHeader () {
       <main>
         <div className="wrapper relative">
           {/* TEXT LEFT */}
-          <div className='w-96 md:w-[28rem] text-white py-16 md:py-10'>
-            <h1 className='text-6xl md:text-7xl leading-[65px]'>Reinicia tu carrera</h1>
-            <h2 className='text-lg md:text-xl mt-6 mr-14 font-thin'>Fórmate en las profesiones más demandadas del mundo y consigue tu primer empleo como Desarrollador/a Web Full-Stack con el método Bootcamp de formación acelerada, intensiva y práctica, sin necesidad de conocimientos previos.</h2>
+          <div className='w-96 md:w-[36rem] text-white py-16 md:py-10'>
+            <h1 className='text-6xl md:text-7xl leading-[65px]'>{title}</h1>
+            {text.map(p =>
+              <h2
+                key={id()}
+                className='text-md md:text-lg mt-6 mr-14 font-thin'>
+                {p}
+              </h2>
+            )}
+
             <div className='flex mt-6 space-between gap-5'>
-              <Button text="Reserva tu plaza"></Button>
-              <Button text="Pide cita" light></Button>
+              <Button text={button1}></Button>
+              <Button text={button2} light></Button>
             </div>
           </div>
 
@@ -32,10 +40,10 @@ export default function PageHeader () {
 
       {/* REBOOT.ACADEMY GIGANTE */}
       <div className='
-        absolute block font-black z-50 noselect
+        absolute block font-black z-40 noselect
         left-[50%] -translate-x-1/2
         text-[150px] md:text-[300px] lg:text-[380px]
-        top-[570px] md:top-[400px] lg:top-[350px]'>
+        top-[590px] md:top-[450px] lg:top-[410px]'>
         <span className='text-primary font-nueu-machina'>Reboot</span><span className='text-secondary font-nueu-machina'>.academy</span>
       </div>
     </div>

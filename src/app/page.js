@@ -6,17 +6,21 @@ import PageWhyReboot from '@/sections/page_whyreboot.js'
 import PageRebootVideo from '@/sections/page_reboot_video.js'
 import PageHiringPartners from '@/sections/page_hiring_partners.js'
 import Image from 'next/image'
+import { I18N } from '@/i18n'
 
 export default function Home () {
+  const home = I18N.pages.home
+
   return (
     <>
-      <PageHeader />
-      <PageSubHeader />
-      <PageBootcamps />
-      <PageTestimonials />
+      <PageHeader {...home.header} />
+      <PageSubHeader {...home.subheader} />
+      <PageBootcamps {...home.bootcamps} />
+      <PageTestimonials testimonials={I18N.testimonials} />
       <PageWhyReboot />
       <PageRebootVideo />
-      <PageHiringPartners />
+      <PageHiringPartners {...home.hiringPartners} />
+
       <div className='relative w-full h-80 md:h-[400px] lg:h-[500px]'>
         <Image
           src="/page_bottom.png"

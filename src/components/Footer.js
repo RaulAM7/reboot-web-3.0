@@ -1,7 +1,7 @@
 import { v4 as id } from 'uuid'
 import Image from 'next/image'
 import Link from 'next/link'
-import Button from '@/components/Button.js'
+// import Button from '@/components/Button.js'
 import { I18N } from '@/i18n'
 
 export default function Footer () {
@@ -17,7 +17,7 @@ export default function Footer () {
             alt="Reboot Academy Logo"
             width="200"
           />
-          <Button className="max-md:mt-4 max-md:mx-4" text="Suscribete a Newsletter" />
+          {/* <Button className="max-md:mt-4 max-md:mx-4" text="Suscribete a Newsletter" /> */}
         </div>
       </div>
 
@@ -90,7 +90,7 @@ export default function Footer () {
         {/* SITEMAP */}
         <div className='border-b md:border-r grow'>
           <div className='py-6 max-md:ml-4'>
-            <div className='font-bold pb-2'>{I18N.footer.sitemap.title}</div>
+            <div className='font-bold text-lg pb-2'>{I18N.footer.sitemap.title}</div>
             {I18N.footer.sitemap.bootcamps.map(bootcamp => (
                <Link href={bootcamp.url} key={id()} className='block font-[300] py-2'>
                 {bootcamp.text}
@@ -102,7 +102,7 @@ export default function Footer () {
         {/* FAQ */}
         <div className='border-b md:border-r grow'>
           <div className='py-6 md:px-10 max-md:ml-4'>
-            <div className='font-bold pb-4'>{ I18N.footer.faq.title}</div>
+            <div className='font-bold pb-4  text-lg '>{ I18N.footer.faq.title}</div>
             <a className='block pb-4'>{I18N.footer.faq.faq_title}</a>
             <a className='block'>{I18N.footer.faq.contact_title}</a>
           </div>
