@@ -2,7 +2,7 @@
 
 import TopHeader from '@/components/TopHeader'
 import TeamCard from '@/components/TeamCard'
-import { I18N } from '@/i18n'
+import { I18N, classNames, capitalize } from '@/i18n'
 import { useState } from 'react'
 import { v4 as id } from 'uuid'
 
@@ -23,13 +23,6 @@ function getUniqueTags (objects) {
   ]
 }
 
-function classNames (...classes) {
-  return classes.filter(Boolean).join(' ')
-}
-
-function capitalize (str) {
-  return str.charAt(0).toUpperCase() + str.slice(1).toLowerCase()
-}
 export default function Team () {
   const members = I18N.team.members
   const [filter, setFilter] = useState(0)
