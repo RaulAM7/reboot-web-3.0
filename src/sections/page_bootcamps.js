@@ -9,8 +9,8 @@ export default function PageBootcamps ({ title, masInfo, ediciones }) {
       <Heading text={title} />
 
       <div className='my-0'>
-        {I18N.bootcamps.courses.map(bootcamp => (
-          <div key={id()} className='hover:bg-black hover:text-white border-b py-6'>
+        {I18N.bootcamps.courses.map((bootcamp, index, array) => (
+          <div key={id()} className={`hover:bg-black hover:text-white ${array.length - 1 === index ? '' : 'border-b'}  py-6`}>
             <div className='wrapper'>
               <div className='flex justify-between'>
                 <h3 className='text-2xl font-semibold'>{bootcamp.title}</h3>
@@ -30,12 +30,12 @@ export default function PageBootcamps ({ title, masInfo, ediciones }) {
                 </p>
                 <p className='text-secondary'>
                   {`${bootcamp.mode} / ${bootcamp.duration}`}
-                  {}
+                  { }
                 </p>
               </div>
             </div>
           </div>
-        )) }
+        ))}
 
       </div>
     </>

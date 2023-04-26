@@ -6,7 +6,7 @@ function CookiesSection ({ sections }) {
   function generateSections () {
     const sectionsArray = sections.map(section => {
       return (
-        <>
+        <div key={id()}>
           <h2 className="font-bold sm:text-[30px]/[30px] mt-12 text-[25px]/[25px]  " key={id()}>{section.title}</h2>
           {section.texts.map(point => {
             if (Array.isArray(point)) {
@@ -15,7 +15,6 @@ function CookiesSection ({ sections }) {
                   {point.map(listElem => {
                     return (
                       <li className="sm:text-[20px]/[20px] mt-3 text-[16px]/[16px]" dangerouslySetInnerHTML={{ __html: listElem }} key={id()}>
-
                       </li>
                     )
                   })}
@@ -31,7 +30,7 @@ function CookiesSection ({ sections }) {
               )
             }
           })}
-        </>
+        </div>
       )
     })
     return sectionsArray

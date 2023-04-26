@@ -129,6 +129,9 @@ export default function Footer () {
             <Link className='block pb-4' href={'/legal/cookies'}>
               Cookies
             </Link>
+            <Link className='block pb-4' href={'/legal/privacy-policy'}>
+              Política de Privacidad
+            </Link>
 
           </div>
         </div>

@@ -1,7 +1,6 @@
+/* eslint-disable indent */
 'use client'
-
 import { useState, useEffect } from 'react'
-
 import { Disclosure } from '@headlessui/react'
 import { v4 as id } from 'uuid'
 import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
@@ -13,8 +12,17 @@ import { I18N, classNames } from '@/i18n'
 import { usePathname } from 'next/navigation'
 
 export default function NavBar () {
-  const [isLegal, setIsLegal] = useState(false)
   const current = usePathname()
+  const [isLegal, setIsLegal] = useState(false)
+
+  useEffect(() => {
+    function navBackground () {
+      if (current.startsWith('/legal')) {
+        setIsLegal(true)
+      }
+    }
+    navBackground()
+  }, [current])
 
   useEffect(() => {
     function checkLegal () {

@@ -18,9 +18,9 @@ export default function PageRebootVideo () {
   return (
     <div className="wrapper relative">
       <div className={`absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-10 text-white ${play ? 'hidden' : 'visible'}`}>
-        <PlayCircleIcon width="100" onClick={ playVideo} />
+        <PlayCircleIcon width="100" onClick={playVideo} />
       </div>
-      <video ref={videoRef} controls={play} loop preload="auto" src="video_reboot.mp4" onPause={pauseVideo}/>
+      <video ref={videoRef} controls={play} loop preload="auto" src="/video_reboot.mp4" onPause={pauseVideo} />
     </div>
   )
 }
