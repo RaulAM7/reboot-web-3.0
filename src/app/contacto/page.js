@@ -1,5 +1,6 @@
 'use client'
 import { useState } from 'react'
+import FormHeader from '@/sections/form_header'
 import NavBar from '@/components/NavBar'
 import Button from '@/components/Button'
 import TextInput from '@/components/TextInput'
@@ -104,12 +105,10 @@ export default function ContactForm () {
   return (
     <>
       <NavBar dark />
-      <div className="pt-10 pb-12 my-10 bg-black">
-        <h1 className="text-6xl sm:text-7xl leading-[65px] my-2 text-center text-primary">¡Hola!</h1>
-        <h3 className="text-lg leading-6 text-gray-600 text-center text-white">
-          Déjanos tus datos para poder ponernos en contacto contigo.
-        </h3>
-      </div>
+      <FormHeader
+        title="¡Hola!"
+        desc="Déjanos tus datos para poder ponernos en contacto contigo."
+      />
       <form className='flex-column w-4/5 lg:w-3/5 m-auto'>
         <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
           {

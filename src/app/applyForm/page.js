@@ -4,6 +4,8 @@ import { I18N } from '@/i18n'
 import { v4 as id } from 'uuid'
 import { useState } from 'react'
 
+import FormBar from '@/components/FormBar'
+import FormHeader from '@/sections/form_header'
 import Button from '@/components/Button'
 import TextInput from '@/components/TextInput'
 import EmailInput from '@/components/EmailInput'
@@ -160,112 +162,112 @@ export default function ApplyForm () {
   }
 
   return (
-    <form className='flex-column w-4/5 lg:w-3/5 m-auto'>
-      <img className="m-auto my-10" src="/reboot_logo_dark.png" alt="Reboot Academy"></img>
-      <div className="pt-10 pb-12 mb-10 bg-black">
-        <h1 className="text-6xl sm:text-7xl leading-[65px] my-2 text-center text-primary">Reinicia tu carrera</h1>
-        <h3 className="text-lg leading-6 text-gray-600 text-center text-white">
-          Todo gran viaje empieza con un simple paso.<br />
-          ¿Estás listo/a?
-        </h3>
+    <>
+      <FormBar />
+      <FormHeader
+        title="Reinicia tu carrera"
+        desc="Todo gran viaje empieza con un simple paso. ¿Estás listo/a?"
+      />
+      <form className='flex-column w-4/5 lg:w-3/5 m-auto'>
+        <div className="pt-10 pb-12 mb-10">
 
-        <h2 className='text-white text-center text-xl mt-10'>En qué curso quieres participar?*</h2>
-        <div className='mt-5 flex flex-col space-y-1 lg:flex-row lg:space-y-0 justify-around'>
-          {renderBootcamps()}
+          <h2 className='text-black text-center text-xl mt-10'>En qué curso quieres participar?*</h2>
+          <div className='mt-5 flex flex-col space-y-1 lg:flex-row lg:space-y-0 justify-around'>
+            {renderBootcamps()}
+          </div>
+
+          {
+            bootcamp &&
+            <h2 className='text-black text-center text-xl mt-10'>En qué edición quieres participar?*</h2>
+          }
+          <div className='mt-5 flex justify-around'>
+            {renderEditions()}
+          </div>
         </div>
 
-        {
-          bootcamp &&
-          <h2 className='text-white text-center text-xl mt-10'>En qué edición quieres participar?*</h2>
-        }
-        <div className='mt-5 flex justify-around'>
-          {renderEditions()}
-        </div>
-      </div>
+        <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
+          {
+            edition &&
+            <TextInput
+              label="Nombre*"
+              value={name}
+              name="first-name"
+              placeholder="Reboot"
+              autofocus={true}
+              handleChange={handleName} />
+          }
+          {
+            name &&
+            <TextInput
+              label="Apellidos*"
+              value={lastName}
+              name="last-name"
+              placeholder="Academy"
+              handleChange={handleLastName} />
 
-      <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
+          }
+          {
+            lastName &&
+            <EmailInput
+              value={email}
+              handleChange={handleEmail}
+              validation={isInvalidEmail} />
+          }
+          {
+            !isInvalidEmail() && email &&
+            <PhoneInput
+              prefixValue={prefix}
+              phoneValue={phone}
+              validation={isInvalidPhone}
+              handlePrefixChange={handlePrefix}
+              handlePhoneChange={handlePhone} />
+          }
+          {
+            !isInvalidPhone() && phone &&
+            <SelectInput
+              label="¿Cómo nos conociste?*"
+              value={know}
+              handleChange={handleKnow}
+              options={[
+                'Selecciona una opción',
+                'Redes sociales',
+                'Youtube o Google',
+                'Radio, prensa o TV',
+                'Familia o amigo/as'
+              ]} />
+          }
+          {
+            know &&
+            <TextAreaInput
+              label="¿Por qué te gustaría estudiar en Reboot Academy?"
+              value={why}
+              placeholder="Cuéntanos un poco!"
+              handleChange={handleWhy} />
+          }
+        </div>
         {
-          edition &&
-          <TextInput
-            label="Nombre*"
-            value={name}
-            name="first-name"
-            placeholder="Reboot"
-            autofocus={true}
-            handleChange={handleName} />
-        }
-        {
+          consent &&
+          !isInvalidEmail() &&
+          !isInvalidPhone() &&
           name &&
-          <TextInput
-            label="Apellidos*"
-            value={lastName}
-            name="last-name"
-            placeholder="Academy"
-            handleChange={handleLastName} />
-
-        }
-        {
           lastName &&
-          <EmailInput
-            value={email}
-            handleChange={handleEmail}
-            validation={isInvalidEmail} />
-        }
-        {
-          !isInvalidEmail() && email &&
-          <PhoneInput
-            prefixValue={prefix}
-            phoneValue={phone}
-            validation={isInvalidPhone}
-            handlePrefixChange={handlePrefix}
-            handlePhoneChange={handlePhone} />
-        }
-        {
-          !isInvalidPhone() && phone &&
-          <SelectInput
-            label="¿Cómo nos conociste?*"
-            value={know}
-            handleChange={handleKnow}
-            options={[
-              'Selecciona una opción',
-              'Redes sociales',
-              'Youtube o Google',
-              'Radio, prensa o TV',
-              'Familia o amigo/as'
-            ]} />
+          email &&
+          phone &&
+          prefix &&
+          know &&
+          <div className="py-5 flex justify-center bg-black">
+            <Button
+              text="Aplicar"
+              handleClick={validate}
+              className="hover:bg-secondary"
+            />
+          </div>
         }
         {
           know &&
-          <TextAreaInput
-            label="¿Por qué te gustaría estudiar en Reboot Academy?"
-            value={why}
-            placeholder="Cuéntanos un poco!"
-            handleChange={handleWhy} />
-        }
-      </div>
-      {
-        consent &&
-        !isInvalidEmail() &&
-        !isInvalidPhone() &&
-        name &&
-        lastName &&
-        email &&
-        phone &&
-        prefix &&
-        know &&
-        <div className="py-5 flex justify-center bg-black">
-          <Button
-            text="Aplicar"
-            handleClick={validate}
-            className="hover:bg-secondary"
-          />
-        </div>
-      }
-      {
-        know &&
-        <div className="border-b border-gray-900/10 pb-12">
-          <div className="mt-5 space-y-10">
-            <div className="mt-6 space-y-6">
+          <div className="border-b border-gray-900/10 pb-12">
+            <div className="mt-5 space-y-10">
+              <div className="mt-6 space-y-6">
                 <CheckboxInput
                   label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.*"
                   value={consent}
@@ -275,10 +277,11 @@ export default function ApplyForm () {
                   label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento."
                   value={advertise}
                   handleChange={handleAdvertise} />
+              </div>
             </div>
           </div>
-        </div>
-      }
-    </form>
+        }
+      </form>
+    </>
   )
 }
