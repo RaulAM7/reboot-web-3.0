@@ -10,13 +10,15 @@ import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
 
 export default function ContactForm () {
+  const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/34b4sc7/'
+
   const [name, setName] = useState('')
   const [lastName, setLastName] = useState('')
   const [email, setEmail] = useState('')
   const [prefix, setPrefix] = useState('+34')
   const [phone, setPhone] = useState('')
   const [know, setKnow] = useState('')
-  const [why, setWhy] = useState('')
+  const [request, setRequest] = useState('')
   const [consent, setConsent] = useState(false)
   const [advertise, setAdvertise] = useState(false)
 
@@ -53,8 +55,8 @@ export default function ContactForm () {
     setKnow(e.target.value)
   }
 
-  const handleWhy = (e) => {
-    setWhy(e.target.value)
+  const handleRequest = (e) => {
+    setRequest(e.target.value)
   }
 
   const handleConsent = (e) => {
@@ -65,38 +67,37 @@ export default function ContactForm () {
     setAdvertise(e.target.checked)
   }
 
+  const makeZappierRequest = (dealJson) => {
+    const request = new XMLHttpRequest()
+    return new Promise(function (resolve, reject) {
+      request.onreadystatechange = function () {
+        if (request.readyState !== 4) { return }
+        if (request.status >= 200 && request.status < 300) {
+          resolve(request)
+        } else {
+          reject(new Error({
+            status: request.status,
+            statusText: request.statusText
+          }))
+        }
+      }
+      request.open('POST', ZappierUrl, true)
+      request.send(JSON.stringify(dealJson))
+    })
+  }
+
   const validate = () => {
-    console.log({
-      name,
-      lastName,
-      email,
-      activeKey: 'none',
-      stageKey: 'none',
-      phone: `${prefix} ${phone}`,
-      meetReboot: `${know}`,
-      whyRebootExplain: why,
-      sendInfo: advertise,
-      lang: localStorage.getItem('lang') || 'es'
-    }
-    )
     if (name && lastName && email && phone && know && consent) {
-      console.log('Ok')
-      // const zappierJson = {
-      //   // formatCourse: formatCourseActive,
-      //   course: selectedBootcamp,
-      //   edition: selectedEdition,
-      //   name,
-      //   lastName,
-      //   email,
-      //   activeKey:,
-      //   stageKey:,
-      //   phone: `${prefix} ${phone}`,
-      //   meetReboot: `${know}`,
-      //   whyRebootExplain: why,
-      //   sendInfo: advertise,
-      //   lang: localStorage.getItem('lang') || 'es'
-      // }
-      // makeZappierRequest(zappierJson)
+      const zappierJson = {
+        name,
+        surname: lastName,
+        email,
+        request,
+        phone: `${prefix} ${phone}`,
+        sendInfo: advertise,
+        meetReboot: `${know}`
+      }
+      makeZappierRequest(zappierJson)
     }
   }
 
@@ -163,10 +164,10 @@ export default function ContactForm () {
           {
             know &&
             <TextAreaInput
-              label="¿Por qué te gustaría estudiar en Reboot Academy?"
-              value={why}
-              placeholder="Cuéntanos un poco!"
-              handleChange={handleWhy} />
+              label="Cuéntanos en qué te podemos ayudar"
+              value={request}
+              placeholder="Escribe tu consulta aquí..."
+              handleChange={handleRequest} />
           }
         </div>
         {
