@@ -1,10 +1,15 @@
-import { ComputerDesktopIcon, BookOpenIcon, ArrowPathIcon, GlobeAltIcon, UserPlusIcon, CodeBracketSquareIcon, ChatBubbleLeftRightIcon, PowerIcon, ArrowTopRightOnSquareIcon, MapPinIcon, AcademicCapIcon } from '@heroicons/react/24/outline'
+import { ComputerDesktopIcon, BookOpenIcon, ArrowPathIcon, GlobeAltIcon, UserPlusIcon, CodeBracketSquareIcon, ChatBubbleLeftRightIcon, PowerIcon, ArrowTopRightOnSquareIcon, MapPinIcon, AcademicCapIcon, ForwardIcon, PlayIcon, LightBulbIcon, UsersIcon, PencilIcon } from '@heroicons/react/24/outline'
 
 export default function Icon ({ icon = 'power-icon', className }) {
   return (
     <>
       { icon === 'power-icon' && <PowerIcon className={className} />}
       { icon === 'computer-desktop' && <ComputerDesktopIcon className={className} />}
+      { icon === 'forward' && <ForwardIcon className={className} />}
+      { icon === 'light-bulb' && <LightBulbIcon className={className} />}
+      { icon === 'pencil' && <PencilIcon className={className} />}
+      { icon === 'users' && <UsersIcon className={className} />}
+      { icon === 'play' && <PlayIcon className={className} />}
       { icon === 'book-open' && <BookOpenIcon className={className}/> }
       { icon === 'arrow-path' && <ArrowPathIcon className={className}/> }
       { icon === 'globe-alt' && <GlobeAltIcon className={className}/> }

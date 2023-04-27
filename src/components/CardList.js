@@ -35,9 +35,7 @@ export default function CardList ({ cards }) {
   }
 
   return (
-    <div className="wrapper">
-      <h2 className='text-3xl text-center font-extrabold my-12'>¿Por qué Reboot?</h2>
-
+    <>
       {/* View for Mobile -- Carousel  */}
       <div
         ref={containerRef}
@@ -65,6 +63,6 @@ export default function CardList ({ cards }) {
           </div>
         ))}
       </div>
-    </div>
+    </>
   )
 }

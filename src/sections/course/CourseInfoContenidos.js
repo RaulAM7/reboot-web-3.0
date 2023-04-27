@@ -5,11 +5,11 @@ import DOMPurify from 'dompurify'
 export default function CourseInfoDetails ({ items }) {
   const tabs = Object.keys(items)
   const [currentTab, setCurrentTab] = useState(0)
-  const defaultStyles = 'noselect text-2xl p-3 capitalize'
+  const defaultStyles = 'noselect text-2xl p-3 capitalize hover:bg-primary'
   const contenidos = items[tabs[currentTab]]
 
   return (
-    <div className='bg-white sm:grid sm:grid-cols-6 py-6'>
+    <div className='bg-white sm:grid sm:grid-cols-12 py-6'>
       {/* TABS */}
       <div className='sm:hidden mb-6'>
         <select
@@ -26,7 +26,7 @@ export default function CourseInfoDetails ({ items }) {
         </select>
       </div>
 
-      <div className='hidden sm:flex sm:flex-col gap-3 col-span-1'>
+      <div className='hidden sm:flex sm:flex-col gap-3 col-span-3 text-right'>
         {tabs.map((tab, idx) =>
           <div
             key={id()}
@@ -34,17 +34,18 @@ export default function CourseInfoDetails ({ items }) {
             className={`
               ${defaultStyles}
               ${idx === currentTab
-              ? 'bg-primary font-medium'
+              ? 'bg-primary font-bold'
               : 'bg-gray-200 font-thin'}`
             }
           >
-            { tab }
+            {tab}
+            <span className='font-thin opacity-20 ml-3'> /{idx + 1}</span>
           </div>
         )}
       </div>
 
       {/* CONTENT */}
-      <div className='col-span-5 sm:px-8'>
+      <div className='col-span-8 sm:px-9'>
         <p className='text-lg sm:text-2xl font-light'>{contenidos.text}</p>
         {contenidos.bloques.map((bloque, idx) =>
           <div className='mt-4 sm:mt-8' key={id()}>
