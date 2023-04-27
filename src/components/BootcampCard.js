@@ -5,14 +5,6 @@ import Badge from './Badge'
 import Button from './Button'
 
 export default function BootcampCard ({ title, editions, description, skills, mode, duration, gratis, url }) {
-  // function showEditions () {
-  //   return editions
-  //     ? (editions.length > 1
-  //         ? `${editions[0]} - ${editions[1]}`
-  //         : editions[0])
-  //     : 'Pendientes de confirmar'
-  // }
-
   return (
     <div className='p-8 w-full flex flex-col items-stretch lg:w-1/2 border-b lg:even:border-l bootcampCard'>
       <h2 className='text-black  text-4xl lg:text-3xl font-extrabold'>{ title }</h2>

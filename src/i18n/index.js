@@ -14,7 +14,7 @@ export const I18N = {
           'Mayo 2023',
           'Septiembre 2023'
         ],
-        url: 'rb-11',
+        url: 'full-stack',
         mode: 'Part-time / Streaming',
         duration: '28 semanas / 273 horas',
         hours: 'L a J - 18h a 21h',
@@ -207,7 +207,7 @@ export const I18N = {
           'Mayo 2023',
           'Septiembre 2023'
         ],
-        url: 'rb-12',
+        url: 'full-stack-mobile',
         mode: 'Full-time / Presencial',
         duration: '21 semanas / 672 horas',
         hours: 'L a V 9h30 a 17h30',
@@ -399,7 +399,7 @@ export const I18N = {
         editions: [
           'Septiembre 2023'
         ],
-        url: 'ux-ui-01',
+        url: 'digital-product-design',
         mode: 'Full-time / Tutorizado',
         duration: '32 horas',
         hours: 'L y X 19h30 a 21h30',
