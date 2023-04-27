@@ -1,0 +1,40 @@
+export default function PhoneInput ({ prefixValue, phoneValue, autofocus, validation, handlePrefixChange, handlePhoneChange }) {
+  return (
+    <div className="sm:col-span-3">
+      <label className="block text-xl font-bold font-medium leading-6 text-gray-900 mt-5">
+        Teléfono*
+      </label>
+      <div className="mt-2 rounded-md shadow-sm flex">
+        <input
+          type="text"
+          id="phone"
+          value={prefixValue}
+          className="pl-3 block w-1/6 mr-5 rounded-md border-0 py-1.5 ring-1 ring-inset focus:ring-2 focus:ring-inset sm:text-sm sm:leading-6 focus:ring-primary"
+          placeholder="+34"
+          onChange={handlePrefixChange}
+        />
+        <input
+          type="number"
+          name="phone"
+          id="phone"
+          value={phoneValue}
+          autoFocus={autofocus}
+          className={`relative pl-3 block w-full rounded-md border-0 py-1.5 pr-10 ring-1 ring-inset focus:ring-2 focus:ring-inset sm:text-sm sm:leading-6 ${validation() ? 'text-red-900 ring-red-300 focus:ring-red-500' : 'focus:ring-primary'}`}
+          placeholder="999 999 999"
+          onChange={handlePhoneChange}
+        />
+      </div>
+      {
+        validation() &&
+        <>
+          {/* <div className="absolute bottom-1px right-100 flex items-center pr-3">
+                  <ExclamationCircleIcon className="h-5 w-5 text-red-500" aria-hidden="true" />
+                </div> */}
+          <p className="mt-2 text-sm text-red-600" id="email-error">
+            Formato de teléfono inválido
+          </p>
+        </>
+      }
+    </div>
+  )
+}

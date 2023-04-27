@@ -5,6 +5,12 @@ import { v4 as id } from 'uuid'
 import { useState } from 'react'
 
 import Button from '@/components/Button'
+import TextInput from '@/components/TextInput'
+import EmailInput from '@/components/EmailInput'
+import PhoneInput from '@/components/PhoneInput'
+import SelectInput from '@/components/SelectInput'
+import TextAreaInput from '@/components/TextAreaInput'
+import CheckboxInput from '@/components/CheckboxInput'
 import Link from 'next/link'
 
 // import { ExclamationCircleIcon } from '@heroicons/react/20/solid'
@@ -184,156 +190,32 @@ export default function ApplyForm () {
       <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
         {
           edition &&
-          <div className="sm:col-span-3">
-            <label className="block text-xl font-bold font-medium leading-6 text-gray-900 mt-5">
-              Nombre*
-            </label>
-            <div className="mt-2">
-              <input
-                type="text"
-                name="first-name"
-                id="first-name"
-                autoFocus
-                placeholder='Reboot'
-                className="overflow-auto block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
-                onChange={handleName}
-              />
-            </div>
-          </div>
+          <TextInput label="Nombre*" value={name} name="first-name" placeholder="Reboot" autofocus={true} handleChange={handleName} />
         }
         {
           name &&
-          <div className="sm:col-span-3">
-            <label className="block text-xl font-bold font-medium leading-6 text-gray-900 mt-5">
-              Apellidos*
-            </label>
-            <div className="mt-2">
-              <input
-                type="text"
-                name="last-name"
-                id="last-name"
-                placeholder='Academy'
-                className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
-                onChange={handleLastName}
-              />
-            </div>
-          </div>
+          <TextInput label="Apellidos*" value={lastName} name="last-name" placeholder="Academy" handleChange={handleLastName} />
+
         }
         {
           lastName &&
-          <div className="sm:col-span-3">
-            <label className="block text-xl font-bold font-medium leading-6 text-gray-900 mt-5">
-              Email*
-            </label>
-            <div className="relative mt-2 rounded-md shadow-sm">
-              <input
-                type="email"
-                name="email"
-                id="email"
-                value={email}
-                className={`overflow-auto block w-full rounded-md border-0 py-1.5 pr-10 ring-1 ring-inset focus:ring-2 focus:ring-inset sm:text-sm sm:leading-6 ${isInvalidEmail() ? 'text-red-900 ring-red-300 focus:ring-red-500' : 'focus:ring-primary'}`}
-                placeholder="reboot@academy.com"
-                onChange={handleEmail}
-              />
-              {
-                isInvalidEmail() &&
-                <>
-                  {/* <div className="absolute bottom-9 right-0 flex items-center pr-3">
-                    <ExclamationCircleIcon className="h-5 w-5 text-red-500" aria-hidden="true" />
-                  </div> */}
-                  <p className="mt-2 text-sm text-red-600" id="email-error">
-                    Formato de email inválido
-                  </p>
-                </>
-              }
-            </div>
-          </div>
+          <EmailInput value={email} handleChange={handleEmail} validation={isInvalidEmail} />
         }
         {
           !isInvalidEmail() && email &&
-          <div className="sm:col-span-3">
-            <label className="block text-xl font-bold font-medium leading-6 text-gray-900 mt-5">
-              Teléfono*
-            </label>
-            <div className="mt-2 rounded-md shadow-sm flex">
-              <input
-                type="text"
-                name="phone"
-                id="phone"
-                value={prefix}
-                className="pl-3 block w-1/6 mr-5 rounded-md border-0 py-1.5 ring-1 ring-inset focus:ring-2 focus:ring-inset sm:text-sm sm:leading-6 focus:ring-primary"
-                placeholder="+34"
-                onChange={handlePrefix}
-              />
-              <input
-                type="number"
-                name="phone"
-                id="phone"
-                value={phone}
-                autoFocus
-                className={`relative pl-3 block w-full rounded-md border-0 py-1.5 pr-10 ring-1 ring-inset focus:ring-2 focus:ring-inset sm:text-sm sm:leading-6 ${isInvalidPhone() ? 'text-red-900 ring-red-300 focus:ring-red-500' : 'focus:ring-primary'}`}
-                placeholder="999 999 999"
-                onChange={handlePhone}
-              />
-            </div>
-            {
-              isInvalidPhone() &&
-              <>
-                {/* <div className="absolute bottom-1px right-100 flex items-center pr-3">
-                  <ExclamationCircleIcon className="h-5 w-5 text-red-500" aria-hidden="true" />
-                </div> */}
-                <p className="mt-2 text-sm text-red-600" id="email-error">
-                  Formato de teléfono inválido
-                </p>
-              </>
-            }
-          </div>
+          <PhoneInput prefixValue={prefix} phoneValue={phone} validation={isInvalidPhone} handlePrefixChange={handlePrefix} handlePhoneChange={handlePhone} />
         }
         {
           !isInvalidPhone() && phone &&
-          <div className="sm:col-span-3">
-            <label className="block text-xl font-bold font-medium leading-6 text-gray-900 mt-5">
-              ¿Cómo nos conociste?*
-            </label>
-            <div className="mt-2">
-              <select
-                id="how-know"
-                name="how-know"
-                className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-primary sm:max-w-xs sm:text-sm sm:leading-6"
-                value={know}
-                autoFocus
-                onChange={handleKnow}
-              >
-                <option value="Redes sociales">Redes sociales</option>
-                <option value="Youtube o Google">Youtube o Google</option>
-                <option value="Radio, prensa o TV">Radio, prensa o TV</option>
-                <option value="Familia o amigo/as">Familia o amigo/as</option>
-              </select>
-            </div>
-          </div>
+          <SelectInput label="¿Cómo nos conociste?*" value={know} handleChange={handleKnow} options={['Redes sociales', 'Youtube o Google', 'Radio, prensa o TV', 'Familia o amigo/as']} />
         }
         {
           know &&
-          <div className="col-span-full">
-            <label className="block text-xl font-bold font-medium leading-6 text-gray-900 mt-5">
-              ¿Por qué te gustaría estudiar en Reboot Academy?
-            </label>
-            <div className="mt-2">
-              <textarea
-                id="about"
-                name="about"
-                rows={3}
-                className="resize-none block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
-                value={why}
-                placeholder='Cuéntanos un poco!'
-                onChange={handleWhy}
-              />
-            </div>
-          </div>
+          <TextAreaInput label="¿Por qué te gustaría estudiar en Reboot Academy?" value={why} placeholder="Cuéntanos un poco!" handleChange={handleWhy} />
         }
       </div>
       {
-        consent &&
+        consent && !isInvalidEmail() && !isInvalidPhone() && name && lastName && email && phone && prefix && know &&
         <div className="py-5 flex justify-center bg-black">
           <Button
             text="Aplicar"
@@ -347,41 +229,8 @@ export default function ApplyForm () {
         <div className="border-b border-gray-900/10 pb-12">
           <div className="mt-5 space-y-10">
             <div className="mt-6 space-y-6">
-              <div className="relative flex gap-x-3">
-                <div className="flex h-6 items-center">
-                  <input
-                    id="consentimiento"
-                    name="consentimiento"
-                    type="checkbox"
-                    checked={consent}
-                    onChange={handleConsent}
-                    className="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary"
-                    autoFocus
-                  />
-                </div>
-                <div className="text-sm leading-6">
-                  <label htmlFor="consentimiento" className="font-medium text-gray-900">
-                    Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.*
-                  </label>
-                </div>
-              </div>
-              <div className="relative flex gap-x-3">
-                <div className="flex h-6 items-center">
-                  <input
-                    id="publicidad"
-                    name="publicidad"
-                    type="checkbox"
-                    checked={advertise}
-                    onChange={handleAdvertise}
-                    className="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary"
-                  />
-                </div>
-                <div className="text-sm leading-6">
-                  <label htmlFor="publicidad" className="font-medium text-gray-900">
-                    Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento.
-                  </label>
-                </div>
-              </div>
+              <CheckboxInput label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.*" value={consent} handleChange={handleConsent} autofocus={true} />
+              <CheckboxInput label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento." value={advertise} handleChange={handleAdvertise} />
             </div>
           </div>
         </div>
