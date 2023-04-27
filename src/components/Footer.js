@@ -6,17 +6,9 @@ import Link from 'next/link'
 // import Button from '@/components/Button.js'
 import { I18N } from '@/i18n'
 
-import { usePathname } from 'next/navigation'
-
 export default function Footer () {
-  const current = usePathname()
-
-  const checkForm = () => {
-    return current.includes('/applyForm')
-  }
-
   return (
-    <footer className={`bg-black text-white ${checkForm() ? 'hidden' : ''}`}>
+    <footer className="bg-black text-white">
       {/* LOGO, NEWSLETTER */}
       <div className='wrapper border-b'>
         <div className='flex justify-between py-4 flex-col md:flex-row'>

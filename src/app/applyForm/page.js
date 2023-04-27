@@ -11,8 +11,6 @@ import PhoneInput from '@/components/PhoneInput'
 import SelectInput from '@/components/SelectInput'
 import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
-import Link from 'next/link'
-
 // import { ExclamationCircleIcon } from '@heroicons/react/20/solid'
 
 export default function ApplyForm () {
@@ -163,9 +161,7 @@ export default function ApplyForm () {
 
   return (
     <form className='flex-column w-4/5 lg:w-3/5 m-auto'>
-      <Link href='/'>
-        <img className="m-auto my-10" src="/reboot_logo_dark.png" alt="Reboot Academy"></img>
-      </Link>
+      <img className="m-auto my-10" src="/reboot_logo_dark.png" alt="Reboot Academy"></img>
       <div className="pt-10 pb-12 mb-10 bg-black">
         <h1 className="text-6xl sm:text-7xl leading-[65px] my-2 text-center text-primary">Reinicia tu carrera</h1>
         <h3 className="text-lg leading-6 text-gray-600 text-center text-white">
@@ -231,6 +227,7 @@ export default function ApplyForm () {
             value={know}
             handleChange={handleKnow}
             options={[
+              'Selecciona una opción',
               'Redes sociales',
               'Youtube o Google',
               'Radio, prensa o TV',

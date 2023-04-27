@@ -1,9 +1,246 @@
-import PageHeader from '@/sections/page_header'
+'use client'
+import { useState } from 'react'
+import NavBar from '@/components/NavBar'
+import Button from '@/components/Button'
+import TextInput from '@/components/TextInput'
+import EmailInput from '@/components/EmailInput'
+import PhoneInput from '@/components/PhoneInput'
+import SelectInput from '@/components/SelectInput'
+import TextAreaInput from '@/components/TextAreaInput'
+import CheckboxInput from '@/components/CheckboxInput'
 
-export default function Cursos () {
+export default function ContactForm () {
+  const [name, setName] = useState('')
+  const [lastName, setLastName] = useState('')
+  const [email, setEmail] = useState('')
+  const [prefix, setPrefix] = useState('+34')
+  const [phone, setPhone] = useState('')
+  const [know, setKnow] = useState('')
+  const [why, setWhy] = useState('')
+  const [consent, setConsent] = useState(false)
+  const [advertise, setAdvertise] = useState(false)
+
+  const handleName = (e) => {
+    setName(e.target.value)
+  }
+
+  const handleLastName = (e) => {
+    setLastName(e.target.value)
+  }
+
+  const handleEmail = (e) => {
+    setEmail(e.target.value)
+  }
+
+  const isInvalidEmail = () => {
+    const re = /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
+    return email.length !== 0 && email.length && !re.test(String(email).toLowerCase())
+  }
+
+  const handlePrefix = (e) => {
+    setPrefix(e.target.value)
+  }
+
+  const handlePhone = (e) => {
+    setPhone(e.target.value)
+  }
+
+  const isInvalidPhone = () => {
+    return phone.length !== 0 && phone.length < 9
+  }
+
+  const handleKnow = (e) => {
+    setKnow(e.target.value)
+  }
+
+  const handleWhy = (e) => {
+    setWhy(e.target.value)
+  }
+
+  const handleConsent = (e) => {
+    setConsent(e.target.checked)
+  }
+
+  const handleAdvertise = (e) => {
+    setAdvertise(e.target.checked)
+  }
+
+  const validate = () => {
+    console.log({
+      name,
+      lastName,
+      email,
+      activeKey: 'none',
+      stageKey: 'none',
+      phone: `${prefix} ${phone}`,
+      meetReboot: `${know}`,
+      whyRebootExplain: why,
+      sendInfo: advertise,
+      lang: localStorage.getItem('lang') || 'es'
+    }
+    )
+    if (name && lastName && email && phone && know && consent) {
+      console.log('Ok')
+      // const zappierJson = {
+      //   // formatCourse: formatCourseActive,
+      //   course: selectedBootcamp,
+      //   edition: selectedEdition,
+      //   name,
+      //   lastName,
+      //   email,
+      //   activeKey:,
+      //   stageKey:,
+      //   phone: `${prefix} ${phone}`,
+      //   meetReboot: `${know}`,
+      //   whyRebootExplain: why,
+      //   sendInfo: advertise,
+      //   lang: localStorage.getItem('lang') || 'es'
+      // }
+      // makeZappierRequest(zappierJson)
+    }
+  }
+
   return (
     <>
-      <PageHeader />
+      <NavBar dark />
+      <div className="pt-10 pb-12 my-10 bg-black">
+        <h1 className="text-6xl sm:text-7xl leading-[65px] my-2 text-center text-primary">¡Hola!</h1>
+        <h3 className="text-lg leading-6 text-gray-600 text-center text-white">
+          Déjanos tus datos para poder ponernos en contacto contigo.
+        </h3>
+      </div>
+      <form className='flex-column w-4/5 lg:w-3/5 m-auto'>
+        <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
+          {
+            <TextInput
+              label="Nombre*"
+              value={name}
+              name="first-name"
+              placeholder="Reboot"
+              autofocus={true}
+              handleChange={handleName} />
+          }
+          {
+            name &&
+            <TextInput
+              label="Apellidos*"
+              value={lastName}
+              name="last-name"
+              placeholder="Academy"
+              handleChange={handleLastName} />
+
+          }
+          {
+            lastName &&
+            <EmailInput
+              value={email}
+              handleChange={handleEmail}
+              validation={isInvalidEmail} />
+          }
+          {
+            !isInvalidEmail() && email &&
+            <PhoneInput
+              prefixValue={prefix}
+              phoneValue={phone}
+              validation={isInvalidPhone}
+              handlePrefixChange={handlePrefix}
+              handlePhoneChange={handlePhone} />
+          }
+          {
+            !isInvalidPhone() && phone &&
+            <SelectInput
+              label="¿Cómo nos conociste?*"
+              value={know}
+              handleChange={handleKnow}
+              options={[
+                'Selecciona una opción',
+                'Redes sociales',
+                'Youtube o Google',
+                'Radio, prensa o TV',
+                'Familia o amigo/as'
+              ]} />
+          }
+          {
+            know &&
+            <TextAreaInput
+              label="¿Por qué te gustaría estudiar en Reboot Academy?"
+              value={why}
+              placeholder="Cuéntanos un poco!"
+              handleChange={handleWhy} />
+          }
+        </div>
+        {
+          consent &&
+          !isInvalidEmail() &&
+          !isInvalidPhone() &&
+          name &&
+          lastName &&
+          email &&
+          phone &&
+          prefix &&
+          know &&
+          <div className="py-5 flex justify-center bg-black">
+            <Button
+              text="Contactar"
+              handleClick={validate}
+              className="hover:bg-secondary"
+            />
+          </div>
+        }
+        {
+          know &&
+          <div className="border-b border-gray-900/10 pb-12">
+            <div className="mt-5 space-y-10">
+              <div className="mt-6 space-y-6">
+                <CheckboxInput
+                  label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.*"
+                  value={consent}
+                  handleChange={handleConsent}
+                  autofocus={true} />
+                <CheckboxInput
+                  label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento."
+                  value={advertise}
+                  handleChange={handleAdvertise} />
+              </div>
+            </div>
+          </div>
+        }
+      </form>
+      <div className="wrapper w-4/5 lg:w-3/5 legal-text pb-10 text-left">
+        <h2 className='mb-10 text-[35px] sm:text-[35px] font-bold tracking-tight text-gray-900 mt-16'>
+          Información básica sobre la protección de datos
+        </h2>
+        <p>
+          <strong>Responsable del tratamiento</strong> Reboot Academy SL.
+        </p>
+
+        <p>
+          <strong>Dirección del responsable</strong> Avda. Rafael Cabrera 1, 3B CP 35001 Las Palmas
+        </p>
+
+        <p>
+          <strong>Finalidad</strong> Sus datos serán usados para poder atender sus solicitudes y prestarle nuestros servicios.
+        </p>
+        <p>
+          <strong>Publicidad</strong> Solo le enviaremos publicidad con su autorización previa, que podrá facilitarnos mediante la casilla correspondiente establecida al efecto.
+        </p>
+
+        <p>
+          <strong>Legitimación</strong> Únicamente trataremos sus datos con su consentimiento previo, que podrá facilitarnos mediante la casilla correspondiente establecida al efecto.
+        </p>
+
+        <p>
+          <strong>Destinatarios</strong> Con carácter general, sólo el personal de nuestra entidad que esté debidamente autorizado podrá tener conocimiento de la información que le pedimos.
+        </p>
+
+        <p>
+          <strong>Derechos</strong> Tiene derecho a saber qué información tenemos sobre usted, corregirla y eliminarla, tal y como se explica en la información adicional disponible en nuestra página web. Así mismo, también podrá ejercer el derecho de Portabilidad, solicitando el traspaso de su información a otra entidad.
+        </p>
+
+        <p>
+          <strong>Información adicional</strong> Más información en el apartado “Política de privacidad” de nuestra página web.
+        </p>
+      </div>
     </>
   )
 }
