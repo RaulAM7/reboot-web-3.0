@@ -9,7 +9,7 @@ export default function PhoneInput ({ prefixValue, phoneValue, autofocus, valida
           type="text"
           id="phone"
           value={prefixValue}
-          className="pl-3 block w-1/6 mr-5 rounded-md border-0 py-1.5 ring-1 ring-inset focus:ring-2 focus:ring-inset sm:text-sm sm:leading-6 focus:ring-primary"
+          className="pl-3 block w-1/4 mr-5 rounded-md border-0 py-1.5 ring-1 ring-inset focus:ring-2 focus:ring-inset sm:text-sm sm:leading-6 focus:ring-primary"
           placeholder="+34"
           onChange={handlePrefixChange}
         />
