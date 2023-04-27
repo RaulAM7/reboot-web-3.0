@@ -356,6 +356,7 @@ export default function ApplyForm () {
                     checked={consent}
                     onChange={handleConsent}
                     className="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary"
+                    autoFocus
                   />
                 </div>
                 <div className="text-sm leading-6">
