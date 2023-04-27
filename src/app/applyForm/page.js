@@ -138,7 +138,7 @@ export default function ApplyForm () {
       lang: localStorage.getItem('lang') || 'es'
     }
     )
-    if (bootcamp && edition && name && lastName && email && phone && know && consent) {
+    if (bootcamp && edition && name && lastName && email && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent) {
       console.log('Ok')
       // const zappierJson = {
       //   // formatCourse: formatCourseActive,

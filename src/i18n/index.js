@@ -3,7 +3,8 @@ export const I18N = {
     { name: 'Cursos', href: '/cursos', current: true },
     { name: 'Equipo', href: '/equipo', current: false },
     { name: 'Talent', href: '/talent', current: false },
-    { name: 'Contacto', href: '/contacto', current: false }
+    { name: 'Contacto', href: '/contacto', current: false },
+    { name: 'Colabora', href: '/partnerForm', current: false }
   ],
   bootcamps: {
     title: 'Nuestros Bootcamps',

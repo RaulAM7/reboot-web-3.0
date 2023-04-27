@@ -87,7 +87,7 @@ export default function ContactForm () {
   }
 
   const validate = () => {
-    if (name && lastName && email && phone && know && consent) {
+    if (name && lastName && email && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent) {
       const zappierJson = {
         name,
         surname: lastName,
