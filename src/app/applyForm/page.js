@@ -156,7 +156,7 @@ export default function ApplyForm () {
   }
 
   return (
-    <form className='flex-column w-3/5 m-auto'>
+    <form className='flex-column w-4/5 lg:w-3/5 m-auto'>
       <Link href='/'>
         <img className="m-auto my-10" src="/reboot_logo_dark.png" alt="Reboot Academy"></img>
       </Link>
