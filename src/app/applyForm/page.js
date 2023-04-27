@@ -190,32 +190,72 @@ export default function ApplyForm () {
       <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
         {
           edition &&
-          <TextInput label="Nombre*" value={name} name="first-name" placeholder="Reboot" autofocus={true} handleChange={handleName} />
+          <TextInput
+            label="Nombre*"
+            value={name}
+            name="first-name"
+            placeholder="Reboot"
+            autofocus={true}
+            handleChange={handleName} />
         }
         {
           name &&
-          <TextInput label="Apellidos*" value={lastName} name="last-name" placeholder="Academy" handleChange={handleLastName} />
+          <TextInput
+            label="Apellidos*"
+            value={lastName}
+            name="last-name"
+            placeholder="Academy"
+            handleChange={handleLastName} />
 
         }
         {
           lastName &&
-          <EmailInput value={email} handleChange={handleEmail} validation={isInvalidEmail} />
+          <EmailInput
+            value={email}
+            handleChange={handleEmail}
+            validation={isInvalidEmail} />
         }
         {
           !isInvalidEmail() && email &&
-          <PhoneInput prefixValue={prefix} phoneValue={phone} validation={isInvalidPhone} handlePrefixChange={handlePrefix} handlePhoneChange={handlePhone} />
+          <PhoneInput
+            prefixValue={prefix}
+            phoneValue={phone}
+            validation={isInvalidPhone}
+            handlePrefixChange={handlePrefix}
+            handlePhoneChange={handlePhone} />
         }
         {
           !isInvalidPhone() && phone &&
-          <SelectInput label="¿Cómo nos conociste?*" value={know} handleChange={handleKnow} options={['Redes sociales', 'Youtube o Google', 'Radio, prensa o TV', 'Familia o amigo/as']} />
+          <SelectInput
+            label="¿Cómo nos conociste?*"
+            value={know}
+            handleChange={handleKnow}
+            options={[
+              'Redes sociales',
+              'Youtube o Google',
+              'Radio, prensa o TV',
+              'Familia o amigo/as'
+            ]} />
         }
         {
           know &&
-          <TextAreaInput label="¿Por qué te gustaría estudiar en Reboot Academy?" value={why} placeholder="Cuéntanos un poco!" handleChange={handleWhy} />
+          <TextAreaInput
+            label="¿Por qué te gustaría estudiar en Reboot Academy?"
+            value={why}
+            placeholder="Cuéntanos un poco!"
+            handleChange={handleWhy} />
         }
       </div>
       {
-        consent && !isInvalidEmail() && !isInvalidPhone() && name && lastName && email && phone && prefix && know &&
+        consent &&
+        !isInvalidEmail() &&
+        !isInvalidPhone() &&
+        name &&
+        lastName &&
+        email &&
+        phone &&
+        prefix &&
+        know &&
         <div className="py-5 flex justify-center bg-black">
           <Button
             text="Aplicar"
@@ -229,8 +269,15 @@ export default function ApplyForm () {
         <div className="border-b border-gray-900/10 pb-12">
           <div className="mt-5 space-y-10">
             <div className="mt-6 space-y-6">
-              <CheckboxInput label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.*" value={consent} handleChange={handleConsent} autofocus={true} />
-              <CheckboxInput label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento." value={advertise} handleChange={handleAdvertise} />
+                <CheckboxInput
+                  label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.*"
+                  value={consent}
+                  handleChange={handleConsent}
+                  autofocus={true} />
+                <CheckboxInput
+                  label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento."
+                  value={advertise}
+                  handleChange={handleAdvertise} />
             </div>
           </div>
         </div>
