@@ -1,6 +1,10 @@
-const SecureData = () => {
+import NavBar from '@/components/NavBar'
+
+export default function SecureData () {
   return (
     <>
+      <NavBar dark />
+
       <div className="wrapper legal-text pb-10">
         <h1 className='text-[60px]/[45px] sm:text-[80px]/[65px] font-bold tracking-tight text-gray-900 mt-16'>
           Sus datos seguros
@@ -208,5 +212,3 @@ const SecureData = () => {
     </>
   )
 }
-
-export default SecureData
