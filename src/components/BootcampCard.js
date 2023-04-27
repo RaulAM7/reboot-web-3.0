@@ -10,7 +10,7 @@ export default function BootcampCard ({ title, editions, description, skills, mo
       <h2 className='text-black  text-4xl lg:text-3xl font-extrabold'>{ title }</h2>
       <h3 className='my-4 text-xl'>
         <span className='font-bold'>Próxima Edición: </span>
-        { editions[0] }
+        { editions[0].title }
         { gratis && <span className='text-primary'> &nbsp; GRATIS</span>}
       </h3>
       <h3 className='grow font-thin text-lg mt-4'>

@@ -14,7 +14,7 @@ export default function CourseUpcoming ({ title, course }) {
             <div key={id()} className='hover:bg-black hover:text-white border-b py-6'>
               <div className='wrapper'>
                 <div className='flex justify-between'>
-                  <h3 className='text-2xl font-semibold'>{e}</h3>
+                  <h3 className='text-2xl font-semibold'>{ e.title }</h3>
                   <Button text="Aplicar" secondary></Button>
                 </div>
                 <div className='flex justify-between mt-2'>

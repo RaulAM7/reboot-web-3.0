@@ -1,4 +1,5 @@
 import { v4 as id } from 'uuid'
+import Link from 'next/link'
 import Heading from '@/components/Heading.js'
 import Button from '@/components/Button.js'
 import { I18N } from '@/i18n'
@@ -14,7 +15,9 @@ export default function PageBootcamps ({ title, masInfo, ediciones }) {
             <div className='wrapper'>
               <div className='flex justify-between'>
                 <h3 className='text-2xl font-semibold'>{bootcamp.title}</h3>
-                <Button text={masInfo} secondary></Button>
+                <Link href={`/cursos/${bootcamp.url}`}>
+                  <Button text={masInfo} secondary></Button>
+                </Link>
               </div>
               <div className='flex justify-between mt-2'>
                 <p>
@@ -22,7 +25,7 @@ export default function PageBootcamps ({ title, masInfo, ediciones }) {
                   {bootcamp.editions
                     .map((edition, idx, arr) => (
                       <>
-                        <span key={id()} className='font-light'>{edition}</span>
+                        <span key={id()} className='font-light'>{edition.title}</span>
                         {idx !== arr.length - 1 && ' - '}
                       </>
                     ))

@@ -11,8 +11,8 @@ export const I18N = {
       {
         title: 'Desarrollo web full-stack',
         editions: [
-          'Mayo 2023',
-          'Septiembre 2023'
+          { title: 'Mayo 2023' },
+          { title: 'Septiembre 2023' }
         ],
         url: 'full-stack',
         mode: 'Part-time / Streaming',
@@ -23,7 +23,6 @@ export const I18N = {
         skills: ['HTML', 'CSS', 'Javascript', 'MySQL', 'ExpressJS', 'React', 'UX/UI', 'Digital Marketing', 'Sales', 'Soft Skills', 'Empleabilidad'],
         info: {
           detalles: {
-            text: 'Bienvenido a detalles',
             items: [
               {
                 text: 'Streaming (Clases en directo)',
@@ -204,8 +203,7 @@ export const I18N = {
       {
         title: 'Desarrollo web full-stack & mobile',
         editions: [
-          'Mayo 2023',
-          'Septiembre 2023'
+          { title: 'Junio 2023' }
         ],
         url: 'full-stack-mobile',
         mode: 'Full-time / Presencial',
@@ -216,10 +214,9 @@ export const I18N = {
         skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'ExpressJS', 'React', 'React Native'],
         info: {
           detalles: {
-            text: 'Bienvenido a detalles',
             items: [
               {
-                text: 'Streaming (Clases en directo)',
+                text: 'Presencial',
                 icon: '/icon.png'
               },
               {
@@ -227,7 +224,7 @@ export const I18N = {
                 icon: '/icon.png'
               },
               {
-                text: 'Lunes a jueves: 18:00-21:00 (GMT)',
+                text: 'Lunes a viernes: 9:00-17:00 (GMT)',
                 icon: '/icon.png'
               },
               {
@@ -239,15 +236,15 @@ export const I18N = {
                 icon: '/icon.png'
               },
               {
-                text: 'Tech 70% + Diseño 20% + Negocio 10%',
+                text: 'Desarrollo web & móvil',
                 icon: '/icon.png'
               },
               {
-                text: 'Portfolio: 3 proyectos',
+                text: 'Plazas limitadas',
                 icon: '/icon.png'
               },
               {
-                text: '6.800€',
+                text: '100% Gratuito. Financiado por el Servicio Canario de Empleo',
                 icon: '/icon.png'
               }
             ]
@@ -346,7 +343,6 @@ export const I18N = {
                     <li>Desarrollador de Apps Móviles</li>
                     <li>Analista de Software</li>
                     <li>Quality Assurance</li>
-                    <li>Diseñador UX / UI</li>
                   </ul>`]
               }
             ]
@@ -397,7 +393,7 @@ export const I18N = {
       {
         title: 'Digital Product Design',
         editions: [
-          'Septiembre 2023'
+          { title: 'Septiembre 2023' }
         ],
         url: 'digital-product-design',
         mode: 'Full-time / Tutorizado',
