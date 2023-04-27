@@ -27,6 +27,9 @@ body, html {
   opacity: 0.5;
 }
 
+.gradient-vert {
+  background: linear-gradient(180deg, hsl(174 56% 4%) 0%, rgba(10, 66, 62, 1) 100%);
+}
 .font-nueu-machina {
   font-family: 'PP Neue Machina';
   src: url('/fonts/PPNeueMachina-PlainUltrabold.otf');

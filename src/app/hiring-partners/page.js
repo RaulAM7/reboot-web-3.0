@@ -95,8 +95,8 @@ export default function ContactForm () {
   return (
     <>
       <NavBar dark />
-      <div className="pt-10 pb-12 my-10 bg-black">
-        <h1 className="text-6xl sm:text-7xl leading-[65px] my-2 text-center text-primary">¡Colabora!</h1>
+      <div className="pt-10 pb-12 gradient-vert ">
+        <h1 className="text-6xl sm:text-7xl leading-[65px] my-2 text-center text-primary">Hiring Partners</h1>
         <h3 className="text-lg leading-6 text-gray-600 text-center text-white">
           Forma parte de nuestra red de empresas y conecta con talento cualificado.
         </h3>
