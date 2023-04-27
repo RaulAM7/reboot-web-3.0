@@ -22,17 +22,9 @@ body, html {
 
 // from: https://www.joshwcomeau.com/gradient-generator?colors=9d94ff|000000&angle=310&colorMode=hcl&precision=8&easingCurve=0.004310344827586207|-0.029970366379310345|0.10344827586206896|-0.012728987068965518
 .gradient {
-background-image: linear-gradient(310deg,
-      hsl(245deg 100% 79%) 0%,
-      hsl(226deg 72% 67%) -1%,
-      hsl(213deg 58% 52%) -1%,
-      hsl(201deg 100% 34%) -1%,
-      hsl(199deg 100% 28%) -1%,
-      hsl(197deg 100% 22%) 0%,
-      hsl(194deg 100% 16%) 2%,
-      hsl(190deg 100% 11%) 5%,
-      hsl(187deg 61% 8%) 13%,
-      hsl(180deg 56% 4%) 43%);
+  background: rgb(123, 167, 254);
+  background: radial-gradient(circle, hsl(220, 98%, 24%) 0%, hsla(169, 83%, 13%) 55%, #000 100%);
+  opacity: 0.5;
 }
 
 .font-nueu-machina {

@@ -11,7 +11,7 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, im
   }
 
   return (
-    <div className={fixedHeight()}>
+    <div className={`${fixedHeight()} bg-black opacity-[0.99]` }>
 
       <NavBar />
 

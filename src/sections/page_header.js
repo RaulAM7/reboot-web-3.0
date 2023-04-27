@@ -4,11 +4,11 @@ import { v4 as id } from 'uuid'
 
 export default function PageHeader ({ title, text, button1, button2 }) {
   return (
-    <div className='h-[720px] md:h-[700px] lg:h-[700px]'>
+    <div className='h-[720px] md:h-[700px] lg:h-[700px] bg-black opacity-[0.99]'>
       <NavBar />
       <div className='
         gradient absolute w-screen -z-10 top-0
-        h-[720px] md:h-[700px] lg:h-[770px]
+        h-[720px] md:h-[700px]
       '></div>
 
       <main>
