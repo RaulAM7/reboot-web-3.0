@@ -6,7 +6,7 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, im
   // Main div and gradient have same height
   const fixedHeight = () => {
     return courseMode
-      ? 'h-[750px] md:h-[850px] lg:h-[600px]'
+      ? 'h-[750px] md:h-[854px] lg:h-[604px]'
       : 'h-[850px] md:h-[1050px] lg:h-[600px]'
   }
 
@@ -17,6 +17,18 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, im
 
       <div className={`gradient absolute w-screen -z-10 top-0 ${fixedHeight()}`}></div>
 
+      {courseMode &&
+        <div className='absolute right-0
+                top-[673px] sm:top-[573px] md:top-[773px] lg:top-[500px]
+                w-[100%] lg:w-[70vw]
+                flex items-center
+                font-black  bg-black text-secondary
+                h-16 md:h-20 lg:h-20
+                pl-2 lg:pl-6 pr-6
+                text-2xl lg:text-4xl'>
+          {courseMode}
+        </div>
+      }
       <main className=''>
         <div className="wrapper flex flex-col justify-between lg:gap-10 lg:flex-row py-10">
           {/* TEXT LEFT */}
@@ -47,15 +59,6 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, im
             {/* IMAGE CAROUSEL */}
             { imgSrcArr?.length > 0 && <ImageCarousel images={imgSrcArr} /> }
 
-            {courseMode &&
-              <div className='font-black  bg-black text-secondary flex items-center
-                h-16 md:h-20 lg:h-20
-                pl-2 lg:pl-6
-                text-2xl lg:text-4xl
-                lg:-ml-[200px]'>
-                {courseMode}
-              </div>
-            }
           </div>
         </div>
       </main>
