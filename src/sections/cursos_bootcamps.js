@@ -11,14 +11,7 @@ export default function CursosBootcamps () {
   function showCourses () {
     return courses.map((c, idx) => (
       <>
-        <BootcampCard key={id()}
-          title={c.title}
-          editions={c.editions}
-          mode={c.mode}
-          duration={c.duration}
-          gratis={c.gratis}
-          url={c.url}
-        />
+        <BootcampCard key={id()} { ...c } />
       </>
     ))
   }
