@@ -55,7 +55,7 @@ export default function ApplyForm () {
   const renderEditions = () => {
     if (bootcamp.editions) {
       return bootcamp.editions.map(edition => {
-        return <Button key={id()} text={edition.title} handleClick={selectEdition} className={`hover:bg-secondary ${selectedEdition === edition ? 'bg-secondary' : 'bg-primary'}`} />
+        return <Button key={id()} text={edition.title} handleClick={selectEdition} className={`hover:bg-secondary ${selectedEdition === edition.title ? 'bg-secondary' : 'bg-primary'}`} />
       })
     }
   }
