@@ -542,14 +542,14 @@ export const I18N = {
     heading: {
       titleBlue: 'Equipo',
       titleWhite: 'Reboot',
-      desc: 'Todos nuestros instructores tienen una extensa experiencia internacional en los contenidos que enseñamos en Reboot Academy. Comparten la pasión de ayudar a los estudiantes a conseguir sus metas, dentro y fuera del aula.',
+      desc: 'En  Reboot Academy contamos con un equipo de profesionales con una En  Reboot Academy, contamos con un equipo de profesionales altamente capacitados que están comprometidos en brindar la mejor experiencia de aprendizaje a nuestros estudiantes. Comparten la pasión de ayudar a los Rebooters a conseguir sus metas, dentro y fuera del aula, para alcanzar su máximo potencial en el mundo de la tecnología.',
       imgSrc: '/page_header1.jpeg'
     },
     members: [
       {
         name: 'Romina Ojeda',
         position: 'Co-Fundadora y Directora',
-        img: '/instructors/romi2.jpeg',
+        img: '/team/romi2.jpeg',
         info: [
           'Tras 12 años de experiencia en el mundo del marketing y ventas, ha sido gestora de grandes cuentas, consultora, formadora de equipos, emprendedora y ha participado en multitud de lanzamientos para productos y servicios médicos y tecnológicos.',
           'Asimismo, es mentora en Inspira STEAM Canarias, un programa en el que los estudiantes reciben 6 sesiones de acompañamiento por mentoras que tienen profesiones STEAM(Science, Tecnology, Engineer, Arts o Math), con el objetivo de crear un espacio de reflexión y acompañamiento para alentar a los chicos y chicas a estudiar la profesión que les apasione con independencia de los sesgo de género o estereotipos.',
@@ -557,27 +557,27 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/romina-brillpharma.jpg',
+            logo: '/team/logos/romina-brillpharma.jpg',
             name: 'brillpharma'
           },
           {
-            logo: '/instructors/logos/romina-cofares.jpg',
+            logo: '/team/logos/romina-cofares.jpg',
             name: 'cofares'
           },
           {
-            logo: '/instructors/logos/romina-enformate.png',
+            logo: '/team/logos/romina-enformate.png',
             name: 'enformate'
           },
           {
-            logo: '/instructors/logos/romina-madaus.png',
+            logo: '/team/logos/romina-madaus.png',
             name: 'madaus'
           },
           {
-            logo: '/instructors/logos/romina-menarini.png',
+            logo: '/team/logos/romina-menarini.png',
             name: 'menarini'
           }
         ],
@@ -588,7 +588,7 @@ export const I18N = {
         name: 'Fer Martín',
         position: 'Fundador y Director',
         clases: 'Desarrollo web',
-        img: '/instructors/fer.png',
+        img: '/team/fer.png',
         summary: 'Emprendedor y tecnólogo con más de 20 años de experiencia en todo el mundo. Ha desempeñado roles como CTO, Development Lead, Project Manager, Product Manager para organizaciones como PCCW Solutions, Citibank, General Assembly, EMC, NTT Research Labs y Telefónica I + D.',
         info: [
           'Emprendedor y tecnólogo con más de 20 años de experiencia en lugares como Europa, Singapur, Japón y Hong Kong. Ha desempeñado roles como CTO, Development Lead, Project Manager, Product Manager o Consultor de Innovación para organizaciones como PCCW Solutions, Citibank, General Assembly, EMC, NTT Research Labs y Telefónica I + D.',
@@ -597,35 +597,35 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/fer-ironhack.png',
+            logo: '/team/logos/fer-ironhack.png',
             name: 'ironhack'
           },
           {
-            logo: '/instructors/logos/fer-conector.png',
+            logo: '/team/logos/fer-conector.png',
             name: 'conector'
           },
           {
-            logo: '/instructors/logos/fer-citi.png',
+            logo: '/team/logos/fer-citi.png',
             name: 'city'
           },
           {
-            logo: '/instructors/logos/fer-EMC.jpeg',
+            logo: '/team/logos/fer-EMC.jpeg',
             name: 'emc'
           },
           {
-            logo: '/instructors/logos/fer-ga.jpeg',
+            logo: '/team/logos/fer-ga.jpeg',
             name: 'ga'
           },
           {
-            logo: '/instructors/logos/fer-ntt.png',
+            logo: '/team/logos/fer-ntt.png',
             name: 'ntt'
           },
           {
-            logo: '/instructors/logos/fer-telefonica.jpeg',
+            logo: '/team/logos/fer-telefonica.jpeg',
             name: 'telefonica'
           }
         ],
@@ -636,7 +636,7 @@ export const I18N = {
         name: 'Alfonso García',
         position: 'Profesor De Tech',
         clases: 'Desarrollo Web',
-        img: '/instructors/fon.jpg',
+        img: '/team/fon.jpg',
         summary: 'Desarrollador web con más de 20 años de experiencia a sus espaldas. CEO y co-fundador de Sirokko Open Source Solutions, una empresa de desarrollo de softwareen la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter.',
         info: [
           'Desarrollador web con casi 20 años de experiencia a sus espaldas, es CEO y co-fundador de Sirokko Open Source Solutions, una pequeña empresa de desarrollo de software, en la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter. Durante este tiempo ha liderado y desarrollado más de 100 proyectos de diversas casuísticas y diversos sectores.',
@@ -645,23 +645,23 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/foncho-sirokko.png',
+            logo: '/team/logos/foncho-sirokko.png',
             name: 'sirokko'
           },
           {
-            logo: '/instructors/logos/foncho-ceje.png',
+            logo: '/team/logos/foncho-ceje.png',
             name: 'ceje'
           },
           {
-            logo: '/instructors/logos/foncho-excelencia.png',
+            logo: '/team/logos/foncho-excelencia.png',
             name: 'excelencia'
           },
           {
-            logo: '/instructors/logos/foncho-ulpgc.png',
+            logo: '/team/logos/foncho-ulpgc.png',
             name: 'ulpgc'
           }
         ],
@@ -672,7 +672,7 @@ export const I18N = {
         name: 'Álvaro García',
         position: 'Profesor De Tech',
         clases: 'Desarrollo web',
-        img: '/instructors/alvaro.png',
+        img: '/team/alvaro.jpeg',
         summary: 'Ingeniero Técnico en Informática de Sistemas. Consultor en diferentes agencias boutique participando en proyectos de desarrollo con tecnologías LAMP, MERN y MEVN. Experiencia como asesor tecnológico freelance de multiples empresas.',
         info: [
           'Álvaro es Ingeniero Técnico en Informática de Sistemas. Consultor en diferentes agencias boutique participando en proyectos de desarrollo corporativo con tecnologías LAMP. Experiencia como asesor tecnológico freelance de multiples empresas.',
@@ -681,15 +681,15 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/alvaro-bsgc.png',
+            logo: '/team/logos/alvaro-bsgc.png',
             name: 'bsgc'
           },
           {
-            logo: '/instructors/logos/alvaro-icc.jpeg',
+            logo: '/team/logos/alvaro-icc.jpeg',
             name: 'icc'
           }
         ],
@@ -700,7 +700,7 @@ export const I18N = {
         name: 'Juan Antonio León',
         position: 'Profesor De Tech',
         clases: 'Desarrollo web',
-        img: '/instructors/juanantonio.jpeg',
+        img: '/team/juanantonio.jpg',
         summary: 'Después de trabajar en el sector eléctrico decidió afrontar un nuevo reto y reorientar su carrera hacia el mundo de la programación. Ahora es desarrollador Full Stack, con conocimientos de tecnologías como Node, MongoDB, MySQL, Vue, React, etc.',
         info: [
           'Después de 4 años trabajando en el sector eléctrico, decidió afrontar un nuevo reto y reorientar su carrera hacia el mundo de la programación.',
@@ -709,15 +709,15 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/juanantonio-ip.jpg',
+            logo: '/team/logos/juanantonio-ip.jpg',
             name: 'IP'
           },
           {
-            logo: '/instructors/logos/juanantonio-moellercanarias.jpg',
+            logo: '/team/logos/juanantonio-moellercanarias.jpg',
             name: 'Moeller Canarias'
           }
         ],
@@ -727,38 +727,38 @@ export const I18N = {
       {
         name: 'Ale Cabrera',
         position: 'Profesor de Negocio',
-        img: '/instructors/ale.png',
+        img: '/team/ale.png',
         summary: 'Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Ha trabajado y dirigido equipos de venta para grandes empresas como Google o Microsoft.',
         info: [
           "Desde hace unos años y hasta hoy, Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Comenzó su carrera profesional en una startup de software en Berlín. Más tarde se unió a la 'Academia de Ventas' de Cisco Systems en Amsterdam. Cuando Webex fue comprada por Cisco en 2007, profundizó en la importancia del Software como Modelo de Servicio y comenzó su andadura en Google, en Madrid, para vender las soluciones de Google Cloud. Más adelante, Ale desarrolló las ventas de Google Apps en distribuidores de gran escala en Dublín. A la misma vez formó parte del programa de Marketing Digital de Google en la Universidad de Duke. Además, ha sido director de un extenso equipo de especialistas en ventas y consultores técnicos en Microsoft, responsables de la creación de soluciones digitales y mejores prácticas de adopción en torno a la colaboración, la movilidad y la seguridad cibernética."
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/alecabrera-google.png',
+            logo: '/team/logos/alecabrera-google.png',
             name: 'google'
           },
           {
-            logo: '/instructors/logos/alecabrera-microsoft.png',
+            logo: '/team/logos/alecabrera-microsoft.png',
             name: 'microsoft'
           },
           {
-            logo: '/instructors/logos/alecabrera-cisco.png',
+            logo: '/team/logos/alecabrera-cisco.png',
             name: 'cisco'
           },
           {
-            logo: '/instructors/logos/alecabrera-duke.jpeg',
+            logo: '/team/logos/alecabrera-duke.jpeg',
             name: 'duke'
           },
           {
-            logo: '/instructors/logos/alecabrera-esade.jpeg',
+            logo: '/team/logos/alecabrera-esade.jpeg',
             name: 'esade'
           },
           {
-            logo: '/instructors/logos/alecabrera-sun.png',
+            logo: '/team/logos/alecabrera-sun.png',
             name: 'sun'
           }
         ],
@@ -768,38 +768,38 @@ export const I18N = {
       {
         name: 'Antonio Guadalupi',
         position: 'Profesor de Marketing',
-        img: '/instructors/antonio.png',
+        img: '/team/antonio.png',
         summary: 'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales, es el fundador de Markitella, una empresa de consultoría en estrategia de marketing digital. Antonio ha ayudado a organizar las acciones de marketing en compañías como AXA y Kraft Foods.',
         info: [
           'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales trabajando para Multinacionales, es el fundador de Markitella, una empresa de consultoría de marketing centrada en la estrategia, la planificación y el marketing digital para ayudar a organizaciones a crear y desarrollar su estrategia de marketing digital. Antes de Markitella, Antonio trabajó para compañías multinacionales como AXA y Kraft Foods, ayudando a organizar su estrategia y acciones de marketing. Además, es miembro de la organización del Nomad City.'
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/antonio-markitella.png',
+            logo: '/team/logos/antonio-markitella.png',
             name: 'markitella'
           },
           {
-            logo: '/instructors/logos/antonio-automatiking.jpg',
+            logo: '/team/logos/antonio-automatiking.jpg',
             name: 'automatiking'
           },
           {
-            logo: '/instructors/logos/antonio-axa.png',
+            logo: '/team/logos/antonio-axa.png',
             name: 'axa'
           },
           {
-            logo: '/instructors/logos/antonio-kraft.png',
+            logo: '/team/logos/antonio-kraft.png',
             name: 'kraft'
           },
           {
-            logo: '/instructors/logos/antonio-citi.jpg',
+            logo: '/team/logos/antonio-citi.jpg',
             name: 'citi'
           },
           {
-            logo: '/instructors/logos/antonio-nomadcity.png',
+            logo: '/team/logos/antonio-nomadcity.png',
             name: 'nomadcity'
           }
         ],
@@ -809,26 +809,26 @@ export const I18N = {
       {
         name: 'Fermín Monzón',
         position: 'Profesor de Negocio',
-        img: '/instructors/fermin.png',
+        img: '/team/fermin.png',
         summary: 'Ingeniero industrial especializado en Marketing y Management, complementó su formación con habilidades de Lean Startup y Machine Learning en el MIT. Durante sus 13 años en el Grupo Domingo Alonso lideró diferentes proyectos digitales de innovación.',
         info: [
           "Como ingeniero industrial especializado en Marketing y Management, complementó su formación con habilidades de emprendedor Lean Startup y Machine Learning en bootcamps impartidos por el Massachusets Institute of Technology. Durante sus 13 años en el Grupo Domingo Alonso dirigió diferentes áreas hasta su responsabilidad en la nueva “Digital Transformation Office”, donde lideró innovadores proyectos 'digitales': Digital Showrooms, Ecommerce platforms, Smart Mobility… empleando metodologías ágiles de diseño y desarrollo."
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/fermin-domingoalonso.png',
+            logo: '/team/logos/fermin-domingoalonso.png',
             name: 'domingoalonso'
           },
           {
-            logo: '/instructors/logos/fermin-mit.png',
+            logo: '/team/logos/fermin-mit.png',
             name: 'mit'
           },
           {
-            logo: '/instructors/logos/fermin-alisio.png',
+            logo: '/team/logos/fermin-alisio.png',
             name: 'alisio'
           }
         ],
@@ -839,7 +839,7 @@ export const I18N = {
       {
         name: 'Nisa Santana',
         position: 'Responsable RRHH y Administración',
-        img: '/instructors/nisa.png',
+        img: '/team/nisa.jpg',
         info: [
           'Posee una amplia experiencia en la implementación y supervisión de políticas y procedimientos de recursos humanos: selección y reclutamiento de personal, relaciones laborales, capacitación y desarrollo, entre otros.',
           'Asimismo, tiene conocimientos especializados en el área contable y financiera(impuestos, auditorías, contabilidad de costos, etcétera).Gracias a su perfil profesional, puede coordinar ambas áreas para garantizar una gestión integral y eficiente de los recursos de la empresa. ',
@@ -847,15 +847,15 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/nisa-concilium.jpg',
+            logo: '/team/logos/nisa-concilium.jpg',
             name: 'concilium'
           },
           {
-            logo: '/instructors/logos/nisa-hecansa.png',
+            logo: '/team/logos/nisa-hecansa.png',
             name: 'hecansa'
           }
         ],
@@ -865,7 +865,7 @@ export const I18N = {
       {
         name: 'Silvia Langa',
         position: 'Profesora de Diseño UX/UI',
-        img: '/instructors/silvia.jpg',
+        img: '/team/silvia.jpg',
         summary: 'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
         info: [
           'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
@@ -874,39 +874,39 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/silvia-slv.png',
+            logo: '/team/logos/silvia-slv.png',
             name: 'slv'
           },
           {
-            logo: '/instructors/logos/silvia-guindastudio.png',
+            logo: '/team/logos/silvia-guindastudio.png',
             name: 'guindastudio'
           },
           {
-            logo: '/instructors/logos/silvia-nomo.png',
+            logo: '/team/logos/silvia-nomo.png',
             name: 'nomo'
           },
           {
-            logo: '/instructors/logos/silvia-innocells.png',
+            logo: '/team/logos/silvia-innocells.png',
             name: 'innocells'
           },
           {
-            logo: '/instructors/logos/silvia-thewallery.png',
+            logo: '/team/logos/silvia-thewallery.png',
             name: 'thewallery'
           },
           {
-            logo: '/instructors/logos/silvia-privalia.png',
+            logo: '/team/logos/silvia-privalia.png',
             name: 'privalia'
           },
           {
-            logo: '/instructors/logos/silvia-tedxyouth.png',
+            logo: '/team/logos/silvia-tedxyouth.png',
             name: 'tedxyouth'
           },
           {
-            logo: '/instructors/logos/silvia-elisava.png',
+            logo: '/team/logos/silvia-elisava.png',
             name: 'elisava'
           }
         ],
@@ -916,46 +916,46 @@ export const I18N = {
       {
         name: 'Arantza Montero',
         position: 'Profesora de Diseño UX/UI',
-        img: '/instructors/arantza.jpeg',
+        img: '/team/arantza.jpeg',
         summary: 'Gracias a sus años de experiencia, ha conseguido trabajar en diferentes áreas como banca, cultura, salud, automoción y más con diferentes marcas, incluyendo: La Caixa, Banc Sabadell, MNAC, OSHA & CEDEFOP (Por la Comisión Europea), Novartis, Moventia, Privalia, Decathlon, Sanytol y muchos más.',
         info: [
           'Gracias a sus años de experiencia, ha conseguido trabajar en diferentes áreas como banca, cultura, salud, automoción y más con diferentes marcas, incluyendo: La Caixa, Banc Sabadell, MNAC, OSHA & CEDEFOP (Por la Comisión Europea), Novartis, Moventia, Privalia, Decathlon, Sanytol y muchos más.'
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/silvia-slv.png',
+            logo: '/team/logos/silvia-slv.png',
             name: 'slv'
           },
           {
-            logo: '/instructors/logos/silvia-guindastudio.png',
+            logo: '/team/logos/silvia-guindastudio.png',
             name: 'guindastudio'
           },
           {
-            logo: '/instructors/logos/silvia-nomo.png',
+            logo: '/team/logos/silvia-nomo.png',
             name: 'nomo'
           },
           {
-            logo: '/instructors/logos/silvia-innocells.png',
+            logo: '/team/logos/silvia-innocells.png',
             name: 'innocells'
           },
           {
-            logo: '/instructors/logos/silvia-thewallery.png',
+            logo: '/team/logos/silvia-thewallery.png',
             name: 'thewallery'
           },
           {
-            logo: '/instructors/logos/silvia-privalia.png',
+            logo: '/team/logos/silvia-privalia.png',
             name: 'privalia'
           },
           {
-            logo: '/instructors/logos/silvia-tedxyouth.png',
+            logo: '/team/logos/silvia-tedxyouth.png',
             name: 'tedxyouth'
           },
           {
-            logo: '/instructors/logos/silvia-elisava.png',
+            logo: '/team/logos/silvia-elisava.png',
             name: 'elisava'
           }
         ],
@@ -965,7 +965,7 @@ export const I18N = {
       {
         name: 'Ivan Bruque',
         position: 'Profesor de Diseño UX/UI',
-        img: '/instructors/ivan.jpeg',
+        img: '/team/ivan.jpeg',
         summary: 'Posee una sólida formación tecnológica, centrada en crear y ofrecer grandes productos y experiencias a los clientes de forma ágil. Actualmente, es jefe de tecnología en Nomo Bank, Iván tiene una larga trayectoria liderando equipos en empresas como Mitto, Innocells, Billy Mobile, TedX o UPC.',
         info: [
           'Posee una sólida formación tecnológica, centrada en crear y ofrecer grandes productos y experiencias a los clientes de forma ágil. Actualmente, es jefe de tecnología en Nomo Bank, Iván tiene una larga trayectoria liderando equipos en empresas como Mitto, Innocells, Billy Mobile, TedX o UPC.',
@@ -973,39 +973,39 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/silvia-slv.png',
+            logo: '/team/logos/silvia-slv.png',
             name: 'slv'
           },
           {
-            logo: '/instructors/logos/silvia-guindastudio.png',
+            logo: '/team/logos/silvia-guindastudio.png',
             name: 'guindastudio'
           },
           {
-            logo: '/instructors/logos/silvia-nomo.png',
+            logo: '/team/logos/silvia-nomo.png',
             name: 'nomo'
           },
           {
-            logo: '/instructors/logos/silvia-innocells.png',
+            logo: '/team/logos/silvia-innocells.png',
             name: 'innocells'
           },
           {
-            logo: '/instructors/logos/silvia-thewallery.png',
+            logo: '/team/logos/silvia-thewallery.png',
             name: 'thewallery'
           },
           {
-            logo: '/instructors/logos/silvia-privalia.png',
+            logo: '/team/logos/silvia-privalia.png',
             name: 'privalia'
           },
           {
-            logo: '/instructors/logos/silvia-tedxyouth.png',
+            logo: '/team/logos/silvia-tedxyouth.png',
             name: 'tedxyouth'
           },
           {
-            logo: '/instructors/logos/silvia-elisava.png',
+            logo: '/team/logos/silvia-elisava.png',
             name: 'elisava'
           }
         ],
@@ -1015,7 +1015,7 @@ export const I18N = {
       {
         name: 'Bentagai Umpiérrez',
         position: 'Profesor de Diseño UX/UI',
-        img: '/instructors/bentagai.png',
+        img: '/team/bentagai.png',
         summary: 'Diseñador UX/UI con más de XX año de experiencia. Enfocado en proyectos de desarrollo web y diseño digital. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.',
         info: [
           'Diseñador UX/UI con más de XX año de experiencia. Enfocado en proyectos de desarrollo web y diseño digital. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.',
@@ -1023,31 +1023,31 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/bentagai-bioderma.png',
+            logo: '/team/logos/bentagai-bioderma.png',
             name: 'bioderma'
           },
           {
-            logo: '/instructors/logos/bentagai-dbarcelona.png',
+            logo: '/team/logos/bentagai-dbarcelona.png',
             name: 'diputación barcelona'
           },
           {
-            logo: '/instructors/logos/bentagai-fjb.png',
+            logo: '/team/logos/bentagai-fjb.png',
             name: 'fundacion jaume bofill'
           },
           {
-            logo: '/instructors/logos/bentagai-labasad.png',
+            logo: '/team/logos/bentagai-labasad.png',
             name: 'labasad'
           },
           {
-            logo: '/instructors/logos/bentagai-pajara.png',
+            logo: '/team/logos/bentagai-pajara.png',
             name: 'pajara'
           },
           {
-            logo: '/instructors/logos/bentagai-uterque.png',
+            logo: '/team/logos/bentagai-uterque.png',
             name: 'uterqüe'
           }
         ],
@@ -1057,7 +1057,7 @@ export const I18N = {
       {
         name: 'Iratze Eizaguirre',
         position: 'Profesora De Tech',
-        img: '/instructors/iratze.jpg',
+        img: '/team/iratze.jpg',
         summary: 'Habiendo dedicado prácticamente toda su vida a la enseñanza, siempre tuvo muy clara la importancia del aprendizaje continuo y la capacidad de adaptación en un mundo tan cambiante. Considera fundamental el desarrollo del espíritu crítico y el autoaprendizaje.',
         info: [
           'Habiendo dedicado prácticamente toda su vida a la enseñanza, siempre tuvo muy clara la importancia del aprendizaje continuo y la capacidad de adaptación en un mundo tan cambiante. Considera fundamental el desarrollo del espíritu crítico y el autoaprendizaje.',
@@ -1065,31 +1065,31 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/bentagai-bioderma.png',
+            logo: '/team/logos/bentagai-bioderma.png',
             name: 'bioderma'
           },
           {
-            logo: '/instructors/logos/bentagai-dbarcelona.png',
+            logo: '/team/logos/bentagai-dbarcelona.png',
             name: 'diputación barcelona'
           },
           {
-            logo: '/instructors/logos/bentagai-fjb.png',
+            logo: '/team/logos/bentagai-fjb.png',
             name: 'fundacion jaume bofill'
           },
           {
-            logo: '/instructors/logos/bentagai-labasad.png',
+            logo: '/team/logos/bentagai-labasad.png',
             name: 'labasad'
           },
           {
-            logo: '/instructors/logos/bentagai-pajara.png',
+            logo: '/team/logos/bentagai-pajara.png',
             name: 'pajara'
           },
           {
-            logo: '/instructors/logos/bentagai-uterque.png',
+            logo: '/team/logos/bentagai-uterque.png',
             name: 'uterqüe'
           }
         ],
@@ -1099,7 +1099,7 @@ export const I18N = {
       {
         name: 'Yeray Peñate',
         position: 'Profesor De Tech',
-        img: '/instructors/yeray.jpg',
+        img: '/team/yeray.jpg',
         summary: 'Con más de 20 años de experiencia administrando redes y sistemas informáticos decide reorientar su carrera profesional y centrarse en el área de la programación web con tecnologías como React, Vue, Node, Mongo, SQL, JavaScript, PHP, entre otras.',
         info: [
           'Con más de 20 años de experiencia administrando redes y sistemas informáticos decide reorientar su carrera profesional y centrarse en el área de la programación web con tecnologías como React, Vue, Node, Mongo, SQL, JavaScript, PHP, entre otras.',
@@ -1107,36 +1107,121 @@ export const I18N = {
         ],
         imgList: [
           {
-            logo: '/instructors/logos/all-reboot.png',
+            logo: '/team/logos/all-reboot.png',
             name: 'reboot'
           },
           {
-            logo: '/instructors/logos/bentagai-bioderma.png',
+            logo: '/team/logos/bentagai-bioderma.png',
             name: 'bioderma'
           },
           {
-            logo: '/instructors/logos/bentagai-dbarcelona.png',
+            logo: '/team/logos/bentagai-dbarcelona.png',
             name: 'diputación barcelona'
           },
           {
-            logo: '/instructors/logos/bentagai-fjb.png',
+            logo: '/team/logos/bentagai-fjb.png',
             name: 'fundacion jaume bofill'
           },
           {
-            logo: '/instructors/logos/bentagai-labasad.png',
+            logo: '/team/logos/bentagai-labasad.png',
             name: 'labasad'
           },
           {
-            logo: '/instructors/logos/bentagai-pajara.png',
+            logo: '/team/logos/bentagai-pajara.png',
             name: 'pajara'
           },
           {
-            logo: '/instructors/logos/bentagai-uterque.png',
+            logo: '/team/logos/bentagai-uterque.png',
             name: 'uterqüe'
           }
         ],
         tags: ['instructor', 'tech'],
         linkedinUrl: 'https://www.linkedin.com/in/yeraype%C3%B1ate/'
+      },
+      {
+        name: 'Maica Amador',
+        position: 'Marketing Manager',
+        img: '/team/maica.jpg',
+        summary: 'Diseñadora y mercadóloga digital con experiencia en el sector de la educación, moda e investigación. Como diseñadora ha realizado varios proyectos de rebranding, branding, diseño web (Wordpress), diseño corporativo y contenido para redes sociales. Asimismo, ha conseguido aumentar el beneficio neto de las campañas en las que ha participado creando y desarrollando estrategias publicitarias y marketing.',
+        info: [
+          'Diseñadora y mercadóloga digital con experiencia en el sector de la educación, moda e investigación. Como diseñadora ha realizado varios proyectos de rebranding, branding, diseño web (Wordpress), diseño corporativo y contenido para redes sociales. Asimismo, ha conseguido aumentar el beneficio neto de las campañas en las que ha participado creando y desarrollando estrategias publicitarias y marketing.',
+          'Premiada por su colaboración en el proyecto Innovación Abierta 2017 organizado por Instituto Tecnológico de Canarias y la Universidad de Las Palmas de Gran Canaria. Su proyecto final de carrera, Trabajo Fin de Grado, fue seleccionado en la cuarta edición de Boxlab',
+          'Diseño de Moda, Posgrado en Gerencia del Comercio Urbano, Especialista en Transformación Digital, Máster en Marketing & Comercio Internacional y Doctoranda en Marketing de Videojuegos & Moda.'
+        ],
+        imgList: [
+          {
+            logo: '/team/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/team/logos/bentagai-bioderma.png',
+            name: 'bioderma'
+          },
+          {
+            logo: '/team/logos/bentagai-dbarcelona.png',
+            name: 'diputación barcelona'
+          },
+          {
+            logo: '/team/logos/bentagai-fjb.png',
+            name: 'fundacion jaume bofill'
+          },
+          {
+            logo: '/team/logos/bentagai-labasad.png',
+            name: 'labasad'
+          },
+          {
+            logo: '/team/logos/bentagai-pajara.png',
+            name: 'pajara'
+          },
+          {
+            logo: '/team/logos/bentagai-uterque.png',
+            name: 'uterqüe'
+          }
+        ],
+        tags: ['marketing'],
+        linkedinUrl: 'https://www.linkedin.com/in/maica-a-57a041186/'
+      },
+      {
+        name: 'Rut Sananes',
+        position: 'Hiring Manager',
+        img: '/team/rut.jpg',
+        summary: 'Con más de 8 años en el sector del marketing y las ventas, Rut es encargada de las campañas de publicidad en redes sociales, producción de eventos internos y externos, y todo lo relacionado a la empleabilidad en Reboot Academy (Reboot Talent). Ella es la encargada del contacto con las empresas de cara a insertar a los alumnos en puestos laborales adecuados al perfil demandado, tras terminar el bootcamp.',
+        info: [
+          'Con más de 8 años en el sector del marketing y las ventas, Rut es encargada de las campañas de publicidad en redes sociales, producción de eventos internos y externos, y todo lo relacionado a la empleabilidad en Reboot Academy (Reboot Talent). Ella es la encargada del contacto con las empresas de cara a insertar a los alumnos en puestos laborales adecuados al perfil demandado, tras terminar el bootcamp',
+          'écnico Superior de Social Media and C.M, Administración y Dirección de Empresas y Posgrado de Marketing for Events, Hospitality and Tourism. Creatividad, organización, rapidez, dotes comerciales.'
+        ],
+        imgList: [
+          {
+            logo: '/team/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/team/logos/bentagai-bioderma.png',
+            name: 'bioderma'
+          },
+          {
+            logo: '/team/logos/bentagai-dbarcelona.png',
+            name: 'diputación barcelona'
+          },
+          {
+            logo: '/team/logos/bentagai-fjb.png',
+            name: 'fundacion jaume bofill'
+          },
+          {
+            logo: '/team/logos/bentagai-labasad.png',
+            name: 'labasad'
+          },
+          {
+            logo: '/team/logos/bentagai-pajara.png',
+            name: 'pajara'
+          },
+          {
+            logo: '/team/logos/bentagai-uterque.png',
+            name: 'uterqüe'
+          }
+        ],
+        tags: ['hiring', 'marketing'],
+        linkedinUrl: 'https://www.linkedin.com/in/rutsananeszrihen/'
       }
 
     ]
