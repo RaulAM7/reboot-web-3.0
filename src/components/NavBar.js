@@ -65,7 +65,7 @@ export default function NavBar ({ hidden, dark }) {
 
               <div className="flex-shrink-0">
                 <Link href="/applyForm">
-                  <Button text="Inscribete" />
+                  <Button text="Inscríbete" />
                 </Link>
               </div>
             </div>

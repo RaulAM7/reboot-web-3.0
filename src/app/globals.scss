@@ -91,3 +91,8 @@ body, html {
     }
   }
 }
+
+.form-container {
+  height: calc(100vh - 631px);
+  overflow-y: auto;
+}

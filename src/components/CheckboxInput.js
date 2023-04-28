@@ -1,6 +1,6 @@
 function CheckboxInput ({ label, value, handleChange, autofocus }) {
   return (
-    <div className="relative flex gap-x-3">
+    <div className="relative flex gap-x-3 ml-5">
       <div className="flex h-6 items-center">
         <input
           type="checkbox"

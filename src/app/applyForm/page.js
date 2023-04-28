@@ -143,7 +143,7 @@ export default function ApplyForm () {
     }
     )
     if (bootcamp && edition && name && lastName && email && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent) {
-      await console.log('Ok')
+      console.log('Ok')
       // const zappierJson = {
       //   // formatCourse: formatCourseActive,
       //   course: selectedBootcamp,
@@ -159,7 +159,7 @@ export default function ApplyForm () {
       //   sendInfo: advertise,
       //   lang: localStorage.getItem('lang') || 'es'
       // }
-      // makeZappierRequest(zappierJson)
+      // await makeZappierRequest(zappierJson)
       setThanks(true)
     }
   }
@@ -174,123 +174,125 @@ export default function ApplyForm () {
             title="Reinicia tu carrera"
             desc="Todo gran viaje empieza con un simple paso. ¿Estás listo/a?"
           />
-          <form className='flex-column w-4/5 lg:w-3/5 m-auto'>
-            <div className="pt-10 mb-5">
-              {/* MOSTRAR OPCIONES DE CURSOS */}
-              <h2 className='text-black text-center text-xl mt-10'>En qué curso quieres participar?*</h2>
-              <div className='mt-5 flex flex-col space-y-1 lg:flex-row lg:space-y-0 justify-around'>
-                {renderBootcamps()}
+          <div className="h-full">
+            <form className='flex-column w-4/5 lg:w-3/5 m-auto form-container'>
+              <div className="pt-10 mb-5">
+                {/* MOSTRAR OPCIONES DE CURSOS */}
+                <h2 className='text-black text-center text-xl mt-10'>En qué curso quieres participar?*</h2>
+                <div className='mt-5 flex flex-col space-y-1 lg:flex-row lg:space-y-0 justify-around'>
+                  {renderBootcamps()}
+                </div>
+
+                {
+                  // MOSTRAR OPCIONES DE EDICIONES
+                  bootcamp &&
+                  <>
+                    <h2 className='text-black text-center text-xl mt-10'>En qué edición quieres participar?*</h2>
+                    <div className='mt-5 flex justify-around'>
+                      {renderEditions()}
+                    </div>
+                  </>
+                }
               </div>
 
-              {
-                // MOSTRAR OPCIONES DE EDICIONES
-                bootcamp &&
-                <>
-                  <h2 className='text-black text-center text-xl mt-10'>En qué edición quieres participar?*</h2>
-                  <div className='mt-5 flex justify-around'>
-                    {renderEditions()}
-                  </div>
-                </>
-              }
-            </div>
+              <div className="border-b border-gray-900/10 pb-12 flex-column">
+                {
+                  edition &&
+                  <TextInput
+                    label="Nombre*"
+                    value={name}
+                    name="first-name"
+                    placeholder="Reboot"
+                    autofocus={true}
+                    handleChange={handleName} />
+                }
+                {
+                  name &&
+                  <TextInput
+                    label="Apellidos*"
+                    value={lastName}
+                    name="last-name"
+                    placeholder="Academy"
+                    handleChange={handleLastName} />
 
-            <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
-              {
-                edition &&
-                <TextInput
-                  label="Nombre*"
-                  value={name}
-                  name="first-name"
-                  placeholder="Reboot"
-                  autofocus={true}
-                  handleChange={handleName} />
-              }
-              {
-                name &&
-                <TextInput
-                  label="Apellidos*"
-                  value={lastName}
-                  name="last-name"
-                  placeholder="Academy"
-                  handleChange={handleLastName} />
-
-              }
-              {
-                lastName &&
-                <EmailInput
-                  value={email}
-                  handleChange={handleEmail}
-                  validation={isInvalidEmail} />
-              }
-              {
-                !isInvalidEmail() && email &&
-                <PhoneInput
-                  prefixValue={prefix}
-                  phoneValue={phone}
-                  validation={isInvalidPhone}
-                  handlePrefixChange={handlePrefix}
-                  handlePhoneChange={handlePhone} />
-              }
-              {
-                !isInvalidPhone() && phone &&
-                <SelectInput
-                  label="¿Cómo nos conociste?*"
-                  value={know}
-                  handleChange={handleKnow}
-                  options={[
-                    'Selecciona una opción',
-                    'Redes sociales',
-                    'Youtube o Google',
-                    'Radio, prensa o TV',
-                    'Familia o amigo/as'
-                  ]} />
-              }
+                }
+                {
+                  lastName &&
+                  <EmailInput
+                    value={email}
+                    handleChange={handleEmail}
+                    validation={isInvalidEmail} />
+                }
+                {
+                  !isInvalidEmail() && email &&
+                  <PhoneInput
+                    prefixValue={prefix}
+                    phoneValue={phone}
+                    validation={isInvalidPhone}
+                    handlePrefixChange={handlePrefix}
+                    handlePhoneChange={handlePhone} />
+                }
+                {
+                  !isInvalidPhone() && phone &&
+                  <SelectInput
+                    label="¿Cómo nos conociste?*"
+                    value={know}
+                    handleChange={handleKnow}
+                    options={[
+                      'Selecciona una opción',
+                      'Redes sociales',
+                      'Youtube o Google',
+                      'Radio, prensa o TV',
+                      'Familia o amigo/as'
+                    ]} />
+                }
+                {
+                  know &&
+                  <TextAreaInput
+                    label="¿Por qué te gustaría estudiar en Reboot Academy?"
+                    value={why}
+                    placeholder="Cuéntanos un poco!"
+                    handleChange={handleWhy} />
+                }
+              </div>
               {
                 know &&
-                <TextAreaInput
-                  label="¿Por qué te gustaría estudiar en Reboot Academy?"
-                  value={why}
-                  placeholder="Cuéntanos un poco!"
-                  handleChange={handleWhy} />
-              }
-            </div>
-            {
-              know &&
-              <div className="border-b border-gray-900/10 pb-12">
-                <div className="mt-5 space-y-10">
-                  <div className="mt-6 space-y-6">
-                    <CheckboxInput
-                      label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.*"
-                      value={consent}
-                      handleChange={handleConsent}
-                      autofocus={true} />
-                    <CheckboxInput
-                      label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento."
-                      value={advertise}
-                      handleChange={handleAdvertise} />
+                <div className="border-b border-gray-900/10 pb-12">
+                  <div className="mt-5 space-y-10">
+                    <div className="mt-6 space-y-6">
+                      <CheckboxInput
+                        label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.*"
+                        value={consent}
+                        handleChange={handleConsent}
+                        autofocus={true} />
+                      <CheckboxInput
+                        label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento."
+                        value={advertise}
+                        handleChange={handleAdvertise} />
+                    </div>
                   </div>
                 </div>
-              </div>
-            }
-            {
-              consent &&
-              !isInvalidEmail() &&
-              !isInvalidPhone() &&
-              name &&
-              lastName &&
-              email &&
-              phone &&
-              prefix &&
-              know &&
-              <div className="py-5 flex justify-center">
-                <Button
-                  text="Aplicar"
-                  handleClick={validate}
-                  className="hover:bg-secondary w-1/5 h-16"
-                />
-              </div>
-            }
-          </form>
+              }
+              {
+                consent &&
+                !isInvalidEmail() &&
+                !isInvalidPhone() &&
+                name &&
+                lastName &&
+                email &&
+                phone &&
+                prefix &&
+                know &&
+                <div className="py-5 flex justify-center">
+                  <Button
+                    text="Aplicar"
+                    handleClick={validate}
+                    className="hover:bg-secondary w-1/5 h-16"
+                  />
+                </div>
+              }
+            </form>
+          </div>
         </>
       }
       {
