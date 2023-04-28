@@ -20,18 +20,10 @@ export default function CourseUpcoming ({ title, course }) {
                 <div className='flex justify-between mt-2'>
                   <p>
                     <span className='font-semibold'>Fechas: </span>
-                    {/* {u.editions
-                      .map((edition, idx, arr) => (
-                        <>
-                          <span key={id()} className='font-light'>{edition}</span>
-                          {idx !== arr.length - 1 && ' - '}
-                        </>
-                      ))
-                    } */}
+                    { `${e.start} - ${e.end}` }
                   </p>
                   <p className='text-secondary'>
-                    {`${course?.mode}`}
-                    { }
+                    {`${course?.mode} `}
                   </p>
                 </div>
               </div>

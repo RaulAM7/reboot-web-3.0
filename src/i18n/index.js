@@ -12,8 +12,16 @@ export const I18N = {
       {
         title: 'Desarrollo web full-stack',
         editions: [
-          { title: 'Mayo 2023' },
-          { title: 'Septiembre 2023' }
+          {
+            title: 'Mayo 2023',
+            start: ' 24 Mayo 2023',
+            end: '21 Diciembre 2023'
+          },
+          {
+            title: 'Octubre 2023',
+            start: '17 Octubre 2023',
+            end: '09 Mayo 2024'
+          }
         ],
         url: 'full-stack',
         mode: 'Part-time / Streaming',
@@ -204,7 +212,11 @@ export const I18N = {
       {
         title: 'Desarrollo web full-stack & mobile',
         editions: [
-          { title: 'Junio 2023' }
+          {
+            title: 'Junio 2023',
+            start: '30 Junio 2023',
+            end: '7 Febrero 2024'
+          }
         ],
         url: 'full-stack-mobile',
         mode: 'Full-time / Presencial',
@@ -313,30 +325,25 @@ export const I18N = {
             items: [
               {
                 icon: 'code-bracket',
-                header: 'Especializaciones profesionales',
+                header: 'La profesión más demandada',
                 text: [
-                  'Si bien el Bootcamp Full-Stack se centra en el Desarrollo Web, las sólidas bases que aprenderás en el curso hacen que una especialización posterior sea más sencilla y efectiva. Algunas opciones para especializarte después del Bootcamp incluyen',
-                  `<ul>
-                    <li>AI Engineer(Data science, Machine learning, Artificial intelligence)</li>
-                    <li>Infrastructure Engineer(DevOps)</li>
-                    <li>IOT, Robótica, Domótica</li>
-                    <li>Desktop / Mobile Development Engineer.</li>
-                  </ul>`
+                  'Accede a un mercado laboral sin paro: los perfiles de Desarrollo web Full-Stack & Desarrollo Mobile son de los más demandados a nivel global.',
+                  'Grandes posibilidades de trabajo en remoto que te permitirán acceder a un mercado internacional desde Canarias o vivir en cualquier parte del mundo.'
                 ]
               },
               {
                 icon: 'chat-bubble-left-right',
-                header: '¿Dónde podré trabajar?',
+                header: 'Compromiso de contratación',
                 text: [
-                  '2022 ha confirmado la tendencia creciente de una demanda Global de desarrolladores/as que permite, no sólo la posibilidad de trabajar para una empresa o cliente en cualquier parte del mundo, sino que también desde cualquier parte del mundo.',
-                  'Gran parte de nuestro alumnado ha optado por esta modalidad de trabajo en remoto, a veces incluso combinándolo con el espíritu de Nómadas Digitales, haciendo del mundo su oficina.'
+                  'Durante el Bootcamp valoraremos tu desempeño y el avance que has tenido en la formación, y seleccionaremos a 8 personas para que se unan al equipo de Reboot Academy SL.',
+                  'Sin embargo, todo el alumnado tendrá acceso a nuestra bolsa de empleo y seguimiento de Hiring post-bootcamp para ayudarte a conseguir tu primer empleo como Programador/a.'
                 ]
               },
               {
                 icon: 'arrow-top-right-on-square',
                 header: '¿Qué podré hacer al terminar?',
                 text: [
-                  'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica. Estos son algunos de los puestos de trabajo que han conseguido alumnos y alumnas del Bootcamp:',
+                  'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica.', 'Estos son algunos de los puestos de trabajo que han conseguido alumnos y alumnas del Bootcamp:',
                   `
                   <ul>
                     <li>Desarrollador Web(Front - end, Back - end, Full - Stack)</li>
@@ -352,11 +359,11 @@ export const I18N = {
             items: [
               {
                 title: 'Aplica',
-                text: 'Cuando te inscribas en esta web al bootcamp que deseas hacer, el equipo de admisiones te llamará para conocerte y valorar contigo tu candidatura.'
+                text: 'Inscríbete a través de nuestra web. Nuestro equipo de admisiones te llamará para conocerte y valorar contigo tu candidatura.'
               },
               {
                 title: 'Entrevista personal',
-                text: 'Validaremos contigo si encajas con la filosofía del programa y si finalmente es o no una buena opción para tus objetivos personales.'
+                text: 'Nuestro equipo de admisiones te hará una llamada para entender tus necesidades, objetivos profesionales y juntos/as determinarán si nuestro programa es lo que necesitas para pasar al siguiente nivel.'
               },
               {
                 title: 'Entrevista técnica',
@@ -394,7 +401,11 @@ export const I18N = {
       {
         title: 'Digital Product Design',
         editions: [
-          { title: 'Septiembre 2023' }
+          {
+            title: 'Septiembre 2023',
+            start: '1 Septiembre 2023',
+            end: '21 Diciembre 2024'
+          }
         ],
         url: 'digital-product-design',
         mode: 'Streaming / Flipped-Classroom',
