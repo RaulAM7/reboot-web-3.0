@@ -7,6 +7,7 @@ import TextInput from '@/components/TextInput'
 import EmailInput from '@/components/EmailInput'
 import PhoneInput from '@/components/PhoneInput'
 import CheckboxInput from '@/components/CheckboxInput'
+import ThanksHeader from '@/sections/thanks_header'
 
 export default function ContactForm () {
   const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/34b5q8h/'
@@ -19,6 +20,7 @@ export default function ContactForm () {
   const [phone, setPhone] = useState('')
   const [consent, setConsent] = useState(false)
   const [advertise, setAdvertise] = useState(false)
+  const [thanks, setThanks] = useState(false)
 
   const handleCompany = (e) => {
     setCompany(e.target.value)
@@ -80,7 +82,7 @@ export default function ContactForm () {
     })
   }
 
-  const validate = () => {
+  const validate = async () => {
     if (name && lastName && email && !isInvalidEmail() && phone && !isInvalidPhone() && consent) {
       const zappierJson = {
         name,
@@ -89,13 +91,17 @@ export default function ContactForm () {
         company,
         phone: `${prefix} ${phone}`
       }
-      makeZappierRequest(zappierJson)
+      await makeZappierRequest(zappierJson)
+      setThanks(true)
     }
   }
 
   return (
     <>
       <NavBar dark />
+      {
+        !thanks &&
+        <>
       <FormHeader
         title="Hiring Partners"
         desc="Forma parte de nuestra red de empresas y conecta con talento cualificado."
@@ -182,7 +188,18 @@ export default function ContactForm () {
             </div>
           </div>
         }
-      </form>
+          </form>
+          </>
+      }
+      {
+        thanks &&
+        <>
+          <ThanksHeader
+            title="Muchas gracias"
+            desc="Muchas gracias por confiar en Reboot Academy. Nuestra misión es proporcionar a empresas como la tuya el talento que necesitan y potenciar los conocimientos y habilidades de los equipos. Nos pondremos en contacto contigo muy pronto."
+          />
+        </>
+      }
     </>
   )
 }

@@ -12,7 +12,7 @@ export default function ThanksHeader ({ title, desc }) {
       <h3 className="text-lg leading-6 text-gray-600 text-center">
         ¡Un saludo!
       </h3>
-      <h3 className="text-lg leading-6 text-gray-600 text-center">
+      <h3 className="text-lg leading-6 text-gray-600 text-center mb-5">
         El equipo de <strong>Reboot Academy</strong>
       </h3>
     </>

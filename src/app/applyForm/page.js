@@ -175,7 +175,7 @@ export default function ApplyForm () {
             desc="Todo gran viaje empieza con un simple paso. ¿Estás listo/a?"
           />
           <form className='flex-column w-4/5 lg:w-3/5 m-auto'>
-            <div className="pt-10 pb-12 mb-10">
+            <div className="pt-10 mb-5">
 
               <h2 className='text-black text-center text-xl mt-10'>En qué curso quieres participar?*</h2>
               <div className='mt-5 flex flex-col space-y-1 lg:flex-row lg:space-y-0 justify-around'>
