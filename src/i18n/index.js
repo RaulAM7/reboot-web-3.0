@@ -257,7 +257,7 @@ export const I18N = {
                 icon: 'information-circle'
               },
               {
-                text: '100% Gratuito. Financiado por el Servicio Canario de Empleo',
+                text: 'Gratuito. 100% Financiado',
                 icon: 'currency-euro'
               }
             ]
