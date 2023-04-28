@@ -20,7 +20,7 @@ export default function ContactForm () {
   const [phone, setPhone] = useState('')
   const [consent, setConsent] = useState(false)
   const [advertise, setAdvertise] = useState(false)
-  const [thanks, setThanks] = useState(true)
+  const [thanks, setThanks] = useState(false)
 
   const handleCompany = (e) => {
     setCompany(e.target.value)
