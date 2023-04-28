@@ -32,7 +32,7 @@ export default function ApplyForm () {
   const [why, setWhy] = useState('')
   const [consent, setConsent] = useState(false)
   const [advertise, setAdvertise] = useState(false)
-  const [thanks, setThanks] = useState(false)
+  const [thanks, setThanks] = useState(true)
 
   const selectBootcamp = (e) => {
     const selected = courses.filter(course => {
