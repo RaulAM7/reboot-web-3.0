@@ -125,7 +125,7 @@ export const I18N = {
               ]
             }
           },
-          profesores: ['Fer Martín', 'Alfonso García', 'Álvaro García', 'Juan Antonio León', 'Iratze Eizaguirre', 'Yeray García', 'Silvia Langa', 'Bentagai Umpiérrez', 'Antonio Guadalupi', 'Ale Cabrera'],
+          profesores: 'full-stack',
           salidas: {
             items: [
               {
@@ -330,7 +330,7 @@ export const I18N = {
               ]
             }
           },
-          profesores: ['Fer Martín', 'Alfonso García', 'Álvaro García', 'Juan Antonio León', 'Iratze Eizaguirre', 'Yeray García', 'Silvia Langa', 'Bentagai Umpiérrez', 'Antonio Guadalupi', 'Ale Cabrera'],
+          profesores: 'full-stack-mobile',
           salidas: {
             items: [
               {
@@ -574,7 +574,7 @@ export const I18N = {
               ]
             }
           },
-          profesores: ['Fer Martín', 'Alfonso García', 'Álvaro García', 'Juan Antonio León', 'Iratze Eizaguirre', 'Yeray García', 'Silvia Langa', 'Bentagai Umpiérrez', 'Antonio Guadalupi', 'Ale Cabrera'],
+          profesores: 'digital-product-design',
           salidas: {
             items: [
               {
@@ -1330,7 +1330,11 @@ export const I18N = {
           }
         ],
         tags: ['instructor', 'tech', 'founder'],
-        linkedinUrl: 'https://www.linkedin.com/in/fermartin/'
+        linkedinUrl: 'https://www.linkedin.com/in/fermartin/',
+        courses: {
+          'full-stack': true,
+          'full-stack-mobile': true
+        }
       },
       {
         name: 'Alfonso García',
@@ -1366,7 +1370,10 @@ export const I18N = {
           }
         ],
         tags: ['instructor', 'tech'],
-        linkedinUrl: 'https://www.linkedin.com/in/foncho/'
+        linkedinUrl: 'https://www.linkedin.com/in/foncho/',
+        courses: {
+          'full-stack': true
+        }
       },
       {
         name: 'Álvaro García',
@@ -1394,7 +1401,11 @@ export const I18N = {
           }
         ],
         tags: ['instructor', 'tech'],
-        linkedinUrl: 'https://www.linkedin.com/in/alvaro-garc%C3%ADa-fern%C3%A1ndez-94837710/'
+        linkedinUrl: 'https://www.linkedin.com/in/alvaro-garc%C3%ADa-fern%C3%A1ndez-94837710/',
+        courses: {
+          'full-stack': true,
+          'full-stack-mobile': true
+        }
       },
       {
         name: 'Juan Antonio León',
@@ -1422,7 +1433,11 @@ export const I18N = {
           }
         ],
         tags: ['instructor', 'tech'],
-        linkedinUrl: 'https://www.linkedin.com/in/juan-antonio-leon-ojeda/'
+        linkedinUrl: 'https://www.linkedin.com/in/juan-antonio-leon-ojeda/',
+        courses: {
+          'full-stack': true,
+          'full-stack-mobile': true
+        }
       },
       {
         name: 'Ale Cabrera',
@@ -1463,7 +1478,10 @@ export const I18N = {
           }
         ],
         tags: ['instructor', 'business'],
-        linkedinUrl: 'https://www.linkedin.com/in/cabreraale/'
+        linkedinUrl: 'https://www.linkedin.com/in/cabreraale/',
+        courses: {
+          'full-stack': true
+        }
       },
       {
         name: 'Antonio Guadalupi',
@@ -1504,7 +1522,10 @@ export const I18N = {
           }
         ],
         tags: ['instructor', 'business'],
-        linkedinUrl: 'https://www.linkedin.com/in/antonio-guadalupi/'
+        linkedinUrl: 'https://www.linkedin.com/in/antonio-guadalupi/',
+        courses: {
+          'full-stack': true
+        }
       },
       {
         name: 'Fermín Monzón',
@@ -1535,7 +1556,6 @@ export const I18N = {
         tags: ['instructor', 'business', 'founder'],
         linkedinUrl: 'https://www.linkedin.com/in/ferminmonzon/'
       },
-
       {
         name: 'Nisa Santana',
         position: 'Responsable RRHH y Administración',
@@ -1611,7 +1631,11 @@ export const I18N = {
           }
         ],
         tags: ['instructor', 'design'],
-        linkedinUrl: 'https://www.linkedin.com/in/silvialanga/'
+        linkedinUrl: 'https://www.linkedin.com/in/silvialanga/',
+        courses: {
+          'full-stack': true,
+          'digital-product-design': true
+        }
       },
       {
         name: 'Arantza Montero',
@@ -1660,7 +1684,10 @@ export const I18N = {
           }
         ],
         tags: ['instructor', 'design'],
-        linkedinUrl: 'https://www.linkedin.com/in/arantza-montero/'
+        linkedinUrl: 'https://www.linkedin.com/in/arantza-montero/',
+        courses: {
+          'digital-product-design': true
+        }
       },
       {
         name: 'Ivan Bruque',
@@ -1710,7 +1737,10 @@ export const I18N = {
           }
         ],
         tags: ['instructor', 'design'],
-        linkedinUrl: 'https://www.linkedin.com/in/ibruque/'
+        linkedinUrl: 'https://www.linkedin.com/in/ibruque/',
+        courses: {
+          'digital-product-design': true
+        }
       },
       {
         name: 'Bentagai Umpiérrez',
@@ -1752,7 +1782,10 @@ export const I18N = {
           }
         ],
         tags: ['instructor', 'design'],
-        linkedinUrl: 'https://www.linkedin.com/in/bentagai/'
+        linkedinUrl: 'https://www.linkedin.com/in/bentagai/',
+        courses: {
+          'full-stack': true
+        }
       },
       {
         name: 'Iratze Eizaguirre',
@@ -1794,7 +1827,11 @@ export const I18N = {
           }
         ],
         tags: ['instructor', 'tech'],
-        linkedinUrl: 'https://www.linkedin.com/in/iratze-eizaguirre/'
+        linkedinUrl: 'https://www.linkedin.com/in/iratze-eizaguirre/',
+        courses: {
+          'full-stack': true,
+          'full-stack-mobile': true
+        }
       },
       {
         name: 'Yeray Peñate',
@@ -1836,7 +1873,11 @@ export const I18N = {
           }
         ],
         tags: ['instructor', 'tech'],
-        linkedinUrl: 'https://www.linkedin.com/in/yeraype%C3%B1ate/'
+        linkedinUrl: 'https://www.linkedin.com/in/yeraype%C3%B1ate/',
+        courses: {
+          'full-stack': true,
+          'full-stack-mobile': true
+        }
       },
       {
         name: 'Maica Amador',
@@ -1923,7 +1964,6 @@ export const I18N = {
         tags: ['hiring', 'marketing'],
         linkedinUrl: 'https://www.linkedin.com/in/rutsananeszrihen/'
       }
-
     ]
   },
   faqs: [
