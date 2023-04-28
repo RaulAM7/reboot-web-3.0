@@ -1,6 +1,6 @@
 import Image from 'next/image'
 
-export default function TeacherCard ({ linkedinUrl, name, info, photoUrl }) {
+export default function TeacherCard ({ name, info, photoUrl, linkedinUrl }) {
   return (
     <div className='bg-primary p-6 md:p-8 min-w-[300px] md:w-full flex flex-col justify-between'>
       {/* photo */}
@@ -23,7 +23,7 @@ export default function TeacherCard ({ linkedinUrl, name, info, photoUrl }) {
 
       {/*  Linkedin */}
       <div className='mt-4 md:mt-6'>
-        <a href={linkedinUrl}>
+        <a href={ linkedinUrl || '#' } target="_blank">
           <Image
             src="/social_linkedin_black.svg"
             height="20"

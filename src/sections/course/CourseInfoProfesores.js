@@ -48,14 +48,14 @@ export default function CourseInfoProfesores ({ item }) {
         onMouseUp={handleMouseUp}
         onMouseMove={handleMouseMove}
         className='md:hidden max-md:flex flex-row overflow-x-auto gap-3 hideScrollBars pl-6'>
-        { teachers.map(t => (
-          <TeacherCard key={id()} name={t.name} info={t.summary} photoUrl={t.img} />
+        {teachers.map(t => (
+          <TeacherCard key={id()} name={t.name} info={t.summary} photoUrl={t.img} linkedinUrl={t.linkedinUrl} />
         ))}
       </div>
 
       <div className='hidden md:grid md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-4 mb-12'>
         {teachers.map(t => (
-          <TeacherCard key={id()} name={t.name} info={t.summary} photoUrl={t.img} />
+          <TeacherCard key={id()} name={t.name} info={t.summary} photoUrl={t.img} linkedinUrl={t.linkedinUrl} />
         ))}
       </div>
     </div>
