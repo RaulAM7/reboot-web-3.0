@@ -252,24 +252,6 @@ export default function ApplyForm () {
               }
             </div>
             {
-              consent &&
-              !isInvalidEmail() &&
-              !isInvalidPhone() &&
-              name &&
-              lastName &&
-              email &&
-              phone &&
-              prefix &&
-              know &&
-              <div className="py-5 flex justify-center bg-black">
-                <Button
-                  text="Aplicar"
-                  handleClick={validate}
-                  className="hover:bg-secondary"
-                />
-              </div>
-            }
-            {
               know &&
               <div className="border-b border-gray-900/10 pb-12">
                 <div className="mt-5 space-y-10">
@@ -285,6 +267,24 @@ export default function ApplyForm () {
                       handleChange={handleAdvertise} />
                   </div>
                 </div>
+              </div>
+            }
+            {
+              consent &&
+              !isInvalidEmail() &&
+              !isInvalidPhone() &&
+              name &&
+              lastName &&
+              email &&
+              phone &&
+              prefix &&
+              know &&
+              <div className="py-5 flex justify-center">
+                <Button
+                  text="Aplicar"
+                  handleClick={validate}
+                  className="hover:bg-secondary w-1/5 h-16"
+                />
               </div>
             }
           </form>
