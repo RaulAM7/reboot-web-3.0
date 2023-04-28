@@ -9,11 +9,10 @@ export default function CourseInfoDetails ({ items }) {
           key={id()}
           className='border-b last:border-0 flex items-center py-6 courseInfoDetail'
         >
-          <Icon icon={ item.icon} className='text-primary w-7 h-7'/>
+          <Icon icon={item.icon} className='text-primary w-7 h-7' />
           <p className='text-2xl font-thin tracking-wider pl-3'>{item.text}</p>
         </div>
-      ))
-      }
+      )) }
     </div>
   )
 }

@@ -35,35 +35,35 @@ export const I18N = {
             items: [
               {
                 text: 'Streaming (Clases en directo)',
-                icon: '/icon.png'
+                icon: 'map-pin'
               },
               {
                 text: '6 meses',
-                icon: '/icon.png'
+                icon: 'calendar'
               },
               {
                 text: 'Lunes a jueves: 18:00-21:00 (GMT)',
-                icon: '/icon.png'
+                icon: 'clock'
               },
               {
                 text: 'Grupos reducidos',
-                icon: '/icon.png'
+                icon: 'chat-bubble-left-right'
               },
               {
                 text: 'Método Bootcamp',
-                icon: '/icon.png'
+                icon: 'power-icon'
               },
               {
                 text: 'Tech 70% + Diseño 20% + Negocio 10%',
-                icon: '/icon.png'
+                icon: 'academic-cap'
               },
               {
                 text: 'Portfolio: 3 proyectos',
-                icon: '/icon.png'
+                icon: 'computer-desktop'
               },
               {
                 text: '6.800€',
-                icon: '/icon.png'
+                icon: 'currency-euro'
               }
             ]
           },
@@ -230,35 +230,35 @@ export const I18N = {
             items: [
               {
                 text: 'Presencial',
-                icon: '/icon.png'
+                icon: 'map-pin'
               },
               {
                 text: '6 meses',
-                icon: '/icon.png'
+                icon: 'calendar'
               },
               {
                 text: 'Lunes a viernes: 9:00-17:00 (GMT)',
-                icon: '/icon.png'
+                icon: 'clock'
               },
               {
                 text: 'Grupos reducidos',
-                icon: '/icon.png'
+                icon: 'chat-bubble-left-right'
               },
               {
                 text: 'Método Bootcamp',
-                icon: '/icon.png'
+                icon: 'power-icon'
               },
               {
                 text: 'Desarrollo web & móvil',
-                icon: '/icon.png'
+                icon: 'computer-desktop'
               },
               {
                 text: 'Plazas limitadas',
-                icon: '/icon.png'
+                icon: 'information-circle'
               },
               {
                 text: '100% Gratuito. Financiado por el Servicio Canario de Empleo',
-                icon: '/icon.png'
+                icon: 'currency-euro'
               }
             ]
           },
