@@ -1,0 +1,20 @@
+export default function ThanksHeader ({ title, desc }) {
+  return (
+    <>
+      <div className="pt-10 pb-12 gradient-vert ">
+        <h1 className="text-6xl sm:text-7xl leading-[65px] my-2 text-center text-primary">{title}</h1>
+      </div>
+      <div className="w-3/5 m-auto">
+        <h3 className="my-5 text-lg leading-6 text-gray-600 text-center">
+          {desc}
+        </h3>
+      </div>
+      <h3 className="text-lg leading-6 text-gray-600 text-center">
+        ¡Un saludo!
+      </h3>
+      <h3 className="text-lg leading-6 text-gray-600 text-center">
+        El equipo de <strong>Reboot Academy</strong>
+      </h3>
+    </>
+  )
+}
