@@ -134,7 +134,7 @@ export default function Footer () {
         <div className='pt-6 pb-3 text-center text-black font-bold'>
           Project Supported by
         </div>
-        <div className='wrapper py-6 flex items-center justify-around flex-wrap gap-6'>
+        <div className='wrapper md:w-4/5 py-6 flex items-center justify-between flex-wrap gap-6 md:gap-14'>
           <a href="https://www.archipelagonext.com/" target='_blank'>
             <img src="/logo_archipelago.webp" className={ logosCss } />
           </a>
