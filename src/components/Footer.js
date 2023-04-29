@@ -3,18 +3,19 @@
 import { v4 as id } from 'uuid'
 import Image from 'next/image'
 import Link from 'next/link'
-// import Button from '@/components/Button.js'
 import { I18N } from '@/i18n'
 
 export default function Footer () {
+  const logosCss = 'h-[50px]'
+
   return (
-    <footer className="bg-black text-white">
+    <footer className="bg-[#000] text-white">
       {/* LOGO, NEWSLETTER */}
-      <div className='wrapper border-b'>
-        <div className='flex justify-between py-4 flex-col md:flex-row'>
+      <div className='wrapper border-b border-gray-600'>
+        <div className='flex justify-center items-center py-8 flex-col md:flex-row'>
           <Image
             className="block h-8 w-auto"
-            src="/logo_reboot.svg"
+            src="/logo_reboot2.svg"
             height="50"
             alt="Reboot Academy Logo"
             width="200"
@@ -24,14 +25,14 @@ export default function Footer () {
       </div>
 
       {/* NAVBAR, SOCIAL ICONS */}
-      <div className='wrapper flex flex-col md:flex-row content-stretch justify-between items-center  border-b min-md:h-24 max-md:px-4'>
+      <div className='wrapper flex flex-col md:flex-row content-stretch justify-between items-center  border-b border-gray-600 min-md:h-24 max-md:px-4'>
         {/* NAVBAR */}
         <div className='uppercase grow flex flex-col md:flex-row gap-y-2 max-md:my-4'>
           {I18N.navigation.map((item) => (
             <a
               key={id()}
               href={item.href}
-              className="text-white rounded-md pr-5 py-2 text-sm font-medium text-left"
+              className="text-white rounded-md pr-5 py-2 text-sm font-medium text-left hover:font-bold hover:text-primary"
               aria-current={item.current ? 'page' : undefined}
             >
               {item.name}
@@ -40,8 +41,8 @@ export default function Footer () {
         </div>
 
         {/* SOCIAL ICONS */}
-        <div className='flex flex-row max-md:border-t'>
-          <div className='border-x social_icon'>
+        <div className='flex flex-row max-md:border-t border-gray-600'>
+          <div className='md:border-x border-gray-600 social_icon'>
             <a href={I18N.footer.social.instagram.url} target='_blank' className='flex align-middle'>
               <Image
                 src="/social_instagram.svg"
@@ -52,8 +53,8 @@ export default function Footer () {
             </a>
           </div>
 
-          <div className='border-x social_icon'>
-            <a href={I18N.footer.social.whatsapp.url}>
+          <div className='md:border-x  border-gray-600 social_icon'>
+            <a href={I18N.footer.social.whatsapp.url} target='_blank' >
               <Image
                 src="/social_whatsapp.svg"
                 height="50"
@@ -63,8 +64,8 @@ export default function Footer () {
             </a>
           </div>
 
-          <div className='border-x social_icon'>
-            <a href={I18N.footer.social.tiktok.url}>
+          <div className='md:border-x  border-gray-600 social_icon'>
+            <a href={I18N.footer.social.tiktok.url} target='_blank' >
               <Image
                 src="/social_tiktok.svg"
                 height="50"
@@ -74,8 +75,8 @@ export default function Footer () {
             </a>
           </div>
 
-          <div className='border-l social_icon'>
-            <a href={I18N.footer.social.linkedin.url}>
+          <div className='md:border-l  border-gray-600 social_icon'>
+            <a href={I18N.footer.social.linkedin.url} target='_blank' >
               <Image
                 src="/social_linkedin.svg"
                 height="50"
@@ -90,11 +91,11 @@ export default function Footer () {
       {/* SiteMap, FAQ, COPYRIGHT */}
       <div className='wrapper flex flex-col md:flex-row content-stretch justify-between items-stretch'>
         {/* SITEMAP */}
-        <div className='border-b md:border-r grow'>
+        <div className='border-b md:border-r  border-gray-600 grow'>
           <div className='py-6 max-md:ml-4'>
             <div className='font-bold text-lg pb-2'>{I18N.footer.sitemap.title}</div>
             {I18N.footer.sitemap.bootcamps.map(bootcamp => (
-              <Link href={bootcamp.url} key={id()} className='block font-[300] py-2'>
+              <Link href={bootcamp.url} key={id()} className='block font-[300] py-2  hover:text-primary border-transparent border-2 pl-3 hover:border-l-primary'>
                 {bootcamp.text}
               </Link>
             ))}
@@ -102,26 +103,78 @@ export default function Footer () {
         </div>
 
         {/* FAQ */}
-        <div className='border-b md:border-r grow'>
+        <div className='border-b md:border-r  border-gray-600 grow'>
           <div className='py-6 md:px-10 max-md:ml-4'>
-            <div className='font-bold pb-4  text-lg '>{ I18N.footer.faq.title}</div>
-            <a className='block pb-4'>{I18N.footer.faq.faq_title}</a>
-            <a className='block'>{I18N.footer.faq.contact_title}</a>
+            <div className='font-bold pb-4 text-lg '>{ I18N.footer.faq.title}</div>
+            <a className='block pb-4 hover:text-primary'>{I18N.footer.faq.faq_title}</a>
+            <a className='block hover:text-primary'>{I18N.footer.faq.contact_title}</a>
           </div>
         </div>
 
         {/* COPYRIGHT */}
-        <div className='md:border-b grow'>
+        <div className='md:border-b  border-gray-600 grow'>
           <div className='py-6 md:px-10 max-md:ml-4'>
-            <div className='font-bold pb-4'><Link href="/legal/secure_data">&copy; {I18N.footer.copyright.title}</Link></div>
-            <Link className='block pb-4' href={'/legal/cookies'}>
-              Cookies
+            <div className='font-bold pb-4'>&copy; {I18N.footer.copyright.title}</div>
+            <Link className='block pb-4 hover:text-primary' href="/legal/secure_data">
+              {I18N.footer.copyright.datosSeguros}
             </Link>
-            <Link className='block pb-4' href={'/legal/privacy-policy'}>
+            <Link className='block pb-4 hover:text-primary' href={'/legal/cookies'}>
+              Politica de Cookies
+            </Link>
+            <Link className='block pb-4 hover:text-primary' href={'/legal/privacy-policy'}>
               Política de Privacidad
             </Link>
 
           </div>
+        </div>
+      </div>
+
+      {/* COLLABORATORS */}
+      <div className='bg-white'>
+        <div className='pt-6 pb-3 text-center text-black font-bold'>
+          Project Supported by
+        </div>
+        <div className='wrapper py-6 flex items-center justify-around flex-wrap gap-6'>
+          <a href="https://www.archipelagonext.com/" target='_blank'>
+            <img src="/logo_archipelago.webp" className={ logosCss } />
+          </a>
+
+          <a href="https://www.conector.com/" target='_blank'>
+            <img src="/logo_conector.png" className={ logosCss } />
+          </a>
+
+          <a href="https://www.canariasexcelenciatecnologica.com/" target='_blank'>
+            <img src="/logo_cluster.webp" className={ logosCss } />
+          </a>
+
+          <a href="http://www.eun.org/" target='_blank'>
+            <img src="/logo_european_schoolnet.png" className={ logosCss } />
+          </a>
+
+          <a href="https://www.impactedtech.eu/impact-edtech/" target='_blank'>
+            <img src="/logo_impactEdTech.png" className={ logosCss } />
+          </a>
+
+          <a href="https://www.sepe.es/HomeSepe" target='_blank'>
+            <img src="/logo_sepe.png" className={ logosCss } />
+          </a>
+
+          <a href="https://www.gobiernodecanarias.org/empleo/sce/principal/index.html" target='_blank'>
+            <img src="/logo_sce.jpeg" className={ logosCss } />
+          </a>
+
+          <a href="https://proexca.es/en/" target='_blank'>
+            <img src="/logo-proexca.png" className={ logosCss } />
+          </a>
+
+          <a href="https://cabildo.grancanaria.com/" target='_blank'>
+            <img src="/logo_cabildo_gc.png" className={ logosCss } />
+          </a>
+
+          <a href="https://www.spegc.org/en/" target='_blank'>
+            <img src="/logo_spegc.png" className={ logosCss } />
+          </a>
+
         </div>
       </div>
     </footer >

@@ -33,7 +33,7 @@ export default function NavBar ({ hidden, dark }) {
               <div className="flex flex-shrink-0 items-center">
                 <Link href="/">
                   <Image
-                    className="block h-8 w-auto"
+                    className="block h-6 md:h-8 w-auto"
                     src="/logo_reboot2.svg"
                     height="50"
                     width="200"

@@ -1209,6 +1209,7 @@ export const I18N = {
     },
     copyright: {
       title: '2023 Reboot Academy',
+      datosSeguros: 'Tus datos seguros',
       terms: 'Términos y Condiciones',
       privacy: 'Politica de Privacidad'
     }
