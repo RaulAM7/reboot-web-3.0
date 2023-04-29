@@ -24,6 +24,7 @@ export const I18N = {
           }
         ],
         url: 'full-stack',
+        faq_key: 'pageBootcamps',
         mode: 'Part-time / Streaming',
         duration: '28 semanas / 273 horas',
         hours: 'L a J - 18h a 21h',
@@ -414,7 +415,7 @@ export const I18N = {
           {
             title: 'Septiembre 2023',
             start: '1 Septiembre 2023',
-            end: '21 Diciembre 2024'
+            end: '7 Marzo 2024'
           }
         ],
         url: 'digital-product-design',
@@ -657,6 +658,7 @@ export const I18N = {
   },
   pages: {
     home: {
+      faq_key: 'pageHome',
       header: {
         title: 'Impulsa tu carrera',
         text: [
@@ -1198,6 +1200,7 @@ export const I18N = {
     }
   },
   cursos: {
+    faq_key: 'pageBootcamps',
     heading: {
       titleBlue: 'Bootcamps',
       titleWhite: 'Formación acelerada',
@@ -1281,7 +1284,7 @@ export const I18N = {
             name: 'menarini'
           }
         ],
-        tags: ['management', 'founder'],
+        tags: ['management', 'founder', 'marketing & admissions'],
         linkedinUrl: 'https://www.linkedin.com/in/romina-ojeda-brito/'
       },
       {
@@ -1331,52 +1334,17 @@ export const I18N = {
           {
             logo: '/team/logos/fer-telefonica.jpeg',
             name: 'telefonica'
+          },
+          {
+            logo: '/team/logos/fer-habbitzz.jpg',
+            name: 'habbitzz'
           }
         ],
-        tags: ['instructor', 'tech', 'founder'],
+        tags: ['instructor', 'tech', 'founder', 'management'],
         linkedinUrl: 'https://www.linkedin.com/in/fermartin/',
         courses: {
           'full-stack': true,
           'full-stack-mobile': true
-        }
-      },
-      {
-        name: 'Alfonso García',
-        position: 'Profesor De Tech',
-        clases: 'Desarrollo Web',
-        img: '/team/fon.jpg',
-        summary: 'Desarrollador web con más de 20 años de experiencia a sus espaldas. CEO y co-fundador de Sirokko Open Source Solutions, una empresa de desarrollo de softwareen la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter.',
-        info: [
-          'Desarrollador web con casi 20 años de experiencia a sus espaldas, es CEO y co-fundador de Sirokko Open Source Solutions, una pequeña empresa de desarrollo de software, en la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter. Durante este tiempo ha liderado y desarrollado más de 100 proyectos de diversas casuísticas y diversos sectores.',
-          'Entre sus clientes destacan empresas como Lopesan, Pronatec, CIB o Ardent, el Ministerio de Turismo de Ecuador, PROEXCA, la ULPGC o colegios profesionales como el Colegio Oficial de Arquirectos de Gran Canaria y el Colegio Oficial de Veterinarios de Las Palmas. Actualmente, centra su trabajo en enseñar e introducir a los nuevos desarrolladores en el mundo real del desarrollador.',
-          'Enamorado de su trabajo y siempre atento a la novedad del sector, nunca para de aprender para enseñar a otros.'
-        ],
-        imgList: [
-          {
-            logo: '/team/logos/all-reboot.png',
-            name: 'reboot'
-          },
-          {
-            logo: '/team/logos/foncho-sirokko.png',
-            name: 'sirokko'
-          },
-          {
-            logo: '/team/logos/foncho-ceje.png',
-            name: 'ceje'
-          },
-          {
-            logo: '/team/logos/foncho-excelencia.png',
-            name: 'excelencia'
-          },
-          {
-            logo: '/team/logos/foncho-ulpgc.png',
-            name: 'ulpgc'
-          }
-        ],
-        tags: ['instructor', 'tech'],
-        linkedinUrl: 'https://www.linkedin.com/in/foncho/',
-        courses: {
-          'full-stack': true
         }
       },
       {
@@ -1441,354 +1409,6 @@ export const I18N = {
         courses: {
           'full-stack': true,
           'full-stack-mobile': true
-        }
-      },
-      {
-        name: 'Ale Cabrera',
-        position: 'Profesor de Negocio',
-        img: '/team/ale.png',
-        summary: 'Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Ha trabajado y dirigido equipos de venta para grandes empresas como Google o Microsoft.',
-        info: [
-          "Desde hace unos años y hasta hoy, Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Comenzó su carrera profesional en una startup de software en Berlín. Más tarde se unió a la 'Academia de Ventas' de Cisco Systems en Amsterdam. Cuando Webex fue comprada por Cisco en 2007, profundizó en la importancia del Software como Modelo de Servicio y comenzó su andadura en Google, en Madrid, para vender las soluciones de Google Cloud. Más adelante, Ale desarrolló las ventas de Google Apps en distribuidores de gran escala en Dublín. A la misma vez formó parte del programa de Marketing Digital de Google en la Universidad de Duke. Además, ha sido director de un extenso equipo de especialistas en ventas y consultores técnicos en Microsoft, responsables de la creación de soluciones digitales y mejores prácticas de adopción en torno a la colaboración, la movilidad y la seguridad cibernética."
-        ],
-        imgList: [
-          {
-            logo: '/team/logos/all-reboot.png',
-            name: 'reboot'
-          },
-          {
-            logo: '/team/logos/alecabrera-google.png',
-            name: 'google'
-          },
-          {
-            logo: '/team/logos/alecabrera-microsoft.png',
-            name: 'microsoft'
-          },
-          {
-            logo: '/team/logos/alecabrera-windelivery.jpg',
-            name: 'windelivery'
-          },
-          {
-            logo: '/team/logos/alecabrera-cabreramc.jpg',
-            name: 'cabreramc'
-          },
-          {
-            logo: '/team/logos/alecabrera-cisco.png',
-            name: 'cisco'
-          },
-          {
-            logo: '/team/logos/alecabrera-duke.jpeg',
-            name: 'duke'
-          },
-          {
-            logo: '/team/logos/alecabrera-esade.jpeg',
-            name: 'esade'
-          },
-          {
-            logo: '/team/logos/alecabrera-sun.png',
-            name: 'sun'
-          }
-        ],
-        tags: ['instructor', 'business'],
-        linkedinUrl: 'https://www.linkedin.com/in/cabreraale/',
-        courses: {
-          'full-stack': true
-        }
-      },
-      {
-        name: 'Antonio Guadalupi',
-        position: 'Profesor de Marketing',
-        img: '/team/antonio.png',
-        summary: 'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales, es el fundador de Markitella, una empresa de consultoría en estrategia de marketing digital. Antonio ha ayudado a organizar las acciones de marketing en compañías como AXA y Kraft Foods.',
-        info: [
-          'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales trabajando para Multinacionales, es el fundador de Markitella, una empresa de consultoría de marketing centrada en la estrategia, la planificación y el marketing digital para ayudar a organizaciones a crear y desarrollar su estrategia de marketing digital. Antes de Markitella, Antonio trabajó para compañías multinacionales como AXA y Kraft Foods, ayudando a organizar su estrategia y acciones de marketing. Además, es miembro de la organización del Nomad City.'
-        ],
-        imgList: [
-          {
-            logo: '/team/logos/all-reboot.png',
-            name: 'reboot'
-          },
-          {
-            logo: '/team/logos/antonio-markitella.png',
-            name: 'markitella'
-          },
-          {
-            logo: '/team/logos/antonio-automatiking.jpg',
-            name: 'automatiking'
-          },
-          {
-            logo: '/team/logos/antonio-axa.png',
-            name: 'axa'
-          },
-          {
-            logo: '/team/logos/antonio-astra.jpg',
-            name: 'astra'
-          },
-          {
-            logo: '/team/logos/antonio-kraft.png',
-            name: 'kraft'
-          },
-          {
-            logo: '/team/logos/antonio-citi.jpg',
-            name: 'citi'
-          },
-          {
-            logo: '/team/logos/antonio-nomadcity.png',
-            name: 'nomadcity'
-          }
-        ],
-        tags: ['instructor', 'business'],
-        linkedinUrl: 'https://www.linkedin.com/in/antonio-guadalupi/',
-        courses: {
-          'full-stack': true
-        }
-      },
-      {
-        name: 'Fermín Monzón',
-        position: 'Profesor de Negocio',
-        img: '/team/fermin.png',
-        summary: 'Ingeniero industrial especializado en Marketing y Management, complementó su formación con habilidades de Lean Startup y Machine Learning en el MIT. Durante sus 13 años en el Grupo Domingo Alonso lideró diferentes proyectos digitales de innovación.',
-        info: [
-          "Como ingeniero industrial especializado en Marketing y Management, complementó su formación con habilidades de emprendedor Lean Startup y Machine Learning en bootcamps impartidos por el Massachusets Institute of Technology. Durante sus 13 años en el Grupo Domingo Alonso dirigió diferentes áreas hasta su responsabilidad en la nueva “Digital Transformation Office”, donde lideró innovadores proyectos 'digitales': Digital Showrooms, Ecommerce platforms, Smart Mobility… empleando metodologías ágiles de diseño y desarrollo."
-        ],
-        imgList: [
-          {
-            logo: '/team/logos/all-reboot.png',
-            name: 'reboot'
-          },
-          {
-            logo: '/team/logos/fermin-domingoalonso.png',
-            name: 'domingoalonso'
-          },
-          {
-            logo: '/team/logos/fermin-mit.png',
-            name: 'mit'
-          },
-          {
-            logo: '/team/logos/fermin-evm.jpg',
-            name: 'evm'
-          },
-          {
-            logo: '/team/logos/fermin-idda.jpg',
-            name: 'idda'
-          },
-          {
-            logo: '/team/logos/fermin-alisio.png',
-            name: 'alisio'
-          }
-        ],
-        tags: ['instructor', 'business', 'founder'],
-        linkedinUrl: 'https://www.linkedin.com/in/ferminmonzon/'
-      },
-      {
-        name: 'Nisa Santana',
-        position: 'Responsable RRHH y Administración',
-        img: '/team/nisa.jpg',
-        info: [
-          'Posee una amplia experiencia en la implementación y supervisión de políticas y procedimientos de recursos humanos: selección y reclutamiento de personal, relaciones laborales, capacitación y desarrollo, entre otros.',
-          'Asimismo, tiene conocimientos especializados en el área contable y financiera(impuestos, auditorías, contabilidad de costos, etcétera).Gracias a su perfil profesional, puede coordinar ambas áreas para garantizar una gestión integral y eficiente de los recursos de la empresa. ',
-          'Comunicación efectiva, habilidad para trabajar con números y sistemas financieros y muy buena organización. '
-        ],
-        imgList: [
-          {
-            logo: '/team/logos/all-reboot.png',
-            name: 'reboot'
-          },
-          {
-            logo: '/team/logos/nisa-concilium.jpg',
-            name: 'concilium'
-          },
-          {
-            logo: '/team/logos/nisa-hecansa.png',
-            name: 'hecansa'
-          }
-        ],
-        tags: ['management', 'administration'],
-        linkedinUrl: 'https://www.linkedin.com/in/nisa-santana-socorro-1365101b0/'
-      },
-      {
-        name: 'Silvia Langa',
-        position: 'Profesora de Diseño UX/UI',
-        img: '/team/silvia.jpg',
-        summary: 'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
-        info: [
-          'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
-          'Jefa de Diseño en Innocells, Venture Builder del Banco Sabadell y desarrolló Nomo Banking. Durante su carrera, ha creado trabajos relevantes para marcas globales como IDEO, H&M, Designit UK, Banco Sabadell, Cynergy Connect, SCPF, Mr John Sample, 080 Fashion Week Bcn, Gencat, Loctite, Privalia y Vente Privée.',
-          'Ha sido líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.'
-        ],
-        imgList: [
-          {
-            logo: '/team/logos/all-reboot.png',
-            name: 'reboot'
-          },
-          {
-            logo: '/team/logos/silvia-slv.png',
-            name: 'slv'
-          },
-          {
-            logo: '/team/logos/silvia-guindastudio.png',
-            name: 'guindastudio'
-          },
-          {
-            logo: '/team/logos/silvia-nomo.png',
-            name: 'nomo'
-          },
-          {
-            logo: '/team/logos/silvia-innocells.png',
-            name: 'innocells'
-          },
-          {
-            logo: '/team/logos/silvia-thewallery.png',
-            name: 'thewallery'
-          },
-          {
-            logo: '/team/logos/silvia-privalia.png',
-            name: 'privalia'
-          },
-          {
-            logo: '/team/logos/silvia-tedxyouth.png',
-            name: 'tedxyouth'
-          },
-          {
-            logo: '/team/logos/silvia-elisava.png',
-            name: 'elisava'
-          }
-        ],
-        tags: ['instructor', 'design'],
-        linkedinUrl: 'https://www.linkedin.com/in/silvialanga/',
-        courses: {
-          'full-stack': true,
-          'digital-product-design': true
-        }
-      },
-      {
-        name: 'Arantza Montero',
-        position: 'Profesora de Diseño UX/UI',
-        img: '/team/arantza.jpeg',
-        summary: 'Gracias a sus años de experiencia, ha conseguido trabajar en diferentes áreas como banca, cultura, salud, automoción y más con diferentes marcas, incluyendo: La Caixa, Banc Sabadell, MNAC, OSHA & CEDEFOP (Por la Comisión Europea), Novartis, Moventia, Privalia, Decathlon, Sanytol y muchos más.',
-        info: [
-          'Gracias a sus años de experiencia, ha conseguido trabajar en diferentes áreas como banca, cultura, salud, automoción y más con diferentes marcas, incluyendo: La Caixa, Banc Sabadell, MNAC, OSHA & CEDEFOP (Por la Comisión Europea), Novartis, Moventia, Privalia, Decathlon, Sanytol y muchos más.'
-        ],
-        imgList: [
-          {
-            logo: '/team/logos/all-reboot.png',
-            name: 'reboot'
-          },
-          {
-            logo: '/team/logos/arantza-mitto.jpg',
-            name: 'mitto'
-          },
-          {
-            logo: '/team/logos/arantza-guindastudio.jpg',
-            name: 'guindastudio'
-          },
-          {
-            logo: '/team/logos/arantza-innocells.jpg',
-            name: 'innocells'
-          },
-          {
-            logo: '/team/logos/arantza-privalia.jpg',
-            name: 'privalia'
-          },
-          {
-            logo: '/team/logos/arantza-eunoia.jpg',
-            name: 'eunoia'
-          },
-          {
-            logo: '/team/logos/arantza-kingeclient.jpg',
-            name: 'kingeclient'
-          }
-        ],
-        tags: ['instructor', 'design'],
-        linkedinUrl: 'https://www.linkedin.com/in/arantza-montero/',
-        courses: {
-          'digital-product-design': true
-        }
-      },
-      {
-        name: 'Ivan Bruque',
-        position: 'Profesor de Diseño UX/UI',
-        img: '/team/ivan.jpeg',
-        summary: 'Posee una sólida formación tecnológica, centrada en crear y ofrecer grandes productos y experiencias a los clientes de forma ágil. Actualmente, es jefe de tecnología en Nomo Bank, Iván tiene una larga trayectoria liderando equipos en empresas como Mitto, Innocells, Billy Mobile, TedX o UPC.',
-        info: [
-          'Posee una sólida formación tecnológica, centrada en crear y ofrecer grandes productos y experiencias a los clientes de forma ágil. Actualmente, es jefe de tecnología en Nomo Bank, Iván tiene una larga trayectoria liderando equipos en empresas como Mitto, Innocells, Billy Mobile, TedX o UPC.',
-          'Especializado en Figma, Mixpanel, Google Analytics, Metabase o Tableau, y en lenguajes de programación, como Node.js, Java, React, React Native or SQL, entre otros.'
-        ],
-        imgList: [
-          {
-            logo: '/team/logos/all-reboot.png',
-            name: 'reboot'
-          },
-          {
-            logo: '/team/logos/ivan-mitto.jpg',
-            name: 'mitto'
-          },
-          {
-            logo: '/team/logos/ivan-innocells.jpg',
-            name: 'innocells'
-          },
-          {
-            logo: '/team/logos/ivan-telenom.jpg',
-            name: 'telenom'
-          },
-          {
-            logo: '/team/logos/ivan-billy.jpg',
-            name: 'billy'
-          },
-          {
-            logo: '/team/logos/ivan-tedxyouth.jpg',
-            name: 'tedxyouth'
-          }
-        ],
-        tags: ['instructor', 'design'],
-        linkedinUrl: 'https://www.linkedin.com/in/ibruque/',
-        courses: {
-          'digital-product-design': true
-        }
-      },
-      {
-        name: 'Bentagai Umpiérrez',
-        position: 'Profesor de Diseño UX/UI',
-        img: '/team/bentagai.png',
-        summary: 'Diseñador UX/UI con más de XX año de experiencia. Enfocado en proyectos de desarrollo web y diseño digital. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.',
-        info: [
-          'Diseñador UX/UI con más de XX año de experiencia. Enfocado en proyectos de desarrollo web y diseño digital. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.',
-          'Enfocado en proyectos de desarrollo web y diseño digital, usa el lenguaje computacional para explorar la combinación entre tecnología y comunicación visual, con el objetivo de crear experiencias digitales cautivadoras, marcas y productos accesibles centrados en las personas.'
-        ],
-        imgList: [
-          {
-            logo: '/team/logos/all-reboot.png',
-            name: 'reboot'
-          },
-          {
-            logo: '/team/logos/bentagai-bioderma.png',
-            name: 'bioderma'
-          },
-          {
-            logo: '/team/logos/bentagai-dbarcelona.png',
-            name: 'diputación barcelona'
-          },
-          {
-            logo: '/team/logos/bentagai-fjb.png',
-            name: 'fundacion jaume bofill'
-          },
-          {
-            logo: '/team/logos/bentagai-labasad.png',
-            name: 'labasad'
-          },
-          {
-            logo: '/team/logos/bentagai-pajara.png',
-            name: 'pajara'
-          },
-          {
-            logo: '/team/logos/bentagai-uterque.png',
-            name: 'uterqüe'
-          }
-        ],
-        tags: ['instructor', 'design'],
-        linkedinUrl: 'https://www.linkedin.com/in/bentagai/',
-        courses: {
-          'full-stack': true
         }
       },
       {
@@ -1867,7 +1487,7 @@ export const I18N = {
             name: 'ulpgc'
           }
         ],
-        tags: ['marketing'],
+        tags: ['marketing & admissions'],
         linkedinUrl: 'https://www.linkedin.com/in/maica-a-57a041186/'
       },
       {
@@ -1901,8 +1521,396 @@ export const I18N = {
             name: 'brother ad school'
           }
         ],
-        tags: ['hiring', 'marketing'],
+        tags: ['marketing & admissions'],
         linkedinUrl: 'https://www.linkedin.com/in/rutsananeszrihen/'
+      },
+      {
+        name: 'Ale Cabrera',
+        position: 'Profesor de Negocio',
+        img: '/team/ale.png',
+        summary: 'Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Ha trabajado y dirigido equipos de venta para grandes empresas como Google o Microsoft.',
+        info: [
+          "Desde hace unos años y hasta hoy, Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Comenzó su carrera profesional en una startup de software en Berlín. Más tarde se unió a la 'Academia de Ventas' de Cisco Systems en Amsterdam. Cuando Webex fue comprada por Cisco en 2007, profundizó en la importancia del Software como Modelo de Servicio y comenzó su andadura en Google, en Madrid, para vender las soluciones de Google Cloud. Más adelante, Ale desarrolló las ventas de Google Apps en distribuidores de gran escala en Dublín. A la misma vez formó parte del programa de Marketing Digital de Google en la Universidad de Duke. Además, ha sido director de un extenso equipo de especialistas en ventas y consultores técnicos en Microsoft, responsables de la creación de soluciones digitales y mejores prácticas de adopción en torno a la colaboración, la movilidad y la seguridad cibernética."
+        ],
+        imgList: [
+          {
+            logo: '/team/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/team/logos/alecabrera-google.png',
+            name: 'google'
+          },
+          {
+            logo: '/team/logos/alecabrera-microsoft.png',
+            name: 'microsoft'
+          },
+          {
+            logo: '/team/logos/alecabrera-cisco.png',
+            name: 'cisco'
+          },
+          {
+            logo: '/team/logos/alecabrera-duke.jpeg',
+            name: 'duke'
+          },
+          {
+            logo: '/team/logos/alecabrera-esade.jpeg',
+            name: 'esade'
+          },
+          {
+            logo: '/team/logos/alecabrera-sun.png',
+            name: 'sun'
+          },
+          {
+            logo: '/team/logos/alecabrera-windelivery.jpg',
+            name: 'windelivery'
+          },
+          {
+            logo: '/team/logos/alecabrera-cabreramc.jpg',
+            name: 'cabreramc'
+          }
+        ],
+        tags: ['instructor'],
+        linkedinUrl: 'https://www.linkedin.com/in/cabreraale/',
+        courses: {
+          'full-stack': true
+        }
+      },
+      {
+        name: 'Silvia Langa',
+        position: 'Profesora de Diseño UX/UI',
+        img: '/team/silvia.jpg',
+        summary: 'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
+        info: [
+          'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
+          'Jefa de Diseño en Innocells, Venture Builder del Banco Sabadell y desarrolló Nomo Banking. Durante su carrera, ha creado trabajos relevantes para marcas globales como IDEO, H&M, Designit UK, Banco Sabadell, Cynergy Connect, SCPF, Mr John Sample, 080 Fashion Week Bcn, Gencat, Loctite, Privalia y Vente Privée.',
+          'Ha sido líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.'
+        ],
+        imgList: [
+          {
+            logo: '/team/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/team/logos/silvia-slv.png',
+            name: 'slv'
+          },
+          {
+            logo: '/team/logos/silvia-guindastudio.png',
+            name: 'guindastudio'
+          },
+          {
+            logo: '/team/logos/silvia-nomo.png',
+            name: 'nomo'
+          },
+          {
+            logo: '/team/logos/silvia-innocells.png',
+            name: 'innocells'
+          },
+          {
+            logo: '/team/logos/silvia-thewallery.png',
+            name: 'thewallery'
+          },
+          {
+            logo: '/team/logos/silvia-privalia.png',
+            name: 'privalia'
+          },
+          {
+            logo: '/team/logos/silvia-tedxyouth.png',
+            name: 'tedxyouth'
+          },
+          {
+            logo: '/team/logos/silvia-elisava.png',
+            name: 'elisava'
+          }
+        ],
+        tags: ['instructor'],
+        linkedinUrl: 'https://www.linkedin.com/in/silvialanga/',
+        courses: {
+          'full-stack': true,
+          'digital-product-design': true
+        }
+      },
+      {
+        name: 'Arantza Montero',
+        position: 'Profesora de Diseño UX/UI',
+        img: '/team/arantza.jpeg',
+        summary: 'Gracias a sus años de experiencia, ha conseguido trabajar en diferentes áreas como banca, cultura, salud, automoción y más con diferentes marcas, incluyendo: La Caixa, Banc Sabadell, MNAC, OSHA & CEDEFOP (Por la Comisión Europea), Novartis, Moventia, Privalia, Decathlon, Sanytol y muchos más.',
+        info: [
+          'Gracias a sus años de experiencia, ha conseguido trabajar en diferentes áreas como banca, cultura, salud, automoción y más con diferentes marcas, incluyendo: La Caixa, Banc Sabadell, MNAC, OSHA & CEDEFOP (Por la Comisión Europea), Novartis, Moventia, Privalia, Decathlon, Sanytol y muchos más.'
+        ],
+        imgList: [
+          {
+            logo: '/team/logos/all-reboot.png',
+            name: 'reboot'
+          }, {
+            logo: '/team/logos/arantza-mitto.jpg',
+            name: 'mitto'
+          },
+          {
+            logo: '/team/logos/arantza-guindastudio.jpg',
+            name: 'guindastudio'
+          },
+          {
+            logo: '/team/logos/arantza-innocells.jpg',
+            name: 'innocells'
+          },
+          {
+            logo: '/team/logos/arantza-privalia.jpg',
+            name: 'privalia'
+          },
+          {
+            logo: '/team/logos/arantza-eunoia.jpg',
+            name: 'eunoia'
+          },
+          {
+            logo: '/team/logos/arantza-kingeclient.jpg',
+            name: 'kingeclient'
+          }
+        ],
+        tags: ['instructor'],
+        linkedinUrl: 'https://www.linkedin.com/in/arantza-montero/',
+        courses: {
+          'digital-product-design': true
+        }
+      },
+      {
+        name: 'Ivan Bruque',
+        position: 'Profesor de Diseño UX/UI',
+        img: '/team/ivan.jpeg',
+        summary: 'Posee una sólida formación tecnológica, centrada en crear y ofrecer grandes productos y experiencias a los clientes de forma ágil. Actualmente, es jefe de tecnología en Nomo Bank, Iván tiene una larga trayectoria liderando equipos en empresas como Mitto, Innocells, Billy Mobile, TedX o UPC.',
+        info: [
+          'Posee una sólida formación tecnológica, centrada en crear y ofrecer grandes productos y experiencias a los clientes de forma ágil. Actualmente, es jefe de tecnología en Nomo Bank, Iván tiene una larga trayectoria liderando equipos en empresas como Mitto, Innocells, Billy Mobile, TedX o UPC.',
+          'Especializado en Figma, Mixpanel, Google Analytics, Metabase o Tableau, y en lenguajes de programación, como Node.js, Java, React, React Native or SQL, entre otros.'
+        ],
+        imgList: [
+          {
+            logo: '/team/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/team/logos/ivan-mitto.jpg',
+            name: 'mitto'
+          },
+          {
+            logo: '/team/logos/ivan-innocells.jpg',
+            name: 'innocells'
+          },
+          {
+            logo: '/team/logos/ivan-telenom.jpg',
+            name: 'telenom'
+          },
+          {
+            logo: '/team/logos/ivan-billy.jpg',
+            name: 'billy'
+          },
+          {
+            logo: '/team/logos/ivan-tedxyouth.jpg',
+            name: 'tedxyouth'
+          }
+        ],
+        tags: ['instructor'],
+        linkedinUrl: 'https://www.linkedin.com/in/ibruque/',
+        courses: {
+          'digital-product-design': true
+        }
+      },
+      {
+        name: 'Antonio Guadalupi',
+        position: 'Profesor de Marketing',
+        img: '/team/antonio.png',
+        summary: 'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales, es el fundador de Markitella, una empresa de consultoría en estrategia de marketing digital. Antonio ha ayudado a organizar las acciones de marketing en compañías como AXA y Kraft Foods.',
+        info: [
+          'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales trabajando para Multinacionales, es el fundador de Markitella, una empresa de consultoría de marketing centrada en la estrategia, la planificación y el marketing digital para ayudar a organizaciones a crear y desarrollar su estrategia de marketing digital. Antes de Markitella, Antonio trabajó para compañías multinacionales como AXA y Kraft Foods, ayudando a organizar su estrategia y acciones de marketing. Además, es miembro de la organización del Nomad City.'
+        ],
+        imgList: [
+          {
+            logo: '/team/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/team/logos/antonio-markitella.png',
+            name: 'markitella'
+          },
+          {
+            logo: '/team/logos/antonio-automatiking.jpg',
+            name: 'automatiking'
+          },
+          {
+            logo: '/team/logos/antonio-axa.png',
+            name: 'axa'
+          },
+          {
+            logo: '/team/logos/antonio-kraft.png',
+            name: 'kraft'
+          },
+          {
+            logo: '/team/logos/antonio-citi.jpg',
+            name: 'citi'
+          },
+          {
+            logo: '/team/logos/antonio-astra.jpg',
+            name: 'astra'
+          },
+          {
+            logo: '/team/logos/antonio-nomadcity.png',
+            name: 'nomadcity'
+          }
+        ],
+        tags: ['instructor'],
+        linkedinUrl: 'https://www.linkedin.com/in/antonio-guadalupi/',
+        courses: {
+          'full-stack': true
+        }
+      },
+      {
+        name: 'Fermín Monzón',
+        position: 'Confundador y Profesor de Negocio',
+        img: '/team/fermin.png',
+        summary: 'Ingeniero industrial especializado en Marketing y Management, complementó su formación con habilidades de Lean Startup y Machine Learning en el MIT. Durante sus 13 años en el Grupo Domingo Alonso lideró diferentes proyectos digitales de innovación.',
+        info: [
+          "Como ingeniero industrial especializado en Marketing y Management, complementó su formación con habilidades de emprendedor Lean Startup y Machine Learning en bootcamps impartidos por el Massachusets Institute of Technology. Durante sus 13 años en el Grupo Domingo Alonso dirigió diferentes áreas hasta su responsabilidad en la nueva “Digital Transformation Office”, donde lideró innovadores proyectos 'digitales': Digital Showrooms, Ecommerce platforms, Smart Mobility… empleando metodologías ágiles de diseño y desarrollo."
+        ],
+        imgList: [
+          {
+            logo: '/team/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/team/logos/fermin-domingoalonso.png',
+            name: 'domingoalonso'
+          },
+          {
+            logo: '/team/logos/fermin-mit.png',
+            name: 'mit'
+          },
+          {
+            logo: '/team/logos/fermin-alisio.png',
+            name: 'alisio'
+          },
+          {
+            logo: '/team/logos/fermin-evm.jpg',
+            name: 'evm'
+          },
+          {
+            logo: '/team/logos/fermin-idda.jpg',
+            name: 'idda'
+          }
+        ],
+        tags: ['instructor', 'founder'],
+        linkedinUrl: 'https://www.linkedin.com/in/ferminmonzon/'
+      },
+      {
+        name: 'Nisa Santana',
+        position: 'Responsable RRHH y Administración',
+        img: '/team/nisa.jpg',
+        info: [
+          'Posee una amplia experiencia en la implementación y supervisión de políticas y procedimientos de recursos humanos: selección y reclutamiento de personal, relaciones laborales, capacitación y desarrollo, entre otros.',
+          'Asimismo, tiene conocimientos especializados en el área contable y financiera(impuestos, auditorías, contabilidad de costos, etcétera).Gracias a su perfil profesional, puede coordinar ambas áreas para garantizar una gestión integral y eficiente de los recursos de la empresa. ',
+          'Comunicación efectiva, habilidad para trabajar con números y sistemas financieros y muy buena organización. '
+        ],
+        imgList: [
+          {
+            logo: '/team/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/team/logos/nisa-concilium.jpg',
+            name: 'concilium'
+          },
+          {
+            logo: '/team/logos/nisa-hecansa.png',
+            name: 'hecansa'
+          }
+        ],
+        tags: ['marketing & admissions'],
+        linkedinUrl: 'https://www.linkedin.com/in/nisa-santana-socorro-1365101b0/'
+      },
+
+      {
+        name: 'Bentagai Umpiérrez',
+        position: 'Profesor de Diseño UX/UI',
+        img: '/team/bentagai.png',
+        summary: 'Diseñador UX/UI con más de XX año de experiencia. Enfocado en proyectos de desarrollo web y diseño digital. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.',
+        info: [
+          'Diseñador UX/UI con más de XX año de experiencia. Enfocado en proyectos de desarrollo web y diseño digital. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.',
+          'Enfocado en proyectos de desarrollo web y diseño digital, usa el lenguaje computacional para explorar la combinación entre tecnología y comunicación visual, con el objetivo de crear experiencias digitales cautivadoras, marcas y productos accesibles centrados en las personas.'
+        ],
+        imgList: [
+          {
+            logo: '/team/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/team/logos/bentagai-bioderma.png',
+            name: 'bioderma'
+          },
+          {
+            logo: '/team/logos/bentagai-dbarcelona.png',
+            name: 'diputación barcelona'
+          },
+          {
+            logo: '/team/logos/bentagai-fjb.png',
+            name: 'fundacion jaume bofill'
+          },
+          {
+            logo: '/team/logos/bentagai-labasad.png',
+            name: 'labasad'
+          },
+          {
+            logo: '/team/logos/bentagai-pajara.png',
+            name: 'pajara'
+          },
+          {
+            logo: '/team/logos/bentagai-uterque.png',
+            name: 'uterqüe'
+          }
+        ],
+        tags: ['instructor'],
+        linkedinUrl: 'https://www.linkedin.com/in/bentagai/',
+        courses: {
+          'full-stack': true
+        }
+      },
+
+      {
+        name: 'Alfonso García',
+        position: 'Profesor De Tech',
+        clases: 'Desarrollo Web',
+        img: '/team/fon.jpg',
+        summary: 'Desarrollador web con más de 20 años de experiencia a sus espaldas. CEO y co-fundador de Sirokko Open Source Solutions, una empresa de desarrollo de softwareen la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter.',
+        info: [
+          'Desarrollador web con casi 20 años de experiencia a sus espaldas, es CEO y co-fundador de Sirokko Open Source Solutions, una pequeña empresa de desarrollo de software, en la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter. Durante este tiempo ha liderado y desarrollado más de 100 proyectos de diversas casuísticas y diversos sectores.',
+          'Entre sus clientes destacan empresas como Lopesan, Pronatec, CIB o Ardent, el Ministerio de Turismo de Ecuador, PROEXCA, la ULPGC o colegios profesionales como el Colegio Oficial de Arquirectos de Gran Canaria y el Colegio Oficial de Veterinarios de Las Palmas. Actualmente, centra su trabajo en enseñar e introducir a los nuevos desarrolladores en el mundo real del desarrollador.',
+          'Enamorado de su trabajo y siempre atento a la novedad del sector, nunca para de aprender para enseñar a otros.'
+        ],
+        imgList: [
+          {
+            logo: '/team/logos/all-reboot.png',
+            name: 'reboot'
+          },
+          {
+            logo: '/team/logos/foncho-sirokko.png',
+            name: 'sirokko'
+          },
+          {
+            logo: '/team/logos/foncho-ceje.png',
+            name: 'ceje'
+          },
+          {
+            logo: '/team/logos/foncho-excelencia.png',
+            name: 'excelencia'
+          },
+          {
+            logo: '/team/logos/foncho-ulpgc.png',
+            name: 'ulpgc'
+          }
+        ],
+        tags: ['instructor'],
+        linkedinUrl: 'https://www.linkedin.com/in/foncho/',
+        courses: {
+          'full-stack': true
+        }
       }
     ]
   },
@@ -1913,21 +1921,33 @@ export const I18N = {
         'Sé parte de la revolución tecnológica, aprenderás lo que realmente importa sin necesidad de conocimientos previos.',
         'Todos nuestros instructores tienen una extensa experiencia internacional en los contenidos que enseñamos en Reboot Academy. Comparten la pasión de ayudar a los estudiantes a conseguir sus metas, dentro y fuera del aula. Además, para cada tipo de curso contamos con ponentes expertos invitados que imparten masterclases, lo cual genera un contenido aún más completo, con ejemplo de casos reales y muy útiles para cada materia. Además, en Reboot Academy no solo impartimos los horarios de clase con los profesores conectados en directo, sino también horarios para tutorías personalizadas para que nuestros alumnos saquen el mayor partido al curso.'
       ],
-      pageBootcamps: true
+      pageBootcamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Recibo un certificado al finalizar mis estudios?',
       text: [
         'Nuestra filosofía es muy práctica, literalmente: creemos que el valor está en lo que eres capaz de hacer y no lo que ponga en un papel. Entonces, daremos muchísima importancia a que al final del bootcamp tengas un portfolio de proyectos profesional a la altura de lo que las empresas del sector demandan. Igualmente, siempre damos un título que certifica que has cumplido con éxito los objetivos del bootcamp y que estás preparado para entrar al mercado laboral como desarrollador web Full-Stack. Este certificado podrás ponerlo en tu perfil de portales como LinkedIn, InfoJobs, etc.'
       ],
-      pageBootcamps: true
+      pageBootcamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Cuántos alumnos hay por clase?',
       text: [
         'Apostamos por las clases con grupos reducidos de entre 6 y 12 personas, pues es muy importante dedicar tiempo individualizado y exclusivo a todos y cada uno de los alumnos. Esto es así, sobretodo, en la semana de proyectos, donde es clave la labor de coaching y orientación técnica por parte de los profesores para sacar adelante los trabajos de cada uno, pues van a formar parte de su portfolio final.'
       ],
-      pageBootcamps: true
+      pageBootcamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Qué diferencia hay entre bootcamps, powercamps y summercamps?',
@@ -1936,7 +1956,11 @@ export const I18N = {
         'Los powercamp son cursos cortos para adquirir nuevas habilidades muy demandadas hoy en día, como el powercamp de Growth Marketing, o para especializarse en materias más complejas dentro de un perfil determinado, como el powercamp de React Native.',
         'Los summercamp son cursos cortos de programación para jóvenes donde podrán aprender desde cero las bases de la programación y crear su propio videojuego.'
       ],
-      pagePowercamps: true
+      pagePowercamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿En qué se diferencian los powercamps de los cursos que encuentro en el mercado?',
@@ -1944,35 +1968,55 @@ export const I18N = {
         'A diferencia de los cursos convencionales, los powercaps estan basados en la metodología Bootcamp. Un novedoso metodo educativo americano que permite a los alumnos aprender de forma acelerada e intensiva, de forma totalmente práctica y utilizando metodologías ágiles. Los powercamps, al igual que los bootcamps, tienen un curriculum diseñado por ingeniería inversa, es decir, se crea a partir de las habilidades necesarias para trabajar en el mundo real y está constantemente actualizado al mercado.',
         'Todos nuestros instructores tienen una extensa experiencia internacional en los contenidos que enseñamos en Reboot Academy. Comparten la pasión de ayudar a los estudiantes a conseguir sus metas, dentro y fuera del aula. Ya solo con nuestro equipo interno el valor añadido del curso es enorme. Además, para cada tipología de curso contamos con ponentes invitados que imparten masterclasses, lo cual genera un contenido aún más completo, con ejemplo de casos reales y muy útiles para cada materia. Además, en Reboot Academy no solo impartimos los horarios de clase con los profesores conectados en directo, sino también horarios para tutorías personalizadas para que nuestros alumnos saquen el mayor partido al curso.'
       ],
-      pagePowercamps: true
+      pagePowercamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿En qué idioma se imparten las clases?',
       text: [
         'La comunicación con los profesores de todos los powercamps es en español. Sin embargo, en los powercamp de especialización como el de React Native, como los lenguajes de programación son en inglés, los materiales utilizados durante todo el programa son en inglés. Es por ello que requerimos un mínimo de conocimientos del idioma al comenzar el proceso de admisiones.'
       ],
-      pagePowercamps: true
+      pagePowercamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Qué material necesito para los cursos?',
       text: [
         'Necesitas tener tu propio ordenador. Después de los cursos queremos que todas las herramientas y proyectos que hayas creado te acompañen para siempre. Puedes trabajar con sistemas operativos de Mac, Windows y Linux, siempre que tengan  al menos 6 GB de memoria.'
       ],
-      pagePowercamps: true
+      pagePowercamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Cómo es el proceso de admisión?',
       text: [
         'Todos los programas deben comenzar con el envío de un formulario de solicitud. Tras revisarlo te convocamos para una entrevista personal y técnica. Si eres apto podrás realizar el depósito inicial y al momento recibirás el prework, para practicar unas 60h antes de comenzar el bootcamp. Así ya estarás list@ para empezar.'
       ],
-      pageFaqsAdmissions: true
+      pageFaqsAdmissions: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Cuánto dura el proceso de admisión y cuándo sabré la respuesta?',
       text: [
         'El proceso de solicitud puede durar una semana o más. Tras la entrevista, la mayoría de los candidatos reciben una respuesta dentro de los siguientes 5 días hábiles.'
       ],
-      pageFaqsAdmissions: true
+      pageFaqsAdmissions: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Se requieren conocimientos previos para ser admitido?',
@@ -1980,56 +2024,88 @@ export const I18N = {
         'Si bien un título en informática o experiencia en programación es realmente útil, no es necesario para nuestros programas. Los solicitantes sin experiencia previa a menudo han pasado un tiempo considerable aprendiendo por su cuenta, se han dado cuenta de que les encanta y están listos para llevar su aprendizaje al siguiente nivel con tutoría y orientación.',
         'Tengas o no experiencia en programación, prepárate para trabajar muy duro durante nuestros bootcamp, crecerás personalmente y profesionalmente.'
       ],
-      pageFaqsAdmissions: true
+      pageFaqsAdmissions: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Necesito un portátil? ¿Qué material tengo que llevar a clase?',
       text: [
         'Sí. Necesitas traer tu propio ordenador portátil a la clase. Después de todo, serás un desarrollador, por lo que queremos que todas las herramientas y proyectos que hayas creado te acompañen después del bootcamp. Admitimos máquinas basadas en Mac, Windows y Linux, pero recomendamos al menos 6 GB de memoria. Necesitarás auriculares para acceder al contenido de video dentro de nuestra plataforma de aprendizaje. Nosotros proporcionamos todo lo que necesitarás: sillas cómodas, áreas de trabajo individuales y monitores externos, soportes y, por supuesto, café y fruta durante todo el programa.'
       ],
-      pageFaqsAdmissions: true
+      pageFaqsAdmissions: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Aceptan alumnos que no sean de Canarias?',
       text: [
         '¡Por supuesto! No solo ofrecemos la modalidad Part Time en streaming. También contamos con partners que ofrecen co-livings con un sinfín de opciones de alojamiento en la isla si no eres residente aquí. Podrás elegir habitaciones individuales o compartidas con zonas comunes para vivir, convivir y trabajar. El valor añadido de este tipo de alojamientos es que todos los que se quedan son personas trabajadoras o emprendedoras con disposición a generar sinergias para sus proyectos y crear una red de contactos.'
       ],
-      pageFaqsAdmissions: true
+      pageFaqsAdmissions: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Se imparten diferentes lenguajes de programación?',
       text: [
         'Sí, principalmente Java Script, HTML y CSS. Y por supuesto, dentro de cada una se imparten sus diferentes variantes. Por ejemplo, Node JS, Express JS, Mongoose, Vue JS, entre otras.'
       ],
-      pageFaqsBootcamps: true
+      pageFaqsBootcamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Si algún alumno se queda atrás es expulsado?',
       text: [
         'Hacemos todo lo posible para apoyar a los estudiantes que se están quedando atrás con ayuda adicional y tutorías para que estén al día. Queremos que todos los alumnos alcancen el éxito y trabajaremos muy duro para apoyarles a través del programa.'
       ],
-      pageFaqsBootcamps: true
+      pageFaqsBootcamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Cuántos alumnos hay por clase?',
       text: [
         'Apostamos por las clases con grupos reducidos de entre 6 y 12 personas, pues es muy importante dedicar tiempo individualizado y exclusivo a todos y cada uno de los alumnos. Esto es así, sobretodo, en la semana de proyectos, donde es clave la labor de coaching y orientación técnica por parte de los profesores para sacar adelante los trabajos de cada uno, pues van a formar parte de su portfolio final.'
       ],
-      pageFaqsBootcamps: true
+      pageFaqsBootcamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿En qué idioma se imparten las clases?',
       text: [
         'Aunque las clases se adaptan a las necesidades de cada grupo de alumnos, los materiales utilizados durante todo el programa son 100% en inglés.'
       ],
-      pageFaqsBootcamps: true
+      pageFaqsBootcamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿En cuántos proyectos y ejercicios trabajaré durante el curso?',
       text: [
         'Esto variará según el programa. Pero como tenemos un plan de estudios basado en proyectos, ¡te garantizamos que comenzarás a codificar desde el primer día! A lo largo del bootcamp de codificación, desarrollarás más de 15 prácticas tecnológicas y 4 proyectos reales.'
       ],
-      pageFaqsBootcamps: true
+      pageFaqsBootcamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Cuándo es la graduación?',
@@ -2037,63 +2113,99 @@ export const I18N = {
         'El último día del bootcamp, llevaremos a cabo una ceremonia de graduación para todos los alumnos. Este evento está destinado a celebrar los logros, perseverancia y crecimiento profesional. Después de meses de codificación, es un soplo de aire fresco y el momento idóneo para dar el salto al mercado laboral, que es un nuevo desafío en sí mismo. El día de la graduación se llevará a cabo durante la última semana del bootcamp.',
         'Los alumnos tendrán la oportunidad de mostrar los proyectos que han construido desde cero durante el curso frente a sus compañeros de clase, amigos, familiares e invitados especiales como empresas reputadas en busca de talento.'
       ],
-      pageFaqsBootcamps: true
+      pageFaqsBootcamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Hay un examen final?',
       text: [
         'No. Lo que sí realizarás será un proyecto final que desarrollarás a lo largo de todo el bootcamp.'
       ],
-      pageFaqsBootcamps: true
+      pageFaqsBootcamps: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Ofrecen opciones de financiación?',
       text: [
         'En Reboot Academy estamos comprometidos a ofrecer la mayor ayuda posible para que todos los candidatos puedan convertirse en alumnos de nuestros cursos. Nos hemos asociado con instituciones financieras de alto nivel para ofrecer a los candidatos calificados préstamos con tasas de interés muy bajas.'
       ],
-      pageFaqsFinancing: true
+      pageFaqsFinancing: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Ofrecen becas?',
       text: [
         'Sí. Reboot Academy cree que todo el mundo debe tener acceso a cursos del más alto nivel educativo en el planeta. Por eso ofrecemos becas generales de apoyo económico, y a veces, muchas empresas deciden invertir en la formación de Reboot Academy y ofrecemos becas especiales. ¡Infórmate de las becas que hay actualmente y hazte con la tuya!'
       ],
-      pageFaqsFinancing: true
+      pageFaqsFinancing: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Puedo solicitar más de una beca?',
       text: [
         'Sí puedes solicitar más de una beca, pero estas no serán acumulables. Debido a la financiación limitada en nuestro fondo de becas, los estudiantes están limitados a una beca por persona.'
       ],
-      pageFaqsFinancing: true
+      pageFaqsFinancing: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Cuándo es el plazo de presentación de becas?',
       text: [
         'Debido a la alta demanda y la financiación limitada, alentamos a los estudiantes a solicitar sus becas lo antes posible.'
       ],
-      pageFaqsFinancing: true
+      pageFaqsFinancing: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: 'Si me otorgan una beca, ¿cómo la recibiré?',
       text: [
         'Nuestro departamento de contabilidad deducirá directamente su beca del pago total de la matrícula.'
       ],
-      pageFaqsFinancing: true
+      pageFaqsFinancing: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Cuándo debo pagar la matrícula?',
       text: [
         'Las cantidades y fechas de pago variarán según el programa. Ten en cuenta que para todos los bootcamps, el primer pago del depósito es lo que desbloquea el prework antes de comenzar el curso.'
       ],
-      pageFaqsFinancing: true
+      pageFaqsFinancing: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Cómo crearé mi red de contactos profesional?',
       text: [
         'Tus objetivos son nuestros también. Es por eso por lo que hemos construido una red de empresas colaboradoras tanto locales como internacionales, así como seleccionadores técnicos, que se asegurarán de que recibas una gran variedad de oportunidades laborales al finalizar el curso.'
       ],
-      pageFaqsCurriculum: true
+      pageFaqsCurriculum: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '13 o 20  semanas es muy poco tiempo, ¿cuánto aprenderé realmente?',
@@ -2101,7 +2213,11 @@ export const I18N = {
         'Podemos decir que, al principio, casi todos nuestros alumnos dudan de lo que pueden lograr al final del programa. Sin embargo, a medida que avanza el bootcamp, nuestros estudiantes ganan confianza rápidamente a medida que se ven resolviendo problemas reales, creando aplicaciones web avanzadas y pensando como verdaderos desarrolladores de software.',
         'Si dedicas el tiempo, trabajas duro y estás absolutamente hambriento por aprender y desarrollarte personal y profesionalmente, te garantizamos que encontrarás el éxito dentro del bootcamp que elijas.'
       ],
-      pageFaqsCurriculum: true
+      pageFaqsCurriculum: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Qué tipo de proyectos desarrollan los estudiantes?',
@@ -2109,7 +2225,11 @@ export const I18N = {
         'Animamos a los alumnos a que presenten ideas de proyectos porque generalmente trabajan más duro en las cosas que les apasiona. Si no tienes una idea, no te preocupes. Te ayudaremos a decidir una.',
         'Cada proyecto se revisa para garantizar que no sea demasiado fácil ni demasiado difícil, y que refleje adecuadamente lo que vas a aprender. Cada proyecto se construirá en aproximadamente una semana, desde la etapa de diseño / maquetación y escalar la base de datos, hasta conectar el back-end para una funcionalidad completa.'
       ],
-      pageFaqsCurriculum: true
+      pageFaqsCurriculum: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Ofrecen apoyo después de finalizar el bootcamp?',
@@ -2117,49 +2237,77 @@ export const I18N = {
         'Nuestro equipo se asegurará de que tengas un currículum digno de ver, desarrollaremos tu propia marca personal y la trabajaremos con tus perfiles en redes sociales. Esto implica también identificar qué puestos y empresas se alinean con el trabajo con el que sueñas. ¿Quieres unirte a una empresa local o formar parte de un gran equipo? ¿Quieres trabajar en remoto y ser un nómada digital? ¿Preparado para ir a Asia? ¡Estamos contigo!',
         'Tras finalizar el bootcamp recibirás consejos prácticos sobre cómo aprovechar tu propia red social y construir relaciones fuertes y duraderas que te acompañarán toda la vida. Ya sea en persona o de forma remota, para prepararse una entrevista o para impulsar un negocio, todos nuestros alumnos tienen acceso a nuestros servicios de apoyo profesional.'
       ],
-      pageFaqsGeneral: true
+      pageFaqsGeneral: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Cuánto tardaré después del bootcamp en conseguir trabajo?',
       text: [
         'Esto depende de cada uno. Sin embargo, en general, se estima que de dos a tres meses es lo que se puede tardar en encontrar un trabajo dentro del sector después del bootcamp. Este tiempo es el considerado necesario para generar o mejorar el CV, para iniciar el contacto con la red profesional creada durante el bootcamp para concertar entrevistas, seguir practicando para mejorar lo aprendido, etc.'
       ],
-      pageFaqsGeneral: true
+      pageFaqsGeneral: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Ofrecen bootcamps a tiempo parcial?',
       text: [
         '¡Sí! Ofrecemos bootcamps a tiempo parcial como alternativa al full-time, porque entendemos que muchas personas tienen que compaginar sus estudios con otras responsabilidades. Estos son: Full-Stack Web Developer, Data Scientist, Marketing Growth Haching, UX/UI Design.'
       ],
-      pageFaqsGeneral: true
+      pageFaqsGeneral: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿De qué van las masterclasses?',
       text: [
         'Hemos alineado un impresionante grupo de ponentes, líderes de tecnología en empresas punteras, que vendrán al campus para enseñarte lo que significa trabajar en tecnología de verdad. #SinFiltros #SinRollos Aprenderás cómo trabajan desarrolladores tanto en sociedades multinacionales como en startups distribuidas, cómo es un día típico para sus ingenieros o qué buscan estas empresas en desarrolladores que entran al mercado.'
       ],
-      pageFaqsGeneral: true
+      pageFaqsGeneral: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Existe un código de conducta para alumnos y staff?',
       text: [
         'Sí. Existen unas normas que se deben cumplir para una buena convivencia entre alumnos, staff, y resto de personas del edificio.'
       ],
-      pageFaqsGeneral: true
+      pageFaqsGeneral: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Qué es Reboot Academy?',
       text: [
         'Reboot Academy imparte un bootcamp de programación único en el mundo, que integra Tecnología, Diseño y Negocio de forma holística. Es el primer bootcamp de Canarias con alcance mundial. Mediante un programa intensivo y multidisciplinar, tiene como objetivo formar a personas con talento y convertirlos en los programadores del futuro.'
       ],
-      pageFaqsReboot: true
+      pageFaqsReboot: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Por qué nace Reboot Academy?',
       text: [
         'Tras más de 20 años dirigiendo equipos tecnológicos en multinacionales y startups de Europa y Asia, el director de Reboot Academy, Fer Martín, ha podido ver como hay un mercado que demanda cada vez más puestos tecnológicos, con profesiones de prestigio con sueldos por encima de la media. Por eso nace Reboot Academy, para formar los que serán los desarrolladores más demandados del futuro, capaces de trabajar en remoto para empresas internacionales.'
       ],
-      pageFaqsReboot: true
+      pageFaqsReboot: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Son necesarios conocimientos previos?',
@@ -2167,7 +2315,11 @@ export const I18N = {
         'Se asumirá que los alumnos tienen conocimientos básicos de SEO y SEM, así como experiencia básica con las herramientas Google Analytics, Google Ads, Facebook Ads, Search Console y alguna otra específica (Semrush, Ahrefs, Sistrix, Screaming frog, etc).',
         'Además, se necesita experiencia previa en desarrollo de campañas de Marketing Digital.'
       ],
-      pageGrowth: true
+      pageGrowth: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Necesito tener algo instalado en el ordenador?',
@@ -2175,21 +2327,33 @@ export const I18N = {
         'Se utilizará el navegador Chrome y otro con base Chromium para la instalación de extensiones.',
         'Se trabajará sobre herramientas en la nube sin necesidad de tener software de terceros instalados en el equipo.'
       ],
-      pageGrowth: true
+      pageGrowth: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Será un curso práctico o teórico?',
       text: [
         'El powercamp tendrá un modelo híbrido. El objetivo será que aprendan y para ello lo mejor es practicar y aplicar los conceptos, partiendo inicialmente de una parte teórica que permita conocer las bases fundamentales.'
       ],
-      pageGrowth: true
+      pageGrowth: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     },
     {
       title: '¿Se realizará algún proyecto final?',
       text: [
         'El alumno podrá trabajar sobre un proyecto propio si así lo desea, pero el curso se centrará en trabajar sobre diferentes casos prácticos y escenarios para tener una visión más global.'
       ],
-      pageGrowth: true
+      pageGrowth: true,
+      pageBootcampFS: true,
+      pageHome: true,
+      pageBootcampSCE: true,
+      pageBootcampUXUI: true
     }
   ]
 
