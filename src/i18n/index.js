@@ -1317,6 +1317,10 @@ export const I18N = {
             name: 'emc'
           },
           {
+            logo: '/team/logos/fer-habbitzz.jpg',
+            name: 'habbitzz'
+          },
+          {
             logo: '/team/logos/fer-ga.jpeg',
             name: 'ga'
           },
@@ -1461,6 +1465,14 @@ export const I18N = {
             name: 'microsoft'
           },
           {
+            logo: '/team/logos/alecabrera-windelivery.jpg',
+            name: 'windelivery'
+          },
+          {
+            logo: '/team/logos/alecabrera-cabreramc.jpg',
+            name: 'cabreramc'
+          },
+          {
             logo: '/team/logos/alecabrera-cisco.png',
             name: 'cisco'
           },
@@ -1509,6 +1521,10 @@ export const I18N = {
             name: 'axa'
           },
           {
+            logo: '/team/logos/antonio-astra.jpg',
+            name: 'astra'
+          },
+          {
             logo: '/team/logos/antonio-kraft.png',
             name: 'kraft'
           },
@@ -1547,6 +1563,14 @@ export const I18N = {
           {
             logo: '/team/logos/fermin-mit.png',
             name: 'mit'
+          },
+          {
+            logo: '/team/logos/fermin-evm.jpg',
+            name: 'evm'
+          },
+          {
+            logo: '/team/logos/fermin-idda.jpg',
+            name: 'idda'
           },
           {
             logo: '/team/logos/fermin-alisio.png',
@@ -1651,36 +1675,28 @@ export const I18N = {
             name: 'reboot'
           },
           {
-            logo: '/team/logos/silvia-slv.png',
-            name: 'slv'
+            logo: '/team/logos/arantza-mitto.jpg',
+            name: 'mitto'
           },
           {
-            logo: '/team/logos/silvia-guindastudio.png',
+            logo: '/team/logos/arantza-guindastudio.jpg',
             name: 'guindastudio'
           },
           {
-            logo: '/team/logos/silvia-nomo.png',
-            name: 'nomo'
-          },
-          {
-            logo: '/team/logos/silvia-innocells.png',
+            logo: '/team/logos/arantza-innocells.jpg',
             name: 'innocells'
           },
           {
-            logo: '/team/logos/silvia-thewallery.png',
-            name: 'thewallery'
-          },
-          {
-            logo: '/team/logos/silvia-privalia.png',
+            logo: '/team/logos/arantza-privalia.jpg',
             name: 'privalia'
           },
           {
-            logo: '/team/logos/silvia-tedxyouth.png',
-            name: 'tedxyouth'
+            logo: '/team/logos/arantza-eunoia.jpg',
+            name: 'eunoia'
           },
           {
-            logo: '/team/logos/silvia-elisava.png',
-            name: 'elisava'
+            logo: '/team/logos/arantza-kingeclient.jpg',
+            name: 'kingeclient'
           }
         ],
         tags: ['instructor', 'design'],
@@ -1704,36 +1720,24 @@ export const I18N = {
             name: 'reboot'
           },
           {
-            logo: '/team/logos/silvia-slv.png',
-            name: 'slv'
+            logo: '/team/logos/ivan-mitto.jpg',
+            name: 'mitto'
           },
           {
-            logo: '/team/logos/silvia-guindastudio.png',
-            name: 'guindastudio'
-          },
-          {
-            logo: '/team/logos/silvia-nomo.png',
-            name: 'nomo'
-          },
-          {
-            logo: '/team/logos/silvia-innocells.png',
+            logo: '/team/logos/ivan-innocells.jpg',
             name: 'innocells'
           },
           {
-            logo: '/team/logos/silvia-thewallery.png',
-            name: 'thewallery'
+            logo: '/team/logos/ivan-telenom.jpg',
+            name: 'telenom'
           },
           {
-            logo: '/team/logos/silvia-privalia.png',
-            name: 'privalia'
+            logo: '/team/logos/ivan-billy.jpg',
+            name: 'billy'
           },
           {
-            logo: '/team/logos/silvia-tedxyouth.png',
+            logo: '/team/logos/ivan-tedxyouth.jpg',
             name: 'tedxyouth'
-          },
-          {
-            logo: '/team/logos/silvia-elisava.png',
-            name: 'elisava'
           }
         ],
         tags: ['instructor', 'design'],
@@ -1802,28 +1806,8 @@ export const I18N = {
             name: 'reboot'
           },
           {
-            logo: '/team/logos/bentagai-bioderma.png',
-            name: 'bioderma'
-          },
-          {
-            logo: '/team/logos/bentagai-dbarcelona.png',
-            name: 'diputación barcelona'
-          },
-          {
-            logo: '/team/logos/bentagai-fjb.png',
-            name: 'fundacion jaume bofill'
-          },
-          {
-            logo: '/team/logos/bentagai-labasad.png',
-            name: 'labasad'
-          },
-          {
-            logo: '/team/logos/bentagai-pajara.png',
-            name: 'pajara'
-          },
-          {
-            logo: '/team/logos/bentagai-uterque.png',
-            name: 'uterqüe'
+            logo: '/team/logos/ira-complutense.jpg',
+            name: 'universidad complutense'
           }
         ],
         tags: ['instructor', 'tech'],
@@ -1848,28 +1832,8 @@ export const I18N = {
             name: 'reboot'
           },
           {
-            logo: '/team/logos/bentagai-bioderma.png',
-            name: 'bioderma'
-          },
-          {
-            logo: '/team/logos/bentagai-dbarcelona.png',
-            name: 'diputación barcelona'
-          },
-          {
-            logo: '/team/logos/bentagai-fjb.png',
-            name: 'fundacion jaume bofill'
-          },
-          {
-            logo: '/team/logos/bentagai-labasad.png',
-            name: 'labasad'
-          },
-          {
-            logo: '/team/logos/bentagai-pajara.png',
-            name: 'pajara'
-          },
-          {
-            logo: '/team/logos/bentagai-uterque.png',
-            name: 'uterqüe'
+            logo: '/team/logos/yeray-ministeriodefensa.jpg',
+            name: 'minnisterio de defensa'
           }
         ],
         tags: ['instructor', 'tech'],
@@ -1895,28 +1859,12 @@ export const I18N = {
             name: 'reboot'
           },
           {
-            logo: '/team/logos/bentagai-bioderma.png',
-            name: 'bioderma'
+            logo: '/team/logos/maica-ceperic.jpg',
+            name: 'ceperic'
           },
           {
-            logo: '/team/logos/bentagai-dbarcelona.png',
-            name: 'diputación barcelona'
-          },
-          {
-            logo: '/team/logos/bentagai-fjb.png',
-            name: 'fundacion jaume bofill'
-          },
-          {
-            logo: '/team/logos/bentagai-labasad.png',
-            name: 'labasad'
-          },
-          {
-            logo: '/team/logos/bentagai-pajara.png',
-            name: 'pajara'
-          },
-          {
-            logo: '/team/logos/bentagai-uterque.png',
-            name: 'uterqüe'
+            logo: '/team/logos/maica-ulpgc.jpg',
+            name: 'ulpgc'
           }
         ],
         tags: ['marketing'],
@@ -1937,28 +1885,20 @@ export const I18N = {
             name: 'reboot'
           },
           {
-            logo: '/team/logos/bentagai-bioderma.png',
-            name: 'bioderma'
+            logo: '/team/logos/rut-curcuma.jpg',
+            name: 'curcuma'
           },
           {
-            logo: '/team/logos/bentagai-dbarcelona.png',
-            name: 'diputación barcelona'
+            logo: '/team/logos/rut-universitybirmingham.jpg',
+            name: 'university college birmingham'
           },
           {
-            logo: '/team/logos/bentagai-fjb.png',
-            name: 'fundacion jaume bofill'
+            logo: '/team/logos/rut-laspalmas.jpg',
+            name: 'las palmas'
           },
           {
-            logo: '/team/logos/bentagai-labasad.png',
-            name: 'labasad'
-          },
-          {
-            logo: '/team/logos/bentagai-pajara.png',
-            name: 'pajara'
-          },
-          {
-            logo: '/team/logos/bentagai-uterque.png',
-            name: 'uterqüe'
+            logo: '/team/logos/rut-brotheradschool.jpg',
+            name: 'brother ad school'
           }
         ],
         tags: ['hiring', 'marketing'],
