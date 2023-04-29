@@ -134,47 +134,46 @@ export default function Footer () {
         <div className='pt-6 pb-3 text-center text-black font-bold'>
           Project Supported by
         </div>
-        <div className='wrapper md:w-4/5 py-6 flex items-center justify-between flex-wrap gap-6 md:gap-14'>
+        <div className='wrapper md:w-4/5 py-6 flex items-center justify-around flex-wrap gap-6 md:gap-x-10'>
           <a href="https://www.archipelagonext.com/" target='_blank'>
-            <img src="/logo_archipelago.webp" className={ logosCss } />
+            <img src="/logo_archipelago.webp" alt="Archipelago Next" className={ logosCss } />
           </a>
 
           <a href="https://www.conector.com/" target='_blank'>
-            <img src="/logo_conector.png" className={ logosCss } />
+            <img src="/logo_conector.png" alt="Connector Startup Accelerator" className={ logosCss } />
           </a>
 
           <a href="https://www.canariasexcelenciatecnologica.com/" target='_blank'>
-            <img src="/logo_cluster.webp" className={ logosCss } />
+            <img src="/logo_cluster.webp" alt="Cluster Canarias Excelencia Tecnológica" className={ logosCss } />
           </a>
 
           <a href="http://www.eun.org/" target='_blank'>
-            <img src="/logo_european_schoolnet.png" className={ logosCss } />
+            <img src="/logo_european_schoolnet.png" alt="European SchoolNet" className={ logosCss } />
           </a>
 
           <a href="https://www.impactedtech.eu/impact-edtech/" target='_blank'>
-            <img src="/logo_impactEdTech.png" className={ logosCss } />
+            <img src="/logo_impactEdTech.png" alt="Impact EdTech Accelerator" className={ logosCss } />
           </a>
 
           <a href="https://www.sepe.es/HomeSepe" target='_blank'>
-            <img src="/logo_sepe.png" className={ logosCss } />
+            <img src="/logo_sepe.png" alt="SEPE" className={ logosCss } />
           </a>
 
           <a href="https://www.gobiernodecanarias.org/empleo/sce/principal/index.html" target='_blank'>
-            <img src="/logo_sce.jpeg" className={ logosCss } />
+            <img src="/logo_sce.jpeg" alt="Gobierno de Canarias" className={ logosCss } />
           </a>
 
           <a href="https://proexca.es/en/" target='_blank'>
-            <img src="/logo-proexca.png" className={ logosCss } />
+            <img src="/logo-proexca.png" alt="Proexca" className={ logosCss } />
           </a>
 
           <a href="https://cabildo.grancanaria.com/" target='_blank'>
-            <img src="/logo_cabildo_gc.png" className={ logosCss } />
+            <img src="/logo_cabildo_gc.png" alt="Cabildo de Gran Canaria" className={ logosCss } />
           </a>
 
           <a href="https://www.spegc.org/en/" target='_blank'>
-            <img src="/logo_spegc.png" className={ logosCss } />
+            <img src="/logo_spegc.png" alt="SPEGC" className={ logosCss } />
           </a>
-
         </div>
       </div>
     </footer >
