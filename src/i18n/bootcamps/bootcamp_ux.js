@@ -10,6 +10,7 @@ const bootcamp = {
   url: 'digital-product-design',
   mode: 'Streaming / Flipped-Classroom',
   duration: '6 meses',
+  imgSrc: '/page_header1.jpeg',
   hours: 'Martes (entrega) - Jueves 6pm-7pm ',
   description: 'Formación orientada a diseñadores, desarrolladores, product managers, profesionales del marketing, fundadores, emprendedores o CEOs que están creando o quieren mejorar sus productos o servicios, y personas interesadas en procesos con Design Thinking',
   gratis: false,

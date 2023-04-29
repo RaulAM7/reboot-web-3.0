@@ -16,7 +16,10 @@ export default function Curso ({ params }) {
         <TopHeader
           {...I18N.curso.heading}
           titleWhite={ course.title }
-          courseMode={ course.mode }/>
+          courseMode={course.mode}
+          imgSrcArr={course.imgSrcArr}
+          imgSrc={course.imgSrc}
+        />
       )}
       <CourseInfo course={course} />
       <CourseUpcoming title={I18N.curso.upcoming.title} course={course} />

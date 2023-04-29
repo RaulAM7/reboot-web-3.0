@@ -7,6 +7,7 @@ const bootcamp = {
       end: '7 Febrero 2024'
     }
   ],
+  imgSrc: '/page_header1.jpeg',
   url: 'full-stack-mobile',
   mode: 'Full-time / Presencial',
   duration: '21 semanas / 672 horas',

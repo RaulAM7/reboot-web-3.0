@@ -12,6 +12,7 @@ const bootcamp = {
       end: '09 Mayo 2024'
     }
   ],
+  imgSrc: '/page_header1.jpeg',
   url: 'full-stack',
   faq_key: 'pageBootcamps',
   mode: 'Part-time / Streaming',

@@ -14,7 +14,7 @@ export default function TeacherCard ({ name, info, photoUrl, linkedinUrl }) {
       </div>
 
       {/* Name, description */}
-      <div className='md:h-16 text-black text-3xl font-extrabold my-2'>{name}</div>
+      <div className='md:h-8 text-black text-3xl font-extrabold my-2'>{name}</div>
       <div className='grow'>
         {info &&
           <div className='text-black text-sm md:text-base font-light pt-2'>{info}</div>

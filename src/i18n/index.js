@@ -114,8 +114,7 @@ export const I18N = {
   curso: {
     heading: {
       titleBlue: 'Bootcamp',
-      buttonText: 'Descargar programa',
-      imgSrc: '/page_header1.jpeg'
+      buttonText: 'Descargar programa'
     },
     upcoming: {
       title: 'Próximas ediciones'

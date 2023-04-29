@@ -14,6 +14,7 @@ const team = {
       name: 'Romina Ojeda',
       position: 'Co-Fundadora y Directora',
       img: '/team/romi2.jpeg',
+      summary: 'Romina cuenta con una amplia trayectoria en el mundo del marketing y ventas, gestión de grandes cuentas, consultora y emprendedora. Ha participado en lanzamientos de productos y servicios médicos y tecnológicos. También es mentora en el programa Inspira STEAM Canarias, acompañando a estudiantes interesados en carreras STEAM para que encuentren su pasión sin estereotipos de género.',
       info: [
         'Tras 12 años de experiencia en el mundo del marketing y ventas, ha sido gestora de grandes cuentas, consultora, formadora de equipos, emprendedora y ha participado en multitud de lanzamientos para productos y servicios médicos y tecnológicos.',
         'Asimismo, es mentora en Inspira STEAM Canarias, un programa en el que los estudiantes reciben 6 sesiones de acompañamiento por mentoras que tienen profesiones STEAM(Science, Tecnology, Engineer, Arts o Math), con el objetivo de crear un espacio de reflexión y acompañamiento para alentar a los chicos y chicas a estudiar la profesión que les apasione con independencia de los sesgo de género o estereotipos.',
@@ -46,7 +47,10 @@ const team = {
         }
       ],
       tags: ['management', 'founder', 'marketing & admissions'],
-      linkedinUrl: 'https://www.linkedin.com/in/romina-ojeda-brito/'
+      linkedinUrl: 'https://www.linkedin.com/in/romina-ojeda-brito/',
+      courses: {
+        'summer-codecamp': true
+      }
     },
     {
       name: 'Fer Martín',
@@ -105,6 +109,7 @@ const team = {
       linkedinUrl: 'https://www.linkedin.com/in/fermartin/',
       courses: {
         'full-stack': true,
+        'summer-codecamp': true,
         'full-stack-mobile': true
       }
     },
@@ -137,6 +142,7 @@ const team = {
       linkedinUrl: 'https://www.linkedin.com/in/alvaro-garc%C3%ADa-fern%C3%A1ndez-94837710/',
       courses: {
         'full-stack': true,
+        'summer-codecamp': true,
         'full-stack-mobile': true
       }
     },
@@ -169,6 +175,7 @@ const team = {
       linkedinUrl: 'https://www.linkedin.com/in/juan-antonio-leon-ojeda/',
       courses: {
         'full-stack': true,
+        'summer-codecamp': true,
         'full-stack-mobile': true
       }
     },
@@ -195,7 +202,8 @@ const team = {
       linkedinUrl: 'https://www.linkedin.com/in/iratze-eizaguirre/',
       courses: {
         'full-stack': true,
-        'full-stack-mobile': true
+        'full-stack-mobile': true,
+        'summer-codecamp': true
       }
     },
     {
@@ -221,6 +229,7 @@ const team = {
       linkedinUrl: 'https://www.linkedin.com/in/yeraype%C3%B1ate/',
       courses: {
         'full-stack': true,
+        'summer-codecamp': true,
         'full-stack-mobile': true
       }
     },
@@ -249,7 +258,10 @@ const team = {
         }
       ],
       tags: ['marketing & admissions'],
-      linkedinUrl: 'https://www.linkedin.com/in/maica-a-57a041186/'
+      linkedinUrl: 'https://www.linkedin.com/in/maica-a-57a041186/',
+      courses: {
+        'summer-codecamp': true
+      }
     },
     {
       name: 'Rut Sananes',
@@ -283,6 +295,9 @@ const team = {
         }
       ],
       tags: ['marketing & admissions'],
+      courses: {
+        'summer-codecamp': true
+      },
       linkedinUrl: 'https://www.linkedin.com/in/rutsananeszrihen/'
     },
     {

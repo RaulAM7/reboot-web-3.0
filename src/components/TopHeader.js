@@ -64,7 +64,7 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, im
 
           {/* IMAGE CAROUSEL */}
           {imgSrcArr?.length > 0 &&
-            <div className='w-[100%] max-lg:h-[250px]'>
+            <div className='w-[100%] max-lg:h-[200px] lg:h-[200px]'>
               <ImageCarousel images={imgSrcArr} />
             </div>
           }

@@ -43,7 +43,7 @@ export default function ImageCarousel ({ images }) {
   return (
     <>
       <div
-        className="relative h-[250px] md:h-[440px] lg:h-[430px]"
+        className="relative h-[240px] md:h-[340px] lg:h-[400px]"
         style={{
           backgroundImage: `url(${images[index]})`,
           backgroundSize: 'cover',
