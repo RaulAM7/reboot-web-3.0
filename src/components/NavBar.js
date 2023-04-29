@@ -34,7 +34,7 @@ export default function NavBar ({ hidden, dark }) {
                 <Link href="/">
                   <Image
                     className="block h-8 w-auto"
-                    src="/logo_reboot.svg"
+                    src="/logo_reboot2.svg"
                     height="50"
                     width="200"
                     priority

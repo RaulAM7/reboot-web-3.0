@@ -3,7 +3,7 @@
 
 import TopHeader from '@/components/TopHeader'
 import TeamCard from '@/components/TeamCard'
-import { I18N, classNames, capitalize, shuffle } from '@/i18n'
+import { I18N, classNames, capitalize } from '@/i18n'
 import { useState } from 'react'
 import { v4 as id } from 'uuid'
 
@@ -27,7 +27,6 @@ function getUniqueTags(objects) {
     }))
   ]
 }
-Array.prototype.shuffle = shuffle
 
 export default function Team () {
   const members = I18N.team.members
@@ -95,7 +94,6 @@ export default function Team () {
                   ))
                 : members
                   .filter(member => member.tags?.includes(tabs[filter].name))
-                  .shuffle()
                   .map(member => (
                     <TeamCard key={id()} {...member} />
                   ))

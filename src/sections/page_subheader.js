@@ -1,6 +1,25 @@
-import Button from '@/components/Button.js'
+'use client'
 
-export default function PageSubHeader ({ title, text, button }) {
+import Button from '@/components/Button.js'
+import Link from 'next/link'
+import { useEffect, useState } from 'react'
+import { v4 as id } from 'uuid'
+
+export default function PageSubHeader ({ title, text, button, photos }) {
+  const [photoIdx, setPhotoIdx] = useState(0)
+
+  useEffect(() => {
+    if (photos.length > 1) {
+      const interval = setInterval(() => {
+        setPhotoIdx((prevPhotoIdx) => (prevPhotoIdx === photos.length - 1 ? 0 : prevPhotoIdx + 1))
+      }, 1000)
+
+      return () => {
+        clearInterval(interval)
+      }
+    }
+  }, [photos])
+
   return (
     <div className="bg-white w-full">
       <div className="wrapper flex flex-col lg:flex-row lg:h-[600px]">
@@ -19,18 +38,31 @@ export default function PageSubHeader ({ title, text, button }) {
               { text }
             </p>
             <div className="mt-10 flex items-center gap-x-6">
-              <Button text={ button }></Button>
+              <Link href={button.url}>
+                <Button text={button.text}></Button>
+              </Link>
             </div>
           </div>
         </div>
 
         {/* IMAGE RIGHT */}
-        <div className="w-[100%] max-lg:h-[250px] lg:flex-1" style={{
-          backgroundImage: 'url(/page_header1.jpeg)',
-          backgroundSize: 'cover',
-          backgroundPosition: 'center'
-        }}>
-        </div>
+        {photos.map((photo, idx) => (
+          <div
+            key={id()}
+            className={
+              `w-[100%] max-lg:h-[250px] lg:flex-1 lg:-mr-8 ${
+                photoIdx === idx
+                ? 'block'
+                : 'hidden'
+              }`
+            }
+            style={{
+              backgroundImage: `url(/${photo})`,
+              backgroundSize: 'cover',
+              backgroundPosition: 'center'
+            }}>
+          </div>
+        ))}
       </div>
     </div>
   )

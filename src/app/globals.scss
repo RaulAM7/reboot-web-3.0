@@ -30,9 +30,13 @@ body, html {
 .gradient-vert {
   background: linear-gradient(180deg, hsl(174 56% 4%) 0%, rgba(10, 66, 62, 1) 100%);
 }
+
+@font-face {
+  font-family: 'PP Neue Machina';
+  src: url('/fonts/PPNeueMachina-InktrapUltrabold.otf');
+}
 .font-nueu-machina {
   font-family: 'PP Neue Machina';
-  src: url('/fonts/PPNeueMachina-PlainUltrabold.otf');
   font-weight: 800;
 }
 
@@ -99,4 +103,8 @@ body, html {
 
 .thanks-container {
   height: calc(100vh - 607px);
+}
+
+.hover-block {
+ @apply hover:bg-gray-800 hover:text-white border-l-8 border-l-transparent hover:border-l-primary;
 }
