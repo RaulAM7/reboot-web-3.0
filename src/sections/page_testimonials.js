@@ -42,7 +42,7 @@ export default function PageTestimonials ({ testimonials }) {
               <p className='font-light'>{testimonial.position}</p>
             </div>
 
-            <div className='md:basis-8/12 lg:basis-7/12 font-light text-sm'>
+            <div className='md:basis-8/12 lg:basis-7/12 font-light text-sm text-justify'>
               <p>{testimonial.testimony}</p>
             </div>
           </div>

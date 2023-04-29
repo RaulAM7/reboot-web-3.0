@@ -8,7 +8,7 @@ export default function CursosCompanies () {
     <>
       <Heading text={ I18N.cursos.companies.title } />
       <div className='wrapper mb-6'>
-        <AnimatedCarousel items={ I18N.hiringPartners } />
+        <AnimatedCarousel items={ I18N.hiringPartners.logos } />
       </div>
     </>
   )

@@ -21,7 +21,7 @@ export default function PageHeader ({ title, text, button1, button2, image1, ima
             {text && text.map(p =>
               <h2
                 key={id()}
-                className='text-md md:text-lg mt-6 mr-14 font-thin'>
+                className='text-md md:text-lg mt-6 mr-14 font-thin text-justify'>
                 {p}
               </h2>
             )}

@@ -34,7 +34,7 @@ export default function PageSubHeader ({ title, text, button, photos }) {
               text-4xl sm:text-5xl">
               { title }
             </h1>
-            <p className="mt-6 text-lg leading-7 text-gray-600">
+            <p className="mt-6 text-lg leading-7 text-gray-600 text-justify mr-6">
               { text }
             </p>
             <div className="mt-10 flex items-center gap-x-6">

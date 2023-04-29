@@ -19,7 +19,7 @@ export default function Home () {
       <PageTestimonials testimonials={I18N.testimonials} />
       <PageWhyReboot />
       <PageRebootVideo />
-      <PageHiringPartners {...home.hiringPartners} />
+      <PageHiringPartners {...I18N.hiringPartners} />
 
       <div className='relative w-full h-80 md:h-[400px] lg:h-[500px]'>
         <Image
