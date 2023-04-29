@@ -17,7 +17,7 @@ import CheckboxInput from '@/components/CheckboxInput'
 import Link from 'next/link'
 
 export default function ApplyForm () {
-  const courses = I18N.bootcamps.courses
+  const courses = I18N.bootcamps
 
   const [bootcamp, setBootcamp] = useState(false)
   const [selectedBootcamp, setSelectedBootcamp] = useState(null)
