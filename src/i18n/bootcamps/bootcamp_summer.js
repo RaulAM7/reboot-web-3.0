@@ -4,19 +4,23 @@ const bootcamp = {
     {
       title: 'Junio 2023',
       start: '26 Junio',
-      end: '14 Julio'
+      end: '14 Julio',
+      activeKey: 56,
+      stageKey: 453
     },
     {
       title: 'Julio 2023',
       start: '17 Julio',
-      end: '04 Agosto'
+      end: '04 Agosto',
+      activeKey: 56,
+      stageKey: 454
     }
   ],
   imgSrcArr: [
-    '/offices.png',
-    '/summer1.png',
     '/summer2.jpeg',
+    '/offices.png',
     '/summer3.jpeg',
+    '/summer1.png',
     '/summer4.jpeg',
     '/summer5.jpeg'
   ],

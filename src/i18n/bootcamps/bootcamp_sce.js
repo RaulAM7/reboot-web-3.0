@@ -4,7 +4,9 @@ const bootcamp = {
     {
       title: 'Junio 2023',
       start: '30 Junio 2023',
-      end: '7 Febrero 2024'
+      end: '7 Febrero 2024',
+      activeKey: 37,
+      stageKey: 378
     }
   ],
   imgSrc: '/page_header1.jpeg',
