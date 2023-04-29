@@ -6,7 +6,7 @@ import Button from '@/components/Button'
 import NavBar from '@/components/NavBar'
 
 function Cookies () {
-  const cookies = I18N.pages.legal.cookies
+  const cookies = I18N.legal.cookies
 
   return (
     <>

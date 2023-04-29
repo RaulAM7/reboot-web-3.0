@@ -8,7 +8,7 @@ import CourseLogos from '@/sections/course_logos'
 import CourseFAQ from '@/sections/course_faq'
 
 export default function Curso ({ params }) {
-  const [course] = I18N.bootcamps.courses.filter((c) => c.url === params.course)
+  const [course] = I18N.bootcamps.filter((c) => c.url === params.course)
 
   return (
     <>

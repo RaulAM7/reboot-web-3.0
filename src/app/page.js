@@ -9,7 +9,7 @@ import Image from 'next/image'
 import { I18N } from '@/i18n'
 
 export default function Home () {
-  const home = I18N.pages.home
+  const home = I18N.home
 
   return (
     <>

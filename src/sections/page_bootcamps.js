@@ -10,7 +10,7 @@ export default function PageBootcamps ({ title, masInfo, ediciones }) {
       <Heading text={title} />
 
       <div className='my-0'>
-        {I18N.bootcamps.courses.map((bootcamp, index, array) => (
+        {I18N.bootcamps.map((bootcamp, index, array) => (
           <div key={id()}
             className={`hover-block py-6
               ${array.length - 1 === index ? '' : 'border-b'}  `}

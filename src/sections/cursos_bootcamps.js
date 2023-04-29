@@ -6,7 +6,7 @@ import BootcampCard from '@/components/BootcampCard'
 import BootcampInfoCard from '@/components/BootcampInfoCard'
 
 export default function CursosBootcamps () {
-  const { courses } = I18N.bootcamps
+  const courses = I18N.bootcamps
 
   function showCourses () {
     return courses.map((c, idx) => (

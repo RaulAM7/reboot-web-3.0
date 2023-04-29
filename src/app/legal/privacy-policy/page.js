@@ -4,7 +4,7 @@ import { I18N } from '@/i18n'
 import { v4 as id } from 'uuid'
 
 function Privacy () {
-  const privacyPolicy = I18N.pages.legal.privacy_policy
+  const privacyPolicy = I18N.legal.privacy_policy
 
   return (
     <>

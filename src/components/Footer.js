@@ -94,9 +94,9 @@ export default function Footer () {
         <div className='border-b md:border-r  border-gray-600 grow'>
           <div className='py-6 max-md:ml-4'>
             <div className='font-bold text-lg pb-2'>{I18N.footer.sitemap.title}</div>
-            {I18N.footer.sitemap.bootcamps.map(bootcamp => (
-              <Link href={bootcamp.url} key={id()} className='block font-[300] py-2  hover:text-primary border-transparent border-2 pl-3 hover:border-l-primary'>
-                {bootcamp.text}
+            {I18N.bootcamps.map(bootcamp => (
+              <Link href={'cursos/' + bootcamp.url} key={id()} className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'>
+                {bootcamp.title}
               </Link>
             ))}
           </div>
