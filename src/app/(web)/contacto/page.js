@@ -1,7 +1,10 @@
 'use client'
+
 import { useState } from 'react'
+import { useRouter } from 'next/navigation'
+import axios from 'axios'
+
 import FormHeader from '@/sections/form_header'
-import ThanksHeader from '@/sections/thanks_header'
 import NavBar from '@/components/NavBar'
 import Button from '@/components/Button'
 import TextInput from '@/components/TextInput'
@@ -12,6 +15,7 @@ import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
 
 export default function ContactForm () {
+  const router = useRouter()
   const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/34b4sc7/'
 
   const [name, setName] = useState('')
@@ -23,7 +27,6 @@ export default function ContactForm () {
   const [request, setRequest] = useState('')
   const [consent, setConsent] = useState(false)
   const [advertise, setAdvertise] = useState(false)
-  const [thanks, setThanks] = useState(false)
 
   const handleName = (e) => {
     setName(e.target.value)
@@ -70,38 +73,20 @@ export default function ContactForm () {
     setAdvertise(e.target.checked)
   }
 
-  const makeZappierRequest = (dealJson) => {
-    const request = new XMLHttpRequest()
-    return new Promise(function (resolve, reject) {
-      request.onreadystatechange = function () {
-        if (request.readyState !== 4) { return }
-        if (request.status >= 200 && request.status < 300) {
-          resolve(request)
-        } else {
-          reject(new Error({
-            status: request.status,
-            statusText: request.statusText
-          }))
-        }
-      }
-      request.open('POST', ZappierUrl, true)
-      request.send(JSON.stringify(dealJson))
-    })
-  }
-
   const validate = async () => {
     if (name && lastName && email && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent) {
-      const zappierJson = {
-        name,
-        surname: lastName,
-        email,
-        request,
-        phone: `${prefix} ${phone}`,
-        sendInfo: advertise,
-        meetReboot: `${know}`
-      }
-      await makeZappierRequest(zappierJson)
-      setThanks(true)
+      await axios.post(
+        ZappierUrl,
+        JSON.stringify({
+          name,
+          surname: lastName,
+          email,
+          request,
+          phone: `${prefix} ${phone}`,
+          sendInfo: advertise,
+          meetReboot: `${know}`
+        }))
+      router.push('/contacto/thanks')
     }
   }
 
@@ -109,7 +94,6 @@ export default function ContactForm () {
     <>
       <NavBar dark />
       {
-        !thanks &&
         <>
           <FormHeader
             title="¡Hola!"
@@ -248,15 +232,6 @@ export default function ContactForm () {
             </p>
           </div>
         </>}
-      {
-        thanks &&
-        <>
-          <ThanksHeader
-            title="¡Muchas gracias!"
-            desc="En las próximas 24 / 48 horas nuestro equipo se pondrá en contacto contigo para aclarar todas las dudas que puedas tener sobre Reboot Academy, nuestros bootcamps y contarte nuestras novedades mas recientes: nuevos cursos, becas, etc."
-          />
-        </>
-      }
     </>
   )
 }
