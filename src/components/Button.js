@@ -1,4 +1,4 @@
-export default function Button ({ className, text, light, black, secondary, handleClick }) {
+export default function Button ({ className, text, light, black, secondary, handleClick, disabled = false }) {
   if (light) {
     className += ' bg-white'
   } else if (black) {
@@ -13,6 +13,7 @@ export default function Button ({ className, text, light, black, secondary, hand
     <button
       type="button"
       className={`${className} text-center gap-x-1.5 px-3 py-2 text-sm font-semibold  shadow-sm text-black`}
+      disabled={disabled}
       onClick={handleClick}
     >
       { text }

@@ -1,8 +1,8 @@
 export default function PhoneInput ({ prefixValue, phoneValue, autofocus, validation, handlePrefixChange, handlePhoneChange }) {
   return (
     <div className="sm:col-span-3">
-      <label className="block text-xl font-bold font-medium leading-6 text-gray-900 mt-5">
-        Teléfono*
+      <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
+        Teléfono
       </label>
       <div className="mt-2 rounded-md shadow-sm flex">
         <input
@@ -20,7 +20,7 @@ export default function PhoneInput ({ prefixValue, phoneValue, autofocus, valida
           value={phoneValue}
           autoFocus={autofocus}
           className={`relative pl-3 block w-full rounded-md border-0 py-1.5 pr-10 ring-1 ring-inset focus:ring-2 focus:ring-inset sm:text-sm sm:leading-6 ${validation() ? 'text-red-900 ring-red-300 focus:ring-red-500' : 'focus:ring-primary'}`}
-          placeholder="999999999"
+          placeholder=""
           onChange={handlePhoneChange}
         />
       </div>

@@ -6,14 +6,16 @@ const bootcamp = {
       start: ' 24 Mayo 2023',
       end: '21 Diciembre 2023',
       activeKey: 50,
-      stageKey: 383
+      stageKey: 383,
+      stageSyllabus: 382
     },
     {
       title: 'Octubre 2023',
       start: '17 Octubre 2023',
       end: '09 Mayo 2024',
       activeKey: 49,
-      stageKey: 370
+      stageKey: 370,
+      stageSyllabus: 371
     }
   ],
   imgSrc: '/page_header1.jpeg',

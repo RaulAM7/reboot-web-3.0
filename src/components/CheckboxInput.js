@@ -1,6 +1,6 @@
 function CheckboxInput ({ label, value, handleChange, autofocus }) {
   return (
-    <div className="relative flex gap-x-3 ml-5">
+    <div className="relative flex gap-x-3">
       <div className="flex h-6 items-center">
         <input
           type="checkbox"
@@ -10,8 +10,8 @@ function CheckboxInput ({ label, value, handleChange, autofocus }) {
           autoFocus={autofocus}
         />
       </div>
-      <div className="text-sm leading-6">
-        <label htmlFor="consentimiento" className="font-medium text-gray-900">
+      <div className="">
+        <label htmlFor="consentimiento" className="font-medium text-xs text-gray-900">
           {label}
         </label>
       </div>

@@ -23,7 +23,10 @@ export default function CourseInfoFinanciacion ({ items }) {
           <div className="text-3xl font-bold mb-6">{items.becas.title}</div>
           <div className="text-2xl font-thin mb-4">{items.becas.text}</div>
           <div className="text-lg font-thin mb-6">{items.becas.discount}</div>
-          <Button text="Saber más" />
+          <a target='_blank'
+            href="https://bcasapp.com/escuela/reboot/17?utm_source=reboot&utm_medium=referral&utm_campaign=campa%C3%B1a-permanente">
+            <Button text="Saber más" />
+          </a>
         </div>
       </div>
     </div>

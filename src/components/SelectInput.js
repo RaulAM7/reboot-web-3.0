@@ -3,7 +3,7 @@ import { v4 as id } from 'uuid'
 export default function SelectInput ({ label, value, handleChange, options }) {
   return (
     <div className="sm:col-span-3">
-      <label className="block text-xl font-bold leading-6 text-gray-900 mt-5">
+      <label className="block text-xl leading-6 text-gray-900 mt-5">
         {label}
       </label>
       <div className="mt-2">

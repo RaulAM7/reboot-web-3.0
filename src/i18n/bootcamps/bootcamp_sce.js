@@ -6,7 +6,8 @@ const bootcamp = {
       start: '30 Junio 2023',
       end: '7 Febrero 2024',
       activeKey: 54,
-      stageKey: 422
+      stageKey: 422,
+      stageSyllabus: 421
     }
   ],
   imgSrc: '/page_header1.jpeg',
@@ -184,19 +185,6 @@ const bootcamp = {
           text: 'Prepárate para iniciar un crecimiento profesional y personal que no tiene fin. Bienvenido a una experiencia transformadora. ¡Comenzamos!'
         }
       ]
-    },
-    financiacion: {
-      photo: '/course-financiacion.png',
-      isa: {
-        title: 'ISA BCAS',
-        subtitle: 'Estudia ahora y paga después',
-        text: 'Accede a la formación del Bootcamp con Reboot Academy y no pagues nada hasta que encuentres trabajo. Bcas asume el coste total del Bootcamp, únicamente tendrás que abonar el importe de la reserva. Hasta que no trabajes no pagarás nada.'
-      },
-      becas: {
-        title: 'Becas',
-        text: 'Nuestras becas son limitadas, nuestro equipo de admisiones valorará tu candidatura.',
-        discount: 'Women in Tech: -2300€ | Enero: -1800€ | Febrero: -1600€ | Noviembre y Diciembre: -2000€'
-      }
     }
   }
 }

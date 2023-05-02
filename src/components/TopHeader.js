@@ -2,7 +2,7 @@ import ImageCarousel from './ImageCarousel'
 import Button from '@/components/Button.js'
 import NavBar from '@/components/NavBar.js'
 
-export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, imgSrc, imgSrcArr, courseMode }) {
+export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, setVisible, imgSrc, imgSrcArr, courseMode }) {
   // Main div and gradient have same height
   const fixedHeight = () => {
     return courseMode
@@ -43,7 +43,10 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, im
 
             { buttonText &&
               <div className='flex mt-6 space-between'>
-                <Button text={buttonText} className='mr-4'></Button>
+                <Button
+                  handleClick={() => setVisible(true)}
+                  text={buttonText}
+                  className='mr-4' />
               </div>
             }
           </div>
