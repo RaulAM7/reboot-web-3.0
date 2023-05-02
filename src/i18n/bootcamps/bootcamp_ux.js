@@ -7,7 +7,7 @@ const bootcamp = {
       end: '7 Marzo 2024',
       activeKey: 11,
       stageKey: 462,
-      stageSyllabus: 421
+      stageSyllabus: 463
     }
   ],
   url: 'digital-product-design',
