@@ -132,7 +132,7 @@ export default function ApplyForm () {
             {
               edition &&
               <TextInput
-                label="Nombre*"
+                label="Nombre"
                 value={name}
                 name="first-name"
                 placeholder="Reboot"
@@ -142,7 +142,7 @@ export default function ApplyForm () {
             {
               name &&
               <TextInput
-                label="Apellidos*"
+                label="Apellidos"
                 value={surname}
                 name="last-name"
                 placeholder="Academy"
@@ -168,7 +168,7 @@ export default function ApplyForm () {
             {
               !isInvalidPhone() && phone &&
               <SelectInput
-                label="¿Cómo nos conociste?*"
+                label="¿Cómo nos conociste?"
                 value={know}
                 handleChange={e => { setKnow(e.target.value) }}
                 options={[
@@ -194,7 +194,7 @@ export default function ApplyForm () {
               <div className="mt-5 space-y-10">
                 <div className="mt-6 space-y-6">
                   <CheckboxInput
-                    label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.*"
+                    label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy."
                     value={consent}
                     handleChange={e => { setConsent(e.target.checked) }}
                     autofocus={true} />
@@ -220,7 +220,7 @@ export default function ApplyForm () {
               <Button
                 text="Aplicar"
                 handleClick={validate}
-                className="hover:bg-secondary w-1/5 h-16"
+                  className="hover:bg-secondary w-3/5 min-w-2/5 h-16"
               />
             </div>
           }

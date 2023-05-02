@@ -119,7 +119,7 @@ export default function ContactForm () {
             <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
               {
                 <TextInput
-                  label="Nombre*"
+                  label="Nombre"
                   value={name}
                   name="first-name"
                   placeholder="Reboot"
@@ -129,7 +129,7 @@ export default function ContactForm () {
               {
                 name &&
                 <TextInput
-                  label="Apellidos*"
+                  label="Apellidos"
                   value={lastName}
                   name="last-name"
                   placeholder="Academy"
@@ -155,7 +155,7 @@ export default function ContactForm () {
               {
                 !isInvalidPhone() && phone &&
                 <SelectInput
-                  label="¿Cómo nos conociste?*"
+                  label="¿Cómo nos conociste?"
                   value={know}
                   handleChange={handleKnow}
                   options={[
@@ -181,7 +181,7 @@ export default function ContactForm () {
                 <div className="mt-5 space-y-10">
                   <div className="mt-6 space-y-6">
                     <CheckboxInput
-                      label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.*"
+                      label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy."
                       value={consent}
                       handleChange={handleConsent}
                       autofocus={true} />
@@ -207,7 +207,7 @@ export default function ContactForm () {
                 <Button
                   text="Contactar"
                   handleClick={validate}
-                  className="hover:bg-secondary w-1/5 h-16"
+                    className="hover:bg-secondary w-3/5 min-w-2/5 h-16"
                 />
               </div>
             }

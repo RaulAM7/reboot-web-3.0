@@ -106,11 +106,11 @@ export default function ContactForm () {
             title="Hiring Partners"
             desc="Forma parte de nuestra red de empresas y conecta con talento cualificado."
           />
-          <form className='flex-column w-4/5 form-container lg:w-3/5 m-auto '>
+          <form className='flex-column w-4/5 lg:w-3/5 m-auto '>
             <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
               {
                 <TextInput
-                  label="Empresa*"
+                  label="Empresa"
                   value={company}
                   name="company"
                   placeholder="Reboot Academy"
@@ -120,7 +120,7 @@ export default function ContactForm () {
               {
                 company &&
                 <TextInput
-                  label="Nombre*"
+                  label="Nombre"
                   value={name}
                   name="first-name"
                   placeholder="Reboot"
@@ -129,7 +129,7 @@ export default function ContactForm () {
               {
                 name &&
                 <TextInput
-                  label="Apellidos*"
+                  label="Apellidos"
                   value={lastName}
                   name="last-name"
                   placeholder="Academy"
@@ -159,7 +159,7 @@ export default function ContactForm () {
                 <div className="mt-5 space-y-10">
                   <div className="mt-6 space-y-6">
                     <CheckboxInput
-                      label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.*"
+                      label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy."
                       value={consent}
                       handleChange={handleConsent}
                       autofocus={true} />
@@ -184,7 +184,7 @@ export default function ContactForm () {
                 <Button
                   text="Únete"
                   handleClick={validate}
-                  className="hover:bg-secondary w-1/5 h-16"
+                    className="hover:bg-secondary w-3/5 min-w-2/5 h-16"
                 />
               </div>
             }
