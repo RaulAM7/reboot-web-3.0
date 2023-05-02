@@ -99,7 +99,7 @@ export default function ContactForm () {
             title="¡Hola!"
             desc="Déjanos tus datos para poder ponernos en contacto contigo."
           />
-          <form className='flex-column w-4/5 lg:w-3/5 m-auto'>
+          <form className='flex-column m-auto max-w-2xl'>
             <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
               {
                 <TextInput
@@ -196,39 +196,39 @@ export default function ContactForm () {
               </div>
             }
           </form>
-          <div className="wrapper w-4/5 lg:w-3/5 legal-text pb-10 text-left">
-            <h2 className='mb-10 text-[35px] sm:text-[35px] font-bold tracking-tight text-gray-900 mt-16'>
+          <div className="pb-10 max-w-2xl m-auto text-[10px] text-gray-500 text-left">
+            <h2 className='mb-3 text-[16px] font-bold  mt-16'>
               Información básica sobre la protección de datos
             </h2>
             <p>
-              <strong>Responsable del tratamiento</strong> Reboot Academy SL.
+              <strong className='mt-2'>Responsable del tratamiento</strong> Reboot Academy SL.
             </p>
 
             <p>
-              <strong>Dirección del responsable</strong> Avda. Rafael Cabrera 1, 3B CP 35001 Las Palmas
+              <strong className='mt-2'>Dirección del responsable</strong> Avda. Rafael Cabrera 1, 3B CP 35001 Las Palmas
             </p>
 
             <p>
-              <strong>Finalidad</strong> Sus datos serán usados para poder atender sus solicitudes y prestarle nuestros servicios.
+              <strong className='mt-2'>Finalidad</strong> Sus datos serán usados para poder atender sus solicitudes y prestarle nuestros servicios.
             </p>
             <p>
-              <strong>Publicidad</strong> Solo le enviaremos publicidad con su autorización previa, que podrá facilitarnos mediante la casilla correspondiente establecida al efecto.
-            </p>
-
-            <p>
-              <strong>Legitimación</strong> Únicamente trataremos sus datos con su consentimiento previo, que podrá facilitarnos mediante la casilla correspondiente establecida al efecto.
+              <strong className='mt-2'>Publicidad</strong> Solo le enviaremos publicidad con su autorización previa, que podrá facilitarnos mediante la casilla correspondiente establecida al efecto.
             </p>
 
             <p>
-              <strong>Destinatarios</strong> Con carácter general, sólo el personal de nuestra entidad que esté debidamente autorizado podrá tener conocimiento de la información que le pedimos.
+              <strong className='mt-2'>Legitimación</strong> Únicamente trataremos sus datos con su consentimiento previo, que podrá facilitarnos mediante la casilla correspondiente establecida al efecto.
             </p>
 
             <p>
-              <strong>Derechos</strong> Tiene derecho a saber qué información tenemos sobre usted, corregirla y eliminarla, tal y como se explica en la información adicional disponible en nuestra página web. Así mismo, también podrá ejercer el derecho de Portabilidad, solicitando el traspaso de su información a otra entidad.
+              <strong className='mt-2'>Destinatarios</strong> Con carácter general, sólo el personal de nuestra entidad que esté debidamente autorizado podrá tener conocimiento de la información que le pedimos.
             </p>
 
             <p>
-              <strong>Información adicional</strong> Más información en el apartado “Política de privacidad” de nuestra página web.
+              <strong className='mt-2'>Derechos</strong> Tiene derecho a saber qué información tenemos sobre usted, corregirla y eliminarla, tal y como se explica en la información adicional disponible en nuestra página web. Así mismo, también podrá ejercer el derecho de Portabilidad, solicitando el traspaso de su información a otra entidad.
+            </p>
+
+            <p>
+              <strong className='mt-2'>Información adicional</strong> Más información en el apartado “Política de privacidad” de nuestra página web.
             </p>
           </div>
         </>}

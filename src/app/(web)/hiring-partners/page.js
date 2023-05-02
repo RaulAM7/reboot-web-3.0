@@ -88,7 +88,7 @@ export default function ContactForm () {
         title="Hiring Partners"
         desc="Forma parte de nuestra red de empresas y conecta con talento cualificado."
       />
-      <form className='flex-column w-4/5 lg:w-3/5 m-auto '>
+      <form className='flex-column w-4/5 lg:w-3/5 max-w-[600px] m-auto '>
         <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
           {
             <TextInput
