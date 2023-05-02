@@ -129,8 +129,8 @@ const bootcamp = {
           text: [
             'Si bien el Bootcamp Full-Stack se centra en el Desarrollo Web, las sólidas bases que aprenderás en el curso hacen que una especialización posterior sea más sencilla y efectiva. Algunas opciones para especializarte después del Bootcamp incluyen',
             `<ul>
-                    <li>AI Engineer(Data science, Machine learning, Artificial intelligence)</li>
-                    <li>Infrastructure Engineer(DevOps)</li>
+                    <li>AI Engineer (Data science, Machine learning, Artificial intelligence)</li>
+                    <li>Infrastructure Engineer (DevOps)</li>
                     <li>IOT, Robótica, Domótica</li>
                     <li>Desktop / Mobile Development Engineer.</li>
                   </ul>`
@@ -151,7 +151,7 @@ const bootcamp = {
             'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica. Estos son algunos de los puestos de trabajo que han conseguido alumnos y alumnas del Bootcamp:',
             `
                   <ul>
-                    <li>Desarrollador Web(Front - end, Back - end, Full - Stack)</li>
+                    <li>Desarrollador Web (FrontEnd, BackEnd, Full-Stack)</li>
                     <li>Ingeniero de Software </li>
                     <li>Desarrollador de Apps Móviles</li>
                     <li>Analista de Software</li>

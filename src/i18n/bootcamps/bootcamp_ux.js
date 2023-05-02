@@ -5,8 +5,8 @@ const bootcamp = {
       title: 'Septiembre 2023',
       start: '1 Septiembre 2023',
       end: '7 Marzo 2024',
-      activeKey: 57,
-      stageKey: 458
+      activeKey: 11,
+      stageKey: 462
     }
   ],
   url: 'digital-product-design',

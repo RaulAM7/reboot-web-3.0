@@ -5,8 +5,8 @@ const bootcamp = {
       title: 'Junio 2023',
       start: '30 Junio 2023',
       end: '7 Febrero 2024',
-      activeKey: 37,
-      stageKey: 378
+      activeKey: 54,
+      stageKey: 422
     }
   ],
   imgSrc: '/page_header1.jpeg',
@@ -147,13 +147,13 @@ const bootcamp = {
           text: [
             'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica.', 'Estos son algunos de los puestos de trabajo que han conseguido alumnos y alumnas del Bootcamp:',
             `
-                  <ul>
-                    <li>Desarrollador Web(Front - end, Back - end, Full - Stack)</li>
-                    <li>Ingeniero de Software </li>
-                    <li>Desarrollador de Apps Móviles</li>
-                    <li>Analista de Software</li>
-                    <li>Quality Assurance</li>
-                  </ul>`]
+            <ul>
+              <li>Desarrollador Web (FrontEnd, BackEnd, Full-Stack)</li>
+              <li>Ingeniero de Software </li>
+              <li>Desarrollador de Apps Móviles</li>
+              <li>Analista de Software</li>
+              <li>Quality Assurance</li>
+            </ul>`]
         }
       ]
     },
