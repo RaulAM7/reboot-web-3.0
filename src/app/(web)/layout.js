@@ -1,19 +1,19 @@
-import '../globals.scss'
+import Footer from '@/components/Footer.js'
+import './globals.scss'
 
 export const metadata = {
   title: 'Reboot Academy',
   description: 'Reboot Academy Website'
 }
 
-function formLayout ({ children }) {
+export default function RootLayout ({ children }) {
   return (
     <html lang="en">
       <body>
         {children}
 
+        <Footer />
       </body>
     </html>
   )
 }
-
-export default formLayout

@@ -3,8 +3,8 @@
 import { I18N } from '@/i18n'
 import { v4 as id } from 'uuid'
 import { useState } from 'react'
+import { useRouter } from 'next/navigation'
 import axios from 'axios'
-// import { useRouter } from 'next/router'
 
 import FormBar from '@/components/FormBar'
 import FormHeader from '@/sections/form_header'
@@ -17,8 +17,7 @@ import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
 
 export default function ApplyForm () {
-  // const router = useRouter()
-
+  const router = useRouter()
   const courses = I18N.bootcamps
 
   const [bootcamp, setBootcamp] = useState(false)
@@ -77,7 +76,7 @@ export default function ApplyForm () {
           whyRebootExplain: why,
           sendInfo: advertise
         }))
-      alert('Form Sent')
+      router.push('/applyForm/thanks')
     }
   }
 
@@ -220,7 +219,7 @@ export default function ApplyForm () {
               <Button
                 text="Aplicar"
                 handleClick={validate}
-                  className="hover:bg-secondary w-3/5 min-w-2/5 h-16"
+                className="hover:bg-secondary w-3/5 min-w-2/5 h-16"
               />
             </div>
           }
