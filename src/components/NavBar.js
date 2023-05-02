@@ -7,7 +7,8 @@ import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 import Image from 'next/image'
 import Link from 'next/link'
 import Button from '@/components/Button.js'
-import { I18N, classNames } from '@/i18n'
+import { I18N } from '@/i18n'
+import { classNames } from '@/utils/'
 
 export default function NavBar ({ hidden, dark }) {
   const current = usePathname()
