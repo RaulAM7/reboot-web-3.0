@@ -3,10 +3,10 @@
 
 import TopHeader from '@/components/TopHeader'
 import TeamCard from '@/components/TeamCard'
-import { I18N, capitalize } from '@/i18n'
+import { I18N } from '@/i18n'
 import { useState } from 'react'
 import { v4 as id } from 'uuid'
-import { classNames } from '@/utils/'
+import { classNames, capitalize } from '@/utils/'
 
 function getUniqueTags(objects) {
   const uniqueTags = new Set()
