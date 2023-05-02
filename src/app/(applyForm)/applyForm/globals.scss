@@ -10,9 +10,7 @@ body, html {
 .wrapper {
   @apply mx-auto max-w-7xl px-2 lg:px-8;
 }
-.wrapper-no-padding {
-  @apply mx-auto max-w-7xl;
-}
+
 
 .social_icon {
   @apply h-24 flex items-center w-28 justify-center ;
