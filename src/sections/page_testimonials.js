@@ -25,8 +25,8 @@ export default function PageTestimonials ({ testimonials }) {
       <div className="wrapper">
         {/* View for Mobile -- Carousel  */}
         <div className="md:hidden max-md:block relative">
-          <ArrowLeftIcon className="h-6 w-6 absolute top-4 right-12 z-10" onClick={prevItem} />
-          <ArrowRightIcon className="h-6 w-6 absolute top-4 right-4 z-10" onClick={nextItem} />
+          <ArrowLeftIcon className="p-2 h-9 w-9 absolute top-4 right-12 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary" onClick={prevItem} />
+          <ArrowRightIcon className="p-2 h-9 w-9 absolute top-4 right-3 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary" onClick={nextItem} />
           <TestimonialCard testimonial={testimonials[index]} />
         </div>
 

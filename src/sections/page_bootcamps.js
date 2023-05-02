@@ -9,38 +9,70 @@ export default function PageBootcamps ({ title, masInfo, ediciones }) {
     <>
       <Heading text={title} />
 
-      <div className='my-0 wrapper'>
+      <div className='my-0 wrapper-no-padding'>
         {I18N.bootcamps.map((bootcamp, index, array) => (
-          <div key={id()}
-            className={`hover-block py-6
+          <>
+            {/* TABLET & DESKTOP */}
+            <div key={id()}
+              className={`max-sm:hidden hover-block py-6 pr-2
               ${array.length - 1 === index ? '' : 'border-b'}  `}
-          >
-            <div className=''>
-              <div className='flex justify-between'>
-                <h3 className='text-2xl font-semibold pl-6'>{bootcamp.title}</h3>
-                <Link href={`/cursos/${bootcamp.url}`} >
-                  <Button text={masInfo} secondary className='px-6'></Button>
-                </Link>
-              </div>
-              <div className='flex justify-between mt-2 pl-6'>
-                <p>
-                  <span className='font-semibold'>{ediciones}: </span>
-                  {bootcamp.editions
-                    .map((edition, idx, arr) => (
-                      <>
-                        <span key={id()} className='font-light'>{edition.title}</span>
-                        {idx !== arr.length - 1 && ' - '}
-                      </>
-                    ))
-                  }
-                </p>
-                <p className='text-secondary'>
-                  {`${bootcamp.mode} / ${bootcamp.duration}`}
-                  { }
-                </p>
+            >
+              <div className='md:pr-6'>
+                <div className='flex justify-between '>
+                  <h3 className='text-2xl font-semibold pl-6'>{bootcamp.title}</h3>
+                  <Link href={`/cursos/${bootcamp.url}`} >
+                    <Button text={masInfo} secondary className='px-6'></Button>
+                  </Link>
+                </div>
+                <div className='flex justify-between mt-2 pl-6'>
+                  <p>
+                    <span className='font-semibold'>{ediciones}: </span>
+                    {bootcamp.editions
+                      .map((edition, idx, arr) => (
+                        <>
+                          <span key={id()} className='font-light'>{edition.title}</span>
+                          {idx !== arr.length - 1 && ' - '}
+                        </>
+                      ))
+                    }
+                  </p>
+                  <p className='text-secondary'>
+                    {`${bootcamp.mode} / ${bootcamp.duration}`}
+                    { }
+                  </p>
+                </div>
               </div>
             </div>
-          </div>
+
+            {/* MOBILE */}
+            <div key={id()}
+              className={`sm:hidden hover-block py-6 pr-2
+              ${array.length - 1 === index ? '' : 'border-b'}  `}
+            >
+              <div className='md:pr-6'>
+                <div className='flex flex-col justify-between pl-6'>
+                  <h3 className='text-2xl font-semibold '>{bootcamp.title}</h3>
+                  <p className='pt-3'>
+                    <span className='font-semibold'>{ediciones}: </span>
+                    {bootcamp.editions
+                      .map((edition, idx, arr) => (
+                        <>
+                          <span key={id()} className='font-light'>{edition.title}</span>
+                          {idx !== arr.length - 1 && ' - '}
+                        </>
+                      ))
+                    }
+                  </p>
+                  <p className='text-secondary text-sm pt-2'>
+                    {`${bootcamp.mode} / ${bootcamp.duration}`}
+                  </p>
+                  <Link href={`/cursos/${bootcamp.url}`} >
+                    <Button text={masInfo} secondary className='px-6 mt-6'></Button>
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </>
         ))}
 
       </div>
