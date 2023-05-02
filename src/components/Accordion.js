@@ -26,9 +26,9 @@ export default function Accordion ({ items }) {
                         </span>
                       </Disclosure.Button>
                     </dt>
-                    <Disclosure.Panel as="dd" className="mt-2 p-10">
+                    <Disclosure.Panel as="dd" className="wrapper my-6">
                       { i && i.text.map(t =>
-                        <p key={ id() } className="my-4 text-base lg:text-xl leading-4 text-black">{ t }</p>
+                        <p key={ id() } className="my-4 text-base lg:text-xl  text-black">{ t }</p>
                       )}
                     </Disclosure.Panel>
                   </>
