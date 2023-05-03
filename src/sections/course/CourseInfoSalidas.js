@@ -1,5 +1,4 @@
 import { v4 as id } from 'uuid'
-import DOMPurify from 'dompurify'
 import Icon from '@/components/Icon'
 
 export default function CursosCourseSalidas ({ items }) {
@@ -22,9 +21,9 @@ export default function CursosCourseSalidas ({ items }) {
 
               {/* TEXTOS SALIDAS */}
               {salida.text.map(p =>
-                <p
+                <div
                   key={id()}
-                  dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(p) }}
+                  dangerouslySetInnerHTML={{ __html: p }}
                   className='font-thin mb-2 md:mb-2 px-3 course-salidas'
                 />
               )}

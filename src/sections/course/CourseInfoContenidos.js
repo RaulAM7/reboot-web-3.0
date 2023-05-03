@@ -1,7 +1,6 @@
 'use client'
 import { useState } from 'react'
 import { v4 as id } from 'uuid'
-import DOMPurify from 'dompurify'
 
 export default function CourseInfoDetails ({ items }) {
   const tabs = Object.keys(items)
@@ -55,8 +54,8 @@ export default function CourseInfoDetails ({ items }) {
             <div className='text-primary text-xl font-medium'>Block 0{ idx + 1 }</div>
             <div className='text-black text-xl font-semibold'>{bloque.title}</div>
             {bloque.content.map(parrafo =>
-              <p
-                dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(parrafo) }}
+              <div
+                dangerouslySetInnerHTML={{ __html: parrafo }}
                 key={id()}
                 className='font-light mt-3' />
             )}
