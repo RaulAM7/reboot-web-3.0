@@ -66,9 +66,11 @@ export default function PageBootcamps ({ title, masInfo, ediciones }) {
                   <p className='text-secondary text-sm pt-2'>
                     {`${bootcamp.mode} / ${bootcamp.duration}`}
                   </p>
-                  <Link href={`/cursos/${bootcamp.url}`} >
-                    <Button text={masInfo} secondary className='px-6 mt-6'></Button>
-                  </Link>
+                  <p>
+                    <Link href={`/cursos/${bootcamp.url}`} >
+                      <Button text={masInfo} secondary className='px-6 mt-6'></Button>
+                    </Link>
+                  </p>
                 </div>
               </div>
             </div>
