@@ -2,8 +2,8 @@
 
 import { I18N } from '@/i18n'
 import { v4 as id } from 'uuid'
-import { useState } from 'react'
-import { useRouter } from 'next/navigation'
+import { useEffect, useState } from 'react'
+import { useRouter, useSearchParams } from 'next/navigation'
 import axios from 'axios'
 
 import FormBar from '@/components/FormBar'
@@ -17,13 +17,17 @@ import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
 
 export default function ApplyForm () {
-  const router = useRouter()
   const courses = I18N.bootcamps
+  const router = useRouter()
+  const query = useSearchParams()
+  const queryBootcamp = query.get('bootcamp')
+  const queryEdition = query.get('edition')
 
+  // BOOTCAMP & EDITION STATES
   const [bootcamp, setBootcamp] = useState(false)
-  const [selectedBootcamp, setSelectedBootcamp] = useState(null)
   const [edition, setEdition] = useState('')
-  const [selectedEdition, setSelectedEdition] = useState(null)
+
+  // USER DATA
   const [name, setName] = useState('')
   const [surname, setSurname] = useState('')
   const [email, setEmail] = useState('')
@@ -37,18 +41,26 @@ export default function ApplyForm () {
   const [activeKey, setActiveKey] = useState(0)
   const [stageKey, setStageKey] = useState(0)
 
+  useEffect(() => {
+    if (queryBootcamp && queryEdition) {
+      const [queryBootcampFull] = courses.filter(course => course.title === queryBootcamp)
+      setBootcamp(queryBootcampFull)
+      setEdition(queryEdition)
+      const edition = queryBootcampFull?.editions?.filter(ed => ed.title === queryEdition)[0]
+      setActiveKey(edition.activeKey)
+      setStageKey(edition.stageKey)
+    }
+  }, [])
+
   const selectBootcamp = e => {
-    const selected = courses.filter(course => course.title === e.target.innerText)
-    setBootcamp(selected[0])
-    setSelectedBootcamp(e.target.innerText)
-    setSelectedEdition(null)
+    setBootcamp(courses.filter(course => course.title === e.target.innerText)[0])
+    setEdition(null)
   }
 
   const selectEdition = e => {
     setEdition(e.target.innerText)
     setActiveKey(e.target.dataset.activekey)
     setStageKey(e.target.dataset.stagekey)
-    setSelectedEdition(e.target.innerText)
   }
 
   const isInvalidPhone = () => {
@@ -64,8 +76,8 @@ export default function ApplyForm () {
       await axios.post(
         'https://hooks.zapier.com/hooks/catch/4510970/bxbrcz6/',
         JSON.stringify({
-          course: selectedBootcamp,
-          edition: selectedEdition,
+          course: bootcamp.title,
+          edition,
           activeKey,
           stageKey,
           name,
@@ -99,7 +111,8 @@ export default function ApplyForm () {
                   key={id()}
                   text={course.title}
                   handleClick={selectBootcamp}
-                  className={`hover:bg-secondary ${selectedBootcamp === course.title ? 'bg-secondary' : 'bg-primary'}`} />
+                  className={`hover:bg-secondary
+                  ${bootcamp.title === course.title ? 'bg-secondary' : 'bg-primary'}`} />
               )}
             </div>
 
@@ -108,18 +121,18 @@ export default function ApplyForm () {
               <>
                 <h2 className='text-black text-center text-xl mt-10'>¿En qué edición quieres participar?</h2>
                 <div className='mt-5 flex justify-around'>
-                  {bootcamp.editions.map(edition =>
+                  {bootcamp.editions.map(edition1 =>
                     <button
                       key={id()}
                       type="button"
                       className={`hover:bg-secondary text-center gap-x-1.5 px-3 py-2
                       text-sm font-semibold  shadow-sm text-black
-                      ${selectedEdition === edition.title ? 'bg-secondary' : 'bg-primary'}`}
+                      ${edition === edition1.title ? 'bg-secondary' : 'bg-primary'}`}
                       onClick={selectEdition}
-                      data-activekey={edition.activeKey}
-                      data-stagekey={edition.stageKey}
+                      data-activekey={edition1.activeKey}
+                      data-stagekey={edition1.stageKey}
                     >
-                      {edition.title}
+                      {edition1.title}
                     </button>
                   )}
                 </div>

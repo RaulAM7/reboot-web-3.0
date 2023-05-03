@@ -98,7 +98,7 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
             handleChange={(e) => { setEdition(e.target.value) }}
             options={[
               'Selecciona una opción',
-              courseEditions.map(e => e.title)
+              ...courseEditions.map(e => e.title)
             ]}
             />
 

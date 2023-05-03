@@ -1,5 +1,4 @@
-import Footer from '@/components/Footer.js'
-import './(web)/globals.scss'
+import './globals.scss'
 
 export const metadata = {
   title: 'Reboot Academy',
@@ -12,7 +11,6 @@ export default function RootLayout ({ children }) {
       <body>
         {children}
 
-        <Footer />
       </body>
     </html>
   )
