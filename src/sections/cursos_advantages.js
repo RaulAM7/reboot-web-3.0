@@ -12,7 +12,7 @@ export default function CursosAdvantages () {
       <Heading text={ title } />
 
       <div className='bg-white w-full'>
-        <div className='wrapper grid grid-cols-1 md:grid-cols-3 gap-x-4 gap-y-4 p-6'>
+        <div className='wrapper grid grid-cols-2 md:grid-cols-3 gap-x-4 gap-y-4 p-6'>
           {advantages.map(ventaja =>
             <HorizontalCard key={id()} icon={ventaja.icon} text={ventaja.text} />
           )}
