@@ -4,7 +4,7 @@ import Heading from '@/components/Heading'
 
 import { I18N } from '@/i18n'
 
-export default function faq () {
+export default function Faq () {
   const { faqs } = I18N
   return (
     <>
