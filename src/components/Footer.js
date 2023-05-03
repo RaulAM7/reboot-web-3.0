@@ -25,7 +25,7 @@ export default function Footer () {
       </div>
 
       {/* NAVBAR, SOCIAL ICONS */}
-      <div className='wrapper flex flex-col md:flex-row content-stretch justify-between items-center  border-b border-gray-600 min-md:h-24 max-md:px-4'>
+      <div className='wrapper flex flex-col md:flex-row content-stretch justify-between md:items-center  border-b border-gray-600 min-md:h-24 max-md:px-4'>
         {/* NAVBAR */}
         <div className='uppercase grow flex flex-col md:flex-row gap-y-2 max-md:my-4'>
           {I18N.navigation.map((item) => (
