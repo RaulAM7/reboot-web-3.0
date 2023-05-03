@@ -7,7 +7,7 @@ export const metadata = {
 
 export default function FormLayout ({ children }) {
   return (
-    <html lang="en">
+    <html lang="es">
       <body>
         {children}
 

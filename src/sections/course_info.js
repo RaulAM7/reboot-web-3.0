@@ -31,7 +31,7 @@ export default function CourseInfo ({ course }) {
       <div className='block md:hidden'>
           <div className='lg:mx-auto lg:max-w-7xl mb-6 bg-white'>
             {tabs.map(tab =>
-              <div div key={id()}>
+              <div key={id()}>
                 <Heading text={tab} />
                 <div className='wrapper'>
                 <SectionInfo
