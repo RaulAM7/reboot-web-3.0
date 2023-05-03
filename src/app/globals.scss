@@ -71,7 +71,7 @@ body, html {
 }
 
 .bootcampCard:hover {
-  @apply bg-black;
+  @apply bg-black border-b-black;
   h2, h3, span {
     @apply text-white;
   }
