@@ -1,19 +1,5 @@
 const faqs = [
   {
-    title: '¿Por qué elegir Reboot Academy?',
-    text: [
-      'Sé parte de la revolución tecnológica, aprenderás lo que realmente importa sin necesidad de conocimientos previos.',
-      'Todos nuestros instructores tienen una extensa experiencia internacional en los contenidos que enseñamos en Reboot Academy. Comparten la pasión de ayudar a los estudiantes a conseguir sus metas, dentro y fuera del aula. Además, para cada tipo de curso contamos con ponentes expertos invitados que imparten masterclases, lo cual genera un contenido aún más completo, con ejemplo de casos reales y muy útiles para cada materia. Además, en Reboot Academy no solo impartimos los horarios de clase con los profesores conectados en directo, sino también horarios para tutorías personalizadas para que nuestros alumnos saquen el mayor partido al curso.'
-    ],
-    includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
-    ],
-    category: 'Sobre Reboot Academy'
-  },
-  {
     title: '¿Recibo un certificado al finalizar mis estudios?',
     text: [
       'Nuestra filosofía es muy práctica, literalmente: creemos que el valor está en lo que eres capaz de hacer y no lo que ponga en un papel. Entonces, daremos muchísima importancia a que al final del bootcamp tengas un portfolio de proyectos profesional a la altura de lo que las empresas del sector demandan. Igualmente, siempre damos un título que certifica que has cumplido con éxito los objetivos del bootcamp y que estás preparado para entrar al mercado laboral como desarrollador web Full-Stack. Este certificado podrás ponerlo en tu perfil de portales como LinkedIn, InfoJobs, etc.'
@@ -410,6 +396,20 @@ const faqs = [
       'summer-codecamp'
     ],
     category: 'General'
+  },
+  {
+    title: '¿Por qué elegir Reboot Academy?',
+    text: [
+      'Sé parte de la revolución tecnológica, aprenderás lo que realmente importa sin necesidad de conocimientos previos.',
+      'Todos nuestros instructores tienen una extensa experiencia internacional en los contenidos que enseñamos en Reboot Academy. Comparten la pasión de ayudar a los estudiantes a conseguir sus metas, dentro y fuera del aula. Además, para cada tipo de curso contamos con ponentes expertos invitados que imparten masterclases, lo cual genera un contenido aún más completo, con ejemplo de casos reales y muy útiles para cada materia. Además, en Reboot Academy no solo impartimos los horarios de clase con los profesores conectados en directo, sino también horarios para tutorías personalizadas para que nuestros alumnos saquen el mayor partido al curso.'
+    ],
+    includedIn: [
+      'full-stack',
+      'full-stack-mobile',
+      'digital-product-design',
+      'summer-codecamp'
+    ],
+    category: 'Sobre Reboot Academy'
   },
   {
     title: '¿Qué es Reboot Academy?',

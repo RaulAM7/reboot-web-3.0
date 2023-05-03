@@ -27,7 +27,7 @@ export default function Curso ({ params }) {
       <CourseInfo course={course} />
       <CourseUpcoming title={I18N.curso.upcoming.title} course={course} />
       { course.gratis && <CourseLogos /> }
-      <CourseFAQ title={I18N.curso.faq.title} />
+      <CourseFAQ title={I18N.curso.faq.title} course={course.url} />
 
       {downloadSyllabusVisible &&
         <DownloadSyllabus
