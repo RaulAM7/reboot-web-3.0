@@ -2,7 +2,7 @@ import ImageCarousel from './ImageCarousel'
 import Button from '@/components/Button.js'
 import NavBar from '@/components/NavBar.js'
 
-export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, imgSrc, imgSrcArr, courseMode }) {
+export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, setVisible, imgSrc, imgSrcArr, courseMode }) {
   // Main div and gradient have same height
   const fixedHeight = () => {
     return courseMode
@@ -29,6 +29,7 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, im
           {courseMode}
         </div>
       }
+
       <main className=''>
         <div className="wrapper flex flex-col justify-between lg:gap-10 lg:flex-row py-10">
           {/* TEXT LEFT */}
@@ -42,24 +43,34 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, im
 
             { buttonText &&
               <div className='flex mt-6 space-between'>
-                <Button text={buttonText} className='mr-4'></Button>
+                <Button
+                  handleClick={() => setVisible(true)}
+                  text={buttonText}
+                  className='mr-4' />
               </div>
             }
           </div>
 
-          <div className='w-[100%] max-lg:h-[250px]'>
-            {/* SINGLE IMAGE */}
-            {imgSrc && <div className="w-[100%] h-[100%] max-lg:h-[250px] lg:flex-1" style={{
-              backgroundImage: `url(${imgSrc})`,
-              backgroundSize: 'cover',
-              backgroundPosition: 'center'
-            }} />
-            }
+          {/* SINGLE IMAGE */}
+          {imgSrc &&
+            <div className='w-[100%] max-lg:h-[250px]'>
+              <div
+                className="w-[100%] h-[100%] max-lg:h-[250px] lg:flex-1"
+                style={{
+                  backgroundImage: `url(${imgSrc})`,
+                  backgroundSize: 'cover',
+                  backgroundPosition: 'center'
+                }}
+              />
+            </div>
+          }
 
-            {/* IMAGE CAROUSEL */}
-            { imgSrcArr?.length > 0 && <ImageCarousel images={imgSrcArr} /> }
-
-          </div>
+          {/* IMAGE CAROUSEL */}
+          {imgSrcArr?.length > 0 &&
+            <div className='w-[100%] max-lg:h-[200px] lg:h-[200px]'>
+              <ImageCarousel images={imgSrcArr} />
+            </div>
+          }
         </div>
       </main>
     </div>

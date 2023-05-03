@@ -13,8 +13,10 @@ export default function CourseInfoDetails ({ items }) {
       {/* TABS */}
       <div className='sm:hidden mb-6'>
         <select
-          onChange={(e) => setCurrentTab(e.target.value)}
-          className='bg-primary w-full text-xl font-semibold'>
+          onChange={(e) => setCurrentTab(e.target.selectedIndex)}
+          className='bg-primary w-full text-xl font-semibold'
+          value={currentTab}
+        >
           {tabs.map((tab, idx) =>
             <option
               key={id()}

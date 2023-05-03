@@ -1,4 +1,4 @@
-import { ComputerDesktopIcon, BookOpenIcon, ArrowPathIcon, GlobeAltIcon, UserPlusIcon, CodeBracketSquareIcon, ChatBubbleLeftRightIcon, PowerIcon, ArrowTopRightOnSquareIcon, MapPinIcon, AcademicCapIcon, ForwardIcon, PlayIcon, LightBulbIcon, UsersIcon, PencilIcon } from '@heroicons/react/24/outline'
+import { ComputerDesktopIcon, BookOpenIcon, ArrowPathIcon, GlobeAltIcon, UserPlusIcon, CodeBracketSquareIcon, ChatBubbleLeftRightIcon, PowerIcon, ArrowTopRightOnSquareIcon, MapPinIcon, AcademicCapIcon, ForwardIcon, PlayIcon, LightBulbIcon, UsersIcon, PencilIcon, CurrencyEuroIcon, CalendarIcon, ClockIcon, InformationCircleIcon } from '@heroicons/react/24/outline'
 
 export default function Icon ({ icon = 'power-icon', className }) {
   return (
@@ -18,7 +18,11 @@ export default function Icon ({ icon = 'power-icon', className }) {
       { icon === 'chat-bubble-left-right' && <ChatBubbleLeftRightIcon className={className}/> }
       { icon === 'arrow-top-right-on-square' && <ArrowTopRightOnSquareIcon className={className}/> }
       { icon === 'map-pin' && <MapPinIcon className={className}/> }
-      { icon === 'academic-cap' && <AcademicCapIcon className={className}/> }
+      { icon === 'academic-cap' && <AcademicCapIcon className={className} /> }
+      { icon === 'currency-euro' && <CurrencyEuroIcon className={className} /> }
+      { icon === 'calendar' && <CalendarIcon className={className} /> }
+      { icon === 'clock' && <ClockIcon className={className} /> }
+      { icon === 'information-circle' && <InformationCircleIcon className={className} /> }
     </>
   )
 }

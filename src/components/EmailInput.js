@@ -1,8 +1,8 @@
 export default function EmailInput ({ value, placeholder, autofocus, validation, handleChange }) {
   return (
     <div className="sm:col-span-3">
-      <label className="block text-xl font-bold font-medium leading-6 text-gray-900 mt-5">
-        Correo electrónico*
+      <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
+        Correo electrónico
       </label>
       <div className="mt-2">
         <input

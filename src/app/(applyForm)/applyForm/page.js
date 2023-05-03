@@ -1,0 +1,230 @@
+'use client'
+
+import { I18N } from '@/i18n'
+import { v4 as id } from 'uuid'
+import { useState } from 'react'
+import { useRouter } from 'next/navigation'
+import axios from 'axios'
+
+import FormBar from '@/components/FormBar'
+import FormHeader from '@/sections/form_header'
+import Button from '@/components/Button'
+import TextInput from '@/components/TextInput'
+import EmailInput from '@/components/EmailInput'
+import PhoneInput from '@/components/PhoneInput'
+import SelectInput from '@/components/SelectInput'
+import TextAreaInput from '@/components/TextAreaInput'
+import CheckboxInput from '@/components/CheckboxInput'
+
+export default function ApplyForm () {
+  const router = useRouter()
+  const courses = I18N.bootcamps
+
+  const [bootcamp, setBootcamp] = useState(false)
+  const [selectedBootcamp, setSelectedBootcamp] = useState(null)
+  const [edition, setEdition] = useState('')
+  const [selectedEdition, setSelectedEdition] = useState(null)
+  const [name, setName] = useState('')
+  const [surname, setSurname] = useState('')
+  const [email, setEmail] = useState('')
+  const [prefix, setPrefix] = useState('+34')
+  const [phone, setPhone] = useState('')
+  const [know, setKnow] = useState('')
+  const [why, setWhy] = useState('')
+  const [consent, setConsent] = useState(false)
+  const [advertise, setAdvertise] = useState(false)
+  // For active campaign
+  const [activeKey, setActiveKey] = useState(0)
+  const [stageKey, setStageKey] = useState(0)
+
+  const selectBootcamp = e => {
+    const selected = courses.filter(course => course.title === e.target.innerText)
+    setBootcamp(selected[0])
+    setSelectedBootcamp(e.target.innerText)
+    setSelectedEdition(null)
+  }
+
+  const selectEdition = e => {
+    setEdition(e.target.innerText)
+    setActiveKey(e.target.dataset.activekey)
+    setStageKey(e.target.dataset.stagekey)
+    setSelectedEdition(e.target.innerText)
+  }
+
+  const isInvalidPhone = () => {
+    return phone.length !== 0 && phone.length < 9
+  }
+  const isInvalidEmail = () => {
+    const re = /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
+    return email.length !== 0 && email.length && !re.test(String(email).toLowerCase())
+  }
+
+  const validate = async () => {
+    if (bootcamp && edition && name && surname && email && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent) {
+      await axios.post(
+        'https://hooks.zapier.com/hooks/catch/4510970/bxbrcz6/',
+        JSON.stringify({
+          course: selectedBootcamp,
+          edition: selectedEdition,
+          activeKey,
+          stageKey,
+          name,
+          surname,
+          email,
+          phone: `${prefix} ${phone}`,
+          meetRebootknow: know,
+          whyRebootExplain: why,
+          sendInfo: advertise
+        }))
+      router.push('/applyForm/thanks')
+    }
+  }
+
+  return (
+    <>
+      <FormBar />
+      <FormHeader
+        title="Reinicia tu carrera"
+        desc="Todo gran viaje empieza con un simple paso. ¿Estás listo/a?"
+      />
+      <div className="h-full">
+        <form className='flex-column w-4/5 lg:w-3/5 m-auto'>
+          <div className="pt-10 mb-5">
+
+            {/* MOSTRAR OPCIONES DE CURSOS */}
+            <h2 className='text-black text-center text-xl mt-10'>¿En qué curso quieres participar?</h2>
+            <div className='mt-10 flex flex-col space-y-1 gap-6 lg:flex-row lg:space-y-0 justify-around'>
+              {courses.map(course =>
+                <Button
+                  key={id()}
+                  text={course.title}
+                  handleClick={selectBootcamp}
+                  className={`hover:bg-secondary ${selectedBootcamp === course.title ? 'bg-secondary' : 'bg-primary'}`} />
+              )}
+            </div>
+
+            {// MOSTRAR OPCIONES DE EDICIONES
+              bootcamp && bootcamp.editions &&
+              <>
+                <h2 className='text-black text-center text-xl mt-10'>¿En qué edición quieres participar?</h2>
+                <div className='mt-5 flex justify-around'>
+                  {bootcamp.editions.map(edition =>
+                    <button
+                      key={id()}
+                      type="button"
+                      className={`hover:bg-secondary text-center gap-x-1.5 px-3 py-2
+                      text-sm font-semibold  shadow-sm text-black
+                      ${selectedEdition === edition.title ? 'bg-secondary' : 'bg-primary'}`}
+                      onClick={selectEdition}
+                      data-activekey={edition.activeKey}
+                      data-stagekey={edition.stageKey}
+                    >
+                      {edition.title}
+                    </button>
+                  )}
+                </div>
+              </>
+            }
+          </div>
+
+          <div className="border-b border-gray-900/10 pb-12 flex-column">
+            {
+              edition &&
+              <TextInput
+                label="Nombre"
+                value={name}
+                name="first-name"
+                placeholder="Reboot"
+                autofocus={true}
+                handleChange={e => { setName(e.target.value) }} />
+            }
+            {
+              name &&
+              <TextInput
+                label="Apellidos"
+                value={surname}
+                name="last-name"
+                placeholder="Academy"
+                handleChange={e => { setSurname(e.target.value) }} />
+
+            }
+            {
+              surname &&
+              <EmailInput
+                value={email}
+                handleChange={e => { setEmail(e.target.value) }}
+                validation={isInvalidEmail} />
+            }
+            {
+              !isInvalidEmail() && email &&
+              <PhoneInput
+                prefixValue={prefix}
+                phoneValue={phone}
+                validation={() => phone.length !== 0 && phone.length < 9}
+                handlePrefixChange={e => { setPrefix(e.target.value) }}
+                handlePhoneChange={e => { setPhone(e.target.value) }} />
+            }
+            {
+              !isInvalidPhone() && phone &&
+              <SelectInput
+                label="¿Cómo nos conociste?"
+                value={know}
+                handleChange={e => { setKnow(e.target.value) }}
+                options={[
+                  'Selecciona una opción',
+                  'Redes sociales',
+                  'Youtube o Google',
+                  'Radio, prensa o TV',
+                  'Familia o amigo/as'
+                ]} />
+            }
+            {
+              know &&
+              <TextAreaInput
+                label="¿Por qué te gustaría estudiar en Reboot Academy?"
+                value={why}
+                placeholder="Cuéntanos un poco!"
+                handleChange={e => { setWhy(e.target.value) }} />
+            }
+          </div>
+          {
+            know &&
+            <div className="border-b border-gray-900/10 pb-12">
+              <div className="mt-5 space-y-10">
+                <div className="mt-6 space-y-6">
+                  <CheckboxInput
+                    label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy."
+                    value={consent}
+                    handleChange={e => { setConsent(e.target.checked) }}
+                    autofocus={true} />
+                  <CheckboxInput
+                    label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento."
+                    value={advertise}
+                    handleChange={e => { setAdvertise(e.target.checked) }} />
+                </div>
+              </div>
+            </div>
+          }
+          {
+            consent &&
+            !isInvalidEmail() &&
+            !isInvalidPhone() &&
+            name &&
+            surname &&
+            email &&
+            phone &&
+            prefix &&
+            know &&
+            <div className="py-5 flex justify-center">
+              <Button
+                text="Aplicar"
+                handleClick={validate}
+                className="hover:bg-secondary w-3/5 min-w-2/5 h-16"
+              />
+            </div>
+          }
+        </form>
+      </div>
+    </>
+  )
+}

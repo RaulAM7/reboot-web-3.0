@@ -1,0 +1,444 @@
+const faqs = [
+  {
+    title: '¿Por qué elegir Reboot Academy?',
+    text: [
+      'Sé parte de la revolución tecnológica, aprenderás lo que realmente importa sin necesidad de conocimientos previos.',
+      'Todos nuestros instructores tienen una extensa experiencia internacional en los contenidos que enseñamos en Reboot Academy. Comparten la pasión de ayudar a los estudiantes a conseguir sus metas, dentro y fuera del aula. Además, para cada tipo de curso contamos con ponentes expertos invitados que imparten masterclases, lo cual genera un contenido aún más completo, con ejemplo de casos reales y muy útiles para cada materia. Además, en Reboot Academy no solo impartimos los horarios de clase con los profesores conectados en directo, sino también horarios para tutorías personalizadas para que nuestros alumnos saquen el mayor partido al curso.'
+    ],
+    pageBootcamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Recibo un certificado al finalizar mis estudios?',
+    text: [
+      'Nuestra filosofía es muy práctica, literalmente: creemos que el valor está en lo que eres capaz de hacer y no lo que ponga en un papel. Entonces, daremos muchísima importancia a que al final del bootcamp tengas un portfolio de proyectos profesional a la altura de lo que las empresas del sector demandan. Igualmente, siempre damos un título que certifica que has cumplido con éxito los objetivos del bootcamp y que estás preparado para entrar al mercado laboral como desarrollador web Full-Stack. Este certificado podrás ponerlo en tu perfil de portales como LinkedIn, InfoJobs, etc.'
+    ],
+    pageBootcamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Cuántos alumnos hay por clase?',
+    text: [
+      'Apostamos por las clases con grupos reducidos de entre 6 y 12 personas, pues es muy importante dedicar tiempo individualizado y exclusivo a todos y cada uno de los alumnos. Esto es así, sobretodo, en la semana de proyectos, donde es clave la labor de coaching y orientación técnica por parte de los profesores para sacar adelante los trabajos de cada uno, pues van a formar parte de su portfolio final.'
+    ],
+    pageBootcamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Qué diferencia hay entre bootcamps, powercamps y summercamps?',
+    text: [
+      'El bootcamp es un curso intensivo que te ayuda a formarte como profesional del desarrollo web con el objetivo claro de conseguir un empleo.',
+      'Los powercamp son cursos cortos para adquirir nuevas habilidades muy demandadas hoy en día, como el powercamp de Growth Marketing, o para especializarse en materias más complejas dentro de un perfil determinado, como el powercamp de React Native.',
+      'Los summercamp son cursos cortos de programación para jóvenes donde podrán aprender desde cero las bases de la programación y crear su propio videojuego.'
+    ],
+    pagePowercamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿En qué se diferencian los powercamps de los cursos que encuentro en el mercado?',
+    text: [
+      'A diferencia de los cursos convencionales, los powercaps estan basados en la metodología Bootcamp. Un novedoso metodo educativo americano que permite a los alumnos aprender de forma acelerada e intensiva, de forma totalmente práctica y utilizando metodologías ágiles. Los powercamps, al igual que los bootcamps, tienen un curriculum diseñado por ingeniería inversa, es decir, se crea a partir de las habilidades necesarias para trabajar en el mundo real y está constantemente actualizado al mercado.',
+      'Todos nuestros instructores tienen una extensa experiencia internacional en los contenidos que enseñamos en Reboot Academy. Comparten la pasión de ayudar a los estudiantes a conseguir sus metas, dentro y fuera del aula. Ya solo con nuestro equipo interno el valor añadido del curso es enorme. Además, para cada tipología de curso contamos con ponentes invitados que imparten masterclasses, lo cual genera un contenido aún más completo, con ejemplo de casos reales y muy útiles para cada materia. Además, en Reboot Academy no solo impartimos los horarios de clase con los profesores conectados en directo, sino también horarios para tutorías personalizadas para que nuestros alumnos saquen el mayor partido al curso.'
+    ],
+    pagePowercamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿En qué idioma se imparten las clases?',
+    text: [
+      'La comunicación con los profesores de todos los powercamps es en español. Sin embargo, en los powercamp de especialización como el de React Native, como los lenguajes de programación son en inglés, los materiales utilizados durante todo el programa son en inglés. Es por ello que requerimos un mínimo de conocimientos del idioma al comenzar el proceso de admisiones.'
+    ],
+    pagePowercamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Qué material necesito para los cursos?',
+    text: [
+      'Necesitas tener tu propio ordenador. Después de los cursos queremos que todas las herramientas y proyectos que hayas creado te acompañen para siempre. Puedes trabajar con sistemas operativos de Mac, Windows y Linux, siempre que tengan  al menos 6 GB de memoria.'
+    ],
+    pagePowercamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Cómo es el proceso de admisión?',
+    text: [
+      'Todos los programas deben comenzar con el envío de un formulario de solicitud. Tras revisarlo te convocamos para una entrevista personal y técnica. Si eres apto podrás realizar el depósito inicial y al momento recibirás el prework, para practicar unas 60h antes de comenzar el bootcamp. Así ya estarás list@ para empezar.'
+    ],
+    pageFaqsAdmissions: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Cuánto dura el proceso de admisión y cuándo sabré la respuesta?',
+    text: [
+      'El proceso de solicitud puede durar una semana o más. Tras la entrevista, la mayoría de los candidatos reciben una respuesta dentro de los siguientes 5 días hábiles.'
+    ],
+    pageFaqsAdmissions: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Se requieren conocimientos previos para ser admitido?',
+    text: [
+      'Si bien un título en informática o experiencia en programación es realmente útil, no es necesario para nuestros programas. Los solicitantes sin experiencia previa a menudo han pasado un tiempo considerable aprendiendo por su cuenta, se han dado cuenta de que les encanta y están listos para llevar su aprendizaje al siguiente nivel con tutoría y orientación.',
+      'Tengas o no experiencia en programación, prepárate para trabajar muy duro durante nuestros bootcamp, crecerás personalmente y profesionalmente.'
+    ],
+    pageFaqsAdmissions: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Necesito un portátil? ¿Qué material tengo que llevar a clase?',
+    text: [
+      'Sí. Necesitas traer tu propio ordenador portátil a la clase. Después de todo, serás un desarrollador, por lo que queremos que todas las herramientas y proyectos que hayas creado te acompañen después del bootcamp. Admitimos máquinas basadas en Mac, Windows y Linux, pero recomendamos al menos 6 GB de memoria. Necesitarás auriculares para acceder al contenido de video dentro de nuestra plataforma de aprendizaje. Nosotros proporcionamos todo lo que necesitarás: sillas cómodas, áreas de trabajo individuales y monitores externos, soportes y, por supuesto, café y fruta durante todo el programa.'
+    ],
+    pageFaqsAdmissions: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Aceptan alumnos que no sean de Canarias?',
+    text: [
+      '¡Por supuesto! No solo ofrecemos la modalidad Part Time en streaming. También contamos con partners que ofrecen co-livings con un sinfín de opciones de alojamiento en la isla si no eres residente aquí. Podrás elegir habitaciones individuales o compartidas con zonas comunes para vivir, convivir y trabajar. El valor añadido de este tipo de alojamientos es que todos los que se quedan son personas trabajadoras o emprendedoras con disposición a generar sinergias para sus proyectos y crear una red de contactos.'
+    ],
+    pageFaqsAdmissions: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Se imparten diferentes lenguajes de programación?',
+    text: [
+      'Sí, principalmente Java Script, HTML y CSS. Y por supuesto, dentro de cada una se imparten sus diferentes variantes. Por ejemplo, Node JS, Express JS, Mongoose, Vue JS, entre otras.'
+    ],
+    pageFaqsBootcamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Si algún alumno se queda atrás es expulsado?',
+    text: [
+      'Hacemos todo lo posible para apoyar a los estudiantes que se están quedando atrás con ayuda adicional y tutorías para que estén al día. Queremos que todos los alumnos alcancen el éxito y trabajaremos muy duro para apoyarles a través del programa.'
+    ],
+    pageFaqsBootcamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Cuántos alumnos hay por clase?',
+    text: [
+      'Apostamos por las clases con grupos reducidos de entre 6 y 12 personas, pues es muy importante dedicar tiempo individualizado y exclusivo a todos y cada uno de los alumnos. Esto es así, sobretodo, en la semana de proyectos, donde es clave la labor de coaching y orientación técnica por parte de los profesores para sacar adelante los trabajos de cada uno, pues van a formar parte de su portfolio final.'
+    ],
+    pageFaqsBootcamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿En qué idioma se imparten las clases?',
+    text: [
+      'Aunque las clases se adaptan a las necesidades de cada grupo de alumnos, los materiales utilizados durante todo el programa son 100% en inglés.'
+    ],
+    pageFaqsBootcamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿En cuántos proyectos y ejercicios trabajaré durante el curso?',
+    text: [
+      'Esto variará según el programa. Pero como tenemos un plan de estudios basado en proyectos, ¡te garantizamos que comenzarás a codificar desde el primer día! A lo largo del bootcamp de codificación, desarrollarás más de 15 prácticas tecnológicas y 4 proyectos reales.'
+    ],
+    pageFaqsBootcamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Cuándo es la graduación?',
+    text: [
+      'El último día del bootcamp, llevaremos a cabo una ceremonia de graduación para todos los alumnos. Este evento está destinado a celebrar los logros, perseverancia y crecimiento profesional. Después de meses de codificación, es un soplo de aire fresco y el momento idóneo para dar el salto al mercado laboral, que es un nuevo desafío en sí mismo. El día de la graduación se llevará a cabo durante la última semana del bootcamp.',
+      'Los alumnos tendrán la oportunidad de mostrar los proyectos que han construido desde cero durante el curso frente a sus compañeros de clase, amigos, familiares e invitados especiales como empresas reputadas en busca de talento.'
+    ],
+    pageFaqsBootcamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Hay un examen final?',
+    text: [
+      'No. Lo que sí realizarás será un proyecto final que desarrollarás a lo largo de todo el bootcamp.'
+    ],
+    pageFaqsBootcamps: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Ofrecen opciones de financiación?',
+    text: [
+      'En Reboot Academy estamos comprometidos a ofrecer la mayor ayuda posible para que todos los candidatos puedan convertirse en alumnos de nuestros cursos. Nos hemos asociado con instituciones financieras de alto nivel para ofrecer a los candidatos calificados préstamos con tasas de interés muy bajas.'
+    ],
+    pageFaqsFinancing: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Ofrecen becas?',
+    text: [
+      'Sí. Reboot Academy cree que todo el mundo debe tener acceso a cursos del más alto nivel educativo en el planeta. Por eso ofrecemos becas generales de apoyo económico, y a veces, muchas empresas deciden invertir en la formación de Reboot Academy y ofrecemos becas especiales. ¡Infórmate de las becas que hay actualmente y hazte con la tuya!'
+    ],
+    pageFaqsFinancing: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Puedo solicitar más de una beca?',
+    text: [
+      'Sí puedes solicitar más de una beca, pero estas no serán acumulables. Debido a la financiación limitada en nuestro fondo de becas, los estudiantes están limitados a una beca por persona.'
+    ],
+    pageFaqsFinancing: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Cuándo es el plazo de presentación de becas?',
+    text: [
+      'Debido a la alta demanda y la financiación limitada, alentamos a los estudiantes a solicitar sus becas lo antes posible.'
+    ],
+    pageFaqsFinancing: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: 'Si me otorgan una beca, ¿cómo la recibiré?',
+    text: [
+      'Nuestro departamento de contabilidad deducirá directamente su beca del pago total de la matrícula.'
+    ],
+    pageFaqsFinancing: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Cuándo debo pagar la matrícula?',
+    text: [
+      'Las cantidades y fechas de pago variarán según el programa. Ten en cuenta que para todos los bootcamps, el primer pago del depósito es lo que desbloquea el prework antes de comenzar el curso.'
+    ],
+    pageFaqsFinancing: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Cómo crearé mi red de contactos profesional?',
+    text: [
+      'Tus objetivos son nuestros también. Es por eso por lo que hemos construido una red de empresas colaboradoras tanto locales como internacionales, así como seleccionadores técnicos, que se asegurarán de que recibas una gran variedad de oportunidades laborales al finalizar el curso.'
+    ],
+    pageFaqsCurriculum: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '13 o 20  semanas es muy poco tiempo, ¿cuánto aprenderé realmente?',
+    text: [
+      'Podemos decir que, al principio, casi todos nuestros alumnos dudan de lo que pueden lograr al final del programa. Sin embargo, a medida que avanza el bootcamp, nuestros estudiantes ganan confianza rápidamente a medida que se ven resolviendo problemas reales, creando aplicaciones web avanzadas y pensando como verdaderos desarrolladores de software.',
+      'Si dedicas el tiempo, trabajas duro y estás absolutamente hambriento por aprender y desarrollarte personal y profesionalmente, te garantizamos que encontrarás el éxito dentro del bootcamp que elijas.'
+    ],
+    pageFaqsCurriculum: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Qué tipo de proyectos desarrollan los estudiantes?',
+    text: [
+      'Animamos a los alumnos a que presenten ideas de proyectos porque generalmente trabajan más duro en las cosas que les apasiona. Si no tienes una idea, no te preocupes. Te ayudaremos a decidir una.',
+      'Cada proyecto se revisa para garantizar que no sea demasiado fácil ni demasiado difícil, y que refleje adecuadamente lo que vas a aprender. Cada proyecto se construirá en aproximadamente una semana, desde la etapa de diseño / maquetación y escalar la base de datos, hasta conectar el back-end para una funcionalidad completa.'
+    ],
+    pageFaqsCurriculum: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Ofrecen apoyo después de finalizar el bootcamp?',
+    text: [
+      'Nuestro equipo se asegurará de que tengas un currículum digno de ver, desarrollaremos tu propia marca personal y la trabajaremos con tus perfiles en redes sociales. Esto implica también identificar qué puestos y empresas se alinean con el trabajo con el que sueñas. ¿Quieres unirte a una empresa local o formar parte de un gran equipo? ¿Quieres trabajar en remoto y ser un nómada digital? ¿Preparado para ir a Asia? ¡Estamos contigo!',
+      'Tras finalizar el bootcamp recibirás consejos prácticos sobre cómo aprovechar tu propia red social y construir relaciones fuertes y duraderas que te acompañarán toda la vida. Ya sea en persona o de forma remota, para prepararse una entrevista o para impulsar un negocio, todos nuestros alumnos tienen acceso a nuestros servicios de apoyo profesional.'
+    ],
+    pageFaqsGeneral: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Cuánto tardaré después del bootcamp en conseguir trabajo?',
+    text: [
+      'Esto depende de cada uno. Sin embargo, en general, se estima que de dos a tres meses es lo que se puede tardar en encontrar un trabajo dentro del sector después del bootcamp. Este tiempo es el considerado necesario para generar o mejorar el CV, para iniciar el contacto con la red profesional creada durante el bootcamp para concertar entrevistas, seguir practicando para mejorar lo aprendido, etc.'
+    ],
+    pageFaqsGeneral: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Ofrecen bootcamps a tiempo parcial?',
+    text: [
+      '¡Sí! Ofrecemos bootcamps a tiempo parcial como alternativa al full-time, porque entendemos que muchas personas tienen que compaginar sus estudios con otras responsabilidades. Estos son: Full-Stack Web Developer, Data Scientist, Marketing Growth Haching, UX/UI Design.'
+    ],
+    pageFaqsGeneral: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿De qué van las masterclasses?',
+    text: [
+      'Hemos alineado un impresionante grupo de ponentes, líderes de tecnología en empresas punteras, que vendrán al campus para enseñarte lo que significa trabajar en tecnología de verdad. #SinFiltros #SinRollos Aprenderás cómo trabajan desarrolladores tanto en sociedades multinacionales como en startups distribuidas, cómo es un día típico para sus ingenieros o qué buscan estas empresas en desarrolladores que entran al mercado.'
+    ],
+    pageFaqsGeneral: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Existe un código de conducta para alumnos y staff?',
+    text: [
+      'Sí. Existen unas normas que se deben cumplir para una buena convivencia entre alumnos, staff, y resto de personas del edificio.'
+    ],
+    pageFaqsGeneral: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Qué es Reboot Academy?',
+    text: [
+      'Reboot Academy imparte un bootcamp de programación único en el mundo, que integra Tecnología, Diseño y Negocio de forma holística. Es el primer bootcamp de Canarias con alcance mundial. Mediante un programa intensivo y multidisciplinar, tiene como objetivo formar a personas con talento y convertirlos en los programadores del futuro.'
+    ],
+    pageFaqsReboot: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Por qué nace Reboot Academy?',
+    text: [
+      'Tras más de 20 años dirigiendo equipos tecnológicos en multinacionales y startups de Europa y Asia, el director de Reboot Academy, Fer Martín, ha podido ver como hay un mercado que demanda cada vez más puestos tecnológicos, con profesiones de prestigio con sueldos por encima de la media. Por eso nace Reboot Academy, para formar los que serán los desarrolladores más demandados del futuro, capaces de trabajar en remoto para empresas internacionales.'
+    ],
+    pageFaqsReboot: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Son necesarios conocimientos previos?',
+    text: [
+      'Se asumirá que los alumnos tienen conocimientos básicos de SEO y SEM, así como experiencia básica con las herramientas Google Analytics, Google Ads, Facebook Ads, Search Console y alguna otra específica (Semrush, Ahrefs, Sistrix, Screaming frog, etc).',
+      'Además, se necesita experiencia previa en desarrollo de campañas de Marketing Digital.'
+    ],
+    pageGrowth: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Necesito tener algo instalado en el ordenador?',
+    text: [
+      'Se utilizará el navegador Chrome y otro con base Chromium para la instalación de extensiones.',
+      'Se trabajará sobre herramientas en la nube sin necesidad de tener software de terceros instalados en el equipo.'
+    ],
+    pageGrowth: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Será un curso práctico o teórico?',
+    text: [
+      'El powercamp tendrá un modelo híbrido. El objetivo será que aprendan y para ello lo mejor es practicar y aplicar los conceptos, partiendo inicialmente de una parte teórica que permita conocer las bases fundamentales.'
+    ],
+    pageGrowth: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  },
+  {
+    title: '¿Se realizará algún proyecto final?',
+    text: [
+      'El alumno podrá trabajar sobre un proyecto propio si así lo desea, pero el curso se centrará en trabajar sobre diferentes casos prácticos y escenarios para tener una visión más global.'
+    ],
+    pageGrowth: true,
+    pageBootcampFS: true,
+    pageHome: true,
+    pageBootcampSCE: true,
+    pageBootcampUXUI: true
+  }
+]
+
+export default faqs

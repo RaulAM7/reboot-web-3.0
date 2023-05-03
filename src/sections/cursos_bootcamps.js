@@ -6,7 +6,7 @@ import BootcampCard from '@/components/BootcampCard'
 import BootcampInfoCard from '@/components/BootcampInfoCard'
 
 export default function CursosBootcamps () {
-  const { courses } = I18N.bootcamps
+  const courses = I18N.bootcamps
 
   function showCourses () {
     return courses.map((c, idx) => (
@@ -18,7 +18,7 @@ export default function CursosBootcamps () {
 
   return (
     <>
-      <Heading text={I18N.bootcamps.title} />
+      <Heading text="Nuestros Bootcamps" />
 
       <div className='bg-white w-full'>
         <div className='wrapper flex flex-wrap sm-max:gap-10 justify-start px-6 lg:p-0'>

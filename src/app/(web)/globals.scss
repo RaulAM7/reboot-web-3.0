@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body, html {
+  overflow-x: hidden;
+}
+
+/* Centers content for large screens */
+.wrapper {
+  @apply mx-auto max-w-7xl px-2 lg:px-8;
+}
+
+.wrapper-no-padding {
+  @apply mx-auto max-w-7xl;
+}
+
+.social_icon {
+  @apply h-24 flex items-center w-28 justify-center ;
+  img {
+    width: 42px;
+    height: 42px;
+    color: white;
+  }
+}
+
+// from: https://www.joshwcomeau.com/gradient-generator?colors=9d94ff|000000&angle=310&colorMode=hcl&precision=8&easingCurve=0.004310344827586207|-0.029970366379310345|0.10344827586206896|-0.012728987068965518
+.gradient {
+  background: rgb(123, 167, 254);
+  background: radial-gradient(circle, hsl(220, 98%, 24%) 0%, hsla(169, 83%, 13%) 55%, #000 100%);
+  opacity: 0.5;
+}
+
+.gradient-vert {
+  background: linear-gradient(180deg, hsl(174 56% 4%) 0%, rgba(10, 66, 62, 1) 100%);
+}
+
+@font-face {
+  font-family: 'PP Neue Machina';
+  src: url('/fonts/PPNeueMachina-InktrapUltrabold.otf');
+}
+.font-nueu-machina {
+  font-family: 'PP Neue Machina';
+  font-weight: 800;
+}
+
+.noselect {
+  -webkit-touch-callout: none; /* iOS Safari */
+  -webkit-user-select: none;   /* Safari */
+  -khtml-user-select: none;  /* Konqueror HTML */
+  -moz-user-select: none; /* Old versions of Firefox */
+  -ms-user-select: none; /* Internet Explorer/Edge */
+  user-select: none;
+}
+
+.hideScrollBars {
+  -webkit-overflow-scrolling: touch; /* Enable smooth scrolling on iOS */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer and Edge */
+}
+
+.hideScrollBars::-webkit-scrollbar {
+  display: none; /* Hide scrollbar for Chrome, Safari, and Opera */
+}
+
+.courseInfoDetail {
+  &:nth-last-child(2) {
+    border-bottom: 0;
+  }
+}
+
+.bootcampCard:hover {
+  @apply bg-black;
+  h2, h3, span {
+    @apply text-white;
+  }
+  #badge {
+    @apply ring-white;
+  }
+}
+
+.course-salidas {
+  ul {
+    @apply list-disc ml-4;
+  }
+}
+
+.legal-text {
+  p, h3 {
+    @apply mt-3 sm:text-[20px]/[24px];
+  }
+  h3 {
+    @apply font-bold mt-10 mb-2;
+  }
+  ul li {
+    @apply mt-2 text-lg;
+    &:last-child {
+      @apply mb-6;
+    }
+  }
+}
+
+// .form-container {
+//   height: calc(100vh - 631px);
+//   overflow-y: auto;
+// }
+
+.thanks-container {
+  height: calc(100vh - 607px);
+}
+
+.hover-block {
+ @apply hover:bg-gray-800 hover:text-white border-l-8 border-l-transparent hover:border-l-primary;
+}

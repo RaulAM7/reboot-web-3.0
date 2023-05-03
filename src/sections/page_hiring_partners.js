@@ -3,6 +3,7 @@
 import Heading from '@/components/Heading.js'
 import Button from '@/components/Button.js'
 import { v4 as id } from 'uuid'
+import Link from 'next/link'
 
 import AnimatedCarousel from '@/components/AnimatedCarousel'
 
@@ -21,7 +22,9 @@ export default function PageHiringPartners ({ heading, intro, logos, text, butto
           )}
         </div>
 
-        <Button text={button} />
+        <Link href='/hiring-partners' >
+          <Button text={button} />
+        </Link>
       </div>
     </>
   )

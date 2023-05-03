@@ -7,7 +7,8 @@ import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 import Image from 'next/image'
 import Link from 'next/link'
 import Button from '@/components/Button.js'
-import { I18N, classNames } from '@/i18n'
+import { I18N } from '@/i18n'
+import { classNames } from '@/utils/'
 
 export default function NavBar ({ hidden, dark }) {
   const current = usePathname()
@@ -30,11 +31,11 @@ export default function NavBar ({ hidden, dark }) {
                 </div>
 
               {/* LOGO REBOOT */}
-              <div className="flex flex-shrink-0 items-center">
+              <div className="flex  items-center">
                 <Link href="/">
                   <Image
-                    className="block h-8 w-auto"
-                    src="/logo_reboot.svg"
+                    className="block h-6 md:h-8 lg:w-auto"
+                    src="/logo_reboot2.svg"
                     height="50"
                     width="200"
                     priority
@@ -65,7 +66,7 @@ export default function NavBar ({ hidden, dark }) {
 
               <div className="flex-shrink-0">
                 <Link href="/applyForm">
-                  <Button text="Inscribete" />
+                  <Button text="Inscríbete" />
                 </Link>
               </div>
             </div>
@@ -73,13 +74,13 @@ export default function NavBar ({ hidden, dark }) {
         </div>
 
         <Disclosure.Panel className="md:hidden">
-          <div className="space-y-1 px-2 pb-3 pt-2 sm:px-3">
+          <div className="space-y-1 px-2 pb-3 pt-2 bg-black sm:px-3">
             {I18N.navigation.map((item) => (
               <Link
                 href={item.href}
                 key={id()}
                 className={classNames(
-                  item.href === current ? 'bg-gray-900 text-white' : 'text-gray-300 hover:bg-gray-700 hover:text-white',
+                  item.href === current ? 'bg-gray-800 text-white' : 'text-gray-300 hover:bg-gray-700 hover:text-white',
                   'block rounded-md px-3 py-2 text-base font-medium'
                 )}
                 aria-current={item.href === current ? 'page' : undefined}

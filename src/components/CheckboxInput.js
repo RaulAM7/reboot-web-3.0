@@ -10,8 +10,8 @@ function CheckboxInput ({ label, value, handleChange, autofocus }) {
           autoFocus={autofocus}
         />
       </div>
-      <div className="text-sm leading-6">
-        <label htmlFor="consentimiento" className="font-medium text-gray-900">
+      <div className="">
+        <label htmlFor="consentimiento" className="font-medium text-xs text-gray-900">
           {label}
         </label>
       </div>
