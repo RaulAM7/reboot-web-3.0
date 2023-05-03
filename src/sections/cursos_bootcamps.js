@@ -8,22 +8,17 @@ import BootcampInfoCard from '@/components/BootcampInfoCard'
 export default function CursosBootcamps () {
   const courses = I18N.bootcamps
 
-  function showCourses () {
-    return courses.map((c, idx) => (
-      <>
-        <BootcampCard key={id()} { ...c } />
-      </>
-    ))
-  }
-
   return (
     <>
       <Heading text="Nuestros Bootcamps" />
 
       <div className='bg-white w-full'>
         <div className='wrapper flex flex-wrap sm-max:gap-10 justify-start px-6 lg:p-0'>
-          { showCourses() }
-          { (courses.length % 2 === 1) && <BootcampInfoCard /> }
+          {courses.map((course, idx, arr) => (
+            <BootcampCard key={id()} {...course} last={ idx === arr.length - 1} />
+          ))}
+
+          {(courses.length % 2 === 1) && <BootcampInfoCard />}
         </div>
       </div>
     </>
