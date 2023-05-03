@@ -1,4 +1,3 @@
-import Footer from '@/components/Footer.js'
 import './globals.scss'
 
 export const metadata = {
@@ -12,7 +11,6 @@ export default function RootLayout ({ children }) {
       <body>
         {children}
 
-        <Footer />
       </body>
     </html>
   )

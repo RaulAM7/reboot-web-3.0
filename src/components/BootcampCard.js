@@ -4,9 +4,11 @@ import Link from 'next/link'
 import Badge from './Badge'
 import Button from './Button'
 
-export default function BootcampCard ({ title, editions, description, skills, mode, duration, gratis, url }) {
+export default function BootcampCard ({ title, editions, description, skills, mode, duration, gratis, url, last }) {
   return (
-    <div className='p-8 w-full flex flex-col items-stretch lg:w-1/2 border-b lg:even:border-l bootcampCard'>
+    <div className={
+      `p-8 w-full flex flex-col items-stretch lg:w-1/2 lg:even:border-l bootcampCard ${last ? '' : 'border-b'}`
+    }>
       <h2 className='text-black  text-4xl lg:text-3xl font-extrabold'>{ title }</h2>
       <h3 className='my-4 text-xl'>
         <span className='font-bold'>Próxima Edición: </span>
