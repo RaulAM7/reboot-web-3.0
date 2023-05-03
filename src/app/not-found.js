@@ -1,16 +1,7 @@
 'use client'
-import { useEffect } from 'react'
-
 import NavBar from '@/components/NavBar'
 
 export default function FourOhFour () {
-  useEffect(() => {
-    setTimeout(() => {
-      window.history.replaceState({}, '', '/')
-      window.location.reload()
-    }, 5000)
-  }, [])
-
   return (
     < >
       <NavBar dark />
