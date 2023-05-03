@@ -105,9 +105,13 @@ export default function Footer () {
         {/* FAQ */}
         <div className='border-b md:border-r  border-gray-600 grow'>
           <div className='py-6 md:px-10 max-md:ml-4'>
-            <div className='font-bold pb-4 text-lg '>{ I18N.footer.faq.title}</div>
-            <a className='block pb-4 hover:text-primary'>{I18N.footer.faq.faq_title}</a>
-            <a className='block hover:text-primary'>{I18N.footer.faq.contact_title}</a>
+            <div className='font-bold pb-4 text-lg '>{I18N.footer.faq.title}</div>
+            <Link href={'/faq'} key={id()} className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'>
+              {I18N.footer.faq.faq_title}
+            </Link>
+            <Link href={'/contacto'} key={id()} className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'>
+              {I18N.footer.faq.contact_title}
+            </Link>
           </div>
         </div>
 
@@ -115,16 +119,15 @@ export default function Footer () {
         <div className='md:border-b  border-gray-600 grow'>
           <div className='py-6 md:px-10 max-md:ml-4'>
             <div className='font-bold pb-4'>&copy; {I18N.footer.copyright.title}</div>
-            <Link className='block pb-4 hover:text-primary' href="/legal/secure_data">
+            <Link href={'/legal/secure_data'} key={id()} className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'>
               {I18N.footer.copyright.datosSeguros}
             </Link>
-            <Link className='block pb-4 hover:text-primary' href={'/legal/cookies'}>
+            <Link href={'/legal/cookies'} key={id()} className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'>
               Politica de Cookies
             </Link>
-            <Link className='block pb-4 hover:text-primary' href={'/legal/privacy-policy'}>
+            <Link href={'/legal/privacy-policy'} key={id()} className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'>
               Política de Privacidad
             </Link>
-
           </div>
         </div>
       </div>
