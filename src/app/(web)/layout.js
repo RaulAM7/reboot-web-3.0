@@ -1,5 +1,5 @@
 import Footer from '@/components/Footer.js'
-import './globals.scss'
+import '../globals.scss'
 
 export const metadata = {
   title: 'Reboot Academy',
