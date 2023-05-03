@@ -12,7 +12,7 @@ export default function Accordion ({ items }) {
               <Disclosure as="div" key={ id() } >
                 {({ open }) => (
                   <>
-                    <dt className='h-20 px-8 flex items-center bg-creme'>
+                    <dt className={`h-20 px-8 flex items-center border-l-4 ${open ? 'border-primary' : 'border-transparent'}`}>
                       <Disclosure.Button className="flex w-full items-start justify-between text-left text-black">
                         <span className="text-xl lg:text-2xl font-bold leading-7">{i.title}</span>
                         <span className="ml-6 flex h-7 items-center">
@@ -26,9 +26,9 @@ export default function Accordion ({ items }) {
                         </span>
                       </Disclosure.Button>
                     </dt>
-                    <Disclosure.Panel as="dd" className="wrapper my-6">
+                    <Disclosure.Panel as="dd" className={`wrapper py-3 border-l-4 ${open ? 'border-primary bg-gray-200' : 'border-transparent'}`}>
                       { i && i.text.map(t =>
-                        <p key={ id() } className="my-4 text-base lg:text-xl  text-black">{ t }</p>
+                        <p key={id()} className="my-4 text-base lg:text-xl text-black">{ t }</p>
                       )}
                     </Disclosure.Panel>
                   </>
