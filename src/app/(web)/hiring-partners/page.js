@@ -14,7 +14,7 @@ import CheckboxInput from '@/components/CheckboxInput'
 
 export default function ContactForm () {
   const router = useRouter()
-  const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/34b5q8h/'
+  const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
 
   const [company, setCompany] = useState('')
   const [name, setName] = useState('')
