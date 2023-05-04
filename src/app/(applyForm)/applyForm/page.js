@@ -71,8 +71,12 @@ export default function ApplyForm () {
     return email.length !== 0 && email.length && !re.test(String(email).toLowerCase())
   }
 
+  const formValidated = () => {
+    return bootcamp && edition && name && surname && email && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent
+  }
+
   const validate = async () => {
-    if (bootcamp && edition && name && surname && email && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent) {
+    if (formValidated()) {
       await axios.post(
         'https://hooks.zapier.com/hooks/catch/4510970/bxbrcz6/',
         JSON.stringify({
@@ -216,26 +220,19 @@ export default function ApplyForm () {
                     handleChange={e => { setAdvertise(e.target.checked) }} />
                 </div>
               </div>
+              <div className="py-5 flex justify-center">
+                <Button
+                  disabled={!formValidated()}
+                  black={!formValidated()}
+                  primary={formValidated()}
+                  text="APLICAR"
+                  handleClick={validate}
+                  className={formValidated() ? 'hover:bg-secondary' : ''}
+                />
+              </div>
             </div>
           }
-          {
-            consent &&
-            !isInvalidEmail() &&
-            !isInvalidPhone() &&
-            name &&
-            surname &&
-            email &&
-            phone &&
-            prefix &&
-            know &&
-            <div className="py-5 flex justify-center">
-              <Button
-                text="Aplicar"
-                handleClick={validate}
-                className="hover:bg-secondary w-3/5 min-w-2/5 h-16"
-              />
-            </div>
-          }
+
         </form>
       </div>
     </>
