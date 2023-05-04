@@ -5,23 +5,11 @@ const faqs = [
       'Nuestra filosofía es muy práctica, literalmente: creemos que el valor está en lo que eres capaz de hacer y no lo que ponga en un papel. Entonces, daremos muchísima importancia a que al final del bootcamp tengas un portfolio de proyectos profesional a la altura de lo que las empresas del sector demandan. Igualmente, siempre damos un título que certifica que has cumplido con éxito los objetivos del bootcamp y que estás preparado para entrar al mercado laboral como desarrollador web Full-Stack. Este certificado podrás ponerlo en tu perfil de portales como LinkedIn, InfoJobs, etc.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
-    ],
-    category: 'Sobre los bootcamps'
-  },
-  {
-    title: '¿Cuántos alumnos hay por clase?',
-    text: [
-      'Apostamos por las clases con grupos reducidos de entre 6 y 12 personas, pues es muy importante dedicar tiempo individualizado y exclusivo a todos y cada uno de los alumnos. Esto es así, sobretodo, en la semana de proyectos, donde es clave la labor de coaching y orientación técnica por parte de los profesores para sacar adelante los trabajos de cada uno, pues van a formar parte de su portfolio final.'
-    ],
-    includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
+      'general'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Sobre los bootcamps'
   },
@@ -33,9 +21,9 @@ const faqs = [
       'Los summercamp son cursos cortos de programación para jóvenes donde podrán aprender desde cero las bases de la programación y crear su propio videojuego.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
       'summer-codecamp'
     ],
     category: 'Sobre los bootcamps'
@@ -47,8 +35,8 @@ const faqs = [
       'Todos nuestros instructores tienen una extensa experiencia internacional en los contenidos que enseñamos en Reboot Academy. Comparten la pasión de ayudar a los estudiantes a conseguir sus metas, dentro y fuera del aula. Ya solo con nuestro equipo interno el valor añadido del curso es enorme. Además, para cada tipología de curso contamos con ponentes invitados que imparten masterclasses, lo cual genera un contenido aún más completo, con ejemplo de casos reales y muy útiles para cada materia. Además, en Reboot Academy no solo impartimos los horarios de clase con los profesores conectados en directo, sino también horarios para tutorías personalizadas para que nuestros alumnos saquen el mayor partido al curso.'
     ],
     includedIn: [
-      'digital-product-design',
-      'summer-codecamp'
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Sobre los bootcamps'
   },
@@ -58,9 +46,10 @@ const faqs = [
       'La comunicación con los profesores de todos los powercamps es en español. Sin embargo, en los powercamp de especialización como el de React Native, como los lenguajes de programación son en inglés, los materiales utilizados durante todo el programa son en inglés. Es por ello que requerimos un mínimo de conocimientos del idioma al comenzar el proceso de admisiones.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
+      'general',
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
       'summer-codecamp'
     ],
     category: 'Sobre los bootcamps'
@@ -71,8 +60,8 @@ const faqs = [
       'Necesitas tener tu propio ordenador. Después de los cursos queremos que todas las herramientas y proyectos que hayas creado te acompañen para siempre. Puedes trabajar con sistemas operativos de Mac, Windows y Linux, siempre que tengan  al menos 6 GB de memoria.'
     ],
     includedIn: [
-      'full-stack',
-      'digital-product-design'
+      'full-stack'
+      // 'digital-product-design'
     ],
     category: 'Sobre los bootcamps'
   },
@@ -82,9 +71,10 @@ const faqs = [
       'Todos los programas deben comenzar con el envío de un formulario de solicitud. Tras revisarlo te convocamos para una entrevista personal y técnica. Si eres apto podrás realizar el depósito inicial y al momento recibirás el prework, para practicar unas 60h antes de comenzar el bootcamp. Así ya estarás list@ para empezar.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
+      'general',
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
       'summer-codecamp'
     ],
     category: 'Admisiones'
@@ -95,10 +85,10 @@ const faqs = [
       'El proceso de solicitud puede durar una semana o más. Tras la entrevista, la mayoría de los candidatos reciben una respuesta dentro de los siguientes 5 días hábiles.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Admisiones'
   },
@@ -110,9 +100,7 @@ const faqs = [
     ],
     includedIn: [
       'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
+      'full-stack-mobile'
     ],
     category: 'Admisiones'
   },
@@ -133,8 +121,8 @@ const faqs = [
       '¡Por supuesto! No solo ofrecemos la modalidad Part Time en streaming. También contamos con partners que ofrecen co-livings con un sinfín de opciones de alojamiento en la isla si no eres residente aquí. Podrás elegir habitaciones individuales o compartidas con zonas comunes para vivir, convivir y trabajar. El valor añadido de este tipo de alojamientos es que todos los que se quedan son personas trabajadoras o emprendedoras con disposición a generar sinergias para sus proyectos y crear una red de contactos.'
     ],
     includedIn: [
-      'full-stack',
-      'digital-product-design'
+      'full-stack'
+      // 'digital-product-design'
     ],
     category: 'Admisiones'
   },
@@ -144,8 +132,8 @@ const faqs = [
       'Como lenguaje de programación se imparte Javascript, aunque también se ven otros tipos de lenguaje como HTML y CSS. Y por supuesto, dentro de cada una se imparten sus diferentes variantes. Por ejemplo, Node JS, Express JS, Sequelize, React, entre otras.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile'
+      // 'full-stack',
+      // 'full-stack-mobile'
     ],
     category: 'Sobre los bootcamps'
   },
@@ -155,10 +143,10 @@ const faqs = [
       'Hacemos todo lo posible para apoyar a los estudiantes que se están quedando atrás con ayuda adicional y tutorías para que estén al día. Queremos que todos los alumnos alcancen el éxito y trabajaremos muy duro para apoyarles a través del programa.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Sobre los bootcamps'
   },
@@ -168,23 +156,10 @@ const faqs = [
       'Apostamos por las clases con grupos reducidos de entre 6 y 12 personas, pues es muy importante dedicar tiempo individualizado y exclusivo a todos y cada uno de los alumnos. Esto es así, sobretodo, en la semana de proyectos, donde es clave la labor de coaching y orientación técnica por parte de los profesores para sacar adelante los trabajos de cada uno, pues van a formar parte de su portfolio final.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
-    ],
-    category: 'Sobre los bootcamps'
-  },
-  {
-    title: '¿En qué idioma se imparten las clases?',
-    text: [
-      'Aunque las clases se adaptan a las necesidades de cada grupo de alumnos, los materiales utilizados durante todo el programa son 100% en inglés.'
-    ],
-    includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Sobre los bootcamps'
   },
@@ -206,10 +181,10 @@ const faqs = [
       'Los alumnos tendrán la oportunidad de mostrar los proyectos que han construido desde cero durante el curso frente a sus compañeros de clase, amigos, familiares e invitados especiales como empresas reputadas en busca de talento.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Sobre los bootcamps'
   },
@@ -219,9 +194,9 @@ const faqs = [
       'No. Lo que sí realizarás será un proyecto final que desarrollarás a lo largo de todo el bootcamp.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'summer-codecamp'
     ],
     category: 'Sobre los bootcamps'
   },
@@ -231,9 +206,10 @@ const faqs = [
       'En Reboot Academy estamos comprometidos a ofrecer la mayor ayuda posible para que todos los candidatos puedan convertirse en alumnos de nuestros cursos. Nos hemos asociado con instituciones financieras de alto nivel para ofrecer a los candidatos calificados préstamos con tasas de interés muy bajas.'
     ],
     includedIn: [
-      'full-stack',
-      'digital-product-design',
-      'summer-codecamp'
+      'general'
+      // 'full-stack',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Financiación y becas'
   },
@@ -243,9 +219,9 @@ const faqs = [
       'Sí. Reboot Academy cree que todo el mundo debe tener acceso a cursos del más alto nivel educativo en el planeta. Por eso ofrecemos becas generales de apoyo económico, y a veces, muchas empresas deciden invertir en la formación de Reboot Academy y ofrecemos becas especiales. ¡Infórmate de las becas que hay actualmente y hazte con la tuya!'
     ],
     includedIn: [
-      'full-stack',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Financiación y becas'
   },
@@ -255,9 +231,9 @@ const faqs = [
       'Sí puedes solicitar más de una beca, pero estas no serán acumulables. Debido a la financiación limitada en nuestro fondo de becas, los estudiantes están limitados a una beca por persona.'
     ],
     includedIn: [
-      'full-stack',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Financiación y becas'
   },
@@ -267,10 +243,10 @@ const faqs = [
       'Debido a la alta demanda y la financiación limitada, alentamos a los estudiantes a solicitar sus becas lo antes posible.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Financiación y becas'
   },
@@ -280,9 +256,9 @@ const faqs = [
       'Nuestro departamento de contabilidad deducirá directamente su beca del pago total de la matrícula.'
     ],
     includedIn: [
-      'full-stack',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Financiación y becas'
   },
@@ -292,9 +268,9 @@ const faqs = [
       'Las cantidades y fechas de pago variarán según el programa. Ten en cuenta que para todos los bootcamps, el primer pago del depósito es lo que desbloquea el prework antes de comenzar el curso.'
     ],
     includedIn: [
-      'full-stack',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Financiación y becas'
   },
@@ -304,9 +280,9 @@ const faqs = [
       'Tus objetivos son nuestros también. Es por eso por lo que hemos construido una red de empresas colaboradoras tanto locales como internacionales, así como seleccionadores técnicos, que se asegurarán de que recibas una gran variedad de oportunidades laborales al finalizar el curso.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design'
     ],
     category: 'Sobre el currículum'
   },
@@ -317,9 +293,9 @@ const faqs = [
       'Si dedicas el tiempo, trabajas duro y estás absolutamente hambriento por aprender y desarrollarte personal y profesionalmente, te garantizamos que encontrarás el éxito dentro del bootcamp que elijas.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design'
     ],
     category: 'Sobre el currículum'
   },
@@ -330,10 +306,10 @@ const faqs = [
       'Cada proyecto se revisa para garantizar que no sea demasiado fácil ni demasiado difícil, y que refleje adecuadamente lo que vas a aprender. Cada proyecto se construirá en aproximadamente una semana, desde la etapa de diseño / maquetación y escalar la base de datos, hasta conectar el back-end para una funcionalidad completa.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Sobre el currículum'
   },
@@ -344,9 +320,9 @@ const faqs = [
       'Tras finalizar el bootcamp recibirás consejos prácticos sobre cómo aprovechar tu propia red social y construir relaciones fuertes y duraderas que te acompañarán toda la vida. Ya sea en persona o de forma remota, para prepararse una entrevista o para impulsar un negocio, todos nuestros alumnos tienen acceso a nuestros servicios de apoyo profesional.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design'
     ],
     category: 'Sobre el currículum'
   },
@@ -356,9 +332,9 @@ const faqs = [
       'Esto depende de cada uno. Sin embargo, en general, se estima que de dos a tres meses es lo que se puede tardar en encontrar un trabajo dentro del sector después del bootcamp. Este tiempo es el considerado necesario para generar o mejorar el CV, para iniciar el contacto con la red profesional creada durante el bootcamp para concertar entrevistas, seguir practicando para mejorar lo aprendido, etc.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design'
     ],
     category: 'General'
   },
@@ -368,8 +344,8 @@ const faqs = [
       '¡Sí! Ofrecemos bootcamps a tiempo parcial como alternativa al full-time, porque entendemos que muchas personas tienen que compaginar sus estudios con otras responsabilidades. Estos son: Full-Stack Web Developer, Data Scientist, Marketing Growth Haching, UX/UI Design.'
     ],
     includedIn: [
-      'full-stack',
-      'digital-product-design'
+      // 'full-stack',
+      // 'digital-product-design'
     ],
     category: 'General'
   },
@@ -379,8 +355,8 @@ const faqs = [
       'Hemos alineado un impresionante grupo de ponentes, líderes de tecnología en empresas punteras, que vendrán al campus para enseñarte lo que significa trabajar en tecnología de verdad. #SinFiltros #SinRollos Aprenderás cómo trabajan desarrolladores tanto en sociedades multinacionales como en startups distribuidas, cómo es un día típico para sus ingenieros o qué buscan estas empresas en desarrolladores que entran al mercado.'
     ],
     includedIn: [
-      'full-stack',
-      'digital-product-design'
+      // 'full-stack',
+      // 'digital-product-design'
     ],
     category: 'General'
   },
@@ -390,10 +366,10 @@ const faqs = [
       'Sí. Existen unas normas que se deben cumplir para una buena convivencia entre alumnos, staff, y resto de personas del edificio.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'General'
   },
@@ -404,10 +380,10 @@ const faqs = [
       'Todos nuestros instructores tienen una extensa experiencia internacional en los contenidos que enseñamos en Reboot Academy. Comparten la pasión de ayudar a los estudiantes a conseguir sus metas, dentro y fuera del aula. Además, para cada tipo de curso contamos con ponentes expertos invitados que imparten masterclases, lo cual genera un contenido aún más completo, con ejemplo de casos reales y muy útiles para cada materia. Además, en Reboot Academy no solo impartimos los horarios de clase con los profesores conectados en directo, sino también horarios para tutorías personalizadas para que nuestros alumnos saquen el mayor partido al curso.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Sobre Reboot Academy'
   },
@@ -417,10 +393,10 @@ const faqs = [
       'Reboot Academy imparte un bootcamp de programación único en el mundo, que integra Tecnología, Diseño y Negocio de forma holística. Es el primer bootcamp de Canarias con alcance mundial. Mediante un programa intensivo y multidisciplinar, tiene como objetivo formar a personas con talento y convertirlos en los programadores del futuro.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Sobre Reboot Academy'
   },
@@ -430,10 +406,10 @@ const faqs = [
       'Tras más de 20 años dirigiendo equipos tecnológicos en multinacionales y startups de Europa y Asia, el director de Reboot Academy, Fer Martín, ha podido ver como hay un mercado que demanda cada vez más puestos tecnológicos, con profesiones de prestigio con sueldos por encima de la media. Por eso nace Reboot Academy, para formar los que serán los desarrolladores más demandados del futuro, capaces de trabajar en remoto para empresas internacionales.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-mobile',
-      'digital-product-design',
-      'summer-codecamp'
+      // 'full-stack',
+      // 'full-stack-mobile',
+      // 'digital-product-design',
+      // 'summer-codecamp'
     ],
     category: 'Sobre Reboot Academy'
   },
