@@ -73,8 +73,12 @@ export default function ContactForm () {
     setAdvertise(e.target.checked)
   }
 
+  const formValidated = () => {
+    return name && lastName && email && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent
+  }
+
   const validate = async () => {
-    if (name && lastName && email && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent) {
+    if (formValidated()) {
       await axios.post(
         ZappierUrl,
         JSON.stringify({
@@ -175,26 +179,19 @@ export default function ContactForm () {
                       handleChange={handleAdvertise} />
                   </div>
                 </div>
+                <div className="py-5 flex justify-center">
+                  <Button
+                    disabled={!formValidated()}
+                    black={!formValidated()}
+                    primary={formValidated()}
+                    text="CONTACTAR"
+                    handleClick={validate}
+                    className={`w-3/5 min-w-2/5 h-16 ${formValidated() ? 'hover:bg-secondary' : ''}`}
+                  />
+                </div>
               </div>
             }
-            {
-              consent &&
-              !isInvalidEmail() &&
-              !isInvalidPhone() &&
-              name &&
-              lastName &&
-              email &&
-              phone &&
-              prefix &&
-              know &&
-              <div className="py-5 flex justify-center">
-                <Button
-                  text="Contactar"
-                  handleClick={validate}
-                    className="hover:bg-secondary w-3/5 min-w-2/5 h-16"
-                />
-              </div>
-            }
+
           </form>
           <div className="pb-10 max-w-2xl m-auto text-[10px] text-gray-500 text-left">
             <h2 className='mb-3 text-[16px] font-bold  mt-16'>
