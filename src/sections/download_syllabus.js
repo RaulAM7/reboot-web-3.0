@@ -34,7 +34,6 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
     consent && !isInvalidEmail() && !isInvalidPhone() && name && lastName && email && phone && prefix && know
 
   const validate = async () => {
-    console.log(courseEditions, edition)
     const { activeKey, stageSyllabus } = courseEditions.find(e => e.title === edition)
 
     await axios.post(

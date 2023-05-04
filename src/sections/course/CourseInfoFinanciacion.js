@@ -1,7 +1,6 @@
 import Button from '@/components/Button'
 
 export default function CourseInfoFinanciacion ({ items }) {
-  console.log(items)
   return (
     <div className='bg-white py-6
       flex flex-col-reverse lg:flex-row'>

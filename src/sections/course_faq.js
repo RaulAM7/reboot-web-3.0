@@ -6,7 +6,6 @@ import { I18N } from '@/i18n'
 
 export default function CourseFAQ ({ title, course }) {
   const { faqs } = I18N
-  console.log(course)
   return (
     <>
       <Heading text={title} />
