@@ -9,7 +9,7 @@ export default function FourOhFour () {
         <h1 className="font-bold text-2xl " >404 - Page Not Found </h1>
         <p>El error 404 indica que una página que buscas no puede ser encontrada.</p>
         <br />
-        <p>En 5 segundos serás redirigido a nuestra página de inicio</p>
+        <p>Ir a <a href="https://reboot.academy">Reboot Academy</a></p>
       </div>
     </>
   )
