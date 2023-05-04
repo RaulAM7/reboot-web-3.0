@@ -12,10 +12,10 @@ export default function Accordion ({ items }) {
               <Disclosure as="div" key={ id() } >
                 {({ open }) => (
                   <>
-                    <dt className={`h-20 px-8 flex items-center border-l-4 ${open ? 'border-primary' : 'border-transparent'}`}>
-                      <Disclosure.Button className="flex w-full items-start justify-between text-left text-black">
-                        <span className="text-xl lg:text-2xl font-bold leading-7">{i.title}</span>
-                        <span className="ml-6 flex h-7 items-center">
+                    <dt className={`px-8 flex items-center  hover:border-primary border-l-4 ${open ? 'border-primary' : 'border-transparent'}`}>
+                      <Disclosure.Button className="flex w-full items-center justify-between text-left text-black ">
+                        <span className="md:text-xl lg:text-xl py-4 font-bold leading-7"> &raquo; {i.title}</span>
+                        <span className="ml-6 flex items-center">
                           {open
                             ? (
                             <MinusSmallIcon className="h-6 w-6" aria-hidden="true" />

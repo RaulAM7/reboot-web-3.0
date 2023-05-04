@@ -99,10 +99,6 @@ const team = {
         {
           logo: '/team/logos/fer-telefonica.jpeg',
           name: 'telefonica'
-        },
-        {
-          logo: '/team/logos/fer-habbitzz.jpg',
-          name: 'habbitzz'
         }
       ],
       tags: ['instructor', 'tech', 'founder', 'management'],
@@ -270,7 +266,7 @@ const team = {
       summary: 'Con más de 8 años en el sector del marketing y las ventas, Rut es encargada de las campañas de publicidad en redes sociales, producción de eventos internos y externos, y todo lo relacionado a la empleabilidad en Reboot Academy (Reboot Talent). Ella es la encargada del contacto con las empresas de cara a insertar a los alumnos en puestos laborales adecuados al perfil demandado, tras terminar el bootcamp.',
       info: [
         'Con más de 8 años en el sector del marketing y las ventas, Rut es encargada de las campañas de publicidad en redes sociales, producción de eventos internos y externos, y todo lo relacionado a la empleabilidad en Reboot Academy (Reboot Talent). Ella es la encargada del contacto con las empresas de cara a insertar a los alumnos en puestos laborales adecuados al perfil demandado, tras terminar el bootcamp',
-        'écnico Superior de Social Media and C.M, Administración y Dirección de Empresas y Posgrado de Marketing for Events, Hospitality and Tourism. Creatividad, organización, rapidez, dotes comerciales.'
+        'Técnico Superior de Social Media and C.M, Administración y Dirección de Empresas y Posgrado de Marketing for Events, Hospitality and Tourism. Creatividad, organización, rapidez, dotes comerciales.'
       ],
       imgList: [
         {
@@ -359,8 +355,7 @@ const team = {
       summary: 'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
       info: [
         'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
-        'Jefa de Diseño en Innocells, Venture Builder del Banco Sabadell y desarrolló Nomo Banking. Durante su carrera, ha creado trabajos relevantes para marcas globales como IDEO, H&M, Designit UK, Banco Sabadell, Cynergy Connect, SCPF, Mr John Sample, 080 Fashion Week Bcn, Gencat, Loctite, Privalia y Vente Privée.',
-        'Ha sido líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.'
+        'Jefa de Diseño en Innocells, Venture Builder del Banco Sabadell y desarrolló Nomo Banking. Durante su carrera, ha creado trabajos relevantes para marcas globales como IDEO, H&M, Designit UK, Banco Sabadell, Cynergy Connect, SCPF, Mr John Sample, 080 Fashion Week Bcn, Gencat, Loctite, Privalia y Vente Privée.'
       ],
       imgList: [
         {
@@ -654,7 +649,7 @@ const team = {
       position: 'Profesor De Tech',
       clases: 'Desarrollo Web',
       img: '/team/fon.jpg',
-      summary: 'Desarrollador web con más de 20 años de experiencia a sus espaldas. CEO y co-fundador de Sirokko Open Source Solutions, una empresa de desarrollo de softwareen la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter.',
+      summary: 'Desarrollador web con más de 20 años de experiencia a sus espaldas. CEO y co-fundador de Sirokko Open Source Solutions, una empresa de desarrollo de software en la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter.',
       info: [
         'Desarrollador web con casi 20 años de experiencia a sus espaldas, es CEO y co-fundador de Sirokko Open Source Solutions, una pequeña empresa de desarrollo de software, en la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter. Durante este tiempo ha liderado y desarrollado más de 100 proyectos de diversas casuísticas y diversos sectores.',
         'Entre sus clientes destacan empresas como Lopesan, Pronatec, CIB o Ardent, el Ministerio de Turismo de Ecuador, PROEXCA, la ULPGC o colegios profesionales como el Colegio Oficial de Arquirectos de Gran Canaria y el Colegio Oficial de Veterinarios de Las Palmas. Actualmente, centra su trabajo en enseñar e introducir a los nuevos desarrolladores en el mundo real del desarrollador.',

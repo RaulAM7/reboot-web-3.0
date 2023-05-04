@@ -103,7 +103,7 @@ export default function ContactForm () {
             title="¡Hola!"
             desc="Déjanos tus datos para poder ponernos en contacto contigo."
           />
-          <form className='flex-column m-auto max-w-2xl'>
+          <form className='flex-column m-auto max-w-2xl wrapper'>
             <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
               {
                 <TextInput
@@ -193,7 +193,7 @@ export default function ContactForm () {
             }
 
           </form>
-          <div className="pb-10 max-w-2xl m-auto text-[10px] text-gray-500 text-left">
+          <div className="wrapper pb-10 max-w-2xl m-auto text-[10px] text-gray-500 text-left">
             <h2 className='mb-3 text-[16px] font-bold  mt-16'>
               Información básica sobre la protección de datos
             </h2>

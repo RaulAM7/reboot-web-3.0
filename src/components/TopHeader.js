@@ -18,9 +18,9 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, se
       <div className={`gradient absolute w-screen -z-10 top-0 ${fixedHeight()}`}></div>
 
       {courseMode &&
-        <div className='absolute right-0
+        <div className='absolute right-0 z-50
                 top-[673px] sm:top-[573px] md:top-[773px] lg:top-[500px]
-                w-[100%] lg:w-[70vw]
+                w-[100%] lg:w-[60vw]
                 flex items-center
                 font-black  bg-black text-secondary
                 h-16 md:h-20 lg:h-20
