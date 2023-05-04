@@ -1,4 +1,5 @@
 import './globals.scss'
+import { Analytics } from '@vercel/analytics/react'
 
 export const metadata = {
   title: 'Reboot Academy',
@@ -10,6 +11,7 @@ export default function RootLayout ({ children }) {
     <html lang="es">
       <body>
         {children}
+        <Analytics />
 
       </body>
     </html>
