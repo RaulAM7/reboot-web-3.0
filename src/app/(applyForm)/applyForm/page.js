@@ -227,7 +227,7 @@ export default function ApplyForm () {
                   primary={formValidated()}
                   text="APLICAR"
                   handleClick={validate}
-                  className={formValidated() ? 'hover:bg-secondary' : ''}
+                  className={`w-3/5 min-w-2/5 h-16 ${formValidated() ? 'hover:bg-secondary' : ''}`}
                 />
               </div>
             </div>
