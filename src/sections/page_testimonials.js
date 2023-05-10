@@ -22,7 +22,7 @@ export default function PageTestimonials ({ testimonials }) {
     <>
       <Heading text="Nuestros Alumnos" />
 
-      <div className="wrapper">
+      <div className="wrapper-no-padding">
         {/* View for Mobile -- Carousel  */}
         <div className="md:hidden max-md:block relative">
           <ArrowLeftIcon className="p-2 h-9 w-9 absolute top-4 right-12 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary" onClick={prevItem} />
