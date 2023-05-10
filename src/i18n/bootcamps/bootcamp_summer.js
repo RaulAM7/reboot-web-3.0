@@ -9,7 +9,7 @@ const bootcamp = {
       stageKey: 453,
       stageSyllabus: 464
     }
-    // {
+    //, {
     //   title: 'Julio 2023',
     //   start: '17 Julio',
     //   end: '04 Agosto',
