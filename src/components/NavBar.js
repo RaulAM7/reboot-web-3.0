@@ -1,17 +1,23 @@
 'use client'
 
-import { usePathname } from 'next/navigation'
-import { Disclosure } from '@headlessui/react'
 import { v4 as id } from 'uuid'
-import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
+
+import { Fragment } from 'react'
+import { usePathname } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
+import { Disclosure } from '@headlessui/react'
+import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
+
 import Button from '@/components/Button.js'
+import NavBarDropdown from './NavBarDropdown'
+
 import { I18N } from '@/i18n'
 import { classNames } from '@/utils/'
 
 export default function NavBar ({ hidden, dark }) {
   const current = usePathname()
+
   return (
     <Disclosure as="nav" className={`bg-transparent none ${hidden ? 'hidden' : ''}`}>
       {({ open }) => (
@@ -47,8 +53,10 @@ export default function NavBar ({ hidden, dark }) {
 
             <div className="flex items-center">
               <div className="hidden md:flex ml-6  items-center space-x-4 mr-6">
+                <NavBarDropdown item={I18N.navigation[0]} current={current} list={I18N.bootcamps} />
+
                 {I18N.navigation.map((item) => (
-                  <Link
+                  item.name !== 'Bootcamps' && <Link
                     key={id()}
                     href={item.href}
                     className={classNames(

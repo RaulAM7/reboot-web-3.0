@@ -5,9 +5,9 @@ import bootcampSummer from './bootcamp_summer'
 
 const bootcamps = [
   bootcampFS,
+  bootcampSCE,
   bootcampUX,
-  bootcampSummer,
-  bootcampSCE
+  bootcampSummer
 ]
 
 export default bootcamps

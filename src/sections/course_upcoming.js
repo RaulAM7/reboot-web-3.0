@@ -12,7 +12,8 @@ export default function CourseUpcoming ({ title, course }) {
       { course &&
         <div className='my-0 bg-white'>
           {course.editions.length > 0 && course.editions.map(e => (
-            <div key={id()} className='hover:bg-black hover:text-white border-b py-6'>
+            <div key={id()} className='border-b py-6
+              hover:bg-black hover:text-white hover:border-b-black'>
               <div className='wrapper'>
                 <div className='flex justify-between'>
                   <h3 className='text-2xl font-semibold'>{ e.title }</h3>
