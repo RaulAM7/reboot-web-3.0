@@ -1,14 +1,14 @@
 const bootcamp = {
   title: 'Desarrollo web full-stack',
   editions: [
-    {
-      title: 'Mayo 2023',
-      start: ' 24 Mayo 2023',
-      end: '21 Diciembre 2023',
-      activeKey: 50,
-      stageKey: 383,
-      stageSyllabus: 382
-    },
+    // {
+    //   title: 'Mayo 2023',
+    //   start: ' 24 Mayo 2023',
+    //   end: '21 Diciembre 2023',
+    //   activeKey: 50,
+    //   stageKey: 383,
+    //   stageSyllabus: 382
+    // },
     {
       title: 'Octubre 2023',
       start: '17 Octubre 2023',
