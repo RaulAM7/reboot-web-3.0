@@ -147,6 +147,65 @@ const hiringPartners = {
       logo: '/hiring-partners/theagilemonkeys.png',
       link: 'https://www.theagilemonkeys.com/'
     }
-  ]
+  ],
+  partners_page: {
+    heading: {
+      titleBlue: 'Reboot Partners',
+      titleWhite: 'Expande tu red de profesionales',
+      desc: 'Forma parte de la comunidad tech, contrata talento o desarrolla tus productos digitales'
+      // buttonText: 'Escoge tu bootcamp',
+      // imgSrcArr: ['/page_header1.jpeg', '/page_header2.jpeg']
+    },
+    partners: {
+      title: 'Reboot Partners',
+      intro: 'Si estás buscando contratar programadores en un futuro, expandir tu red de contactos profesionales en el sector de la programación y/o participar en eventos tecnológicos de alto nivel, ¡la comunidad de Reboot Partners es lo que buscas! Al convertirte en empresa colaboradora, sin ningún tipo de compromiso, tendrás la posibilidad de acceder a los siguientes servicios:',
+      services: [
+        'Connecting Day: acceso a talento recién graduado',
+        'Networking con empresas líderes en el sector',
+        'Descuentos especiales en nuestros programas de formación',
+        'Acceso exclusivo a eventos o masterclasses en Reboot Academy'
+      ],
+      outro: 'No pierdas la oportunidad de ser parte de nuestra comunidad como Partner y aprovecha todos los beneficios, sin ningún coste.'
+    },
+    services: {
+      title: 'Nuestros servicios',
+      services: [{
+        title: 'Reboot Talent',
+        intro: 'Reboot Talent ofrece la posibilidad a empresas de contratar, a través de Reboot, los perfiles más TOP salidos de un programa de 6 meses de formación intensiva, con un currículum diseñado a partir de los requerimientos que el mercado laboral actual le pide a un desarrollador Web & Mobile Full-Stack. ¿Por qué contratar programadores desde Reboot Talent?',
+        list: [
+          'Soporte interno y mentoría desde Reboot hacia tu empresa.',
+          'Acompañamiento con formación contínua paralela al puesto de trabajo.',
+          'Espacio y equipo informático para el programador en trabajo remoto.',
+          'Si en 2 semanas el desarrollador no se integra, te buscamos otro perfil.'
+        ]
+      },
+      {
+        title: 'Reboot Consulting',
+        intro: '¿Quieres desarrollar tu propio producto digital? Muchas empresas necesitan herramientas para optimizar sus procesos de trabajo. Si deseas tener tu propia página web o app a medida, en Reboot Consulting somos una extensión de tu equipo: un grupo de profesionales con capacidad para hacer realidad tu proyecto . Te ofrecemos:',
+        list: [
+          'Equipo multidisciplinar con experiencia.',
+          'Enfoque personalizado según las necesidades de tu proyecto.',
+          'Productos de alto nivel llave en mano.',
+          'Precios competitivos con paquete de servicios a medida.'
+        ]
+      }]
+    },
+    form: {
+      title: 'Contacta con Nosotros'
+    }
+  }
+  /* heading: ,
+    intro: 'Si estás buscando contratar programadores, expandir tu red de contactos profesionales en el sector de la programación y/o participar en eventos tecnológicos de alto nivel, la comunidad de Reboot Partners es lo que buscas',
+    partners: {
+      title: 'Reboot Partners',
+      intro: 'Si estás buscando contratar programadores en un futuro, expandir tu red de contactos profesionales en el sector de la programación y/o participar en eventos tecnológicos de alto nivel, ¡la comunidad de Reboot Partners es lo que buscas! Al convertirte en empresa colaboradora, sin ningún tipo de compromiso, tendrás la posibilidad de acceder a los siguientes servicios:',
+      list: [
+        'Connecting Day: acceso a talento recién graduado',
+        'Networking con empresas líderes en el sector',
+        'Descuentos especiales en nuestros programas de formación',
+        'Acceso exclusivo a eventos o masterclasses en Reboot Academy'
+      ],
+      conclusion: 'No pierdas la oportunidad de ser parte de nuestra comunidad como Partner y aprovecha todos los beneficios, sin ningún coste.'
+    } */
 }
 export default hiringPartners

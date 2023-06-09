@@ -1,0 +1,49 @@
+import { v4 as id } from 'uuid'
+import Link from 'next/link'
+import Button from '@/components/Button'
+// import HorizontalCard from '@/components/HorizontalCard'
+
+import { I18N } from '@/i18n'
+
+export default function HiringPartners () {
+  const { title, intro, services, outro } = I18N.hiringPartners.partners_page.partners
+
+  return (
+    <>
+      <div className="bg-white w-full">
+        <div className="wrapper flex flex-col lg:flex-row lg:h-[650px]">
+
+          {/* TEXT LEFT */}
+          <div className="py-6 pl-0 pr-4 z-50
+          md:max-lg:mt-10
+          lg:py-6 lg:flex-1  ">
+            <div className="max-w-2xl lg:mx-0">
+              <h1 className="font-bold tracking-tight text-gray-900 mt-6
+              text-4xl sm:text-5xl">
+                {title}
+              </h1>
+              <div className="mt-6 text-lg leading-7 text-gray-600 text-justify mr-6">
+                <p className='mb-6'>
+                  {intro}
+                </p>
+                <ul className='mb-6 list-disc list-inside'>
+                  {services.map((s) => <li key={id()} className='mb-2'>{ s }</li>)}
+                </ul>
+                <p className='mb-6'>
+                  {outro}
+                </p>
+              </div>
+              <div className='mt-8'>
+                <div className='mt-4 sm:mt-0'>
+                  <Link href="">
+                    <Button secondary text="Más Info" />
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </>
+  )
+}
