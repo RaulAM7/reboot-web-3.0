@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { forwardRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import axios from 'axios'
 
@@ -13,7 +13,7 @@ import CheckboxInput from '@/components/CheckboxInput'
 
 import { I18N } from '@/i18n'
 
-export default function HiringForm () {
+export const HiringForm = forwardRef(function HiringForm (props, ref) {
   const { title } = I18N.hiringPartners.partners_page.form
 
   const router = useRouter()
@@ -90,7 +90,7 @@ export default function HiringForm () {
 
   return (
     <>
-      <Heading text={title} />
+      <Heading text={title} ref={ref} />
 
       <form className='flex-column w-4/5 lg:w-3/5 max-w-[600px] m-auto '>
         <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
@@ -170,4 +170,4 @@ export default function HiringForm () {
       </form>
     </>
   )
-}
+})

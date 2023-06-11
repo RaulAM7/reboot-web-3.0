@@ -5,7 +5,7 @@ import Button from '@/components/Button'
 
 import { I18N } from '@/i18n'
 
-export default function HiringPartners () {
+export default function HiringPartners ({ scrollToForm }) {
   const { title, intro, services, outro } = I18N.hiringPartners.partners_page.partners
 
   return (
@@ -36,7 +36,7 @@ export default function HiringPartners () {
               <div className='mt-8'>
                 <div className='mt-4 sm:mt-0'>
                   <Link href="">
-                    <Button secondary text="Más Info" />
+                    <Button secondary text="Más Info" handleClick={scrollToForm} />
                   </Link>
                 </div>
               </div>
