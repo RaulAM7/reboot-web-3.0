@@ -191,21 +191,13 @@ const hiringPartners = {
       }]
     },
     form: {
-      title: 'Contacta con Nosotros'
+      title: 'Contacta con Nosotros',
+      services: [
+        { stageId: 503, text: 'Quiero unirme a la red de Partners' },
+        { stageId: 491, text: 'Busco Talento para contratar' },
+        { stageId: 492, text: 'Necesito servicios de Consultoría' }
+      ]
     }
   }
-  /* heading: ,
-    intro: 'Si estás buscando contratar programadores, expandir tu red de contactos profesionales en el sector de la programación y/o participar en eventos tecnológicos de alto nivel, la comunidad de Reboot Partners es lo que buscas',
-    partners: {
-      title: 'Reboot Partners',
-      intro: 'Si estás buscando contratar programadores en un futuro, expandir tu red de contactos profesionales en el sector de la programación y/o participar en eventos tecnológicos de alto nivel, ¡la comunidad de Reboot Partners es lo que buscas! Al convertirte en empresa colaboradora, sin ningún tipo de compromiso, tendrás la posibilidad de acceder a los siguientes servicios:',
-      list: [
-        'Connecting Day: acceso a talento recién graduado',
-        'Networking con empresas líderes en el sector',
-        'Descuentos especiales en nuestros programas de formación',
-        'Acceso exclusivo a eventos o masterclasses en Reboot Academy'
-      ],
-      conclusion: 'No pierdas la oportunidad de ser parte de nuestra comunidad como Partner y aprovecha todos los beneficios, sin ningún coste.'
-    } */
 }
 export default hiringPartners

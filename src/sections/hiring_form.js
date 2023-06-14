@@ -7,6 +7,7 @@ import axios from 'axios'
 import Heading from '@/components/Heading'
 import Button from '@/components/Button'
 import TextInput from '@/components/TextInput'
+import SelectList from '@/components/SelectList'
 import EmailInput from '@/components/EmailInput'
 import PhoneInput from '@/components/PhoneInput'
 import CheckboxInput from '@/components/CheckboxInput'
@@ -14,12 +15,13 @@ import CheckboxInput from '@/components/CheckboxInput'
 import { I18N } from '@/i18n'
 
 export const HiringForm = forwardRef(function HiringForm (props, ref) {
-  const { title } = I18N.hiringPartners.partners_page.form
+  const { title, services } = I18N.hiringPartners.partners_page.form
 
   const router = useRouter()
   const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
 
   const [company, setCompany] = useState('')
+  const [service, setService] = useState('')
   const [name, setName] = useState('')
   const [lastName, setLastName] = useState('')
   const [email, setEmail] = useState('')
@@ -30,6 +32,10 @@ export const HiringForm = forwardRef(function HiringForm (props, ref) {
 
   const handleCompany = (e) => {
     setCompany(e.target.value)
+  }
+
+  const handleService = (e) => {
+    setService(e)
   }
 
   const handleName = (e) => {
@@ -70,7 +76,11 @@ export const HiringForm = forwardRef(function HiringForm (props, ref) {
   }
 
   const formValidated = () => {
-    return name && lastName && email && !isInvalidEmail() && phone && !isInvalidPhone() && consent
+    return name && lastName && service && email && !isInvalidEmail() && phone && !isInvalidPhone() && consent
+  }
+
+  const serviceId = () => {
+    return services.filter(s => s.text === service)[0].stageId
   }
 
   const validate = async () => {
@@ -78,6 +88,7 @@ export const HiringForm = forwardRef(function HiringForm (props, ref) {
       await axios.post(
         ZappierUrl,
         JSON.stringify({
+          service: serviceId(),
           name,
           surname: lastName,
           email,
@@ -102,6 +113,15 @@ export const HiringForm = forwardRef(function HiringForm (props, ref) {
               placeholder="Reboot Academy"
               autofocus={true}
               handleChange={handleCompany} />
+          }
+          {
+            <SelectList
+              label="¿Qué servicio te interesa?"
+              items={services.map(s => s.text)}
+              value={service}
+              name="service"
+              placeholder="Seleccione uno..."
+              handleChange={handleService} />
           }
           {
             company &&
