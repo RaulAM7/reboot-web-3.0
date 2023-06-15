@@ -152,9 +152,9 @@ const hiringPartners = {
     heading: {
       titleBlue: 'Reboot Partners',
       titleWhite: 'Expande tu red de profesionales',
-      desc: 'Forma parte de la comunidad tech, contrata talento o desarrolla tus productos digitales'
+      desc: 'Forma parte de la comunidad tech, contrata talento o desarrolla tus productos digitales',
       // buttonText: 'Escoge tu bootcamp',
-      // imgSrcArr: ['/page_header1.jpeg', '/page_header2.jpeg']
+      imgSrc: '/partners_1.jpg'
     },
     partners: {
       title: 'Reboot Partners',
@@ -165,7 +165,8 @@ const hiringPartners = {
         'Descuentos especiales en nuestros programas de formación',
         'Acceso exclusivo a eventos o masterclasses en Reboot Academy'
       ],
-      outro: 'No pierdas la oportunidad de ser parte de nuestra comunidad como Partner y aprovecha todos los beneficios, sin ningún coste.'
+      outro: 'No pierdas la oportunidad de ser parte de nuestra comunidad como Partner y aprovecha todos los beneficios, sin ningún coste.',
+      imgSrc: '/partners_2.jpg'
     },
     services: {
       title: 'Nuestros servicios',

@@ -55,7 +55,7 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, se
           {imgSrc &&
             <div className='w-[100%] max-lg:h-[250px]'>
               <div
-                className="w-[100%] h-[100%] max-lg:h-[250px] lg:flex-1"
+                className="w-[100%] h-[100%] max-lg:h-[250px] lg:max-h-[440px] lg:flex-1"
                 style={{
                   backgroundImage: `url(${imgSrc})`,
                   backgroundSize: 'cover',

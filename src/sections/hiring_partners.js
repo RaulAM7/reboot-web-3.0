@@ -6,7 +6,7 @@ import Button from '@/components/Button'
 import { I18N } from '@/i18n'
 
 export default function HiringPartners ({ scrollToForm }) {
-  const { title, intro, services, outro } = I18N.hiringPartners.partners_page.partners
+  const { title, intro, services, outro, imgSrc } = I18N.hiringPartners.partners_page.partners
 
   return (
     <>
@@ -41,6 +41,16 @@ export default function HiringPartners ({ scrollToForm }) {
                 </div>
               </div>
             </div>
+          </div>
+          {/* IMAGE */}
+          <div
+            key={id()}
+            className='w-[100%] max-lg:h-[250px] lg:flex-1 lg:-mr-8'
+            style={{
+              backgroundImage: `url(${imgSrc})`,
+              backgroundSize: 'cover',
+              backgroundPosition: 'center'
+            }}>
           </div>
         </div>
       </div>
