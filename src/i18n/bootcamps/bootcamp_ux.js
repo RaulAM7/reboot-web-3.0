@@ -2,9 +2,9 @@ const bootcamp = {
   title: 'Digital Product Design',
   editions: [
     {
-      title: 'Septiembre 2023',
-      start: '1 Septiembre 2023',
-      end: '7 Marzo 2024',
+      title: 'Octubre 2023',
+      start: '2 Octubre 2023',
+      end: '7 Abril 2024',
       activeKey: 11,
       stageKey: 462,
       stageSyllabus: 463
@@ -241,8 +241,7 @@ const bootcamp = {
       },
       becas: {
         title: 'Becas',
-        text: 'Nuestras becas son limitadas, nuestro equipo de admisiones valorará tu candidatura.',
-        discount: 'Women in Tech: -2300€ | Enero: -1800€ | Febrero: -1600€ | Noviembre y Diciembre: -2000€'
+        text: 'Nuestras becas son limitadas, nuestro equipo de admisiones valorará tu candidatura.'
       }
     }
   }
