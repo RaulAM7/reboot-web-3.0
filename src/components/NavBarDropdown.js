@@ -37,7 +37,7 @@ export default function NavBarDropdown ({ item, current, list }) {
         leaveFrom="transform opacity-100 scale-100"
         leaveTo="transform opacity-0 scale-95"
       >
-        <div static className="absolute left-0 z-10 mt-2 w-80 origin-top-left  bg-black/90 text-white"
+        <div className="absolute left-0 z-10 mt-2 w-80 origin-top-left  bg-black/90 text-white"
           onMouseEnter={() => setDropdown(true)}
           onMouseLeave={() => setDropdown(false)}
         >

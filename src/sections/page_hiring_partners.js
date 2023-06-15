@@ -22,7 +22,7 @@ export default function PageHiringPartners ({ heading, intro, logos, text, butto
           )}
         </div>
 
-        <Link href='/hiring-partners' >
+        <Link href='/reboot-partners' >
           <Button text={button} />
         </Link>
       </div>
