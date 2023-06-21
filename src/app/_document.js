@@ -28,7 +28,7 @@ export default function Document () {
                     j.async = true
                     j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl
                     f.parentNode.insertBefore(j, f)
-                  })(window,document,'script','dataLayer','GTM-NL7WZHS')`
+                  })(window,document,'script','dataLayer','GTM-MHCV69H')`
           }
         </Script>
       </Head>
@@ -38,7 +38,7 @@ export default function Document () {
         <NextScript />
         <noscript
           dangerouslySetInnerHTML={{
-            __html: '<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NL7WZHS" height="0" width="0" style="display:none;visibility:hidden" ></iframe>'
+            __html: '<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MHCV69H" height="0" width="0" style="display:none;visibility:hidden" ></iframe>'
           }}
         >
         </noscript>
