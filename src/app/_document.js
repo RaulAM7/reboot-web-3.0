@@ -17,11 +17,8 @@ export default function Document () {
         <meta name="msapplication-TileColor" content="#da532c" />
         <meta name="theme-color" content="#ffffff" />
         {/* Google Tag Manager */}
-        <Script
-          type="text/javascript"
-          async
-          dangerouslySetInnerHTML={{
-            __html: `
+        <Script id="google-tag-manager" strategy="afterInteractive">
+          {`
               (function(w, d, s, l, i) {
                     w[l] = w[l] || []
                     w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" })
@@ -32,20 +29,19 @@ export default function Document () {
                     j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl
                     f.parentNode.insertBefore(j, f)
                   })(window,document,'script','dataLayer','GTM-NL7WZHS')`
-          }}
-        />
-
+          }
+        </Script>
       </Head>
+
       <body>
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-NL7WZHS"
-            height="0" width="0"
-            style="display:none;visibility:hidden">
-          </iframe>
-        </noscript>
         <Main />
         <NextScript />
+        <noscript
+          dangerouslySetInnerHTML={{
+            __html: '<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NL7WZHS" height="0" width="0" style="display:none;visibility:hidden" ></iframe>'
+          }}
+        >
+        </noscript>
       </body>
     </Html>
   )
