@@ -19,7 +19,7 @@ export default function Document () {
       </Head>
 
       {/* Google Tag Manager */}
-      < Script
+      <Script
         id="google-tag-manager"
         strategy="afterInteractive"
         dangerouslySetInnerHTML={{
