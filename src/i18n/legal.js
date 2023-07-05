@@ -21,6 +21,34 @@ const legal = {
     ]
   },
   cookies: {
+    banner: {
+      title: 'Información sobre Cookies',
+      texts: [
+        'Bienvenida/o a la información básica sobre las cookies de la página web responsabilidad de la entidad: <strong>REBOOT ACADEMY, S.L.</strong>',
+        'Una cookie o galleta informática es un pequeño archivo de información que se guarda en tu ordenador, teléfono móvil o tableta cada vez que visitas nuestra página web. Algunas cookies son nuestras y otras pertenecen a empresas externas que prestan servicios para nuestra página web.',
+        'Las cookies pueden ser de varios tipos: las cookies técnicas son necesarias para que nuestra página web pueda funcionar, no necesitan de tu autorización y son las únicas que tenemos activadas por defecto',
+        'El resto de cookies sirven para mejorar nuestra página, para personalizarla en base a tus preferencias, o para poder mostrarte publicidad ajustada a tus búsquedas, gustos e intereses personales. Puedes aceptar todas estas cookies pulsando el botón <strong>Aceptar Cookies</strong> o configurarlas o rechazar su uso clicando en el apartado <strong>Configurar Cookies</strong>.',
+        'Si quieres más información, consulta la <a href="/legal/cookies" style="text-decoration: underline;">POLÍTICA DE COOKIES</a> de nuestra página web.'
+      ],
+      settings: [
+        {
+          title: 'COOKIES TÉCNICAS NECESARIAS',
+          description: [
+            'Las cookies técnicas son estrictamente necesarias para que nuestra página web funcione y puedas navegar por la misma. Este tipo de cookies son las que, por ejemplo, nos permiten identificarte, darte acceso a determinadas partes restringidas de la página si fuese necesario, o recordar diferentes opciones o servicios ya seleccionados por ti, como tus preferencias de privacidad. <strong>Por ello, están activadas por defecto, no siendo necesaria tu autorización al respecto.</strong>',
+            'A través de la configuración de tu navegador, puedes bloquear o alertar de la presencia de este tipo de cookies, si bien dicho bloqueo afectará al correcto funcionamiento de las distintas funcionalidades de nuestra página web.'
+          ],
+          accepted: true
+        },
+        {
+          title: 'COOKIES DE ANÁLISIS',
+          description: [
+            'Las cookies de análisis nos permiten estudiar la navegación de los usuarios de nuestra página web en general(por ejemplo, qué secciones de la página son las más visitadas, qué servicios se usan más y si funcionan correctamente, etc.).',
+            'A partir de la información estadística sobre la navegación en nuestra página web, podemos mejorar tanto el propio funcionamiento de la página como los distintos servicios que ofrece.Por tanto, estas cookies <strong>no tienen una finalidad publicitaria</strong>, sino que únicamente sirven para que nuestra página web funcione mejor, adaptándose a nuestros usuarios en general.Activándolas contribuirás a dicha mejora continua.',
+            '<strong>Puedes activar o desactivar estas cookies marcando la casilla correspondiente</strong>, estando desactivadas por defecto.'
+          ]
+        }
+      ]
+    },
     title: 'POLÍTICA DE COOKIES',
     texts: [
       {
@@ -126,7 +154,7 @@ const legal = {
         use: 'Es utilizada por Google para proveer servicios y extraer información anónima sobre la navegación.'
       },
       {
-        name: 'CONSENT',
+        name: 'cookieConsent',
         time: 'Permanente',
         use: 'Cookie técnica para controlar la aceptación de cookies.'
       },
