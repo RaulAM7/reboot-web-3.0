@@ -21,30 +21,34 @@ const talent = {
     },
     imgSrc: '/partners_2.jpg'
   },
+  advantagesHeading: {
+    titleBlack: ['Haz que tu', 'crezca'],
+    titleBlue: ' equipo '
+  },
   advantages: [
     {
-      title: 'Tecnología, diseño y negocio',
-      text: 'Conviértete en un profesional multidisciplinar preparado para entrar al mundo laboral con nuestro curriculum holístico.'
+      title: 'Equipo Multidisciplinar',
+      text: 'Especializado en desarrollo web y Mobile'
     },
     {
-      title: 'Sin conocimientos previos',
-      text: 'Realizarás un pre-curso que te ayudará a asentar conceptos básicos para luego entrar con fuerza al bootcamp.'
+      title: 'Soporte y Mentoría',
+      text: 'Te damos apoyo en cualquiera de tus necesidades'
     },
     {
-      title: '93% Empleabilidad',
-      text: 'El 93% de nuestros alumnos han conseguido empleo. Realizamos un acompañamiento de cada alumno hasta que consigue empleo.'
+      title: 'Formación continua',
+      text: 'Formamos al equipo según tus necesidades'
     },
     {
-      title: 'Financiación y Becas',
-      text: 'Ofrecemos Becas mensuales y becas especiales para la mujer, y opciones de financiación. Para que la economía no sea un problema para alcanzar tus sueños.'
+      title: 'OnPremise o Remoto',
+      text: 'Si lo necesitas, ponemos el espacio y el equipamiento'
     },
     {
-      title: 'Comunidad Reboot',
-      text: 'Formarás parte de una comunidad activa que se apoya, generan sinergias laborales y asisten a masterclass de expertos para seguir formándose!'
+      title: 'Periodo de prueba',
+      text: 'Si en dos semanas no estás contento, buscamos otro pefil'
     },
     {
-      title: 'Portfolio de Proyectos',
-      text: 'Crearás tu portfolio de proyectos, que acompañará a tu CV como el mejor escaparate profesional de cara a conseguir empleo.'
+      title: 'Facilidad de pago',
+      text: 'Mes a mes contra factura. Nosotros gestionamos el resto'
     }
   ],
   team: {
