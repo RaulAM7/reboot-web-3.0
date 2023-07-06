@@ -3,7 +3,7 @@
 // import { useRouter } from 'next/navigation'
 import TopHeader from '@/components/TopHeader'
 import TalentSubheader from '@/sections/talent_subheader'
-import HiringServices from '@/sections/hiring_services'
+import TalentTeam from '@/sections/talent_team'
 import TalentAdvantages from '@/sections/talent_advantages'
 
 import { I18N } from '@/i18n'
@@ -14,8 +14,8 @@ export default function ContactForm () {
       <TopHeader {...I18N.talent.heading} />
       <TalentSubheader />
       <TalentAdvantages />
+      <TalentTeam />
       <TalentTestimonials testimonials={I18N.talent.testimonials} />
-      <HiringServices />
     </>
   )
 }

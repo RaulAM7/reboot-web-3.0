@@ -11,12 +11,12 @@ export default function TalentTestimonials ({ testimonials }) {
   const [index, setIndex] = useState(0)
   const [expanded, setExpanded] = useState(false)
 
-  const nextItem = () => setIndex((index + 1) % testimonials.testimonialsList.length)
-  const prevItem = () => setIndex((index - 1 + testimonials.testimonialsList.length) % testimonials.testimonialsList.length)
+  const nextItem = () => setIndex((index + 1) % testimonials.list.length)
+  const prevItem = () => setIndex((index - 1 + testimonials.list.length) % testimonials.list.length)
 
   const filteredTestimonials = expanded
-    ? testimonials.testimonialsList
-    : testimonials.testimonialsList.filter(testimonial => testimonial.home)
+    ? testimonials.list
+    : testimonials.list.filter(testimonial => testimonial.home)
 
   return (
     <>
@@ -25,17 +25,13 @@ export default function TalentTestimonials ({ testimonials }) {
       <div className="wrapper">
         <h1 className='font-bold tracking-tight text-gray-900 mt-6
               text-4xl sm:text-5xl'>
-          <span>{testimonials.heading.titleBlack[0]}</span>
-          <span className='font-bold tracking-tight text-primary mt-6
-              text-4xl sm:text-5xl'>{testimonials.heading.titleBlue}</span>
-          <span className="font-bold tracking-tight text-gray-900 mt-6
-              text-4xl sm:text-5xl">{testimonials.heading.titleBlack[1]}</span>
+          {testimonials.title}
         </h1>
         {/* View for Mobile -- Carousel  */}
         <div className="md:hidden max-md:block relative">
           <ArrowLeftIcon className="p-2 h-9 w-9 absolute top-4 right-12 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary" onClick={prevItem} />
           <ArrowRightIcon className="p-2 h-9 w-9 absolute top-4 right-3 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary" onClick={nextItem} />
-          <TestimonialCard testimonial={testimonials.testimonialsList[index]} />
+          <TestimonialCard testimonial={testimonials.list[index]} />
         </div>
 
         {/* View for MD and LG  */}

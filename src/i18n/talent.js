@@ -21,42 +21,58 @@ const talent = {
     },
     imgSrc: '/partners_2.jpg'
   },
-  advantagesHeading: {
-    titleBlack: ['Haz que tu', 'crezca'],
-    titleBlue: ' equipo '
+  advantages: {
+    title: 'Haz que tu equipo crezca',
+    list: [
+      {
+        title: 'Equipo Multidisciplinar',
+        text: 'Especializado en desarrollo web y Mobile'
+      },
+      {
+        title: 'Soporte y Mentoría',
+        text: 'Te damos apoyo en cualquiera de tus necesidades'
+      },
+      {
+        title: 'Formación continua',
+        text: 'Formamos al equipo según tus necesidades'
+      },
+      {
+        title: 'OnPremise o Remoto',
+        text: 'Si lo necesitas, ponemos el espacio y el equipamiento'
+      },
+      {
+        title: 'Periodo de prueba',
+        text: 'Si en dos semanas no estás contento, buscamos otro pefil'
+      },
+      {
+        title: 'Facilidad de pago',
+        text: 'Mes a mes contra factura. Nosotros gestionamos el resto'
+      }
+    ]
   },
-  advantages: [
-    {
-      title: 'Equipo Multidisciplinar',
-      text: 'Especializado en desarrollo web y Mobile'
-    },
-    {
-      title: 'Soporte y Mentoría',
-      text: 'Te damos apoyo en cualquiera de tus necesidades'
-    },
-    {
-      title: 'Formación continua',
-      text: 'Formamos al equipo según tus necesidades'
-    },
-    {
-      title: 'OnPremise o Remoto',
-      text: 'Si lo necesitas, ponemos el espacio y el equipamiento'
-    },
-    {
-      title: 'Periodo de prueba',
-      text: 'Si en dos semanas no estás contento, buscamos otro pefil'
-    },
-    {
-      title: 'Facilidad de pago',
-      text: 'Mes a mes contra factura. Nosotros gestionamos el resto'
-    }
-  ],
+  team: {
+    title: 'Nuestro equipo a tu disposición',
+    list: [
+      {
+        logo: 'server-stack',
+        title: 'Desarrollo Web Full-Stack',
+        text: 'Nuestros desarrolladores pueden manejar todos los aspectos de tu proyecto, desde el front-end hasta el back-end. ¡Contáctanos y lleva tu sitio web al siguiente nivel!'
+      },
+      {
+        logo: 'mobile',
+        title: 'Desarrollo de Aplicaciones Móviles',
+        text: 'Nuestro equipo de desarrolladores especializados convierten tu visión en aplicaciones móviles de alta calidad. ¡Déjanos ayudarte a realizar tu visión!'
+      },
+      {
+        logo: 'swatch',
+        title: 'Diseño UX/UI',
+        text: '¿Deseas crear experiencias digitales extraordinarias? Nuestros expertos en UX/UI se aseguran de que tu producto sea intuitivo y atractivo.. ¡Convertimos tu idea en una experiencia de usuario inolvidable!'
+      }
+    ]
+  },
   testimonials: {
-    heading: {
-      titleBlack: ['Nuestros', 'opinan...'],
-      titleBlue: ' clientes '
-    },
-    testimonialsList: [
+    title: 'Nuestros clientes opinan...',
+    list: [
       {
         name: 'Compañía 1',
         testimony: 'De locos',
@@ -76,14 +92,6 @@ const talent = {
         position: 'Desarrollador Web Full Stack',
         photo: 'testimonials/rafa.png'
       }
-    ]
-  },
-  team: {
-    title: 'Contacta con Nosotros',
-    services: [
-      { stageId: 503, text: 'Quiero unirme a la red de Partners' },
-      { stageId: 491, text: 'Busco Talento para contratar' },
-      { stageId: 492, text: 'Necesito servicios de Consultoría' }
     ]
   }
 }
