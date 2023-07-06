@@ -51,6 +51,33 @@ const talent = {
       text: 'Mes a mes contra factura. Nosotros gestionamos el resto'
     }
   ],
+  testimonials: {
+    heading: {
+      titleBlack: ['Nuestros', 'opinan...'],
+      titleBlue: ' clientes '
+    },
+    testimonialsList: [
+      {
+        name: 'Compañía 1',
+        testimony: 'De locos',
+        position: 'Desarrollador Web Full Stack',
+        photo: 'testimonials/rafa.png',
+        home: true
+      },
+      {
+        name: 'Compañía 2',
+        testimony: 'Lo más grande que he visto',
+        photo: 'testimonials/rafa.png',
+        home: true
+      },
+      {
+        name: 'Rafael Toledo',
+        testimony: 'Reboot ha supuesto para mí un aprendizaje acelerado no sólo a nivel técnico sino también a nivel personal. Nunca había visto nada sobre programación, y al principio me parecía un reto enorme. Lo cierto es que con la ayuda y el apoyo de todos los profesores y compañeros he tenido una experiencia buenísima. Ahora me veo preparado para afrontar nuevos retos a nivel profesional.',
+        position: 'Desarrollador Web Full Stack',
+        photo: 'testimonials/rafa.png'
+      }
+    ]
+  },
   team: {
     title: 'Contacta con Nosotros',
     services: [
@@ -58,7 +85,6 @@ const talent = {
       { stageId: 491, text: 'Busco Talento para contratar' },
       { stageId: 492, text: 'Necesito servicios de Consultoría' }
     ]
-  },
-  testimonials: {}
+  }
 }
 export default talent
