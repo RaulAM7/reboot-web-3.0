@@ -4,6 +4,7 @@ import legal from './legal'
 import team from './team'
 import faqs from './faqs'
 import hiringPartners from './hiringPartners'
+import talent from './talent'
 
 export const I18N = {
   bootcamps,
@@ -12,7 +13,7 @@ export const I18N = {
   team,
   legal,
   hiringPartners,
-
+  talent,
   navigation: [
     { name: 'Bootcamps', href: '/cursos', current: true },
     { name: 'Equipo', href: '/equipo', current: false },

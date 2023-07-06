@@ -1,9 +1,17 @@
-import PageHeader from '@/sections/page_header'
+'use client'
 
-export default function Talent () {
+// import { useRouter } from 'next/navigation'
+import TopHeader from '@/components/TopHeader'
+import TalentSubheader from '@/sections/talent_subheader'
+import HiringServices from '@/sections/hiring_services'
+
+import { I18N } from '@/i18n'
+export default function ContactForm () {
   return (
     <>
-      <PageHeader />
+      <TopHeader {...I18N.talent.heading} />
+      <TalentSubheader />
+      <HiringServices />
     </>
   )
 }
