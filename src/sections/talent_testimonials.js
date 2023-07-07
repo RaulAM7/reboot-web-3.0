@@ -23,10 +23,10 @@ export default function TalentTestimonials ({ testimonials }) {
       <Heading text="Testimonios" />
 
       <div className="wrapper">
-        <h1 className='font-bold tracking-tight text-gray-900 mt-6
-              text-4xl sm:text-5xl'>
-          {testimonials.title}
-        </h1>
+        <h1
+          className='font-bold tracking-tight text-gray-900 mt-6 mb-12 text-4xl sm:text-5xl'
+          dangerouslySetInnerHTML={{ __html: testimonials.title }}
+        ></h1>
         {/* View for Mobile -- Carousel  */}
         <div className="md:hidden max-md:block relative">
           <ArrowLeftIcon className="p-2 h-9 w-9 absolute top-4 right-12 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary" onClick={prevItem} />
@@ -63,7 +63,7 @@ export default function TalentTestimonials ({ testimonials }) {
         ))}
       </div>
 
-      <div className='hidden md:block text-center my-6'>
+      <div className='hidden md:block text-center my-12'>
       <Button
         text={expanded ? 'Ver menos' : 'Ver Todos'}
         className="mx-auto"

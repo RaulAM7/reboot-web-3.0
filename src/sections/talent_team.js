@@ -12,9 +12,10 @@ export default function TalentAdvantages () {
     <>
       <Heading text="Equipo" className="my-12" />
       <div className="wrapper">
-        <h1 className='font-bold tracking-tight text-gray-900 mt-6 text-4xl sm:text-5xl'>
-          {title}
-        </h1>
+        <h1
+          className='font-bold tracking-tight text-gray-900 mt-6 text-4xl sm:text-5xl'
+          dangerouslySetInnerHTML={{ __html: title }}
+        ></h1>
         <h2 className='text-3xl text-center font-extrabold my-12'></h2>
         <div className='hidden lg:grid lg:grid-cols-3 gap-x-4 gap-y-4 mb-12'>
           {list.map(l => (

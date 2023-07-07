@@ -1,16 +1,16 @@
 const talent = {
   heading: {
     titleBlue: 'Talent',
-    titleWhite: 'Los mejores candidatos',
+    titleWhite: 'El talento que necesitas',
     desc: [
-      '¿Tienes un proyecto que quieres realizar pero no encuentras talento tecnológico que se ajuste a tus requisitos?',
-      ' Reboot Talent te proporciona el talento que necesitas.Tú gestionas el proyecto, nosotros ponemos el resto.'
+      '¿Tienes un proyecto que quieres realizar pero no encuentras talento tecnológico?',
+      ' Reboot Talent te proporciona el equipo que necesitas. Tú gestionas el proyecto, nosotros ponemos el resto.'
     ],
     buttonText: 'Solicita más información',
     imgSrc: '/partners_1.jpg'
   },
   subheader: {
-    title: 'Encuenta el talento que necesitas',
+    title: 'Haz que tu <span style="color:#36E0D6;">proyecto</span> crezca',
     text: [
       '<strong>Reboot Talent</strong> conecta tu empresa con talento tecnológico de alto nivel que está preparado para cubrir tus necesidades de desarrollo aplicaciones web y móvil.',
       'Como empresa podrás ampliar tu capacidad de forma rápida y sencilla, sin preocuparte por los retos administrativos y legales habituales.'
@@ -22,7 +22,7 @@ const talent = {
     imgSrc: '/partners_2.jpg'
   },
   advantages: {
-    title: 'Haz que tu equipo crezca',
+    title: 'Diseña tu propio <span style="color:#36E0D6;">equipo</span>',
     list: [
       {
         title: 'Equipo Multidisciplinar',
@@ -51,7 +51,7 @@ const talent = {
     ]
   },
   team: {
-    title: 'Nuestro equipo a tu disposición',
+    title: 'Nuestra <span style="color:#36E0D6;">experiencia</span> a tu disposición',
     list: [
       {
         logo: 'server-stack',
@@ -71,26 +71,27 @@ const talent = {
     ]
   },
   testimonials: {
-    title: 'Nuestros clientes opinan...',
+    title: '¿Qué dicen nuestros <span style="color:#36E0D6;">clientes</span>?',
     list: [
       {
-        name: 'Compañía 1',
-        testimony: 'De locos',
-        position: 'Desarrollador Web Full Stack',
         photo: 'testimonials/rafa.png',
+        name: 'Steve Jobs',
+        position: 'CEO - Apple Inc.',
+        testimony: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
         home: true
       },
       {
-        name: 'Compañía 2',
-        testimony: 'Lo más grande que he visto',
         photo: 'testimonials/rafa.png',
+        name: 'Sundar Pichai',
+        position: 'CEO - Google LLC.',
+        testimony: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
         home: true
       },
       {
-        name: 'Rafael Toledo',
-        testimony: 'Reboot ha supuesto para mí un aprendizaje acelerado no sólo a nivel técnico sino también a nivel personal. Nunca había visto nada sobre programación, y al principio me parecía un reto enorme. Lo cierto es que con la ayuda y el apoyo de todos los profesores y compañeros he tenido una experiencia buenísima. Ahora me veo preparado para afrontar nuevos retos a nivel profesional.',
-        position: 'Desarrollador Web Full Stack',
-        photo: 'testimonials/rafa.png'
+        photo: 'testimonials/rafa.png',
+        name: 'Bill Gates',
+        position: 'CEO - Microsoft Inc.',
+        testimony: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
       }
     ]
   }
