@@ -45,7 +45,7 @@ export default function AdvantageList ({ cards }) {
         onMouseMove={handleMouseMove}
         className='md:hidden max-md:flex flex-row items-stretch overflow-x-auto gap-3 hideScrollBars pl-6'>
         { cards.map((card, idx) => (
-          <div key={id()} className='bg-black text-white p-6 mb-6 min-w-[250px] noselect cursor-grab'>
+          <div key={id()} className='bg-black text-white p-6 mb-6 min-w-[300px] noselect cursor-grab'>
             <span className='block text-secondary font-black text-3xl mb-3'>{card.title}</span>
             <span className='mt-3 grow text-xl'>{card.text}</span>
           </div>
