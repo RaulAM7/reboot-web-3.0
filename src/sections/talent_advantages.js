@@ -13,7 +13,7 @@ export default function TalentAdvantages () {
       <Heading text="Ventajas" className="my-12" />
       <div className="wrapper">
         <h1
-          className='font-bold tracking-tight text-gray-900 mt-6 text-4xl sm:text-5xl'
+          className='text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6'
           dangerouslySetInnerHTML={{ __html: title }}
         ></h1>
         <h2 className='text-3xl text-center font-extrabold my-12'></h2>

@@ -13,12 +13,12 @@ export default function TalentCard ({ logo, title, text }) {
       </div>
 
       {/* Name, description */}
-      <div className='md:h-8 text-black text-3xl font-extrabold my-2 grow mb-12 text-center'>
+      <div className='md:h-8 text-black text-2xl md:text-3xl font-extrabold my-2 grow mb-12 text-center'>
         {title}
       </div>
       <div className='grow mb-12'>
         {text &&
-          <div className='text-black text-sm md:text-base font-light pt-2 text-center'>{text}</div>
+          <div className='text-black text-base md:text-xl font-light pt-2 text-center'>{text}</div>
         }
       </div>
       <div>

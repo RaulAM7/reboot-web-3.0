@@ -56,8 +56,8 @@ export default function AdvantageList ({ cards }) {
       <div className='hidden max-lg:mx-6 md:grid grid-cols-3 gap-x-4 gap-y-4 mb-12 '>
         { cards.map((card, idx) => (
           <div key={id()} className='bg-black text-white p-6 hover:bg-gray-800'>
-            <span className='block text-secondary font-black text-3xl mb-3'>{card.title}</span>
-            <span className='mt-3 grow text-xl'>{card.text}</span>
+            <span className='block text-secondary font-black text-2xl md:text-3xl mb-3'>{card.title}</span>
+            <span className='mt-3 grow text-base md:text-xl'>{card.text}</span>
           </div>
         ))}
       </div>

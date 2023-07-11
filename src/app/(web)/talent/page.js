@@ -20,7 +20,7 @@ export default function ContactForm () {
       <TalentTeam />
       <TalentTestimonials testimonials={I18N.talent.testimonials} />
       <div className="wrapper mb-6">
-        <h1 className='font-bold tracking-tight text-gray-900 mt-6 text-4xl sm:text-5xl'>
+        <h1 className='text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6'>
           Confían en nosotros</h1>
         <AnimatedCarousel items={logos} />
       </div>

@@ -24,7 +24,7 @@ export default function TalentTestimonials ({ testimonials }) {
 
       <div className="wrapper">
         <h1
-          className='font-bold tracking-tight text-gray-900 mt-6 mb-12 text-4xl sm:text-5xl'
+          className='text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6 mb-12'
           dangerouslySetInnerHTML={{ __html: testimonials.title }}
         ></h1>
         {/* View for Mobile -- Carousel  */}
@@ -52,12 +52,12 @@ export default function TalentTestimonials ({ testimonials }) {
             </div>
 
             <div className="md:basis-4/12 lg:basis-4/12 flex flex-col justify-center gap-1">
-              <h3 className="font-bold">{testimonial.name}</h3>
-              <p className="font-light">{testimonial.position}</p>
+              <h3 className="text-2xl md:text-3xl font-bold">{testimonial.name}</h3>
+              <p className="text-2xl md:text-3xl font-light">{testimonial.position}</p>
             </div>
 
             <div className="md:basis-8/12 lg:basis-7/12 font-light text-sm text-justify ">
-              <p className="pr-4">{testimonial.testimony}</p>
+              <p className="text-base md:text-xl pr-4">{testimonial.testimony}</p>
             </div>
           </div>
         ))}
