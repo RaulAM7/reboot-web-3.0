@@ -19,26 +19,25 @@ export default function PageBootcamps ({ title, masInfo, ediciones }) {
             >
               <div className='md:pr-6'>
                 <div className='flex justify-between '>
-                  <h3 className='text-2xl font-semibold pl-6'>{bootcamp.title}</h3>
+                  <h3 className='text-4xl md:text-6xl font-extrabold pl-6'>{bootcamp.title}</h3>
                   <Link href={`/cursos/${bootcamp.url}`} >
                     <Button text={masInfo} secondary className='px-6'></Button>
                   </Link>
                 </div>
-                <div className='flex justify-between mt-2 pl-6'>
+                <div className='flex justify-between mt-8 pl-6'>
                   <p>
-                    <span className='font-semibold'>{ediciones}: </span>
+                    <span className='text-xl md:text-3xl font-semibold'>{ediciones}: </span>
                     {bootcamp.editions
                       .map((edition, idx, arr) => (
                         <>
-                          <span key={id()} className='font-light'>{edition.title}</span>
+                          <span key={id()} className='text-xl md:text-3xl font-light'>{edition.title}</span>
                           {idx !== arr.length - 1 && ' - '}
                         </>
                       ))
                     }
                   </p>
-                  <p className='text-secondary'>
+                  <p className='text-secondary text-xl md:text-3xl font-semibold'>
                     {`${bootcamp.mode} / ${bootcamp.duration}`}
-                    { }
                   </p>
                 </div>
               </div>
