@@ -34,12 +34,12 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, se
         <div className="wrapper flex flex-col justify-between lg:gap-10 lg:flex-row py-10">
           {/* TEXT LEFT */}
           <div className='w-96 min-w-[400px] text-white grow mb-16'>
-            <h1 className='text-6xl sm:text-7xl leading-[65px]'>
+            <h1 className='text-6xl md:text-7xl font-extrabold leading-[65px]'>
               <span className='text-primary block mb-2'>{titleBlue}</span>
               {titleWhite}
             </h1>
 
-            <h2 className='mt-6 tracking-wide'>{desc}</h2>
+            <h2 className='text-base md:text-xl mt-6 tracking-wide'>{desc}</h2>
 
             { buttonText &&
               <div className='flex mt-6 space-between'>
