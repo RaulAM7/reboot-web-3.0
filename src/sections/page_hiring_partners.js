@@ -18,7 +18,7 @@ export default function PageHiringPartners ({ heading, intro, logos, text, butto
 
         <div className='last:mb-6'>
           {text.map(p =>
-            <p key={id()} className='first:my-3 last:mb-6 font-light text-md'>{p}</p>
+            <p key={id()} className='first:my-3 last:mb-6 font-light text-xl'>{p}</p>
           )}
         </div>
 

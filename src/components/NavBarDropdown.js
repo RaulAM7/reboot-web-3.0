@@ -18,7 +18,7 @@ export default function NavBarDropdown ({ item, current, list }) {
           item.href === current
             ? 'text-primary font-bold border-b-[1px] border-primary'
             : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white',
-          'px-3 py-2 text-sm font-medium'
+          'px-3 py-2 text-lg md:text-xl font-medium'
         )}
         aria-current={current === '/cursos' ? 'page' : undefined}
         onMouseEnter={() => setDropdown(true)}

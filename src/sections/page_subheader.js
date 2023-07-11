@@ -30,11 +30,10 @@ export default function PageSubHeader ({ title, text, button, photos }) {
           lg:pb-56 lg:pt-36 lg:flex-1  ">
           <div className="max-w-2xl lg:mx-0">
 
-            <h1 className="font-bold tracking-tight text-gray-900 mt-6
-              text-4xl sm:text-5xl">
+            <h1 className="mt-6 text-6xl font-extrabold md:text-7xl leading-[65px] tracking-tight text-gray-900">
               { title }
             </h1>
-            <p className="mt-6 text-lg leading-7 text-gray-600 text-justify mr-6">
+            <p className="mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify mr-6">
               { text }
             </p>
             <div className="mt-10 flex items-center gap-x-6">

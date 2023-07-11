@@ -1,18 +1,21 @@
-export default function Button ({ className, text, light, black, secondary, handleClick, disabled = false }) {
+export default function Button ({ className, text, light, black, secondary, narrow, handleClick, disabled = false }) {
   if (light) {
     className += ' bg-white'
   } else if (black) {
     className += ' bg-black text-white'
   } else if (secondary) {
-    className += ' bg-secondary'
+    className += ' bg-secondary text-white'
   } else {
     className += ' bg-primary'
   }
 
+  if (narrow) className += ' h-10 px-4'
+  else className += ' h-14 px-6'
+
   return (
     <button
       type="button"
-      className={`${className} text-center gap-x-1.5 px-3 py-2 text-sm font-semibold shadow-sm text-black`}
+      className={`${className} text-center text-lg md:text-xl font-bold shadow-sm text-black`}
       disabled={disabled}
       onClick={handleClick}
     >

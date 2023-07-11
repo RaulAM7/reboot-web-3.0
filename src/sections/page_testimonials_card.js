@@ -12,11 +12,11 @@ export default function TestimonialCard ({ testimonial }) {
       </div>
 
       <div className='md:basis-4/12 lg:basis-3/12 flex flex-col justify-center gap-1 px-4'>
-        <h3 className='font-bold'>{testimonial.name}</h3>
-        <p className='font-light'>{testimonial.position}</p>
+        <h3 className='text-2xl md:text-3xl font-bold'>{testimonial.name}</h3>
+        <p className='text-2xl md:text-3xl font-light'>{testimonial.position}</p>
       </div>
 
-      <div className='md:basis-8/12 lg:basis-8/12 font-light text-sm px-4'>
+      <div className='md:basis-8/12 lg:basis-8/12 font-light text-base md:text-lg px-4'>
         <p>{testimonial.testimony}</p>
       </div>
     </div>

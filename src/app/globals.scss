@@ -2,18 +2,22 @@
 @tailwind components;
 @tailwind utilities;
 
+@import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@300;400;500;600;700;800;900&display=swap');
+
 body, html {
   overflow-x: hidden;
   position: relative;
+
+  @apply font-sans;
 }
 
 /* Centers content for large screens */
 .wrapper {
-  @apply mx-auto max-w-7xl px-2 lg:px-8;
+  @apply mx-auto max-w-[1440px] px-2 lg:px-8;
 }
 
 .wrapper-no-padding {
-  @apply mx-auto max-w-7xl;
+  @apply mx-auto max-w-[1440px];
 }
 
 .social_icon {
