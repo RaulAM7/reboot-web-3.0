@@ -2,9 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+@import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@300;400;500;600;700;800;900&display=swap');
+
 body, html {
   overflow-x: hidden;
   position: relative;
+
+  @apply font-sans;
 }
 
 /* Centers content for large screens */
