@@ -13,11 +13,11 @@ body, html {
 
 /* Centers content for large screens */
 .wrapper {
-  @apply mx-auto max-w-7xl px-2 lg:px-8;
+  @apply mx-auto max-w-[1440px] px-2 lg:px-8;
 }
 
 .wrapper-no-padding {
-  @apply mx-auto max-w-7xl;
+  @apply mx-auto max-w-[1440px];
 }
 
 .social_icon {
