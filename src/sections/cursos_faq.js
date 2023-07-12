@@ -11,7 +11,7 @@ export default function CursosFAQ () {
     <>
       <Heading text={ I18N.cursos.faq.title } />
 
-      <div className='mx-auto max-w-7xl'>
+      <div className='wrapper mx-auto'>
         <Accordion items={faqs && faqs.filter(f => f.includedIn.includes('general')) } />
         {/* <Button className='w-full' text='Ver todas' /> */}
       </div>

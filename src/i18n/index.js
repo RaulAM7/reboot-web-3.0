@@ -105,7 +105,7 @@ export const I18N = {
       ]
     },
     companies: {
-      title: 'Nuestros rebooters trabajan en...'
+      title: 'Nuestros Hiring Partners'
     },
     faq: {
       title: 'Preguntas Frecuentes'
