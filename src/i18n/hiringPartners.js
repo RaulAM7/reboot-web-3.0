@@ -150,7 +150,7 @@ const hiringPartners = {
   ],
   partners_page: {
     heading: {
-      titleBlue: 'Reboot Partners',
+      titleBlue: 'Partners',
       titleWhite: 'Expande tu red de profesionales',
       desc: 'Forma parte de la comunidad tech, contrata talento o desarrolla tus productos digitales',
       // buttonText: 'Escoge tu bootcamp',

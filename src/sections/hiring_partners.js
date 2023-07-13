@@ -18,18 +18,18 @@ export default function HiringPartners ({ scrollToForm }) {
           md:max-lg:mt-10
           lg:py-6 lg:flex-1  ">
             <div className="max-w-2xl lg:mx-0">
-              <h1 className="font-bold tracking-tight text-gray-900 mt-6
+              <h1 className="text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6
               text-4xl sm:text-5xl">
                 {title}
               </h1>
-              <div className="mt-6 text-lg leading-7 text-gray-600 text-justify mr-6">
+              <div className="mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify mr-6">
                 <p className='mb-6'>
                   {intro}
                 </p>
-                <ul className='mb-6 list-disc list-inside'>
+                <ul className='mb-6 text-base md:text-xl font-normal list-disc list-inside'>
                   {services.map((s) => <li key={id()} className='mb-2'>{ s }</li>)}
                 </ul>
-                <p className='mb-6'>
+                <p className='mb-6 text-base md:text-xl font-normal'>
                   {outro}
                 </p>
               </div>
