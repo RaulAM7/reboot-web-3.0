@@ -44,7 +44,7 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, se
             { buttonText &&
               <div className='flex mt-6 space-between'>
                 <Button
-                  handleClick={() => setVisible(true)}
+                  handleClick={() => setVisible && setVisible(true)}
                   text={buttonText}
                   className='mr-4' />
               </div>

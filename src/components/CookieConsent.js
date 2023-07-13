@@ -89,7 +89,7 @@ export default function CookieConsent () {
       leaveTo="opacity-0"
     >
       <div
-        className={`fixed z-50 bottom-5 p-5 mx-auto inset-x-0 w-[90%] bg-white border border-opacity-50 border-black shadow-lg  ${showConsent ? '' : 'hidden'}`}
+        className={`fixed z-50 bottom-0 p-5 mx-auto inset-x-0 w-full bg-white border border-opacity-50 border-black shadow-xl  ${showConsent ? '' : 'hidden'}`}
       >
         <h1 className='font-bold text-lg mb-4'>{ title }</h1>
         { showConfiguration
