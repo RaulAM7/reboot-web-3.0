@@ -18,8 +18,7 @@ export default function HiringPartners ({ scrollToForm }) {
           md:max-lg:mt-10
           lg:py-6 lg:flex-1  ">
             <div className="max-w-2xl lg:mx-0">
-              <h1 className="text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6
-              text-4xl sm:text-5xl">
+              <h1 className="text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6">
                 {title}
               </h1>
               <div className="mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify mr-6">
