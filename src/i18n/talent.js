@@ -6,7 +6,6 @@ const talent = {
       '¿Tienes un proyecto que quieres realizar pero no encuentras talento tecnológico?',
       ' Reboot Talent te proporciona el equipo que necesitas. Tú gestionas el proyecto, nosotros ponemos el resto.'
     ],
-    buttonText: 'Solicita más información',
     imgSrc: '/partners_1.jpg'
   },
   subheader: {

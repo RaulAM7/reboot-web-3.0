@@ -1,6 +1,5 @@
 import { v4 as id } from 'uuid'
-import Link from 'next/link'
-import Button from '@/components/Button'
+import CalendlyButton from '@/components/CalendlyButton/CalendlyButton'
 // import HorizontalCard from '@/components/HorizontalCard'
 
 import { I18N } from '@/i18n'
@@ -29,9 +28,7 @@ export default function TalentSubheader () {
               </div>
               <div className='mt-8'>
                 <div className='mt-4 sm:mt-0'>
-                  <Link href="">
-                    <Button secondary text={ button.text } />
-                  </Link>
+                  <CalendlyButton text={button.text} secondary />
                 </div>
               </div>
             </div>

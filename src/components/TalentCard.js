@@ -1,4 +1,4 @@
-import Button from './Button'
+import CalendlyButton from './CalendlyButton/CalendlyButton'
 import Icon from './Icon'
 
 export default function TalentCard ({ logo, title, text }) {
@@ -22,7 +22,7 @@ export default function TalentCard ({ logo, title, text }) {
         }
       </div>
       <div>
-        <Button black text="Más información" />
+        <CalendlyButton black text="Más información" />
       </div>
     </div>
   )
