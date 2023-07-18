@@ -3,7 +3,7 @@ import Script from 'next/script'
 import './CalendlyButton.css'
 
 const openCalendly = () => {
-  window.Calendly.initPopupWidget({ url: 'https://calendly.com/reboot-academy/reboot-talent' })
+  window.Calendly.initPopupWidget({ url: 'https://calendly.com/fer-reboot/reboot-talent' })
   return false
 }
 
