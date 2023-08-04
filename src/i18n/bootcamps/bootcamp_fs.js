@@ -201,7 +201,7 @@ const bootcamp = {
       becas: {
         title: 'Becas',
         text: 'Nuestras becas son limitadas, nuestro equipo de admisiones valorará tu candidatura.',
-        discount: 'Women in Tech: -2300€ | Enero: -1800€ | Febrero: -1600€ | Noviembre y Diciembre: -2000€'
+        discount: 'Women in Tech: -2000€ | Oferta especial Agosto: -2600€ | Septiembre: -1000€'
       }
     }
   }

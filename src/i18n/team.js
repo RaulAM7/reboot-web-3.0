@@ -536,7 +536,7 @@ const team = {
     },
     {
       name: 'Fermín Monzón',
-      position: 'Confundador y Profesor de Negocio',
+      position: 'Co-fundador y Profesor de Negocio',
       img: '/team/fermin.png',
       summary: 'Ingeniero industrial especializado en Marketing y Management, complementó su formación con habilidades de Lean Startup y Machine Learning en el MIT. Durante sus 13 años en el Grupo Domingo Alonso lideró diferentes proyectos digitales de innovación.',
       info: [
