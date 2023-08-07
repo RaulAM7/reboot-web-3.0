@@ -95,7 +95,7 @@ export const HiringForm = forwardRef(function HiringForm (props, ref) {
           company,
           phone: `${prefix} ${phone}`
         }))
-      router.push('/hiring-partners/thanks')
+      router.push('/reboot-partners/thanks')
     }
   }
 
