@@ -1,4 +1,4 @@
-import { ComputerDesktopIcon, BookOpenIcon, ArrowPathIcon, GlobeAltIcon, UserPlusIcon, CodeBracketSquareIcon, ChatBubbleLeftRightIcon, PowerIcon, ArrowTopRightOnSquareIcon, MapPinIcon, AcademicCapIcon, ForwardIcon, PlayIcon, LightBulbIcon, UsersIcon, PencilIcon, CurrencyEuroIcon, CalendarIcon, ClockIcon, InformationCircleIcon } from '@heroicons/react/24/outline'
+import { ComputerDesktopIcon, BookOpenIcon, ArrowPathIcon, GlobeAltIcon, UserPlusIcon, CodeBracketSquareIcon, ChatBubbleLeftRightIcon, PowerIcon, ArrowTopRightOnSquareIcon, MapPinIcon, AcademicCapIcon, ForwardIcon, PlayIcon, LightBulbIcon, UsersIcon, PencilIcon, CurrencyEuroIcon, CalendarIcon, ClockIcon, InformationCircleIcon, ServerStackIcon, DevicePhoneMobileIcon, SwatchIcon } from '@heroicons/react/24/outline'
 
 export default function Icon ({ icon = 'power-icon', className }) {
   return (
@@ -22,7 +22,10 @@ export default function Icon ({ icon = 'power-icon', className }) {
       { icon === 'currency-euro' && <CurrencyEuroIcon className={className} /> }
       { icon === 'calendar' && <CalendarIcon className={className} /> }
       { icon === 'clock' && <ClockIcon className={className} /> }
-      { icon === 'information-circle' && <InformationCircleIcon className={className} /> }
+      {icon === 'information-circle' && <InformationCircleIcon className={className} />}
+      {icon === 'server-stack' && <ServerStackIcon className={className} />}
+      {icon === 'mobile' && <DevicePhoneMobileIcon className={className} />}
+      {icon === 'swatch' && <SwatchIcon className={className} />}
     </>
   )
 }

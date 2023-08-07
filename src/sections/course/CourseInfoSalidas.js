@@ -14,9 +14,9 @@ export default function CursosCourseSalidas ({ items }) {
               {/* TITLE BAR */}
               <div className='flex border border-black my-6 h-20 '>
                 <div className='w-20 bg-black text-white flex justify-center items-center'>
-                  <Icon icon={salida.icon} className='h-[35px] text-primary' />
+                  <Icon icon={salida.icon} className='h-[36px] text-primary' />
                 </div>
-                <div className='flex justify-center items-center text-xl ml-2 font-thin'> {salida.header}</div>
+                <div className='flex justify-center items-center text-xl md:text-3xl ml-2 font-thin'> {salida.header}</div>
               </div>
 
               {/* TEXTOS SALIDAS */}
@@ -24,7 +24,7 @@ export default function CursosCourseSalidas ({ items }) {
                 <div
                   key={id()}
                   dangerouslySetInnerHTML={{ __html: p }}
-                  className='font-thin mb-2 md:mb-2 px-3 course-salidas'
+                  className='font-thin text-base md:text-xl mb-2 md:mb-2 px-3 course-salidas'
                 />
               )}
             </div>

@@ -15,6 +15,16 @@ export default function TeacherCard ({ name, info, photoUrl, linkedinUrl }) {
 
       {/* Name, description */}
       <div className='md:h-8 text-black text-3xl font-extrabold my-2'>
+        {name}
+      </div>
+      <div className='grow'>
+        {info &&
+          <div className='text-black text-base md:text-xl font-light pt-2'>{info}</div>
+        }
+      </div>
+
+      {/*  Linkedin */}
+      <div className='mt-5'>
         <a href={linkedinUrl || '#'} target="_blank" className=' inline pr-2'>
           <Image
             src="/social_linkedin_black.svg"
@@ -24,17 +34,7 @@ export default function TeacherCard ({ name, info, photoUrl, linkedinUrl }) {
             className='inline pb-2'
           />
         </a>
-
-        {name}
       </div>
-      <div className='grow'>
-        {info &&
-          <div className='text-black text-sm md:text-base font-light pt-2'>{info}</div>
-        }
-      </div>
-
-      {/*  Linkedin */}
-
     </div>
   )
 }

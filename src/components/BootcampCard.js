@@ -9,20 +9,20 @@ export default function BootcampCard ({ title, editions, description, skills, mo
     <div className={
       `p-8 w-full flex flex-col items-stretch lg:w-1/2 lg:even:border-l bootcampCard ${last ? '' : 'border-b'}`
     }>
-      <h2 className='text-black  text-4xl lg:text-3xl font-extrabold'>{ title }</h2>
-      <h3 className='my-4 text-xl'>
+      <h2 className='text-black text-3xl md:text-5xl font-extrabold'>{ title }</h2>
+      <h3 className='my-4 text-xl md:text-3xl'>
         <span className='font-bold'>Próxima Edición: </span>
         { editions[0].title }
         { gratis && <span className='text-primary'> &nbsp; GRATIS</span>}
       </h3>
-      <h3 className='grow font-thin text-lg mt-4'>
+      <h3 className='grow font-thin text-base md:text-xl mt-4'>
         { description }
       </h3>
       <div className='mt-8 flex flex-wrap gap-2'>
         {skills && skills.map(s => <Badge key={id()} text={ s } />)}
       </div>
       <div className='mt-8 flex flex-wrap sm:justify-between'>
-        <div className='text-secondary max-sm:w-full flex items-center'>
+        <div className='text-secondary max-sm:w-full flex items-center font-bold text-xl md:text-3xl'>
           { mode } / { duration }
         </div>
         <div className='mt-4 sm:mt-0'>

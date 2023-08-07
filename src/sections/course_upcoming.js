@@ -16,7 +16,7 @@ export default function CourseUpcoming ({ title, course }) {
               hover:bg-black hover:text-white hover:border-b-black'>
               <div className='wrapper'>
                 <div className='flex justify-between'>
-                  <h3 className='text-2xl font-semibold'>{ e.title }</h3>
+                  <h3 className='text-4xl md:text-6xl font-extrabold'>{ e.title }</h3>
                   <Link href={{
                     pathname: '/applyForm',
                     query: {
@@ -28,12 +28,12 @@ export default function CourseUpcoming ({ title, course }) {
                   </Link>
                 </div>
                 <div className='flex justify-between mt-2'>
-                  <p>
+                  <p className='text-xl md:text-3xl'>
                     <span className='font-semibold'>Fechas: </span>
                     { `${e.start} - ${e.end}` }
                   </p>
-                  <p className='text-secondary'>
-                    {`${course?.mode} `}
+                  <p className='text-secondary text-xl md:text-3xl font-semibold'>
+                    {`${course?.mode}`}
                   </p>
                 </div>
               </div>

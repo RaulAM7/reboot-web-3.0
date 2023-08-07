@@ -108,7 +108,7 @@ export default function ApplyForm () {
           <div className="pt-10 mb-5">
 
             {/* MOSTRAR OPCIONES DE CURSOS */}
-            <h2 className='text-black text-center text-xl mt-10'>¿En qué curso quieres participar?</h2>
+            <h2 className='text-black text-center text-3xl mt-10'>¿En qué curso quieres participar?</h2>
             <div className='mt-10 flex flex-col space-y-1 gap-6 lg:flex-row lg:space-y-0 justify-around'>
               {courses.map(course =>
                 <Button

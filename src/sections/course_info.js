@@ -16,7 +16,7 @@ export default function CourseInfo ({ course }) {
       <div className='hidden md:block'>
         <CourseContext.Provider value={{ currentTab, setCurrentTab }}>
           <div className='w-full bg-white'>
-            <div className='lg:mx-auto lg:max-w-7xl mb-6 bg-white'>
+            <div className='lg:mx-auto mb-6 bg-white'>
               <TabNav tabs={tabs} />
 
               <div className='mx-6'>
@@ -29,7 +29,7 @@ export default function CourseInfo ({ course }) {
 
       {/* Mobile only */}
       <div className='block md:hidden'>
-          <div className='lg:mx-auto lg:max-w-7xl mb-6 bg-white'>
+          <div className='mb-6 bg-white'>
             {tabs.map(tab =>
               <div key={id()}>
                 <Heading text={tab} />

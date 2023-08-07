@@ -34,10 +34,10 @@ export default function TeamCard ({ tags, linkedinUrl, name, position, info, img
 
       {/* Name, position, description */}
       <div className='text-black text-4xl font-extrabold my-2'>{name}</div>
-      <div className='text-black text-md md:text-2xl font-light'>{position}</div>
+      <div className='text-black text-3xl font-light'>{position}</div>
       <div className='grow'>
         {info && info.map(infoText =>
-          <div key={id()} className='text-black text-xs md:text-md font-light pt-2'>{infoText}</div>
+          <div key={id()} className='text-black text-xl font-light pt-2'>{infoText}</div>
         )}
       </div>
 

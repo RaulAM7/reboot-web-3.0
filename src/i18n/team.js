@@ -2,7 +2,7 @@ const team = {
   heading: {
     titleBlue: 'Equipo',
     titleWhite: 'Reboot',
-    desc: 'En  Reboot Academy, contamos con un equipo de profesionales altamente capacitados que están comprometidos en brindar la mejor experiencia de aprendizaje a nuestros estudiantes. Comparten la pasión de ayudar a los Rebooters a conseguir sus metas, dentro y fuera del aula, para alcanzar su máximo potencial en el mundo de la tecnología.',
+    desc: 'En Reboot Academy, contamos con un equipo de profesionales altamente capacitados que están comprometidos en brindar la mejor experiencia de aprendizaje a nuestros estudiantes. Comparten la pasión de ayudar a los Rebooters a conseguir sus metas, dentro y fuera del aula, para alcanzar su máximo potencial en el mundo de la tecnología.',
     imgSrcArr: [
       'reboot3.jpeg',
       'reboot4.jpeg',
