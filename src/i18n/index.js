@@ -17,7 +17,7 @@ export const I18N = {
   navigation: [
     { name: 'Bootcamps', href: '/cursos', current: true },
     { name: 'Talent', href: '/talent', current: false },
-    { name: 'Partners', href: '/reboot-partners', current: false },
+    // { name: 'Partners', href: '/reboot-partners', current: false },
     { name: 'Equipo', href: '/equipo', current: false },
     { name: 'Contacto', href: '/contacto', current: false }
   ],

@@ -147,8 +147,8 @@ const hiringPartners = {
       logo: '/hiring-partners/theagilemonkeys.png',
       link: 'https://www.theagilemonkeys.com/'
     }
-  ],
-  partners_page: {
+  ]/*,
+   partners_page: {
     heading: {
       titleBlue: 'Partners',
       titleWhite: 'Expande tu red de profesionales',
@@ -199,6 +199,6 @@ const hiringPartners = {
         { stageId: 492, text: 'Necesito servicios de Consultoría' }
       ]
     }
-  }
+  } */
 }
 export default hiringPartners
