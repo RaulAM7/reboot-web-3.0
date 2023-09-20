@@ -36,7 +36,7 @@ export default function TalentSubheader () {
           {/* IMAGE */}
           <div
             key={id()}
-            className='w-[100%] max-lg:h-[250px] lg:flex-1 lg:-mr-8'
+            className='w-[100%] max-lg:h-[250px] lg:flex-1 lg:-mr-8 xl:-mr-0'
             style={{
               backgroundImage: `url(${imgSrc})`,
               backgroundSize: 'cover',
