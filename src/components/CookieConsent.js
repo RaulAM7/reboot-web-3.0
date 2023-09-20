@@ -17,7 +17,6 @@ export default function CookieConsent () {
   const acceptCookies = (value) => {
     setCookie('cookieConsent', 'true', { maxAge: 60 * 60 * 24 * 365 })
 
-    console.log(value, selected)
     if (value === 'all' || selected) {
       // eslint-disable-next-line no-undef
       gtag('consent', 'update', {

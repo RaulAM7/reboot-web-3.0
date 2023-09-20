@@ -1,8 +1,8 @@
 import { v4 as id } from 'uuid'
-import CalendlyButton from '@/components/CalendlyButton/CalendlyButton'
 // import HorizontalCard from '@/components/HorizontalCard'
 
 import { I18N } from '@/i18n'
+import HiringButton from '@/components/HiringButton'
 
 export default function TalentSubheader () {
   const { title, text, button, imgSrc } = I18N.talent.subheader
@@ -28,7 +28,7 @@ export default function TalentSubheader () {
               </div>
               <div className='mt-8'>
                 <div className='mt-4 sm:mt-0'>
-                  <CalendlyButton text={button.text} secondary />
+                  <HiringButton text={button.text} secondary />
                 </div>
               </div>
             </div>

@@ -18,7 +18,15 @@ const talent = {
       text: 'Cuéntanos tus necesidades',
       url: ''
     },
-    imgSrc: '/partners_2.jpg'
+    imgSrc: '/partners_2.jpg',
+    form: {
+      title: 'Contacta con Nosotros',
+      services: [
+        // { stageId: 503, text: 'Quiero unirme a la red de Partners' },
+        { stageId: 491, text: 'Busco Talento para contratar' },
+        { stageId: 492, text: 'Necesito servicios de Consultoría' }
+      ]
+    }
   },
   advantages: {
     title: 'Diseña tu propio <span style="color:#36E0D6;">equipo</span>',
