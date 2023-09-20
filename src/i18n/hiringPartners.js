@@ -147,8 +147,8 @@ const hiringPartners = {
       logo: '/hiring-partners/theagilemonkeys.png',
       link: 'https://www.theagilemonkeys.com/'
     }
-  ]/*,
-   partners_page: {
+  ]/* ,
+  partners_page: {
     heading: {
       titleBlue: 'Partners',
       titleWhite: 'Expande tu red de profesionales',
@@ -194,7 +194,7 @@ const hiringPartners = {
     form: {
       title: 'Contacta con Nosotros',
       services: [
-        { stageId: 503, text: 'Quiero unirme a la red de Partners' },
+        // { stageId: 503, text: 'Quiero unirme a la red de Partners' },
         { stageId: 491, text: 'Busco Talento para contratar' },
         { stageId: 492, text: 'Necesito servicios de Consultoría' }
       ]

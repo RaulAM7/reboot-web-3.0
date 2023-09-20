@@ -15,7 +15,7 @@ export default function PhoneInput ({ prefixValue, phoneValue, autofocus, valida
           onChange={handlePrefixChange}
         />
         <input
-          type="number"
+          type="text"
           name="phone"
           id="phone"
           value={phoneValue}
