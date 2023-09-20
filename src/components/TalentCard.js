@@ -1,4 +1,3 @@
-import CalendlyButton from './CalendlyButton/CalendlyButton'
 import Icon from './Icon'
 
 export default function TalentCard ({ logo, title, text }) {
@@ -16,13 +15,10 @@ export default function TalentCard ({ logo, title, text }) {
       <div className='md:h-8 text-black text-2xl md:text-3xl font-extrabold my-2 grow mb-12 text-center'>
         {title}
       </div>
-      <div className='grow mb-12'>
+      <div className='grow mb-2'>
         {text &&
           <div className='text-black text-base md:text-xl font-light pt-2 text-center'>{text}</div>
         }
-      </div>
-      <div>
-        <CalendlyButton black text="Más información" />
       </div>
     </div>
   )
