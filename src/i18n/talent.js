@@ -1,7 +1,7 @@
 const talent = {
   heading: {
     titleBlue: 'Talent',
-    titleWhite: 'El talento que necesitas',
+    titleWhite: 'Haz que tu proyecto crezca',
     desc: [
       '¿Tienes un proyecto que quieres realizar pero no encuentras talento tecnológico?',
       ' Reboot Talent te proporciona el equipo que necesitas. Tú gestionas el proyecto, nosotros ponemos el resto.'
@@ -9,10 +9,10 @@ const talent = {
     imgSrc: '/partners_1.jpg'
   },
   subheader: {
-    title: 'Haz que tu <span style="color:#36E0D6;">proyecto</span> crezca',
+    title: 'Tenemos el <span style="color:#36E0D6;">talento</span> que tu empresa necesita',
     text: [
-      '<strong>Reboot Talent</strong> conecta tu empresa con talento tecnológico de alto nivel que está preparado para cubrir tus necesidades de desarrollo aplicaciones web y móvil.',
-      'Como empresa podrás ampliar tu capacidad de forma rápida y sencilla, sin preocuparte por los retos administrativos y legales habituales.'
+      'Proporcionamos <strong>programadores capacitados</strong> comprometidos y altamente motivados a empresas que buscan desarrollar sus equipos de trabajo. En <strong>Reboot Talent</strong> generamos talentos procedentes de nuestra academia, donde brindamos un entorno de formación en constante evolución.',
+      'Nuestro <strong>currículum</strong> se diseña por <strong>ingeniería inversa</strong>, es decir, a partir de las habilidades, conocimientos y actitudes que el mercado laboral actual le pide a un profesional del Desarrollo Web Full-Stack & Mobile. Con nuestra metodología innovadora, nuestros alumnos salen preparados para insertarse en el mundo laboral. Sobre todo, porque todos cuentan con una actitud excepcional que es lo que les hace dar un gran salto de junior a senior cuando comienzan a trabajar.'
     ],
     button: {
       text: 'Cuéntanos tus necesidades',
@@ -59,6 +59,10 @@ const talent = {
   },
   team: {
     title: 'Nuestra <span style="color:#36E0D6;">experiencia</span> a tu disposición',
+    text: [
+      'Contratar a alumnos recién graduados de un bootcamp de programación web puede ser una excelente estrategia para cualquier empresa que busque desarrollar su equipo de trabajo con talento fresco y altamente motivado. Si bien los alumnos pueden no tener una amplia experiencia laboral en su currículum, su actitud excepcional y rápida capacidad de aprendizaje pueden convertirse en un gran activo para las empresas.',
+      'Nuestros alumnos han demostrado que están dispuestos a invertir tiempo y esfuerzo en adquirir nuevas habilidades y conocimientos en el ámbito tecnológico. Durante el curso, crean un portfolio de 3 proyectos prácticos en colaboración con otros estudiantes, fomentando así el trabajo en equipo. Las tecnologías que dominan al terminar el bootcamp son: HTML, CSS, JavaScript, MySQL, PHP, Node, Express, React JS y React Native, entre otras.'
+    ],
     list: [
       {
         logo: 'server-stack',
@@ -75,6 +79,43 @@ const talent = {
         title: 'Diseño UX/UI',
         text: '¿Deseas crear experiencias digitales extraordinarias? Nuestros expertos en UX/UI se aseguran de que tu producto sea intuitivo y atractivo.. ¡Convertimos tu idea en una experiencia de usuario inolvidable!'
       }
+    ]
+  },
+  hiring: {
+    title: '¿Cómo <span style="color:#36E0D6;">contratar</span> talento?',
+    list: [
+      {
+        title: 'Enviar tu solicitud a través de nuestra web o enviando un email.'
+      },
+      {
+        title: 'Agendaremos una llamada para conocer cuáles son tus objetivos, necesidades, tecnologías utilizadas y cultura en tu equipo.'
+      },
+      {
+        title: 'Organizaremos un Hiring Day en el que conocerás a los candidatos que más pueden encajar con las exigencias de tu empresa.'
+      },
+      {
+        title: 'Gestión administrativa para el contrato desde Reboot Academy.'
+      },
+      {
+        title: 'Periodo de prueba de 2 semanas para asegurarnos que el programador es el adecuado.'
+      },
+      {
+        title: 'Si el programador no se ajusta al proyecto, te proporcionaremos otro perfil de programador manteniendo el mismo contrato.'
+      }
+    ]
+  },
+  consulting: {
+    title: '¿Quieres desarrollar un proyecto pero no tienes equipo de desarrollo?',
+    text: [
+      '<strong>Reboot Talent Consulting es tu solución.</strong> Nos transformamos en una extensión de tu equipo. Somos un grupo de profesionales multidisciplinarios con capacidad para hacer realidad tu proyecto y ayudarte a maximizar el valor de tu empresa.',
+      'En Reboot Talent Consulting contamos con un equipo de profesionales altamente cualificados para hacer tu proyecto realidad. Te ofrecemos:'
+    ],
+    list: [
+      'Experiencia y conocimientos de tecnologías emergentes.',
+      'Enfoque personalizado según las necesidades de tu proyecto.',
+      'Calidad del trabajo, ofreciendo productos de alto nivel. ',
+      'Precios competitivos con paquete de servicios a medida. ',
+      'Comunicación clara y constante para que sepas en qué etapa del proceso está tu proyecto.'
     ]
   },
   testimonials: {

@@ -5,8 +5,8 @@ import { I18N } from '@/i18n'
 import Heading from '@/components/Heading.js'
 import TalentCard from '@/components/TalentCard'
 
-export default function TalentAdvantages () {
-  const { title, list } = I18N.talent.team
+export default function TalentTeam () {
+  const { title, text, list } = I18N.talent.team
 
   return (
     <>
@@ -16,7 +16,15 @@ export default function TalentAdvantages () {
           className='text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6'
           dangerouslySetInnerHTML={{ __html: title }}
         ></h1>
-        <h2 className='text-3xl text-center font-extrabold my-12'></h2>
+        <div className="mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify mr-6">
+          {text && text.map(t => (
+            <p
+            key={id()}
+            className='mb-6'
+            dangerouslySetInnerHTML={{ __html: t }}></p>
+          ))}
+        </div>
+        <h2 className='my-12'></h2>
         <div className='grid grid-cols-1 lg:grid-cols-3 gap-x-4 gap-y-4 mb-12'>
           {list.map(l => (
             <TalentCard key={id()} logo={l.logo} title={l.title} text={l.text} />
