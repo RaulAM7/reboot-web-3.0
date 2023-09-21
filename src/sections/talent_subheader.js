@@ -10,7 +10,7 @@ export default function TalentSubheader () {
   return (
     <>
       <div className="bg-white w-full">
-        <div className="wrapper flex flex-col lg:flex-row lg:h-[650px]">
+        <div className="wrapper flex flex-col lg:flex-row lg:h-[800px]">
 
           {/* TEXT LEFT */}
           <div className="py-6 pl-0 pr-4 z-50

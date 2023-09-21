@@ -211,7 +211,7 @@ export default function HiringButton ({ text, light, black, secondary, className
                     disabled={!formValidated()}
                     black={!formValidated()}
                     primary={formValidated()}
-                    text="ÚNETE"
+                    text="CONTACTAR"
                     handleClick={validate}
                     className={`w-3/5 min-w-2/5 h-16 ${formValidated() ? 'hover:bg-secondary' : ''}`}
                   />
