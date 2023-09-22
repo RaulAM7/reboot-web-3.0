@@ -3,7 +3,7 @@
 import { I18N } from '@/i18n'
 import Heading from '@/components/Heading.js'
 import AdvantageList from '@/components/AdvantageList'
-import CalendlyButton from '@/components/CalendlyButton/CalendlyButton'
+import HiringButton from '@/components/HiringButton'
 
 export default function TalentAdvantages () {
   const { title, list } = I18N.talent.advantages
@@ -19,7 +19,7 @@ export default function TalentAdvantages () {
         <h2 className='text-3xl text-center font-extrabold my-12'></h2>
         <AdvantageList cards={list} />
         <div className="mb-10 flex justify-center">
-          <CalendlyButton text="Solicita más información" />
+          <HiringButton text="Solicita más información" />
         </div>
       </div>
     </>

@@ -131,10 +131,10 @@ export default function HiringButton ({ text, light, black, secondary, className
           onClick={() => setShowModal(!showModal)}>{text}
       </button>
       {showModal &&
-        <div className='absolute top-0 left-0 w-full h-full bg-black bg-opacity-40 '
+        <div className='absolute top-0 left-0 w-full h-full bg-black bg-opacity-40 z-50'
         onClick={hideModal}>
-          <div id="form-container" className='fixed w-screen h-screen flex'>
-            <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto'>
+          <div id="form-container" className='fixed w-screen h-screen flex '>
+            <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto z-20'>
             <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
               {
                 <TextInput

@@ -3,7 +3,7 @@
 import { I18N } from '@/i18n'
 import Heading from '@/components/Heading.js'
 import CardList from '@/components/CardList'
-import CalendlyButton from '@/components/CalendlyButton/CalendlyButton'
+import HiringButton from '@/components/HiringButton'
 
 export default function TalentAdvantages () {
   const { title, list } = I18N.talent.hiring
@@ -13,13 +13,13 @@ export default function TalentAdvantages () {
       <Heading text="Contratación" className="my-12" />
       <div className="wrapper">
         <h1
-          className='text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6'
+          className='text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6 z-[-1]'
           dangerouslySetInnerHTML={{ __html: title }}
         ></h1>
         <h2 className='my-12'></h2>
         <CardList cards={list} />
         <div className="mb-10 flex justify-center">
-          <CalendlyButton text="Solicita más información" />
+          <HiringButton text="Solicita más información" />
         </div>
       </div>
     </>
