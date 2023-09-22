@@ -111,7 +111,7 @@ export default function HiringButton ({ text, light, black, secondary, className
           company,
           phone: `${prefix} ${phone}`
         }))
-      router.push('/reboot-partners/thanks')
+      router.push('/talent/thanks')
     }
   }
 
