@@ -6,12 +6,13 @@ import axios from 'axios'
 
 import Button from '@/components/Button'
 import TextInput from '@/components/TextInput'
-import SelectList from '@/components/SelectList'
+/* import SelectList from '@/components/SelectList' */
 import EmailInput from '@/components/EmailInput'
 import PhoneInput from '@/components/PhoneInput'
+import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
 
-import { I18N } from '@/i18n'
+/* import { I18N } from '@/i18n' */
 
 export default function HiringButton ({ text, light, black, secondary, className, narrow }) {
   // Styling stuff
@@ -29,18 +30,19 @@ export default function HiringButton ({ text, light, black, secondary, className
   else className += ' h-14 px-6'
 
   // Form stuff
-  const { services } = I18N.talent.subheader.form
+  /* const { services } = I18N.talent.subheader.form */
 
   const router = useRouter()
   const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
 
   const [company, setCompany] = useState('')
-  const [service, setService] = useState('')
+ /*  const [service, setService] = useState('') */
   const [name, setName] = useState('')
   const [lastName, setLastName] = useState('')
   const [email, setEmail] = useState('')
   const [prefix, setPrefix] = useState('+34')
   const [phone, setPhone] = useState('')
+  const [description, setDescription] = useState('')
   const [consent, setConsent] = useState(false)
   const [advertise, setAdvertise] = useState(false)
 
@@ -50,9 +52,9 @@ export default function HiringButton ({ text, light, black, secondary, className
     setCompany(e.target.value)
   }
 
-  const handleService = (e) => {
+  /* const handleService = (e) => {
     setService(e)
-  }
+  } */
 
   const handleName = (e) => {
     setName(e.target.value)
@@ -83,6 +85,10 @@ export default function HiringButton ({ text, light, black, secondary, className
     return phone.length !== 0 && phone.length < 9
   }
 
+  const handleDescription = (e) => {
+    setDescription(e.target.value)
+  }
+
   const handleConsent = (e) => {
     setConsent(e.target.checked)
   }
@@ -92,24 +98,26 @@ export default function HiringButton ({ text, light, black, secondary, className
   }
 
   const formValidated = () => {
-    return name && lastName && service && email && !isInvalidEmail() && phone && !isInvalidPhone() && consent
+    return name && lastName && email && !isInvalidEmail() && phone && !isInvalidPhone() && description && consent
   }
 
-  const serviceId = () => {
+  /* Seleccionar el servicio */
+  /* const serviceId = () => {
     return services.filter(s => s.text === service)[0].stageId
-  }
+  } */
 
   const validate = async () => {
     if (formValidated()) {
       await axios.post(
         ZappierUrl,
         JSON.stringify({
-          service: serviceId(),
+          service: 491,
           name,
           surname: lastName,
           email,
           company,
-          phone: `${prefix} ${phone}`
+          phone: `${prefix} ${phone}`,
+          description
         }))
       router.push('/talent/thanks')
     }
@@ -133,8 +141,8 @@ export default function HiringButton ({ text, light, black, secondary, className
       {showModal &&
         <div className='absolute top-0 left-0 w-full h-full bg-black bg-opacity-40 z-50'
         onClick={hideModal}>
-          <div id="form-container" className='fixed w-screen h-screen flex '>
-            <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto z-20'>
+          <div id="form-container" className='fixed w-screen h-screen flex'>
+            <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto z-20 overflow-y-scroll max-h-screen'>
             <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
               {
                 <TextInput
@@ -144,15 +152,6 @@ export default function HiringButton ({ text, light, black, secondary, className
                   placeholder="Reboot Academy"
                   autofocus={true}
                   handleChange={handleCompany} />
-              }
-              {
-                <SelectList
-                  label="¿Qué servicio te interesa?"
-                  items={services.map(s => s.text)}
-                  value={service}
-                  name="service"
-                  placeholder="Seleccione uno..."
-                  handleChange={handleService} />
               }
               {
                 company &&
@@ -188,18 +187,26 @@ export default function HiringButton ({ text, light, black, secondary, className
                   validation={isInvalidPhone}
                   handlePrefixChange={handlePrefix}
                   handlePhoneChange={handlePhone} />
-              }
+                }
+                {
+                  !isInvalidPhone() && phone &&
+                  <TextAreaInput
+                    label="Cuéntanos"
+                    value={description}
+                    name="description"
+                    placeholder="Describe brevemente tu proyecto"
+                    handleChange={handleDescription} />
+                }
             </div>
             {
-              phone && !isInvalidPhone() &&
+              description &&
               <div className="border-b border-gray-900/10 pb-12">
                 <div className="mt-5 space-y-10">
                   <div className="mt-6 space-y-6">
                     <CheckboxInput
                       label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy."
                       value={consent}
-                      handleChange={handleConsent}
-                      autofocus={true} />
+                      handleChange={handleConsent}/>
                     <CheckboxInput
                       label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento."
                       value={advertise}
