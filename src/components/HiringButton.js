@@ -36,7 +36,7 @@ export default function HiringButton ({ text, light, black, secondary, className
   const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
 
   const [company, setCompany] = useState('')
- /*  const [service, setService] = useState('') */
+  /* const [service, setService] = useState('') */
   const [name, setName] = useState('')
   const [lastName, setLastName] = useState('')
   const [email, setEmail] = useState('')
