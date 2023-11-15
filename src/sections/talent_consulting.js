@@ -25,14 +25,14 @@ export default function TalentConsulting () {
           ))}
         </div>
         <h2 className='my-12'></h2>
-        <div className='grow mt-8 flex flex-wrap gap-2 font-thin'>
+        <div className='grow mt-8 flex flex-wrap gap-2 font-normal text-gray-600'>
           {list && list.map(item => (
             <div
               key={id()}
               className='w-full flex items-center py-4 border-b last:border-0'
             >
               <Icon icon={item.icon} className='text-primary w-7 h-7' />
-              <p className='pl-3 text-base md:text-xl'>{item}</p>
+              <p className='flex-1 pl-3 text-base md:text-xl'>{item}</p>
             </div>
           ))}
         </div>

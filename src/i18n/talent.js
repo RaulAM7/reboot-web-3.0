@@ -11,8 +11,8 @@ const talent = {
   subheader: {
     title: 'Tenemos el <span style="color:#36E0D6;">talento</span> que tu empresa necesita',
     text: [
-      'Proporcionamos <strong>programadores capacitados</strong> comprometidos y altamente motivados a empresas que buscan desarrollar sus equipos de trabajo. En <strong>Reboot Talent</strong> generamos talentos procedentes de nuestra academia, donde brindamos un entorno de formación en constante evolución.',
-      'Nuestro <strong>currículum</strong> se diseña por <strong>ingeniería inversa</strong>, es decir, a partir de las habilidades, conocimientos y actitudes que el mercado laboral actual le pide a un profesional del Desarrollo Web Full-Stack & Mobile. Con nuestra metodología innovadora, nuestros alumnos salen preparados para insertarse en el mundo laboral. Sobre todo, porque todos cuentan con una actitud excepcional que es lo que les hace dar un gran salto de junior a senior cuando comienzan a trabajar.'
+      'Proporcionamos <strong>programadores capacitados</strong>, comprometidos y altamente motivados a empresas que buscan desarrollar sus equipos de trabajo. En <strong>Reboot Talent</strong> generamos talentos procedentes de nuestra escuela, donde brindamos un entorno de formación en constante evolución.',
+      'Nuestro <strong>currículum</strong> se diseña por <strong>ingeniería inversa</strong>, es decir, partimos de las habilidades, conocimientos y actitudes que el mercado laboral actual le pide a un profesional del Desarrollo Web Full-Stack & Mobile. Con nuestra metodología innovadora, nuestros alumnos salen preparados para insertarse en el mundo laboral. Todos ellos cuentan con una actitud excepcional, que es lo que les hace dar un gran salto de junior a senior cuando comienzan a trabajar.'
     ],
     button: {
       text: 'Cuéntanos tus necesidades',
@@ -49,7 +49,7 @@ const talent = {
       },
       {
         title: 'Periodo de prueba',
-        text: 'Si en dos semanas no estás contento, buscamos otro pefil'
+        text: 'Si en dos semanas no estás contento, buscamos otro perfil'
       },
       {
         title: 'Facilidad de pago',
@@ -85,7 +85,7 @@ const talent = {
     title: '¿Cómo <span style="color:#36E0D6;">contratar</span> talento?',
     list: [
       {
-        title: 'Enviar tu solicitud a través de nuestra web o enviando un email.'
+        title: 'Realiza tu solicitud a través de nuestra web o envíanos un email a talent@reboot.academy.'
       },
       {
         title: 'Agendaremos una llamada para conocer cuáles son tus objetivos, necesidades, tecnologías utilizadas y cultura en tu equipo.'
