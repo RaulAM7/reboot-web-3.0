@@ -10,7 +10,7 @@ export default function SectionInfo ({ name, info }) {
     <div className="w-full bg-white">
       {name === 'detalles' && <CourseInfoDetails items={ info.items } /> }
       {name === 'contenidos' && <CourseInfoContenidos items={ info } /> }
-      {name === 'profesores' && <CourseInfoProfesores item={ info } />}
+      {name === 'docentes' && <CourseInfoProfesores item={ info } />}
       {name === 'salidas' && <CourseInfoSalidas items={ info } /> }
       {name === 'admision' && <CourseInfoAdmissions items={ info } />}
       {name === 'financiacion' && <CourseInfoFinanciacion items={ info } /> }

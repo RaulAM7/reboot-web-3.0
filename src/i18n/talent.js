@@ -11,8 +11,8 @@ const talent = {
   subheader: {
     title: 'Tenemos el <span style="color:#36E0D6;">talento</span> que tu empresa necesita',
     text: [
-      'Proporcionamos <strong>programadores capacitados</strong>, comprometidos y altamente motivados a empresas que buscan desarrollar sus equipos de trabajo. En <strong>Reboot Talent</strong> generamos talentos procedentes de nuestra escuela, donde brindamos un entorno de formación en constante evolución.',
-      'Nuestro <strong>currículum</strong> se diseña por <strong>ingeniería inversa</strong>, es decir, partimos de las habilidades, conocimientos y actitudes que el mercado laboral actual le pide a un profesional del Desarrollo Web Full-Stack & Mobile. Con nuestra metodología innovadora, nuestros alumnos salen preparados para insertarse en el mundo laboral. Todos ellos cuentan con una actitud excepcional, que es lo que les hace dar un gran salto de junior a senior cuando comienzan a trabajar.'
+      'Proporcionamos <strong>programadores/as capacitados</strong>, quienes están comprometidos y altamente motivados, para empresas que desean desarrollar y diversificar sus equipos de trabajo. En <strong>Reboot Talent</strong> generamos talentos procedentes de nuestra escuela, donde ofrecemos un entorno de formación en constante evolución',
+      'Nuestro <strong>currículum</strong> se diseña por <strong>ingeniería inversa</strong>, es decir, partimos de las habilidades, conocimientos y actitudes que el mercado laboral actual le pide a un profesional del Desarrollo Web Full-Stack & Mobile. Con nuestra metodología innovadora, cada estudiante sale preparado para insertarse en el mundo laboral. Todos/as destacan por su actitud excepcional, lo que les permite avanzar rápidamente de posiciones junior a senior al comenzar su vida laboral'
     ],
     button: {
       text: 'Cuéntanos tus necesidades',
@@ -60,24 +60,24 @@ const talent = {
   team: {
     title: 'Nuestra <span style="color:#36E0D6;">experiencia</span> a tu disposición',
     text: [
-      'Contratar a alumnos recién graduados de un bootcamp de programación web puede ser una excelente estrategia para cualquier empresa que busque desarrollar su equipo de trabajo con talento fresco y altamente motivado. Si bien los alumnos pueden no tener una amplia experiencia laboral en su currículum, su actitud excepcional y rápida capacidad de aprendizaje pueden convertirse en un gran activo para las empresas.',
-      'Nuestros alumnos han demostrado que están dispuestos a invertir tiempo y esfuerzo en adquirir nuevas habilidades y conocimientos en el ámbito tecnológico. Durante el curso, crean un portfolio de 3 proyectos prácticos en colaboración con otros estudiantes, fomentando así el trabajo en equipo. Las tecnologías que dominan al terminar el bootcamp son: HTML, CSS, JavaScript, MySQL, PHP, Node, Express, React JS y React Native, entre otras.'
+      'Contratar a personas recién graduadas de un bootcamp de programación web puede ser una excelente estrategia para empresas que buscan enriquecer sus equipos con talento nuevo y altamente motivado. Aunque estas personas quizás no cuenten con una extensa experiencia laboral en su currículum, su actitud excepcional y su capacidad de aprendizaje rápido pueden ser activos significativos para cualquier organización.',
+      'Nuestros/as estudiantes han demostrado que están dispuestos a invertir tiempo y esfuerzo en adquirir nuevas habilidades y conocimientos en el ámbito tecnológico. A lo largo del curso, desarrollan un portafolio que incluye 3 proyectos prácticos en colaboración con otros/as estudiantes, lo que promueve el trabajo en equipo. Al concluir el bootcamp, dominan tecnologías como HTML, CSS, JavaScript, MySQL, PHP, Node, Express, React JS y React Native, entre otras.'
     ],
     list: [
       {
         logo: 'server-stack',
         title: 'Desarrollo Web Full-Stack',
-        text: 'Nuestros desarrolladores pueden manejar todos los aspectos de tu proyecto, desde el front-end hasta el back-end. ¡Contáctanos y lleva tu sitio web al siguiente nivel!'
+        text: 'Nuestros desarrolladores y desarrolladoras tienen la capacitación para manejar todos los aspectos de tu proyecto, cubriendo tanto el front-end como el back-end. ¡Contáctanos y lleva tu sitio web al próximo nivel!'
       },
       {
         logo: 'mobile',
         title: 'Desarrollo de Aplicaciones Móviles',
-        text: 'Nuestro equipo de desarrolladores especializados convierten tu visión en aplicaciones móviles de alta calidad. ¡Déjanos ayudarte a realizar tu visión!'
+        text: 'Nuestro equipo, compuesto por desarrolladoras y desarrolladores especializados, tiene la habilidad de transformar tu visión en aplicaciones móviles de alta calidad. ¡Estamos aquí para ayudarte a hacer realidad tu visión!'
       },
       {
         logo: 'swatch',
         title: 'Diseño UX/UI',
-        text: '¿Deseas crear experiencias digitales extraordinarias? Nuestros expertos en UX/UI se aseguran de que tu producto sea intuitivo y atractivo.. ¡Convertimos tu idea en una experiencia de usuario inolvidable!'
+        text: '¿Quieres diseñar experiencias digitales extraordinarias? Nuestros expertos y expertas en UX/UI trabajan para asegurar que tu producto no solo sea intuitivo, sino también visualmente atractivo. ¡Transformamos tu idea en una experiencia de usuario memorable y envolvente!'
       }
     ]
   },
@@ -91,16 +91,16 @@ const talent = {
         title: 'Agendaremos una llamada para conocer cuáles son tus objetivos, necesidades, tecnologías utilizadas y cultura en tu equipo.'
       },
       {
-        title: 'Organizaremos un Hiring Day en el que conocerás a los candidatos que más pueden encajar con las exigencias de tu empresa.'
+        title: 'Organizaremos un Hiring Day donde tendrás la oportunidad de conocer a candidatos/as que se ajustan a las necesidades y exigencias de tu empresa.'
       },
       {
         title: 'Gestión administrativa para el contrato desde Reboot Academy.'
       },
       {
-        title: 'Periodo de prueba de 2 semanas para asegurarnos que el programador es el adecuado.'
+        title: 'Periodo de prueba de 2 semanas para asegurarnos que el programador o la programadora seleccionado/a es el adecuado/a.'
       },
       {
-        title: 'Si el programador no se ajusta al proyecto, te proporcionaremos otro perfil de programador manteniendo el mismo contrato.'
+        title: 'Si el el programador o la programadora no se ajusta al proyecto, te proporcionaremos otro perfil manteniendo el mismo contrato.'
       }
     ]
   },

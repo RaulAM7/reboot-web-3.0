@@ -24,7 +24,7 @@ const bootcamp = {
   mode: 'Part-time / Streaming',
   duration: '28 semanas / 273 horas',
   hours: 'L a J - 18h a 21h',
-  description: 'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en  cambiar de sector profesional o complementar su actual trabajo o formación.',
+  description: 'Formación diseñada para personas apasionadas por la tecnología que buscan hacer un cambio en su carrera profesional o enriquecer su actual trabajo o formación. Nuestro bootcamp part-time es es perfecto para quienes trabajan, con clases en horario de tarde que permiten compaginar empleo y aprendizaje. Este programa es una oportunidad única para adquirir habilidades tecnológicas avanzadas sin tener que dejar tu trabajo actual, abriendo puertas a nuevas oportunidades profesionales.',
   gratis: false,
   skills: ['HTML', 'CSS', 'Javascript', 'MySQL', 'ExpressJS', 'React', 'UX/UI', 'Digital Marketing', 'Sales', 'Soft Skills', 'Empleabilidad'],
   info: {
@@ -66,27 +66,27 @@ const bootcamp = {
     },
     contenidos: {
       tech: {
-        text: 'Aprende a diseñar profesionalmente desde cero cualquier página web. Dominarás las mismas herramientas que usan los mejores equipos de desarrollo del mundo. Aprenderás cómo trabajar con bases de datos, añadir autenticación segura, procesar pagos, crear galerías, mapas, conectar tu aplicación con APIs y muchas cosas más.',
+        text: 'Dominarás el diseño profesional de páginas web desde cero, utilizando las mismas herramientas que usan los mejores equipos de desarrollo del mundo. Aprenderás cómo trabajar con bases de datos, añadir autenticación segura, procesar pagos, crear galerías, mapas, conectar tu aplicación con APIs y muchas cosas más.',
         bloques: [
           {
             title: 'Introduccion JS y Front-End',
             content: [
               'Familiarizate con herramientas de desarrollo mientras aprendes los fundamentos del desarrollo web moderno (HTML/CSS). Aprende a desarrollar diseños web responsive, usables, útiles y atractivos. Solidifica tu conocimiento de JavaScript mientras aprendes los fundamentos de Algoritmia, Estructuras de Datos y Control de Versiones.',
-              '<strong>Proyecto del alumno:</strong> después de un mes a tope con los nuevos conocimientos, los alumnos realizan un videojuego en el navegador usando solamente JavaScript, CSS y el DOM, pero sobretodo usando la creatividad de cada uno para hacer algo divertido y entretenido'
+              '<strong>Proyecto Estudiantil:</strong> Después de un mes a tope con los nuevos conocimientos, afrontarás el desafío de realizar un videojuego en el navegador usando solamente JavaScript, CSS y el DOM, pero sobretodo usando la creatividad individual, animándote a utilizar el ingenio y originalidad para elaborar algo que sea tanto entretenido como atractivo'
             ]
           },
           {
             title: 'Backend',
             content: [
               'Este módulo te enseñará cómo crear tus propios servidores web con NPM, SQL y Express. Integra tu aplicación con bases de datos SQL (MySQL y Sequelize). Aprende los fundamentos del diseño de APIs. Añade autenticación para tus usuarios con email/password o sus redes sociales.',
-              '<strong>Proyecto del alumno:</strong> ¿Qué sería una aplicación web sin su base de datos? Como segunda prueba nuestros alumnos desarrollaran una base de datos como las que te pueden pedir las empresas hoy en dia, haciendo el manejo de varias tablas y múltiples documentos'
+              '<strong>Proyecto Estudiantil:</strong> ¿Qué sería una aplicación web sin su base de datos? Como segunda prueba desarrollaras una base de datos como las que te pueden pedir las empresas hoy en dia, haciendo el manejo de varias tablas y múltiples documentos.'
             ]
           },
           {
             title: 'Full-Stack',
             content: [
               'Aprende ReactJS para crear páginas web basadas en componentes que se comunican con servidores usando APIs. Añade funcionalidades a tu aplicación como autenticación y más. En este módulo crearás aplicaciones impresionantes usando Google Material Design y Material UI.',
-              '<strong>Proyecto del alumno:</strong> Para finalizar, una vez aprendidos todas las piezas del puzzle, los alumnos crearán una aplicación web desde 0 como proyecto final usando todas las herramientas aprendidas durante el curso demostrando lo que son capaces de hacer'
+              '<strong>Proyecto Estudiantil:</strong> Para finalizar, una vez aprendidas todas las piezas del puzzle, crearás una aplicación web desde cero como proyecto final usando todas las herramientas vistas durante el curso permitiéndote mostrar de lo que eres capaz y cómo puedes aplicar el aprendizaje en un contexto real y tangible.'
             ]
           }
         ]
@@ -122,7 +122,7 @@ const bootcamp = {
         ]
       }
     },
-    profesores: 'full-stack',
+    docentes: 'full-stack',
     salidas: {
       items: [
         {
@@ -150,15 +150,15 @@ const bootcamp = {
           icon: 'arrow-top-right-on-square',
           header: '¿Qué podré hacer al terminar?',
           text: [
-            'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica. Estos son algunos de los puestos de trabajo que han conseguido alumnos y alumnas del Bootcamp:',
+            'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica. Estos son algunos de los puestos de trabajo que han conseguido estudiantes del Bootcamp:',
             `
                   <ul>
-                    <li>Desarrollador Web (FrontEnd, BackEnd, Full-Stack)</li>
-                    <li>Ingeniero de Software </li>
-                    <li>Desarrollador de Apps Móviles</li>
+                    <li>Desarrollador/a Web (FrontEnd, BackEnd, Full-Stack)</li>
+                    <li>Ingeniero/a de Software </li>
+                    <li>Desarrollador/a de Apps Móviles</li>
                     <li>Analista de Software</li>
                     <li>Quality Assurance</li>
-                    <li>Diseñador UX / UI</li>
+                    <li>Diseñador/a UX / UI</li>
                   </ul>`]
         }
       ]
@@ -183,7 +183,7 @@ const bootcamp = {
         },
         {
           title: 'Prework',
-          text: 'Te daremos acceso a un curso básico para que vayas preparándote a tu ritmo o refrescando conceptos antes de comenzar el bootcamp, así nos aseguraremos de que todos los alumnos comienzan con los mismos conocimientos.'
+          text: 'Te daremos acceso a un curso básico para que vayas preparándote a tu ritmo o refrescando conceptos antes de comenzar el bootcamp, así nos aseguraremos de que cada estudiante comienza con los mismos conocimientos.'
         },
         {
           title: '¡Empezamos!',

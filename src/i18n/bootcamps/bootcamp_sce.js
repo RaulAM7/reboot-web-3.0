@@ -14,8 +14,8 @@ const bootcamp = {
   url: 'full-stack-mobile',
   mode: 'Full-time / Presencial',
   duration: '21 semanas / 672 horas',
-  hours: 'L a V 9h30 a 17h30',
-  description: 'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en  cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo.Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
+  hours: 'L a V 9h00 a 17h00',
+  description: 'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
   gratis: true,
   skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'ExpressJS', 'React', 'React Native'],
   info: {
@@ -62,20 +62,20 @@ const bootcamp = {
           {
             title: 'HTML5 y CSS3',
             content: [
-              'Familiarízate con herramientas de desarrollo mientras aprendes los fundamentos del desarrollo web moderno (HTML/CSS). Aprende a desarrollar diseños web responsive, usables, útiles y atractivos. '
+              'Familiarízate con herramientas de desarrollo mientras aprendes los fundamentos del desarrollo web moderno (HTML/CSS). Aprende a desarrollar diseños web responsives usables, útiles y atractivos. '
             ]
           },
           {
             title: 'JavaScript',
             content: [
               'Aprende las bases de Algoritmia y Estructuras de Datos mientras adquieres los conocimientos básicos de desarrollo de apliaciones en JavaScript.',
-              'Una vez sentados los cimientos, aprenderás técnicas y patrones de diseño para ahcer tu código más eficiente, mantenible y reutilizable.'
+              'Una vez sentados los cimientos, avanzarás hacia el aprendizaje de técnicas y patrones de diseño avanzados. Estos conocimientos te permitirán hacer tu código más eficiente, mantenible y reutilizable.'
             ]
           },
           {
-            title: 'Proyecto del alumno',
+            title: 'Proyecto Estudiantil',
             content: [
-              'Después de un mes a tope con los nuevos conocimientos, los alumnos realizan un videojuego en el navegador usando solamente JavaScript, CSS y el DOM, pero sobretodo usando la creatividad de cada uno para hacer algo divertido y entretenido'
+              'Después de un mes a tope con los nuevos conocimientos, afrontarás el desafío de realizar un videojuego en el navegador usando solamente JavaScript, CSS y el DOM, pero sobretodo usando la creatividad individual, animándote a utilizar el ingenio y originalidad para elaborar algo que sea tanto entretenido como atractivo'
             ]
           }
         ]
@@ -85,28 +85,26 @@ const bootcamp = {
         bloques: [
           {
             title: 'Bases de Datos SQL',
-            content: ['El primer bloque de este módulo se centra en aprender los conocimientos necesarios para diseñar, implementar y gestionar nuestras propias bases de datos SQL.',
-              'Aprenderás las bases del modelos relacional, cómo realizar consultas utilizando el lenguaje de queries SQL y cómo configurar tu propia base de datos a través de MySQL.']
+            content: ['El primer bloque de este módulo se enfoca en proporcionar los conocimientos necesarios para diseñar, implementar y gestionar bases de datos SQL propias. Aprenderás los fundamentos del modelo relacional, cómo realizar consultas utilizando el lenguaje de queries SQL, y la configuración de bases de datos usando MySQL']
           },
           {
             title: 'PHP',
-            content: ['En esta segunda parte usaremos los conocimientos de algoritmia adquiridos en el primer bloque de la formación para adentrarnos en PHP como lenguaje de desarrollo web en el servidor.',
-              'Verás sentencais de control, estructuras de datos y creación y uso de clases utilizando este lenguaje, y cómo realizar consultas a la base de datos y renderizar los datos devueltos en el navegador.']
+            content: ['En esta segunda parte usaremos los conocimientos de algoritmia adquiridos en el primer bloque de la formación para adentrarnos en PHP como lenguaje de desarrollo web en el servidor. Verás sentencias de control, estructuras de datos y creación y uso de clases utilizando este lenguaje, y cómo realizar consultas a la base de datos y renderizar los datos obtenidos en el navegador.']
           },
           {
             title: 'API REST',
-            content: ['Una vez dominado PHP como lenguaje, comenzarás a introducirte en Laravel, un conjunto de librerías pensando para dar apoyo en el desarrollo de aplicaciones web completas. Veremos cómo usarlo para realizar consultas a la base de datos y renderizarlas en una vista, o bien devolverlas a un cliente a través de una API.',
-              'Finalmente veremos uno de los Stacks más utilizado en el desarrollo del backend de una aplicación. Aprenderás como ejecutar código JavaScript en el ordenador a través de Node y cómo utilizarlo para lanzar un servidor usando Express.'
+            content: ['Una vez dominado PHP como lenguaje, comenzarás a introducirte en Laravel, un conjunto de librerías diseñadas para dar apoyo en el desarrollo de aplicaciones web completas. Veremos cómo usarlo para realizar consultas a la base de datos y renderizarlas en una vista, o bien devolverlas a un cliente a través de una API.',
+              'El módulo concluye con uno de los Stacks más utilizados en el desarrollo de backends de aplicaciones: aprenderás a ejecutar código JavaScript en el ordenador usando Node y a lanzar un servidor con Express'
             ]
           },
           {
-            title: 'Proyecto del alumno',
-            content: ['¿Qué sería una aplicación web sin su base de datos? Como segunda prueba nuestros alumnos desarrollaran una base de datos como las que te pueden pedir las empresas hoy en dia, haciendo el manejo de varias tablas y múltiples documentos']
+            title: 'Proyecto Estudiantil',
+            content: ['¿Qué sería una aplicación web sin su base de datos? Como segunda prueba desarrollaras una base de datos como las que te pueden pedir las empresas hoy en dia, haciendo el manejo de varias tablas y múltiples documentos.']
           }
         ]
       },
       'Full-Stack & Mobile': {
-        text: 'El módulo de negocio te dotará de las habilidades necesarias para entender, diseñar y mejorar modelos de negocio en cualquier organización en la que trabajes. Aprende qué te hace único y cómo sobresalir entregando productos con bajo coste y altos beneficios. Innova diseñando Productos Mínimos Viables (MVP). Aprende a hacer crecer tu negocio con estrategias de Marketing Online.',
+        text: 'En este módulo, te formarás en desarrollo Full-Stack y móvil con un enfoque práctico en la creación de Productos Mínimos Viables (MVP). A través de ReactJS, desarrollarás habilidades para construir páginas web dinámicas, mientras que con React Native, adquirirás las competencias para crear aplicaciones móviles eficientes. El módulo integra estas habilidades técnicas con un enfoque en innovación y desarrollo de MVP.',
         bloques: [
           {
             title: 'ReactJS',
@@ -117,13 +115,13 @@ const bootcamp = {
             content: ['En el bloque final aprenderás progresivamente los fundamentos de React Native, desde los componentes básicos y cómo manejar los eventos nativos, hasta cómo integrar componentes de terceros, debuggear y testear eficientemente tus aplicaciones e incluso como generar los binarios para subir tus aplicaciones a los App Stores más conocidos(Apple Store, Google Play).']
           },
           {
-            title: 'Proyecto del alumno',
-            content: ['Para finalizar, una vez aprendidos todas las piezas del puzzle, los alumnos crearán una aplicación web desde 0 como proyecto final usando todas las herramientas aprendidas durante el curso demostrando lo que son capaces de hacer.']
+            title: 'Proyecto Estudiantil',
+            content: ['Para finalizar, una vez aprendidas todas las piezas del puzzle, crearás una aplicación web desde cero como proyecto final usando todas las herramientas vistas durante el curso permitiéndote mostrar de lo que eres capaz y cómo puedes aplicar el aprendizaje en un contexto real y tangible.']
           }
         ]
       }
     },
-    profesores: 'full-stack-mobile',
+    docentes: 'full-stack-mobile',
     salidas: {
       items: [
         {
@@ -146,12 +144,12 @@ const bootcamp = {
           icon: 'arrow-top-right-on-square',
           header: '¿Qué podré hacer al terminar?',
           text: [
-            'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica.', 'Estos son algunos de los puestos de trabajo que han conseguido alumnos y alumnas del Bootcamp:',
+            'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica.', 'Estos son algunos de los puestos de trabajo que han conseguido estudiantes del Bootcamp:',
             `
             <ul>
-              <li>Desarrollador Web (FrontEnd, BackEnd, Full-Stack)</li>
-              <li>Ingeniero de Software </li>
-              <li>Desarrollador de Apps Móviles</li>
+              <li>Desarrollador/a Web (FrontEnd, BackEnd, Full-Stack)</li>
+              <li>Ingeniero/a de Software </li>
+              <li>Desarrollador/a de Apps Móviles</li>
               <li>Analista de Software</li>
               <li>Quality Assurance</li>
             </ul>`]
@@ -173,12 +171,12 @@ const bootcamp = {
           text: 'Sin necesidad de conocimientos previos, te enfrentarás a una divertida prueba técnica donde evaluaremos tus habilidades lógicas y tu sensación al terminarla. ¡Para programar hay que disfrutar programando!'
         },
         {
-          title: 'Aceptación y reserva de plaza',
-          text: 'Si tus entrevistas son exitosas y tu ilusión cada vez es mayor, podrás reservar tu plaza realizando el pago del depósito, y así te daremos la bienvenida oficial a la familia Reboot.'
+          title: 'Aceptación',
+          text: 'Si tus entrevistas son exitosas y tu ilusión cada vez es mayor, te daremos la bienvenida oficial a la familia Reboot.'
         },
         {
           title: 'Prework',
-          text: 'Te daremos acceso a un curso básico para que vayas preparándote a tu ritmo o refrescando conceptos antes de comenzar el bootcamp, así nos aseguraremos de que todos los alumnos comienzan con los mismos conocimientos.'
+          text: 'Te daremos acceso a un curso básico para que vayas preparándote a tu ritmo o refrescando conceptos antes de comenzar el bootcamp, así nos aseguraremos de que cada estudiante comienza con los mismos conocimientos.'
         },
         {
           title: '¡Empezamos!',

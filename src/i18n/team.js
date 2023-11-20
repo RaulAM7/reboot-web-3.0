@@ -2,7 +2,7 @@ const team = {
   heading: {
     titleBlue: 'Equipo',
     titleWhite: 'Reboot',
-    desc: 'En Reboot Academy, contamos con un equipo de profesionales altamente capacitados que están comprometidos en brindar la mejor experiencia de aprendizaje a nuestros estudiantes. Comparten la pasión de ayudar a los Rebooters a conseguir sus metas, dentro y fuera del aula, para alcanzar su máximo potencial en el mundo de la tecnología.',
+    desc: 'En Reboot Academy, contamos con un equipo de profesionales altamente capacitados que están comprometidos en brindar la mejor experiencia de aprendizaje a nuestros/as estudiantes. Comparten la pasión de ayudar a cada Rebooter a conseguir sus metas, dentro y fuera del aula, para alcanzar su máximo potencial en el mundo de la tecnología.',
     imgSrcArr: [
       'reboot3.jpeg',
       'reboot4.jpeg',
@@ -263,9 +263,9 @@ const team = {
       name: 'Rut Sananes',
       position: 'Hiring Manager',
       img: '/team/rut.jpg',
-      summary: 'Con más de 8 años en el sector del marketing y las ventas, Rut es encargada de las campañas de publicidad en redes sociales, producción de eventos internos y externos, y todo lo relacionado a la empleabilidad en Reboot Academy (Reboot Talent). Ella es la encargada del contacto con las empresas de cara a insertar a los alumnos en puestos laborales adecuados al perfil demandado, tras terminar el bootcamp.',
+      summary: 'Con más de 8 años en el sector del marketing y las ventas, Rut es encargada de las campañas de publicidad en redes sociales, producción de eventos internos y externos, y todo lo relacionado a la empleabilidad en Reboot Academy (Reboot Talent). Ella es la encargada del contacto con las empresas de cara a insertar a los/as estudiantes en puestos laborales adecuados al perfil demandado, tras terminar el bootcamp.',
       info: [
-        'Con más de 8 años en el sector del marketing y las ventas, Rut es encargada de las campañas de publicidad en redes sociales, producción de eventos internos y externos, y todo lo relacionado a la empleabilidad en Reboot Academy (Reboot Talent). Ella es la encargada del contacto con las empresas de cara a insertar a los alumnos en puestos laborales adecuados al perfil demandado, tras terminar el bootcamp',
+        'Con más de 8 años en el sector del marketing y las ventas, Rut es encargada de las campañas de publicidad en redes sociales, producción de eventos internos y externos, y todo lo relacionado a la empleabilidad en Reboot Academy (Reboot Talent). Ella es la encargada del contacto con las empresas de cara a insertar a los/as estudiantes en puestos laborales adecuados al perfil demandado, tras terminar el bootcamp',
         'Técnico Superior de Social Media and C.M, Administración y Dirección de Empresas y Posgrado de Marketing for Events, Hospitality and Tourism. Creatividad, organización, rapidez, dotes comerciales.'
       ],
       imgList: [

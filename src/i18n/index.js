@@ -28,7 +28,7 @@ export const I18N = {
       title: 'Impulsa tu carrera',
       text: [
         'Aprende las tecnologías de la programación y conviértete en un perfil tecnológico de alta demanda.',
-        'Brindamos un entorno de formación en constante evolución. Nuestro currículum ha sido diseñado por ingeniería inversa, a partir de las habilidades, conocimientos y actitudes que el mercado laboral actual le pide a un profesional. Con nuestra metodología innovadora, nuestros alumnos salen 100% preparados para insertarse en el mundo laboral.'
+        'Brindamos un entorno de formación en constante evolución. Nuestro currículum ha sido diseñado por ingeniería inversa, a partir de las habilidades, conocimientos y actitudes que el mercado laboral actual le pide a un profesional. Con nuestra metodología innovadora, nuestros estudiantes salen 100% preparados para insertarse en el mundo laboral.'
       ],
       button1: {
         text: 'Solicita tu plaza',
@@ -65,7 +65,7 @@ export const I18N = {
       },
       {
         title: '93% Empleabilidad',
-        text: 'El 93% de nuestros alumnos han conseguido empleo. Realizamos un acompañamiento de cada alumno hasta que consigue empleo.'
+        text: 'El 93% de nuestros estudiantes han conseguido empleo. Realizamos un acompañamiento de cada estudiante hasta que consigue empleo.'
       },
       {
         title: 'Financiación y Becas',
@@ -98,7 +98,7 @@ export const I18N = {
         { icon: 'book-open', text: 'Sin conocimientos previos' },
         { icon: 'arrow-path', text: 'Contenido actualizado al mercado' },
         { icon: 'globe-alt', text: 'Preparación + Red de contratación' },
-        { icon: 'user-plus', text: 'Profesorado profesional' },
+        { icon: 'user-plus', text: 'Equipo docente profesional' },
         { icon: 'code-bracket', text: 'Enseñanza por proyectos' },
         { icon: 'chat-bubble-left-right', text: 'Formación acelerada' },
         { icon: 'power-icon', text: 'Experiencia Reboot' }

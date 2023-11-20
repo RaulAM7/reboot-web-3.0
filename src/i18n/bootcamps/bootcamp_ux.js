@@ -15,7 +15,7 @@ const bootcamp = {
   duration: '6 meses',
   imgSrc: '/page_header1.jpeg',
   hours: 'Martes (entrega) - Jueves 6pm-7pm ',
-  description: 'Formación orientada a diseñadores, desarrolladores, product managers, profesionales del marketing, fundadores, emprendedores o CEOs que están creando o quieren mejorar sus productos o servicios, y personas interesadas en procesos con Design Thinking',
+  description: 'Formación destinada a personas dedicadas al diseño, desarrollo, gestión de productos, marketing, y a quienes lideran o emprenden proyectos o empresas. También es ideal para aquellas interesadas en mejorar sus productos o servicios a través de procesos con Design Thinking.',
   gratis: false,
   skills: ['Design Thinking', 'User Experience Design', 'User Interface Design', 'Interaction Design'],
   info: {
@@ -38,7 +38,7 @@ const bootcamp = {
           icon: 'users'
         },
         {
-          text: 'Profesorado profesional',
+          text: 'Equipo docente profesional',
           icon: 'academic-cap'
         },
         {
@@ -62,14 +62,14 @@ const bootcamp = {
           {
             title: 'Introduction',
             content: [
-              'Adéntrate en el enfoque del curso basado en flipped classroom, donde los estudiantes adquieren conocimientos en línea antes de las clases presenciales y luego aplican lo aprendido en actividades prácticas en clase. Conéctate con tus compañeros y descubre la plataforma de aprendizaje que se utilizará a lo largo del curso, estableciendo así una base sólida para el trabajo colaborativo y la comunicación efectiva entre los participantes.',
+              'Adéntrate en el enfoque del curso basado en flipped classroom, donde adquieres conocimientos en línea antes de las clases presenciales y luego aplicas lo aprendido en actividades prácticas en clase. Conéctate con tus compañeros/as y descubre la plataforma de aprendizaje que se utilizará a lo largo del curso, estableciendo así una base sólida para el trabajo colaborativo y la comunicación efectiva entre todas las personas participantes.',
               'Comienza a explorar el emocionante mundo del diseño de productos digitales y descubre cómo este curso te dotará de las habilidades y herramientas esenciales para prosperar en la industria.'
             ]
           },
           {
             title: 'Agile & Lean UX',
             content: [
-              'Adquiere habilidades en la metodología Agile y Lean UX, fundamentales para la gestión de proyectos de base tecnológica. Aprende de experiencias prácticas y reales de nuestros docentes, quienes compartirán sus conocimientos y vivencias en el campo del diseño y desarrollo ágil.',
+              'Adquiere habilidades en la metodología Agile y Lean UX, fundamentales para la gestión de proyectos de base tecnológica. Aprende de experiencias prácticas y reales de nuestros/as docentes, quienes compartirán sus conocimientos y vivencias en el campo del diseño y desarrollo ágil.',
               'Estas metodologías te permitirán adaptarte rápidamente a los cambios, optimizar los recursos y mejorar continuamente tus proyectos, asegurando la entrega de productos de alta calidad que satisfagan las necesidades de los usuarios.'
             ]
           },
@@ -102,8 +102,8 @@ const bootcamp = {
           {
             title: 'User Experience Research',
             content: [
-              'Profundiza en técnicas de investigación de experiencia de usuario, como mapas de afinidad, user personas y empathy maps. Aprende cómo analizar entrevistas y crear mapas de afinidad para identificar patrones e hipótesis, así como desarrollar user personas y arquetipos para comprender mejor a quién va dirigido tu producto o servicio.',
-              'Domina el enfoque de Jobs to be Done para identificar requerimientos y necesidades, y utiliza el Value Proposition Canvas para conocer mejor a tus clientes, sus hábitos, problemas y comportamientos. Descubre cómo diseñar Customer Journeys que reflejen la relación de los usuarios con un producto o servicio, permitiéndote diseñar experiencias óptimas y enfocadas en el usuario.'
+              'Profundiza en técnicas de investigación de experiencia de usuario. Aprende cómo analizar entrevistas y crear mapas de afinidad para identificar patrones e hipótesis, así como desarrollar user personas y arquetipos para comprender mejor a quién va dirigido tu producto o servicio.',
+              'Domina el enfoque de Jobs to be Done para identificar requerimientos y necesidades, y utiliza el Value Proposition Canvas para conocer mejor a tus clientes, sus hábitos, problemas y comportamientos. Descubre cómo diseñar Customer Journeys que reflejen la relación de usuarios con un producto o servicio, permitiéndote diseñar experiencias óptimas y enfocadas en el usuario.'
             ]
           },
           {
@@ -168,7 +168,7 @@ const bootcamp = {
         ]
       }
     },
-    profesores: 'digital-product-design',
+    docentes: 'digital-product-design',
     salidas: {
       items: [
         {
@@ -197,16 +197,16 @@ const bootcamp = {
           icon: 'arrow-top-right-on-square',
           header: '¿Qué podré hacer al terminar?',
           text: [
-            'Al terminar el curso de Digital Product Design, tendrás suficientes conocimientos y experiencia para comenzar una carrera profesional como freelancer o uniéndote a un equipo en una empresa tecnológica. Estos son algunos de los puestos de trabajo que han conseguido alumnos y alumnas del curso:',
+            'Al terminar el curso de Digital Product Design, tendrás suficientes conocimientos y experiencia para comenzar una carrera profesional como freelancer o uniéndote a un equipo en una empresa tecnológica. Estos son algunos de los puestos de trabajo que han conseguido estudiantes del curso:',
             `
                   <ul>
-                    <li>Diseñador de Productos Digitales</li>
-                    <li>Diseñador UX/UI</li>
-                    <li>Diseñador de Interfaz de Usuario (UI)</li>
-                    <li>Diseñador de Experiencia de Usuario (UX)</li>
-                    <li>Diseñador de Sistemas de Diseño</li>
-                    <li>Investigador UX</li>
-                    <li>Diseñador de Interacciones</li>
+                    <li>Diseñador/a de Productos Digitales</li>
+                    <li>Diseñador/a UX/UI</li>
+                    <li>Diseñador/a de Interfaz de Usuario (UI)</li>
+                    <li>Diseñador/a de Experiencia de Usuario (UX)</li>
+                    <li>Diseñador/a de Sistemas de Diseño</li>
+                    <li>Investigador/a UX</li>
+                    <li>Diseñador/a de Interacciones</li>
                   </ul>
                   `]
         }

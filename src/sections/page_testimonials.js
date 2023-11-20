@@ -20,7 +20,7 @@ export default function PageTestimonials ({ testimonials }) {
 
   return (
     <>
-      <Heading text="Nuestros Alumnos" />
+      <Heading text="Nuestros/as Estudiantes" />
 
       <div className="wrapper-no-padding">
         {/* View for Mobile -- Carousel  */}
