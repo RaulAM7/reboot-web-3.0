@@ -11,8 +11,8 @@ const talent = {
   subheader: {
     title: 'Tenemos el <span style="color:#36E0D6;">talento</span> que tu empresa necesita',
     text: [
-      'Proporcionamos <strong>programadores/as capacitados</strong>, quienes están comprometidos y altamente motivados, para empresas que desean desarrollar y diversificar sus equipos de trabajo. En <strong>Reboot Talent</strong> generamos talentos procedentes de nuestra escuela, donde ofrecemos un entorno de formación en constante evolución',
-      'Nuestro <strong>currículum</strong> se diseña por <strong>ingeniería inversa</strong>, es decir, partimos de las habilidades, conocimientos y actitudes que el mercado laboral actual le pide a un profesional del Desarrollo Web Full-Stack & Mobile. Con nuestra metodología innovadora, cada estudiante sale preparado para insertarse en el mundo laboral. Todos/as destacan por su actitud excepcional, lo que les permite avanzar rápidamente de posiciones junior a senior al comenzar su vida laboral'
+      'Proporcionamos <strong>programadores/as capacitados/as</strong>, altamente comprometidos/as y motivados/as, para empresas que desean desarrollar y diversificar sus equipos de trabajo. En <strong>Reboot Talent</strong> generamos talentos procedentes de nuestra escuela, donde ofrecemos un entorno de formación en constante evolución',
+      'Nuestro <strong>currículum</strong> se diseña por <strong>ingeniería inversa</strong>, es decir, partimos de las habilidades, conocimientos y actitudes que el mercado laboral actual le pide a un profesional del Desarrollo Web Full-Stack & Mobile. Con nuestra metodología innovadora, cada estudiante sale preparada/o para insertarse en el mundo laboral. Todas/os destacan por su actitud excepcional, lo que les permite avanzar rápidamente de posiciones junior a senior al comenzar su vida laboral'
     ],
     button: {
       text: 'Cuéntanos tus necesidades',
@@ -97,7 +97,7 @@ const talent = {
         title: 'Gestión administrativa para el contrato desde Reboot Academy.'
       },
       {
-        title: 'Periodo de prueba de 2 semanas para asegurarnos que el programador o la programadora seleccionado/a es el adecuado/a.'
+        title: 'Periodo de prueba de 2 semanas para asegurarnos que el programador o la programadora seleccionado/a es el/la adecuado/a.'
       },
       {
         title: 'Si el el programador o la programadora no se ajusta al proyecto, te proporcionaremos otro perfil manteniendo el mismo contrato.'

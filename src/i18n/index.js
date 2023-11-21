@@ -28,7 +28,7 @@ export const I18N = {
       title: 'Impulsa tu carrera',
       text: [
         'Aprende las tecnologías de la programación y conviértete en un perfil tecnológico de alta demanda.',
-        'Brindamos un entorno de formación en constante evolución. Nuestro currículum ha sido diseñado por ingeniería inversa, a partir de las habilidades, conocimientos y actitudes que el mercado laboral actual le pide a un profesional. Con nuestra metodología innovadora, nuestros estudiantes salen 100% preparados para insertarse en el mundo laboral.'
+        'Brindamos un entorno de formación en constante evolución. Nuestro currículum ha sido diseñado por ingeniería inversa, a partir de las habilidades, conocimientos y actitudes que el mercado laboral actual le pide a un/a profesional. Con nuestra metodología innovadora, nuestros estudiantes salen 100% preparados/as para insertarse en el mundo laboral.'
       ],
       button1: {
         text: 'Solicita tu plaza',
@@ -40,7 +40,7 @@ export const I18N = {
     },
     subheader: {
       title: 'Descubre tu potencial',
-      text: 'Reboot Academy te brinda la oportunidad de impulsar tu carrera en el mundo tecnológico. Con profesionales experimentados y un enfoque práctico, te convertirás en un experto. ¡No esperes más, atrévete a dar el salto y transforma tu futuro!',
+      text: 'Reboot Academy te brinda la oportunidad de impulsar tu carrera en el mundo tecnológico. Con profesionales experimentados/as y un enfoque práctico, te convertirás en un experto/a. ¡No esperes más, atrévete a dar el salto y transforma tu futuro!',
       button: {
         text: 'Explorar Bootcamps',
         url: '/cursos'
@@ -57,7 +57,7 @@ export const I18N = {
     whyReboot: [
       {
         title: 'Tecnología, diseño y negocio',
-        text: 'Conviértete en un profesional multidisciplinar preparado para entrar al mundo laboral con nuestro curriculum holístico.'
+        text: 'Conviértete en un/a profesional multidisciplinar preparado/a para entrar al mundo laboral con nuestro curriculum holístico.'
       },
       {
         title: 'Sin conocimientos previos',
@@ -65,7 +65,7 @@ export const I18N = {
       },
       {
         title: '93% Empleabilidad',
-        text: 'El 93% de nuestros estudiantes han conseguido empleo. Realizamos un acompañamiento de cada estudiante hasta que consigue empleo.'
+        text: 'El 93% del alumnado ha conseguido empleo. Realizamos un acompañamiento de cada estudiante hasta que consigue empleo.'
       },
       {
         title: 'Financiación y Becas',
@@ -73,7 +73,7 @@ export const I18N = {
       },
       {
         title: 'Comunidad Reboot',
-        text: 'Formarás parte de una comunidad activa que se apoya, generan sinergias laborales y asisten a masterclass de expertos para seguir formándose!'
+        text: 'Formarás parte de una comunidad activa que se apoya, generan sinergias laborales y asisten a masterclass de expertas/os para seguir formándose!'
       },
       {
         title: 'Portfolio de Proyectos',
@@ -87,7 +87,7 @@ export const I18N = {
     heading: {
       titleBlue: 'Bootcamps',
       titleWhite: 'Formación acelerada',
-      desc: 'Fórmate en las profesiones más demandadas del mundo y consigue tu primer empleo en las profesiones más demandadas del mundo con el método Bootcamp de formación acelerada, intensiva y práctica, sin necesidad de conocimientos previos.',
+      desc: 'Fórmate en las profesiones más demandadas del mundo y consigue tu primer empleo con el método Bootcamp de formación acelerada, intensiva y práctica, sin necesidad de conocimientos previos.',
       // buttonText: 'Escoge tu bootcamp',
       imgSrcArr: ['/page_header1.jpeg', '/page_header2.jpeg']
     },

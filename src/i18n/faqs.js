@@ -43,7 +43,7 @@ const faqs = [
   {
     title: '¿En qué idioma se imparten las clases?',
     text: [
-      'La comunicación con los/as docentes de todos los powercamps es en español. Sin embargo, en los powercamp de especialización como el de React Native, como los lenguajes de programación son en inglés, los materiales utilizados durante todo el programa son en inglés. Es por ello que requerimos un mínimo de conocimientos del idioma al comenzar el proceso de admisiones.'
+      'La comunicación con el equipo docente de todos los powercamps es en español. Sin embargo, en los powercamp de especialización como el de React Native, como los lenguajes de programación son en inglés, los materiales utilizados durante todo el programa son en inglés. Es por ello que requerimos un mínimo de conocimientos del idioma al comenzar el proceso de admisiones.'
     ],
     includedIn: [
       'general',
@@ -203,7 +203,7 @@ const faqs = [
   {
     title: '¿Ofrecen opciones de financiación?',
     text: [
-      'En Reboot Academy estamos comprometidos a ofrecer la mayor ayuda posible para que todos los candidatos puedan convertirse en estudiantes de nuestros cursos. Nos hemos asociado con instituciones financieras de alto nivel para ofrecer a los/as candidatos/as calificados/as préstamos con tasas de interés muy bajas.'
+      'En Reboot Academy estamos comprometidas/os a ofrecer la mayor ayuda posible para que todos/as los/as candidatos/as puedan convertirse en estudiantes de nuestros cursos. Nos hemos asociado con instituciones financieras de alto nivel para ofrecer a los/as aspirantes calificados/as préstamos con tasas de interés muy bajas.'
     ],
     includedIn: [
       'general'
