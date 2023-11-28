@@ -52,9 +52,8 @@ export default function NavBar ({ hidden, dark }) {
             </div>
 
             <div className="flex items-center">
-              <div className="hidden md:flex ml-6  items-center space-x-4 mr-6">
-                <NavBarDropdown item={I18N.navigation[0]} current={current} list={I18N.bootcamps} />
-
+                <div className="hidden md:flex ml-6  items-center space-x-4 mr-6">
+                  <NavBarDropdown item={I18N.navigation[0]} current={current} list={I18N.bootcamps.filter(item => item.title !== 'Próximamente 2024')} />
                 {I18N.navigation.map((item) => (
                   item.name !== 'Bootcamps' && <Link
                     key={id()}

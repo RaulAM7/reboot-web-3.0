@@ -26,7 +26,7 @@ export default function BootcampCard ({ title, editions, description, skills, mo
           { mode } / { duration }
         </div>
         <div className='mt-4 sm:mt-0'>
-          <Link href={`/cursos/${url}`}>
+          <Link href={url === 'soon' ? '/contacto' : `/cursos/${url}`}>
             <Button secondary text="Más Info" />
           </Link>
         </div>
