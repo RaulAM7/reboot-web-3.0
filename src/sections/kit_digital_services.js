@@ -2,6 +2,7 @@ import { v4 as id } from 'uuid'
 import { I18N } from '@/i18n'
 
 import Heading from '@/components/Heading'
+import KitDigitalServicecard from '@/components/KitDigitalServiceCard'
 
 export default function KitDigitalServices ({ scrollToForm }) {
   const { title, services } = I18N.kitDigital.services
@@ -9,11 +10,11 @@ export default function KitDigitalServices ({ scrollToForm }) {
   return (
     <>
           <Heading text={title} />
-          {
-            services.map((service) => (
-                <div key={id()} > { service.title } </div>
-            ))
-          }
+          <div className='flex'>
+      {services.map((service) => (
+          <KitDigitalServicecard key={id()} service={service} />
+      ))}
+        </div>
     </>
   )
 }
