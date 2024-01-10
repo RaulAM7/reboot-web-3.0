@@ -2,6 +2,7 @@
 'use client'
 
 import TopHeader from '@/components/TopHeader'
+import KitDigitalSubHeader from '@/sections/kit_digital_subheader'
 import { I18N } from '@/i18n'
 
 export default function Team() {
@@ -9,6 +10,7 @@ export default function Team() {
   return (
     <>
       <TopHeader {...I18N.kitDigital.heading} />
+      <KitDigitalSubHeader />
     </>
   )
 }
