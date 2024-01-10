@@ -1,7 +1,7 @@
 const kitDigital = {
   heading: {
-    titleBlue: 'CONSULTORÍA',
-    titleWhite: 'DIGITALIZACIÓN PYMES'
+    titleBlue: 'Consultoria',
+    titleWhite: 'Digitalización PYMES'
   },
   introduction: {
     title: 'Digitaliza tu empresa',
@@ -25,6 +25,7 @@ const kitDigital = {
       {
         title: 'Kit Diseño Web',
         category: 'Presencia en Internet',
+        isChecked: false,
         description:
           'Expande la presencia de tu empresa en Internet a través de una web a tu medida.',
         including:
@@ -68,6 +69,7 @@ const kitDigital = {
       {
         title: 'Kit E-Commerce',
         category: 'Comercio electrónico',
+        isChecked: false,
         description:
           'Vende tus productos o servicios a través de la red desde tu propia tienda online.',
         including:

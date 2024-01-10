@@ -1,5 +1,5 @@
 import { I18N } from '@/i18n'
-
+import HiringButton from './HiringButton'
 export default function KitDigitalServiceCard ({ service }) {
   const { title, description, including, price } = service
   return (
@@ -20,6 +20,10 @@ export default function KitDigitalServiceCard ({ service }) {
       </h3>
       <h3 className="my-4 text-xl md:text-2xl">{price}</h3>
       <h3 className="my-4 text-xl md:text-2xl">{I18N.kitDigital.services.more}</h3>
+          <div>
+        {/* Aquí reutilización del HiringButton para el Kit digital */}
+        <HiringButton text={I18N.kitDigital.services.information} isDigitalKit={true} service={service}/>
+      </div>
     </div>
   )
 }
