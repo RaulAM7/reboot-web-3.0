@@ -1,4 +1,5 @@
 const kitDigital = {
+  backgroundImage: '/logotipos-institucionales.png',
   heading: {
     titleBlue: 'Consultoria',
     titleWhite: 'Digitalización PYMES'
