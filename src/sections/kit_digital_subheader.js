@@ -2,7 +2,6 @@ import { v4 as id } from 'uuid'
 // import HorizontalCard from '@/components/HorizontalCard'
 
 import { I18N } from '@/i18n'
-import Heading from '@/components/Heading'
 import HiringButton from '@/components/HiringButton'
 
 export default function KitDigitalSubHeader () {
@@ -10,7 +9,6 @@ export default function KitDigitalSubHeader () {
 
   return (
     <>
-      <Heading text={I18N.kitDigital.services.title} className="my-12" />
       <div className="bg-white w-full">
         <div className="wrapper flex flex-col lg:flex-row lg:h-[800px]">
           {/* TEXT LEFT */}
