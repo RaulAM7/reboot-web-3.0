@@ -1,8 +1,10 @@
 import './CalendlyButton/CalendlyButton.css'
+import { I18N } from '@/i18n'
+import { v4 as id } from 'uuid'
 
 import { useState } from 'react'
-import { useRouter } from 'next/navigation'
-import axios from 'axios'
+// import { useRouter } from 'next/navigation'
+// import axios from 'axios'
 
 import Button from '@/components/Button'
 import TextInput from '@/components/TextInput'
@@ -14,7 +16,7 @@ import CheckboxInput from '@/components/CheckboxInput'
 
 /* import { I18N } from '@/i18n' */
 
-export default function HiringButton ({ text, light, black, secondary, className, narrow }) {
+export default function HiringButton ({ text, light, black, secondary, className, narrow, isDigitalKit = false }) {
   // Styling stuff
   if (light) {
     className += ' bg-white'
@@ -32,8 +34,8 @@ export default function HiringButton ({ text, light, black, secondary, className
   // Form stuff
   /* const { services } = I18N.talent.subheader.form */
 
-  const router = useRouter()
-  const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
+  // const router = useRouter()
+  // const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
 
   const [company, setCompany] = useState('')
   /* const [service, setService] = useState('') */
@@ -45,9 +47,17 @@ export default function HiringButton ({ text, light, black, secondary, className
   const [description, setDescription] = useState('')
   const [consent, setConsent] = useState(false)
   const [advertise, setAdvertise] = useState(false)
+  const [services, setServices] = useState([])
 
   const [showModal, setShowModal] = useState(false)
 
+  const handleKitServices = (e, serviceTitle) => {
+    if (e.target.checked) {
+      setServices([...services, serviceTitle])
+    } else {
+      setServices(services.filter((service) => service !== serviceTitle))
+    }
+  }
   const handleCompany = (e) => {
     setCompany(e.target.value)
   }
@@ -108,7 +118,12 @@ export default function HiringButton ({ text, light, black, secondary, className
 
   const validate = async () => {
     if (formValidated()) {
-      await axios.post(
+      if (isDigitalKit) {
+        console.log('kit')
+      } else {
+        console.log('hiring')
+      }
+    /*   await axios.post(
         ZappierUrl,
         JSON.stringify({
           service: 491,
@@ -119,7 +134,7 @@ export default function HiringButton ({ text, light, black, secondary, className
           phone: `${prefix} ${phone}`,
           description
         }))
-      router.push('/talent/thanks')
+      router.push('/talent/thanks') */
     }
   }
 
@@ -143,7 +158,16 @@ export default function HiringButton ({ text, light, black, secondary, className
         onClick={hideModal}>
           <div id="form-container" className='fixed w-screen h-screen flex'>
             <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto z-20 overflow-y-scroll max-h-[95%]'>
-            <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
+              <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
+              {
+                  isDigitalKit && [...I18N.kitDigital.services.services].map((s) => (
+                    <CheckboxInput key={id()}
+                      id={s.id}
+                      label={s.title}
+                      value={services.includes(s.title)}
+                      handleChange={(e) => handleKitServices(e, s.title)} />
+                  ))
+              }
               {
                 <TextInput
                   label="Empresa"
