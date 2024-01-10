@@ -3,6 +3,7 @@ import { v4 as id } from 'uuid'
 
 import { I18N } from '@/i18n'
 import Heading from '@/components/Heading'
+import HiringButton from '@/components/HiringButton'
 
 export default function KitDigitalSubHeader () {
   const { title, text, imgSrc } = I18N.kitDigital.introduction
@@ -34,9 +35,9 @@ export default function KitDigitalSubHeader () {
                   ))}
               </div>
               <div className="mt-8">
-{/*                 <div className="mt-4 sm:mt-0">
-                  <HiringButton text={button.text} secondary />
-                </div> */}
+                <div className="mt-4 sm:mt-0">
+                  <HiringButton text='INFO' secondary />
+                </div>
               </div>
             </div>
           </div>

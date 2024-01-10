@@ -6,7 +6,7 @@ import KitDigitalSubHeader from '@/sections/kit_digital_subheader'
 import { I18N } from '@/i18n'
 
 export default function Team() {
-  // const kitDigitalServices = I18N.kitDigital.services
+  // const kitDigitalServices = I18N.kitDigital
   return (
     <>
       <TopHeader {...I18N.kitDigital.heading} />
