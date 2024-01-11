@@ -177,7 +177,7 @@ export default function HiringButton ({ text, light, black, secondary, className
                         handleChange={(e) => handleKitServices(e, s.title)}
                       />
                     ))}
-                </div>
+                  </div>
                 {
                   <TextInput
                     label="Empresa"
