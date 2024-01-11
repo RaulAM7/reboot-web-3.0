@@ -3,8 +3,8 @@ import { I18N } from '@/i18n'
 import { v4 as id } from 'uuid'
 
 import { useState } from 'react'
-// import { useRouter } from 'next/navigation'
-// import axios from 'axios'
+import { useRouter } from 'next/navigation'
+import axios from 'axios'
 
 import Button from '@/components/Button'
 import TextInput from '@/components/TextInput'
@@ -34,8 +34,8 @@ export default function HiringButton ({ text, light, black, secondary, className
   // Form stuff
   /* const { services } = I18N.talent.subheader.form */
 
-  // const router = useRouter()
-  // const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
+  const router = useRouter()
+  const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
 
   const [company, setCompany] = useState('')
   /* const [service, setService] = useState('') */
@@ -119,22 +119,24 @@ export default function HiringButton ({ text, light, black, secondary, className
   const validate = async () => {
     if (formValidated()) {
       if (isDigitalKit) {
+        // Aquí HiringButton para el Kit digital
         console.log('kit')
+        router.push('/talent/thanks')
       } else {
-        console.log('hiring')
+        // Aquí HiringButton para tlent
+        await axios.post(
+          ZappierUrl,
+          JSON.stringify({
+            service: 491,
+            name,
+            surname: lastName,
+            email,
+            company,
+            phone: `${prefix} ${phone}`,
+            description
+          }))
+        router.push('/talent/thanks')
       }
-    /*   await axios.post(
-        ZappierUrl,
-        JSON.stringify({
-          service: 491,
-          name,
-          surname: lastName,
-          email,
-          company,
-          phone: `${prefix} ${phone}`,
-          description
-        }))
-      router.push('/talent/thanks') */
     }
   }
 
