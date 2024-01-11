@@ -5,9 +5,8 @@ import { useState } from 'react'
 
 /* import { I18N } from '@/i18n' */
 
-export default function KitDigitalInfo ({ text, className, moreInfo, title }) {
+export default function KitDigitalInfo ({ text, className, moreInfo, title, segments }) {
   const [showModal, setShowModal] = useState(false)
-
   // Close form when clicking outside
   const hideModal = (e) => {
     const kit = document.getElementById('kit-container')
@@ -33,16 +32,26 @@ export default function KitDigitalInfo ({ text, className, moreInfo, title }) {
           <div id="kit-container" className="fixed w-screen h-screen flex">
             <div className="bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] overflow-y-scroll m-auto z-20 max-h-[95%]">
               <div className="flex flex-col justify-around">
-                <h1 className="text-black font-extrabold text-3xl md:text-5xl">{title}</h1>
+                <h1 className='text-black font-extrabold text-3xl md:text-5xl pb-2'>Segmentos</h1>
+                {
+                  segments.map((s) => (
+                    <div key={id()}>
+                      <h1 className='text-black text-2xl font-bold'>{s.title}</h1>
+                      <h1 className='text-black text-2xl'>{s.price}</h1>
+                    </div>
+                  ))
+                }
+                <div className='text-gray-900 border-b border-gray-900/10 pb-2'></div>
+                <h1 className="text-black font-extrabold text-3xl md:text-5xl pb-2">{title}</h1>
                 {moreInfo.map((m) => (
                   <div
                     key={id()}
-                    className="text-gray-900 border-b border-gray-900/10 pb-2 flex-column mb-10"
+                    className="text-gray-900 pb-2 flex-column"
                   >
-                    <h1 className="text-gray-900 text-xl font-bold ls:text-lg">
+                    <h1 className="text-gray-900 text-2xl font-bold ls:text-lg">
                       {m.heading}
                     </h1>
-                    <p className="text-gray-900">{m.text}</p>
+                    <p className="text-gray-900 text-2xl ls:text-lg">{m.text}</p>
                   </div>
                 ))}
               </div>

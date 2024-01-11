@@ -37,7 +37,7 @@ const kitDigital = {
         price: 'Límite de financiación hasta 6000€'
       },
       {
-        title: 'Segmento II | 10 < 50',
+        title: 'Segmento III | 10 < 50',
         price: 'Límite de financiación hasta 12000€'
       }
     ],
@@ -51,13 +51,11 @@ const kitDigital = {
             price: 'Límite de financiación hasta 2000€'
           },
           {
-
             title: 'Segmento II | 3 < 9',
             price: 'Límite de financiación hasta 2000€'
           },
           {
-
-            title: 'Segmento II | 10 < 50',
+            title: 'Segmento III | 10 < 50',
             price: 'Límite de financiación hasta 2000€'
           }
         ],
@@ -114,12 +112,10 @@ const kitDigital = {
             price: 'Límite de financiación hasta 2000€'
           },
           {
-
             title: 'Segmento II | 3 < 9 empleados',
             price: 'Límite de financiación hasta 2000€'
           },
           {
-
             title: 'Segmento II | 10 < 50 empleados',
             price: 'Límite de financiación hasta 2000€'
           }
@@ -170,12 +166,10 @@ const kitDigital = {
             price: 'Límite de financiación hasta 1000€'
           },
           {
-
             title: 'Segmento II',
             price: 'Límite de financiación hasta 2000€'
           },
           {
-
             title: 'Segmento II',
             price: 'Límite de financiación hasta 2000€'
           }

@@ -42,7 +42,7 @@ export default function KitDigitalServiceCard ({ service }) {
       </h3>
       {I18N.kitDigital.services.segments.map((segment) => (
         <div key={id()}>
-          <h1 className="text-2xl font-bold">{segment.title}</h1>
+          <h1 className="text-lg md:text-2xl font-bold">{segment.title}</h1>
           <h1 className="text-lg md:text-2xl">{segment.price}</h1>
         </div>
       ))}
@@ -51,6 +51,7 @@ export default function KitDigitalServiceCard ({ service }) {
         title={I18N.kitDigital.services.includes}
         className={'my-4 text-xl md:text-2xl flex flex-stretch'}
         moreInfo={service.more}
+        segments={service.segments}
       />
       <div>
         {/* Aquí reutilización del HiringButton para el Kit digital */}
