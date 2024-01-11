@@ -27,15 +27,45 @@ const kitDigital = {
     segmentTitle: 'Segmento',
     segmentText: 'Todos',
     information: 'Solicitar información',
+    segments: [
+      {
+        title: 'Segmento I | 0 < 3 empleados',
+        price: 'Límite de financiación hasta 2000€'
+      },
+      {
+        title: 'Segmento II | 3 < 9',
+        price: 'Límite de financiación hasta 6000€'
+      },
+      {
+        title: 'Segmento II | 10 < 50',
+        price: 'Límite de financiación hasta 12000€'
+      }
+    ],
     services: [
       {
         title: 'Kit Diseño Web',
         category: 'Presencia en Internet',
+        segments: [
+          {
+            title: 'Segmento I | 0 < 3 empleados',
+            price: 'Límite de financiación hasta 2000€'
+          },
+          {
+
+            title: 'Segmento II | 3 < 9',
+            price: 'Límite de financiación hasta 2000€'
+          },
+          {
+
+            title: 'Segmento II | 10 < 50',
+            price: 'Límite de financiación hasta 2000€'
+          }
+        ],
         description:
           'Expande la presencia de tu empresa en Internet a través de una web a tu medida.',
         including:
           'Hosting, Diseño responsive, Web autogestionable, Posicionamiento básico, SEO básico',
-        price: 'Desde 800€ hasta 2000€',
+        price: 'El límite de financiación alcanza los 2000€, variando según el segmento.',
         more: [
           {
             heading: 'Dominio',
@@ -78,6 +108,22 @@ const kitDigital = {
       {
         title: 'Kit E-Commerce',
         category: 'Comercio electrónico',
+        segments: [
+          {
+            title: 'Segmento I | 0 < 3 empleados',
+            price: 'Límite de financiación hasta 2000€'
+          },
+          {
+
+            title: 'Segmento II | 3 < 9 empleados',
+            price: 'Límite de financiación hasta 2000€'
+          },
+          {
+
+            title: 'Segmento II | 10 < 50 empleados',
+            price: 'Límite de financiación hasta 2000€'
+          }
+        ],
         description:
           'Vende tus productos o servicios a través de la red desde tu propia tienda online.',
         including:
@@ -118,8 +164,24 @@ const kitDigital = {
       {
         title: 'Kit Factura electrónica',
         category: 'Comercio electrónico',
+        segments: [
+          {
+            title: 'Segmento I',
+            price: 'Límite de financiación hasta 1000€'
+          },
+          {
+
+            title: 'Segmento II',
+            price: 'Límite de financiación hasta 2000€'
+          },
+          {
+
+            title: 'Segmento II',
+            price: 'Límite de financiación hasta 2000€'
+          }
+        ],
         description:
-          'Digitaliza la emisiín y recepción de las facturas de los clientes y proveedores, asegurando la digitalización y securizacion de tus procesos de negocio.',
+          'Digitaliza la emisión y recepción de las facturas de los clientes y proveedores, asegurando la digitalización y securizacion de tus procesos de negocio.',
         including:
           'Tienda online, Métodos de pago, Diseño responsive, Accesibilidad, Posicionamiento, SEO,Autogestionable, Formas de envío',
         price: 'Desde 1000€ hasta 2000€',

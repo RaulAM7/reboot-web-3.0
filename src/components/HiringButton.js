@@ -1,3 +1,4 @@
+'use client'
 import './CalendlyButton/CalendlyButton.css'
 import { I18N } from '@/i18n'
 import { v4 as id } from 'uuid'
