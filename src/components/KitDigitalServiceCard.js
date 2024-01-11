@@ -21,7 +21,7 @@ export default function KitDigitalServiceCard ({ service }) {
       </h3>
       <h3 className="my-4 text-xl md:text-2xl">{price}</h3>
       <KitDigitalInfo text={I18N.kitDigital.services.more} title={I18N.kitDigital.services.includes} className={'my-4 text-xl md:text-2xl flex flex-stretch'} moreInfo={ service.more } />
-          <div>
+      <div>
         {/* Aquí reutilización del HiringButton para el Kit digital */}
         <HiringButton text={I18N.kitDigital.services.information} isDigitalKit={true} service={service}/>
       </div>
