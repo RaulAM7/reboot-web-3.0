@@ -2,11 +2,16 @@ const kitDigital = {
   backgroundImage: '/logotipos-institucionales.png',
   heading: {
     titleBlue: 'Consultoria',
-    titleWhite: 'Digitalización PYMES'
+    titleWhite: 'Digitalización PYMES',
+    imgSrc: '/partners_2.jpg',
+    desc: [
+      'Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
+      'It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged'
+    ]
   },
   introduction: {
     title: 'Digitaliza tu empresa',
-    imgSrc: '/page_header1.jpeg',
+    imgSrc: '/partners_2.jpg',
     text: [
       'Como <strong>agente digitalizador</strong>, Reboot Academy te ayuda a poner al día tu empresa gracias al programa <strong>KIT DIGITAL</strong>.',
       'El <strong>Kit Digital</strong> es un programa de ayudas directas del Gobierno de España para la transformación Digital de PYMES, en el que se van a repartir más de 3.000 millones de euros en subvención directa, que tiene como principal objetivo apoyar la implantación de soluciones digitales disponibles en el mercado para conseguir un avance significativo en el nivel de madurez digital.',
@@ -26,7 +31,6 @@ const kitDigital = {
       {
         title: 'Kit Diseño Web',
         category: 'Presencia en Internet',
-        isChecked: false,
         description:
           'Expande la presencia de tu empresa en Internet a través de una web a tu medida.',
         including:
@@ -70,7 +74,6 @@ const kitDigital = {
       {
         title: 'Kit E-Commerce',
         category: 'Comercio electrónico',
-        isChecked: false,
         description:
           'Vende tus productos o servicios a través de la red desde tu propia tienda online.',
         including:
