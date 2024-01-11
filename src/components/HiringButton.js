@@ -121,9 +121,9 @@ export default function HiringButton ({ text, light, black, secondary, className
       if (isDigitalKit) {
         // Aquí HiringButton para el Kit digital
         console.log('kit')
-        router.push('/talent/thanks')
+        // router.push('/talent/thanks')
       } else {
-        // Aquí HiringButton para tlent
+        // Aquí HiringButton para talent
         await axios.post(
           ZappierUrl,
           JSON.stringify({
@@ -136,6 +136,7 @@ export default function HiringButton ({ text, light, black, secondary, className
             description
           }))
         router.push('/talent/thanks')
+        console.log('hiring')
       }
     }
   }
