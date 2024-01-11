@@ -68,6 +68,10 @@ const kitDigital = {
           {
             heading: 'Optimización de la presencia en buscadores (SEO básico)',
             text: 'Análisis de palabras clave, SEO On-Page de 2 páginas o apartados, indexación y jerarquización del contenido.'
+          },
+          {
+            heading: 'Multidioma',
+            text: 'Se te dará la opción de tener tu web preparada para el multidioma y traducida a un idioma,  además del castellano.'
           }
         ]
       },
@@ -82,8 +86,7 @@ const kitDigital = {
         img: 'mdi-eye',
         more: [
           {
-            heading:
-              'Creación de la tienda online o E-Commerce y alta del catálogo de productos',
+            heading: 'Creación de la tienda online o E-Commerce y alta del catálogo de productos',
             text: 'Tendrás a tu disposición un catálogo en tu tienda online, en el que estarán disponibles tus productos, mediante su alta, importación o carga. La solución incluye la carga de al menos 100 referencias de tus productos, salvo que no dispongas de este número, en cuyo caso podrá ser menor.'
           },
           {
@@ -109,6 +112,78 @@ const kitDigital = {
           {
             heading: 'Formas de envío',
             text: 'Tendrás configurados e integrados los métodos de envío digital y físico de los productos de tu tienda online.'
+          }
+        ]
+      },
+      {
+        title: 'Kit Factura electrónica',
+        category: 'Comercio electrónico',
+        description:
+          'Digitaliza la emisiín y recepción de las facturas de los clientes y proveedores, asegurando la digitalización y securizacion de tus procesos de negocio.',
+        including:
+          'Tienda online, Métodos de pago, Diseño responsive, Accesibilidad, Posicionamiento, SEO,Autogestionable, Formas de envío',
+        price: 'Desde 1000€ hasta 2000€',
+        img: 'mdi-eye',
+        more: [
+          {
+            heading: 'Facturas en formato estructurado',
+            text: 'Tendrás la posibilidad emitir facturas en formatos estructurados, al menos en formato FACTURA-E, para facilitar su tratamiento automatizado.'
+          },
+          {
+            heading: 'Facturas ilimitadas',
+            text: 'Podrás emitir y recibir un número ilimitado de facturas.'
+          },
+          {
+            heading: 'Clientes ilimitados',
+            text: 'Tendrás la capacidad de enviar facturas a un número ilimitado de clientes.'
+          },
+          {
+            heading: 'Productos o servicios ilimitados',
+            text: 'Podrás crear un número ilimitado de productos y/o servicios facturables dentro del catálogo.'
+          },
+          {
+            heading: 'Envio y recepción de facturas',
+            text: 'La solución implantada por el Agente Digitalizador de tu elección te posibilitará enviar y recibir facturas electrónicas directamente, al menos por correo electrónico.'
+          },
+          {
+            heading: 'Personalización de facturas',
+            text: 'Las facturas serán personalizables, incluyendo la selección de tu logotipo.'
+          },
+          {
+            heading: 'Copia de seguridad periódicas',
+            text: 'Podrás realizar copias de seguridad, con posibilidad de una periodicidad diaria.'
+          },
+          {
+            heading: '1GB Almacenamiento / Histórico de facturas',
+            text: 'Tendrás un almacenamiento de, al menos, 1GB para las facturas.'
+          },
+          {
+            heading: 'Integración en otras soluciones',
+            text: 'La solución deberá disponer de APIs o Web Services para su integración con otras herramientas, así como permitir la carga de datos de manera manual.'
+          },
+          {
+            heading: 'Control de vencimiento de las facturas',
+            text: 'Tendrás un sistema de control del vencimiento de las facturas.'
+          },
+          {
+            heading: 'Generación de un registro de facturación',
+            text: 'La solución te permitirá generar un registro de facturación, de forma simultánea o inmediatamente anterior a la expedición de cada factura.'
+          },
+          {
+            heading: 'Emisión de facturas verificables',
+            text: 'La solución deberá habilitar la emisión de facturas, tanto en papel como de forma electrónica, que puedan ser verificables con la Agencia Tributaria por parte del comprador. '
+          },
+          {
+            heading: 'Verificación presencial',
+            text: 'La solución deberá permitir la verificación presencial del registro de facturación por parte de las autoridades competentes.'
+          },
+          {
+            heading: 'Declaración responsable',
+            text: 'La solución deberá disponer de una declaración responsable por parte del fabricante o desarrollador acreditando que el software cumple con la normativa tributaria vigente.'
+          },
+          {
+            heading: 'Cumplimiento',
+            text: 'podrás asegurar el cumplimiento de la normativa aplicable, en concreto el Reglamento por el que se regulan las obligaciones de facturación del Real Decreto 1619/2012, los requisitos del artículo 29.2.j) de la Ley 58/2003, de 17 de diciembre, General Tributaria y su normativa de desarrollo, así como cualquier normativa de aplicación.'
           }
         ]
       }
