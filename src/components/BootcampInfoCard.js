@@ -42,7 +42,7 @@ export default function BootcampInfoCard ({ isDigitalKit = false }) {
           </div>
           <div className="mt-8 text-xl">
             <div>
-             <HiringButton text='Solicitar Información' isDigitalKit={true} />
+             <HiringButton text='Solicitar Información' isDigitalKit={true} black={true}/>
             </div>
           </div>
         </div>
