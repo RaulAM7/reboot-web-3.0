@@ -36,8 +36,8 @@ export default function HiringButton ({ text, light, black, secondary, className
   /* const { services } = I18N.talent.subheader.form */
 
   const router = useRouter()
-  const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
-
+  const ZappierUrlHiring = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
+  const ZappierUrlKitDigital = 'https://hooks.zapier.com/hooks/catch/4510970/3w709jb/'
   const [company, setCompany] = useState('')
   /* const [service, setService] = useState('') */
   const [name, setName] = useState('')
@@ -121,12 +121,23 @@ export default function HiringButton ({ text, light, black, secondary, className
     if (formValidated()) {
       if (isDigitalKit) {
         // Aquí HiringButton para el Kit digital
-        console.log('kit')
-        // router.push('/talent/thanks')
+        await axios.post(
+          ZappierUrlKitDigital,
+          JSON.stringify({
+            service: 491,
+            services,
+            name,
+            surname: lastName,
+            email,
+            company,
+            phone: `${prefix} ${phone}`,
+            description
+          }))
+        router.push('/talent/thanks')
       } else {
         // Aquí HiringButton para talent
         await axios.post(
-          ZappierUrl,
+          ZappierUrlHiring,
           JSON.stringify({
             service: 491,
             name,

@@ -3,14 +3,15 @@ const kitDigital = {
   heading: {
     titleBlue: 'Consultoria',
     titleWhite: 'Digitalización PYMES',
-    imgSrc: '/page_header2.jpeg',
+    imgSrc: '/kit_digital_logo.jpg',
     desc: [
       '¿Estás buscando impulsar tu PYME en el mundo digital, pero no sabes por dónde empezar? Te brindamos las herramientas necesarias para tu transformación digital. ',
       'Enfócate en tu negocio, nosotros te apoyamos en la digitalización.'
     ]
   },
   introduction: {
-    title: 'Digitaliza tu empresa',
+    titleBlue: 'Digitaliza',
+    titleWhite: 'tu empresa',
     imgSrc: '/page_header2.jpeg',
     text: [
       'Como <strong>agente digitalizador</strong>, Reboot Academy te ayuda a poner al día tu empresa gracias al programa <strong>KIT DIGITAL</strong>.',
