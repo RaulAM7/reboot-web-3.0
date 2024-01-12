@@ -37,7 +37,7 @@ export default function KitDigitalSubHeader () {
               </div>
               <div className="mt-8">
                 <div className="mt-4 sm:mt-0">
-                  <Button text='Solicitar información' secondary={true} handleClick={() => { window.open('https://www.acelerapyme.gob.es/kit-digital', '_blank') }}/>
+                  <Button text='Consulta las Bases' secondary={true} handleClick={() => { window.open('https://www.acelerapyme.gob.es/kit-digital', '_blank') }}/>
                 </div>
               </div>
             </div>
