@@ -2,7 +2,7 @@ import { v4 as id } from 'uuid'
 // import HorizontalCard from '@/components/HorizontalCard'
 
 import { I18N } from '@/i18n'
-import HiringButton from '@/components/HiringButton'
+import Button from '@/components/Button'
 
 export default function KitDigitalSubHeader () {
   const { title, text, imgSrc } = I18N.kitDigital.introduction
@@ -34,7 +34,7 @@ export default function KitDigitalSubHeader () {
               </div>
               <div className="mt-8">
                 <div className="mt-4 sm:mt-0">
-                  <HiringButton text='INFO' secondary />
+                  <Button text='Solicitar información' secondary={true} handleClick={() => { window.open('https://www.acelerapyme.gob.es/kit-digital', '_blank') }}/>
                 </div>
               </div>
             </div>

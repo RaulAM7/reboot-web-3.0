@@ -33,11 +33,11 @@ const kitDigital = {
         price: 'Límite de financiación hasta 2000€'
       },
       {
-        title: 'Segmento II | 3 < 9',
+        title: 'Segmento II | 3 < 9 empleados',
         price: 'Límite de financiación hasta 6000€'
       },
       {
-        title: 'Segmento III | 10 < 50',
+        title: 'Segmento III | 10 < 50 empleados',
         price: 'Límite de financiación hasta 12000€'
       }
     ],
@@ -51,11 +51,11 @@ const kitDigital = {
             price: 'Límite de financiación hasta 2000€'
           },
           {
-            title: 'Segmento II | 3 < 9',
+            title: 'Segmento II | 3 < 9 empleados',
             price: 'Límite de financiación hasta 2000€'
           },
           {
-            title: 'Segmento III | 10 < 50',
+            title: 'Segmento III | 10 < 50 empleados',
             price: 'Límite de financiación hasta 2000€'
           }
         ],
@@ -116,7 +116,7 @@ const kitDigital = {
             price: 'Límite de financiación hasta 2000€'
           },
           {
-            title: 'Segmento II | 10 < 50 empleados',
+            title: 'Segmento III | 10 < 50 empleados',
             price: 'Límite de financiación hasta 2000€'
           }
         ],
@@ -162,15 +162,15 @@ const kitDigital = {
         category: 'Comercio electrónico',
         segments: [
           {
-            title: 'Segmento I',
+            title: 'Segmento I | 0 < 3 clientes',
             price: 'Límite de financiación hasta 1000€'
           },
           {
-            title: 'Segmento II',
+            title: 'Segmento II | 3 < 9 clientes',
             price: 'Límite de financiación hasta 2000€'
           },
           {
-            title: 'Segmento II',
+            title: 'Segmento III | 10 < 50 clientes',
             price: 'Límite de financiación hasta 2000€'
           }
         ],
