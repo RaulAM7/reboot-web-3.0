@@ -15,25 +15,6 @@ export default function KitDigitalServiceCard ({ service }) {
         {I18N.kitDigital.services.includes}
       </h3>
       <h3 className="my-4 text-xl md:text-2xl">{including}</h3>
-      {/* <h3 className="text-black text-3xl md:text-4xl font-extrabold">
-        {I18N.kitDigital.services.segmentTitle}
-      </h3>
-      <h3 className="my-4 text-xl md:text-2xl">
-        {I18N.kitDigital.services.segmentText}
-      </h3>
-      <h3 className="text-black text-3xl md:text-4xl font-extrabold">
-        {I18N.kitDigital.services.segmentTitle}
-      </h3>
-      <h3 className="my-4 text-xl md:text-2xl">
-        {I18N.kitDigital.services.segmentText}
-      </h3>
-      <h3 className="text-black text-3xl md:text-4xl font-extrabold">
-        {I18N.kitDigital.services.segmentTitle}
-      </h3> */}
-      {/* <h3 className="my-4 text-xl md:text-2xl">
-        {I18N.kitDigital.services.segmentText}
-      </h3> */}
-      {/* <h3 className="my-4 text-xl md:text-2xl">{price}</h3> */}
       <h3 className="text-black text-3xl md:text-4xl font-extrabold">
         Segmentos
       </h3>

@@ -42,7 +42,7 @@ export default function KitDigitalInfo ({ text, className, moreInfo, title, segm
                   ))
                 }
                 <div className='text-gray-900 border-b border-gray-900/10 pb-2'></div>
-                <h1 className="text-black font-extrabold text-3xl md:text-5xl pb-2 pt-4">{title}</h1>
+                <h1 className="text-black font-extrabold text-2xl md:text-5xl pb-2 pt-4">{title}</h1>
                 {moreInfo.map((m) => (
                   <div
                     key={id()}

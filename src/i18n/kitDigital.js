@@ -3,7 +3,7 @@ const kitDigital = {
   heading: {
     titleBlue: 'Consultoria',
     titleWhite: 'Digitalización PYMES',
-    imgSrc: '/partners_2.jpg',
+    imgSrc: '/page_header2.jpeg',
     desc: [
       '¿Estás buscando impulsar tu PYME en el mundo digital, pero no sabes por dónde empezar? Te brindamos las herramientas necesarias para tu transformación digital. ',
       'Enfócate en tu negocio, nosotros te apoyamos en la digitalización.'
@@ -11,7 +11,7 @@ const kitDigital = {
   },
   introduction: {
     title: 'Digitaliza tu empresa',
-    imgSrc: '/partners_2.jpg',
+    imgSrc: '/page_header2.jpeg',
     text: [
       'Como <strong>agente digitalizador</strong>, Reboot Academy te ayuda a poner al día tu empresa gracias al programa <strong>KIT DIGITAL</strong>.',
       'El <strong>Kit Digital</strong> es un programa de ayudas directas del Gobierno de España para la transformación Digital de PYMES, en el que se van a repartir más de 3.000 millones de euros en subvención directa, que tiene como principal objetivo apoyar la implantación de soluciones digitales disponibles en el mercado para conseguir un avance significativo en el nivel de madurez digital.',
