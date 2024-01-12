@@ -1,23 +1,23 @@
 const bootcamp = {
-  title: 'Desarrollo web full-stack & mobile',
+  title: 'Desarrollo web full-stack SCE',
   editions: [
     {
-      title: 'Junio 2023',
-      start: '30 Junio 2023',
-      end: '7 Febrero 2024',
+      title: 'Marzo 2024',
+      start: '8 Marzo 2024',
+      end: '3 Mayo 2024',
       activeKey: 54,
       stageKey: 422,
       stageSyllabus: 421
     }
   ],
   imgSrc: '/page_header1.jpeg',
-  url: 'full-stack-mobile',
+  url: 'full-stack-sce',
   mode: 'Full-time / Presencial',
-  duration: '21 semanas / 672 horas',
+  duration: '8 semanas / 300 horas',
   hours: 'L a V 9h00 a 17h00',
   description: 'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
   gratis: true,
-  skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'ExpressJS', 'React', 'React Native'],
+  skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'ExpressJS', 'React'],
   info: {
     detalles: {
       items: [
@@ -26,7 +26,7 @@ const bootcamp = {
           icon: 'map-pin'
         },
         {
-          text: '6 meses',
+          text: '3 meses',
           icon: 'calendar'
         },
         {
@@ -42,7 +42,7 @@ const bootcamp = {
           icon: 'power-icon'
         },
         {
-          text: 'Desarrollo web & móvil',
+          text: 'Desarrollo web',
           icon: 'computer-desktop'
         },
         {
@@ -96,24 +96,24 @@ const bootcamp = {
             content: ['Una vez dominado PHP como lenguaje, comenzarás a introducirte en Laravel, un conjunto de librerías diseñadas para dar apoyo en el desarrollo de aplicaciones web completas. Veremos cómo usarlo para realizar consultas a la base de datos y renderizarlas en una vista, o bien devolverlas a un cliente a través de una API.',
               'El módulo concluye con uno de los Stacks más utilizados en el desarrollo de backends de aplicaciones: aprenderás a ejecutar código JavaScript en el ordenador usando Node y a lanzar un servidor con Express'
             ]
-          },
-          {
-            title: 'Proyecto Estudiantil',
-            content: ['¿Qué sería una aplicación web sin su base de datos? Como segunda prueba desarrollaras una base de datos como las que te pueden pedir las empresas hoy en dia, haciendo el manejo de varias tablas y múltiples documentos.']
           }
+          // {
+          //   title: 'Proyecto Estudiantil',
+          //   content: ['¿Qué sería una aplicación web sin su base de datos? Como segunda prueba desarrollaras una base de datos como las que te pueden pedir las empresas hoy en dia, haciendo el manejo de varias tablas y múltiples documentos.']
+          // }
         ]
       },
-      'Full-Stack & Mobile': {
+      'Full-Stack': {
         text: 'En este módulo, te formarás en desarrollo Full-Stack y móvil con un enfoque práctico en la creación de Productos Mínimos Viables (MVP). A través de ReactJS, desarrollarás habilidades para construir páginas web dinámicas, mientras que con React Native, adquirirás las competencias para crear aplicaciones móviles eficientes. El módulo integra estas habilidades técnicas con un enfoque en innovación y desarrollo de MVP.',
         bloques: [
           {
             title: 'ReactJS',
             content: ['Aprende ReactJS para crear páginas web basadas en componentes que se comunican con servidores usando APIs. Añade funcionalidades a tu aplicación como autenticación y más. En este módulo crearás aplicaciones impresionantes usando Google Material Design y Material UI.']
           },
-          {
-            title: 'React Native',
-            content: ['En el bloque final aprenderás progresivamente los fundamentos de React Native, desde los componentes básicos y cómo manejar los eventos nativos, hasta cómo integrar componentes de terceros, debuggear y testear eficientemente tus aplicaciones e incluso como generar los binarios para subir tus aplicaciones a los App Stores más conocidos(Apple Store, Google Play).']
-          },
+          // {
+          //   title: 'React Native',
+          //   content: ['En el bloque final aprenderás progresivamente los fundamentos de React Native, desde los componentes básicos y cómo manejar los eventos nativos, hasta cómo integrar componentes de terceros, debuggear y testear eficientemente tus aplicaciones e incluso como generar los binarios para subir tus aplicaciones a los App Stores más conocidos(Apple Store, Google Play).']
+          // },
           {
             title: 'Proyecto Estudiantil',
             content: ['Para finalizar, una vez aprendidas todas las piezas del puzzle, crearás una aplicación web desde cero como proyecto final usando todas las herramientas vistas durante el curso permitiéndote mostrar de lo que eres capaz y cómo puedes aplicar el aprendizaje en un contexto real y tangible.']
@@ -149,7 +149,6 @@ const bootcamp = {
             <ul>
               <li>Desarrollador/a Web (FrontEnd, BackEnd, Full-Stack)</li>
               <li>Ingeniero/a de Software </li>
-              <li>Desarrollador/a de Apps Móviles</li>
               <li>Analista de Software</li>
               <li>Quality Assurance</li>
             </ul>`]
