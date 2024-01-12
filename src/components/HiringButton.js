@@ -1,4 +1,7 @@
+'use client'
 import './CalendlyButton/CalendlyButton.css'
+import { I18N } from '@/i18n'
+import { v4 as id } from 'uuid'
 
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
@@ -14,7 +17,7 @@ import CheckboxInput from '@/components/CheckboxInput'
 
 /* import { I18N } from '@/i18n' */
 
-export default function HiringButton ({ text, light, black, secondary, className, narrow }) {
+export default function HiringButton ({ text, light, black, secondary, className, narrow, isDigitalKit = false }) {
   // Styling stuff
   if (light) {
     className += ' bg-white'
@@ -33,8 +36,8 @@ export default function HiringButton ({ text, light, black, secondary, className
   /* const { services } = I18N.talent.subheader.form */
 
   const router = useRouter()
-  const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
-
+  const ZappierUrlHiring = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
+  const ZappierUrlKitDigital = 'https://hooks.zapier.com/hooks/catch/4510970/3w709jb/'
   const [company, setCompany] = useState('')
   /* const [service, setService] = useState('') */
   const [name, setName] = useState('')
@@ -45,9 +48,17 @@ export default function HiringButton ({ text, light, black, secondary, className
   const [description, setDescription] = useState('')
   const [consent, setConsent] = useState(false)
   const [advertise, setAdvertise] = useState(false)
+  const [services, setServices] = useState([])
 
   const [showModal, setShowModal] = useState(false)
 
+  const handleKitServices = (e, serviceTitle) => {
+    if (e.target.checked) {
+      setServices([...services, serviceTitle])
+    } else {
+      setServices(services.filter((service) => service !== serviceTitle))
+    }
+  }
   const handleCompany = (e) => {
     setCompany(e.target.value)
   }
@@ -108,18 +119,37 @@ export default function HiringButton ({ text, light, black, secondary, className
 
   const validate = async () => {
     if (formValidated()) {
-      await axios.post(
-        ZappierUrl,
-        JSON.stringify({
-          service: 491,
-          name,
-          surname: lastName,
-          email,
-          company,
-          phone: `${prefix} ${phone}`,
-          description
-        }))
-      router.push('/talent/thanks')
+      if (isDigitalKit) {
+        // Aquí HiringButton para el Kit digital
+        await axios.post(
+          ZappierUrlKitDigital,
+          JSON.stringify({
+            service: 491,
+            services,
+            name,
+            surname: lastName,
+            email,
+            company,
+            phone: `${prefix} ${phone}`,
+            description
+          }))
+        router.push('/talent/thanks')
+      } else {
+        // Aquí HiringButton para talent
+        await axios.post(
+          ZappierUrlHiring,
+          JSON.stringify({
+            service: 491,
+            name,
+            surname: lastName,
+            email,
+            company,
+            phone: `${prefix} ${phone}`,
+            description
+          }))
+        router.push('/talent/thanks')
+        console.log('hiring')
+      }
     }
   }
 
@@ -134,101 +164,120 @@ export default function HiringButton ({ text, light, black, secondary, className
   return (
     <>
       <button
-          type="button"
-          className={`${className} text-center text-lg md:text-xl font-bold shadow-sm text-black`}
-          onClick={() => setShowModal(!showModal)}>{text}
+        type="button"
+        className={`${className} text-center text-lg md:text-xl font-bold shadow-sm text-black`}
+        onClick={() => setShowModal(!showModal)}
+      >
+        {text}
       </button>
-      {showModal &&
-        <div className='absolute top-0 left-0 w-full h-full bg-black bg-opacity-40 z-50'
-        onClick={hideModal}>
-          <div id="form-container" className='fixed w-screen h-screen flex'>
-            <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto z-20 overflow-y-scroll max-h-[95%]'>
-            <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
-              {
-                <TextInput
-                  label="Empresa"
-                  value={company}
-                  name="company"
-                  placeholder="Reboot Academy"
-                  autofocus={true}
-                  handleChange={handleCompany} />
-              }
-              {
-                company &&
-                <TextInput
-                  label="Nombre"
-                  value={name}
-                  name="first-name"
-                  placeholder="Reboot"
-                  handleChange={handleName} />
-              }
-              {
-                name &&
-                <TextInput
-                  label="Apellidos"
-                  value={lastName}
-                  name="last-name"
-                  placeholder="Academy"
-                  handleChange={handleLastName} />
-
-              }
-              {
-                lastName &&
-                <EmailInput
-                  value={email}
-                  handleChange={handleEmail}
-                  validation={isInvalidEmail} />
-              }
-              {
-                !isInvalidEmail() && email &&
-                <PhoneInput
-                  prefixValue={prefix}
-                  phoneValue={phone}
-                  validation={isInvalidPhone}
-                  handlePrefixChange={handlePrefix}
-                  handlePhoneChange={handlePhone} />
-                }
+      {showModal && (
+        <div
+          className="absolute top-0 left-0 w-full h-full bg-black bg-opacity-40 z-50"
+          onClick={hideModal}
+        >
+          <div id="form-container" className="fixed w-screen h-screen flex">
+            <form className="bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto z-20 overflow-y-scroll max-h-[95%]">
+              <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
+                <div className='flex justify-around'>
+                  {isDigitalKit &&
+                    [...I18N.kitDigital.services.services].map((s) => (
+                      <CheckboxInput
+                        key={id()}
+                        id={s.id}
+                        label={s.title}
+                        value={services.includes(s.title)}
+                        handleChange={(e) => handleKitServices(e, s.title)}
+                      />
+                    ))}
+                  </div>
                 {
-                  !isInvalidPhone() && phone &&
+                  <TextInput
+                    label="Empresa"
+                    value={company}
+                    name="company"
+                    placeholder="Reboot Academy"
+                    autofocus={true}
+                    handleChange={handleCompany}
+                  />
+                }
+                {company && (
+                  <TextInput
+                    label="Nombre"
+                    value={name}
+                    name="first-name"
+                    placeholder="Reboot"
+                    handleChange={handleName}
+                  />
+                )}
+                {name && (
+                  <TextInput
+                    label="Apellidos"
+                    value={lastName}
+                    name="last-name"
+                    placeholder="Academy"
+                    handleChange={handleLastName}
+                  />
+                )}
+                {lastName && (
+                  <EmailInput
+                    value={email}
+                    handleChange={handleEmail}
+                    validation={isInvalidEmail}
+                  />
+                )}
+                {!isInvalidEmail() && email && (
+                  <PhoneInput
+                    prefixValue={prefix}
+                    phoneValue={phone}
+                    validation={isInvalidPhone}
+                    handlePrefixChange={handlePrefix}
+                    handlePhoneChange={handlePhone}
+                  />
+                )}
+                {!isInvalidPhone() && phone && (
                   <TextAreaInput
                     label="Cuéntanos"
                     value={description}
                     name="description"
                     placeholder="Describe brevemente tu proyecto"
-                    handleChange={handleDescription} />
-                }
-            </div>
-            {
-              description &&
-              <div className="border-b border-gray-900/10 pb-12">
-                <div className="mt-5 space-y-10">
-                  <div className="mt-6 space-y-6">
-                    <CheckboxInput
-                      label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy."
-                      value={consent}
-                      handleChange={handleConsent}/>
-                    <CheckboxInput
-                      label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento."
-                      value={advertise}
-                      handleChange={handleAdvertise} />
+                    handleChange={handleDescription}
+                  />
+                )}
+              </div>
+              {description && (
+                <div className="border-b border-gray-900/10 pb-12">
+                  <div className="mt-5 space-y-10">
+                    <div className="mt-6 space-y-6">
+                      <CheckboxInput
+                        label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy."
+                        value={consent}
+                        handleChange={handleConsent}
+                      />
+                      <CheckboxInput
+                        label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento."
+                        value={advertise}
+                        handleChange={handleAdvertise}
+                      />
+                    </div>
+                  </div>
+                  <div className="py-5 flex justify-center">
+                    <Button
+                      disabled={!formValidated()}
+                      black={!formValidated()}
+                      primary={formValidated()}
+                      text="CONTACTAR"
+                      handleClick={validate}
+                      className={`w-3/5 min-w-2/5 h-16 ${
+                        formValidated() ? 'hover:bg-secondary' : ''
+                      }`}
+                    />
                   </div>
                 </div>
-                <div className="py-5 flex justify-center">
-                  <Button
-                    disabled={!formValidated()}
-                    black={!formValidated()}
-                    primary={formValidated()}
-                    text="CONTACTAR"
-                    handleClick={validate}
-                    className={`w-3/5 min-w-2/5 h-16 ${formValidated() ? 'hover:bg-secondary' : ''}`}
-                  />
-                </div>
-              </div>
-            }
+              )}
             </form>
           </div>
         </div>
-      }
+      )}
     </>
   )
 }

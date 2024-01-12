@@ -454,6 +454,66 @@ const faqs = [
       'digital-product-design'
     ],
     category: 'Bootcamp Digital Product Desing'
+  },
+  {
+    title: '¿Qué es el Kit Digital?',
+    text: [
+      'El Kit Digital o Digital Toolkit se enmarca en el Plan de Recuperación, Transformación y Resiliencia, la agenda España Digital 2025 y el Plan de Digitalización de Pymes 2021-2025 y forma parte de los fondos Next Generation que la Unión Europea está repartiendo que están dotados, en el caso de España, de hasta 3.067 millones de euros.'
+    ],
+    includedIn: [
+      'kit-digital'
+    ],
+    category: 'Kit Digital'
+  },
+  {
+    title: '¿Puedo contratar varias soluciones de digitalización?',
+    text: [
+      'Sí, una vez concedida la ayuda del Kit Digital, la empresa beneficiaria tiene 6 meses para gastarla en hasta 5 servicios de 1 año de duración. La idea del programa es financiar varias soluciones digitales, siempre que no superen el importe máximo de la ayuda.'
+    ],
+    includedIn: [
+      'kit-digital'
+    ],
+    category: 'Kit Digital'
+  },
+  {
+    title: '¿Caduca el bono del Kit Digital?',
+    text: [
+      'Si, cada bono tiene una fecha de caducidad. Si eres empresa beneficiaria del Kit Digital, tienes 6 meses para canjearlo desde el momento en que se te concede..'
+    ],
+    includedIn: [
+      'kit-digital'
+    ],
+    category: 'Kit Digital'
+  },
+  {
+    title: '¿Es posible escoger más de una solución tecnolóica por categoría?',
+    text: [
+      'No, pero se pueden seleccionar diversas soluciones digitales de categorías diferentes. Además, un Agente Digitalizador puede formar parte de diferentes categorías de soluciones según los servicios que ofrezca. Por ejemplo, una agencia de marketing digital como Coco Solution puede prestar servicios de desarrollo web, posicionamiento SEO, redes sociales, etc.'
+    ],
+    includedIn: [
+      'kit-digital'
+    ],
+    category: 'Kit Digital'
+  },
+  {
+    title: '¿Puedo mejorar una solución o servicio del que ya dispongo?',
+    text: [
+      'Puedes canjear tu bono digital para adquirir un nuevo servicio digital que no tenías previamente o para mejorar un servicio digital ya implementado, siempre y cuando suponga una «mejora funcional», vinculada a «que la solución sustituida no cumpliera con alguno de los requisitos mínimos exigidos», según indica la convocatoria.'
+    ],
+    includedIn: [
+      'kit-digital'
+    ],
+    category: 'Kit Digital'
+  },
+  {
+    title: 'Si tengo más de una empresa, ¿puedo solicitar un bono para cada una de ellas?',
+    text: [
+      'Si eres autónomo, solo puedes presentar un único bono. Pero, si tienes varias empresas, puedes solicitar un bono para cada una de ellas.'
+    ],
+    includedIn: [
+      'kit-digital'
+    ],
+    category: 'Kit Digital'
   }
 ]
 

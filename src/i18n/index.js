@@ -5,6 +5,7 @@ import team from './team'
 import faqs from './faqs'
 import hiringPartners from './hiringPartners'
 import talent from './talent'
+import kitDigital from './kitDigital'
 
 export const I18N = {
   bootcamps,
@@ -14,12 +15,14 @@ export const I18N = {
   legal,
   hiringPartners,
   talent,
+  kitDigital,
   navigation: [
     { name: 'Bootcamps', href: '/cursos', current: true },
     { name: 'Talent', href: '/talent', current: false },
     // { name: 'Partners', href: '/reboot-partners', current: false },
     { name: 'Equipo', href: '/equipo', current: false },
-    { name: 'Contacto', href: '/contacto', current: false }
+    { name: 'Contacto', href: '/contacto', current: false },
+    { name: 'Consultoría', href: '/kit', current: false }
   ],
 
   home: {

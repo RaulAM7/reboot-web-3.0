@@ -9,7 +9,7 @@ export default function PhoneInput ({ prefixValue, phoneValue, autofocus, valida
           type="text"
           id="phone"
           value={prefixValue}
-          className="pl-3 block w-1/4 mr-5 rounded-md border-0 py-1.5 ring-1 ring-inset focus:ring-2 focus:ring-inset sm:text-sm sm:leading-6 focus:ring-primary"
+          className="pl-3 text-gray-900 block w-1/4 mr-5 rounded-md border-0 py-1.5 ring-1 ring-inset focus:ring-2 focus:ring-inset sm:text-sm sm:leading-6 focus:ring-primary"
           placeholder="+34"
           autoComplete="no"
           onChange={handlePrefixChange}
@@ -20,7 +20,7 @@ export default function PhoneInput ({ prefixValue, phoneValue, autofocus, valida
           id="phone"
           value={phoneValue}
           autoFocus={autofocus}
-          className={`relative pl-3 block w-full rounded-md border-0 py-1.5 pr-10 ring-1 ring-inset focus:ring-2 focus:ring-inset sm:text-sm sm:leading-6 ${validation() ? 'text-red-900 ring-red-300 focus:ring-red-500' : 'focus:ring-primary'}`}
+          className={`relative text-gray-900 pl-3 block w-full rounded-md border-0 py-1.5 pr-10 ring-1 ring-inset focus:ring-2 focus:ring-inset sm:text-sm sm:leading-6 ${validation() ? 'text-red-900 ring-red-300 focus:ring-red-500' : 'focus:ring-primary'}`}
           placeholder=""
           onChange={handlePhoneChange}
         />
