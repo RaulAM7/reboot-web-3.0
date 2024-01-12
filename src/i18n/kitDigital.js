@@ -5,8 +5,8 @@ const kitDigital = {
     titleWhite: 'Digitalización PYMES',
     imgSrc: '/partners_2.jpg',
     desc: [
-      'Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-      'It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged'
+      '¿Estás buscando impulsar tu PYME en el mundo digital, pero no sabes por dónde empezar? Te brindamos las herramientas necesarias para tu transformación digital.',
+      'Enfócate en tu negocio, nosotros te apoyamos en la digitalización.'
     ]
   },
   introduction: {
@@ -162,15 +162,15 @@ const kitDigital = {
         category: 'Comercio electrónico',
         segments: [
           {
-            title: 'Segmento I | 0 < 3 clientes',
+            title: 'Segmento I | 0 < 3 clientes (incluye 1 usuario)',
             price: 'Límite de financiación hasta 1000€'
           },
           {
-            title: 'Segmento II | 3 < 9 clientes',
+            title: 'Segmento II | 3 < 9 clientes (incluye 3 usuarios)',
             price: 'Límite de financiación hasta 2000€'
           },
           {
-            title: 'Segmento III | 10 < 50 clientes',
+            title: 'Segmento III | 10 < 50 clientes (incluye 3 usuarios)',
             price: 'Límite de financiación hasta 2000€'
           }
         ],

@@ -29,7 +29,7 @@ export default function BootcampInfoCard ({ isDigitalKit = false }) {
           <div className="text-black text-3xl md:text-5xl font-extrabold">
             Te ayudamos a escoger el Kit que más se ajuste a tus necesidades.
           </div>
-          <div className="my-4 grow text-base md:text-xl font-normal">
+          <div className="my-4 grow text-base md:text-2xl font-normal">
             ¿Preparado/a para una transformación digital en tu negocio? Explora
             las posibilidades que te ofrece el Kit Digital. Con una selección de
             soluciones digitales diseñadas para adaptarse a tus necesidades y
