@@ -5,7 +5,7 @@ const kitDigital = {
     titleWhite: 'Digitalización PYMES',
     imgSrc: '/partners_2.jpg',
     desc: [
-      '¿Estás buscando impulsar tu PYME en el mundo digital, pero no sabes por dónde empezar? Te brindamos las herramientas necesarias para tu transformación digital.',
+      '¿Estás buscando impulsar tu PYME en el mundo digital, pero no sabes por dónde empezar? Te brindamos las herramientas necesarias para tu transformación digital. ',
       'Enfócate en tu negocio, nosotros te apoyamos en la digitalización.'
     ]
   },
