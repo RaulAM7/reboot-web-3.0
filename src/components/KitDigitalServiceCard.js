@@ -11,11 +11,11 @@ export default function KitDigitalServiceCard ({ service }) {
         {title}
       </h2>
       <h3 className="my-4 text-xl md:text-2xl">{description}</h3>
-      <h3 className="text-black text-3xl md:text-4xl font-extrabold">
+      <h3 className="text-black text-3xl md:text-4xl font-semibold">
         {I18N.kitDigital.services.includes}
       </h3>
       <h3 className="my-4 text-xl md:text-2xl">{including}</h3>
-      <h3 className="text-black text-3xl md:text-4xl font-extrabold">
+      <h3 className="text-black text-3xl md:text-4xl font-semibold">
         Segmentos
       </h3>
       <h3 className='my-4 text-xl md:text-2xl'>
@@ -23,14 +23,14 @@ export default function KitDigitalServiceCard ({ service }) {
       </h3>
       {I18N.kitDigital.services.segments.map((segment) => (
         <div key={id()}>
-          <h1 className="text-lg md:text-2xl font-bold">{segment.title}</h1>
+          <h1 className="text-lg md:text-2xl font-semibold">{segment.title}</h1>
           <h1 className="text-lg md:text-2xl">{segment.price}</h1>
         </div>
       ))}
       <KitDigitalInfo
         text={I18N.kitDigital.services.more}
         title={I18N.kitDigital.services.includes}
-        className={'my-4 text-xl md:text-2xl flex flex-stretch'}
+        className={'my-4 text-xl font-semibold md:text-2xl flex flex-stretch'}
         moreInfo={service.more}
         segments={service.segments}
       />
