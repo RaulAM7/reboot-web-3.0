@@ -58,7 +58,7 @@ export default function KitDigitalServiceCard ({ service }) {
         <HiringButton
           text={I18N.kitDigital.services.information}
           isDigitalKit={true}
-          black={true}
+          secondary={true}
         />
       </div>
     </div>
