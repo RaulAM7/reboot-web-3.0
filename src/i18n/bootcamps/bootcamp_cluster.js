@@ -12,7 +12,7 @@ const bootcamp = {
   ],
   imgSrc: '/page_header1.jpeg',
   url: 'full-stack-cluster',
-  mode: 'Streaming',
+  mode: 'Part Time / Streaming',
   duration: '21 semanss / 300 horas',
   hours: 'L a V - 18h a 21h',
   description: 'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',

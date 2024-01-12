@@ -149,6 +149,7 @@ const bootcamp = {
             <ul>
               <li>Desarrollador/a Web (FrontEnd, BackEnd, Full-Stack)</li>
               <li>Ingeniero/a de Software </li>
+              <li>Desarrollador/a de Apps Móviles</li>
               <li>Analista de Software</li>
               <li>Quality Assurance</li>
             </ul>`]
