@@ -1,5 +1,4 @@
 const kitDigital = {
-  backgroundImage: '/logotipos-institucionales.png',
   heading: {
     titleBlue: 'Consultoría',
     titleWhite: 'Digitalización PYMES',
@@ -247,7 +246,9 @@ const kitDigital = {
     ],
     logos: {
       title:
-        'Programa Kit Digital cofinanciado por los fondos Next Generation (EU) del Mecanismo de Recuperación y Resiliencia'
+        'Programa Kit Digital cofinanciado por los fondos Next Generation (EU) del Mecanismo de Recuperación y Resiliencia',
+      logoImgGob: '/logotipos-institucionales.png',
+      logoImg: '/logotipos-institucionales-2.png'
     }
   }
 }
