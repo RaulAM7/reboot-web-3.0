@@ -30,17 +30,17 @@ const kitDigital = {
     segments: [
       {
         title: 'Segmento I | 0 < 3 empleados',
-        price: 'Límite de financiación hasta 2000€',
+        price: 'Límite de financiación hasta 2.000€',
         logo: 'rocket-launch'
       },
       {
         title: 'Segmento II | 3 < 9 empleados',
-        price: 'Límite de financiación hasta 6000€',
+        price: 'Límite de financiación hasta 6.000€',
         logo: 'globe-alt'
       },
       {
         title: 'Segmento III | 10 < 50 empleados',
-        price: 'Límite de financiación hasta 12000€',
+        price: 'Límite de financiación hasta 12.000€',
         logo: 'server-stack'
       }
     ],
@@ -51,15 +51,15 @@ const kitDigital = {
         segments: [
           {
             title: 'Segmento I | 0 < 3 empleados',
-            price: 'Límite de financiación hasta 2000€'
+            price: 'Límite de financiación hasta 2.000€'
           },
           {
             title: 'Segmento II | 3 < 9 empleados',
-            price: 'Límite de financiación hasta 2000€'
+            price: 'Límite de financiación hasta 2.000€'
           },
           {
             title: 'Segmento III | 10 < 50 empleados',
-            price: 'Límite de financiación hasta 2000€'
+            price: 'Límite de financiación hasta 2.000€'
           }
         ],
         description:
@@ -111,15 +111,15 @@ const kitDigital = {
         segments: [
           {
             title: 'Segmento I | 0 < 3 empleados',
-            price: 'Límite de financiación hasta 2000€'
+            price: 'Límite de financiación hasta 2.000€'
           },
           {
             title: 'Segmento II | 3 < 9 empleados',
-            price: 'Límite de financiación hasta 2000€'
+            price: 'Límite de financiación hasta 2.000€'
           },
           {
             title: 'Segmento III | 10 < 50 empleados',
-            price: 'Límite de financiación hasta 2000€'
+            price: 'Límite de financiación hasta 2.000€'
           }
         ],
         description:
@@ -164,15 +164,15 @@ const kitDigital = {
         segments: [
           {
             title: 'Segmento I | 0 < 3 clientes (incluye 1 usuario)',
-            price: 'Límite de financiación hasta 1000€'
+            price: 'Límite de financiación hasta 1.000€'
           },
           {
             title: 'Segmento II | 3 < 9 clientes (incluye 3 usuarios)',
-            price: 'Límite de financiación hasta 2000€'
+            price: 'Límite de financiación hasta 2.000€'
           },
           {
             title: 'Segmento III | 10 < 50 clientes (incluye 3 usuarios)',
-            price: 'Límite de financiación hasta 2000€'
+            price: 'Límite de financiación hasta 2.000€'
           }
         ],
         description:
