@@ -6,6 +6,7 @@ import { I18N } from '@/i18n'
 
 export default function KitDigitalFAQ () {
   const { faqs } = I18N
+
   return (
     <>
       <Heading text={I18N.cursos.faq.title} />

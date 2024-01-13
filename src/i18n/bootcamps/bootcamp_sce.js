@@ -2,9 +2,25 @@ const bootcamp = {
   title: 'Desarrollo web full-stack Desempleados',
   editions: [
     {
+      title: 'Enero 2024',
+      start: '15 Enero 2024',
+      end: '6 Marzo 2024',
+      activeKey: 54,
+      stageKey: 422,
+      stageSyllabus: 421
+    },
+    {
       title: 'Marzo 2024',
       start: '8 Marzo 2024',
       end: '3 Mayo 2024',
+      activeKey: 54,
+      stageKey: 422,
+      stageSyllabus: 421
+    },
+    {
+      title: 'Mayo 2024',
+      start: '6 Mayo 2024',
+      end: '27 Junio 2024',
       activeKey: 54,
       stageKey: 422,
       stageSyllabus: 421

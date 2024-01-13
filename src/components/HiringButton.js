@@ -120,7 +120,7 @@ export default function HiringButton ({ text, light, black, secondary, className
   const validate = async () => {
     if (formValidated()) {
       if (isDigitalKit) {
-        // Aquí HiringButton para el Kit digital
+        // Here HiringButton for Digital Kit
         await axios.post(
           ZappierUrlKitDigital,
           JSON.stringify({
@@ -135,7 +135,7 @@ export default function HiringButton ({ text, light, black, secondary, className
           }))
         router.push('/talent/thanks')
       } else {
-        // Aquí HiringButton para talent
+        // Here HiringButton for talent
         await axios.post(
           ZappierUrlHiring,
           JSON.stringify({
@@ -148,7 +148,6 @@ export default function HiringButton ({ text, light, black, secondary, className
             description
           }))
         router.push('/talent/thanks')
-        console.log('hiring')
       }
     }
   }

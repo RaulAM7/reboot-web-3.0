@@ -1,6 +1,8 @@
 import { I18N } from '@/i18n'
+
 export default function KitDigitalLogos ({ scrollToForm }) {
   const { backgroundImage, services } = I18N.kitDigital
+
   return (
     <>
       <div className="bg-white">

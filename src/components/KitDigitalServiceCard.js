@@ -4,6 +4,7 @@ import HiringButton from './HiringButton'
 import KitDigitalInfo from './KitDigitalInfo'
 export default function KitDigitalServiceCard ({ service }) {
   const { title, description, including } = service
+
   return (
     <div className="p-8 w-full flex flex-col items-stretch justify-between lg:w-1/2 lg:even:border-l bootcampCard border-b hover:text-white">
       <h2 className="text-black text-3xl md:text-5xl font-extrabold">
@@ -17,12 +18,12 @@ export default function KitDigitalServiceCard ({ service }) {
       <KitDigitalInfo
         text={I18N.kitDigital.services.more}
         title={I18N.kitDigital.services.includes}
-        className={'my-4 text-xl font-semibold md:text-2xl flex flex-stretch'}
+        className={'my-4 text-xl underline text-primary font-semibold md:text-2xl flex flex-stretch'}
         moreInfo={service.more}
         segments={service.segments}
       />
       <div>
-        {/* Aquí reutilización del HiringButton para el Kit digital */}
+        {/* Here, reusing the HiringButton for the Digital Kit */}
         <HiringButton
           text={I18N.kitDigital.services.information}
           isDigitalKit={true}
