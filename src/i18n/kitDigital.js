@@ -4,7 +4,7 @@ const kitDigital = {
     titleWhite: 'Digitalización PYMES',
     imgSrc: '/kit_digital_logo.jpg',
     desc: [
-      '¿Estás buscando impulsar tu negocio en el mundo digital, pero no sabes por dónde empezar? Te brindamos las herramientas necesarias para tu transformación digital, con ayudas que pueden alcanzar hasta los 12000€.  ',
+      '¿Estás buscando impulsar tu negocio en el mundo digital, pero no sabes por dónde empezar? Te brindamos las herramientas necesarias para tu transformación digital, con ayudas que pueden alcanzar hasta los 12.000€.  ',
       'Enfócate en tu negocio, nosotros te apoyamos en la digitalización.'
     ]
   },

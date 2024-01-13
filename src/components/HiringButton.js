@@ -133,7 +133,7 @@ export default function HiringButton ({ text, light, black, secondary, className
             phone: `${prefix} ${phone}`,
             description
           }))
-        router.push('/talent/thanks')
+        router.push('/kit/thanks')
       } else {
         // Here HiringButton for talent
         await axios.post(
