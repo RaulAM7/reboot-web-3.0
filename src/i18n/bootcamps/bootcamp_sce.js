@@ -1,5 +1,5 @@
 const bootcamp = {
-  title: 'Desarrollo web full-stack SCE',
+  title: 'Desarrollo web full-stack Desempleados',
   editions: [
     {
       title: 'Marzo 2024',
@@ -11,7 +11,7 @@ const bootcamp = {
     }
   ],
   imgSrc: '/page_header1.jpeg',
-  url: 'full-stack-sce',
+  url: 'full-stack-desempleados',
   mode: 'Full-time / Presencial',
   duration: '8 semanas / 300 horas',
   hours: 'L a V 9h00 a 17h00',

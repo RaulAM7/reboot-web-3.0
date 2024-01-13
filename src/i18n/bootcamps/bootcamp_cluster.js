@@ -1,5 +1,5 @@
 const bootcamp = {
-  title: 'Desarrollo web full-stack Cluster',
+  title: 'Desarrollo web full-stack Ocupados',
   editions: [
     {
       title: 'Febrero 2024',
@@ -11,7 +11,7 @@ const bootcamp = {
     }
   ],
   imgSrc: '/page_header1.jpeg',
-  url: 'full-stack-cluster',
+  url: 'full-stack-ocupados',
   mode: 'Part Time / Streaming',
   duration: '21 semanss / 300 horas',
   hours: 'L a V - 18h a 21h',

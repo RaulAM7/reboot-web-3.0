@@ -16,10 +16,10 @@ export default function KitDigitalServiceCard ({ service }) {
       </h3>
       <h3 className="my-4 text-xl md:text-2xl">{including}</h3>
       <h3 className="text-black text-3xl md:text-4xl font-semibold">
-        Segmentos
+        ¿Quién puede aplicar?
       </h3>
       <h3 className='my-4 text-xl md:text-2xl'>
-        La ayuda se ajustará al segmento al que pertenece cada empresa.
+        La ayuda está dirigida a  se ajustará al segmento al que pertenece cada empresa y en base a ello se analizarán las .
       </h3>
       {I18N.kitDigital.services.segments.map((segment) => (
         <div key={id()}>
