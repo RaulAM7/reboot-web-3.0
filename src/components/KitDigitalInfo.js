@@ -30,7 +30,7 @@ export default function KitDigitalInfo ({ text, className, moreInfo, title, segm
           onClick={hideModal}
         >
           <div id="kit-container" className="fixed w-screen h-screen flex">
-            <div className="bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] overflow-y-scroll m-auto z-20 max-h-[95%]">
+            <div className="bg-white p-[20px] rounded flex-column w-5/6 lg:w-3/5 max-w-[800px] lg:min-w-[800px] overflow-y-scroll hideScrollBars m-auto z-20 max-h-[95%]">
               <div className="flex flex-col justify-around">
                 <h1 className='text-black font-extrabold text-3xl md:text-5xl pb-2'>Ayuda máxima del Kit por segmento</h1>
                 {
