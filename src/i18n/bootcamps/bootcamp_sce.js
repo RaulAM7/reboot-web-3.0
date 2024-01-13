@@ -104,7 +104,7 @@ const bootcamp = {
         ]
       },
       'Full-Stack': {
-        text: 'En este módulo, te formarás en desarrollo Full-Stack y móvil con un enfoque práctico en la creación de Productos Mínimos Viables (MVP). A través de ReactJS, desarrollarás habilidades para construir páginas web dinámicas, mientras que con React Native, adquirirás las competencias para crear aplicaciones móviles eficientes. El módulo integra estas habilidades técnicas con un enfoque en innovación y desarrollo de MVP.',
+        text: 'En este módulo, te formarás en desarrollo Full-Stack y móvil con un enfoque práctico en la creación de Productos Mínimos Viables (MVP). A través de ReactJS, desarrollarás habilidades para construir páginas web dinámicas. El módulo integra estas habilidades técnicas con un enfoque en innovación y desarrollo de MVP.',
         bloques: [
           {
             title: 'ReactJS',

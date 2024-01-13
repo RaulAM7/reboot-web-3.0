@@ -21,10 +21,6 @@ export default function KitDigitalSubHeader () {
               <h1 className='text-6xl md:text-7xl text-primary font-extrabold tracking-tight text-gray-900 mt-6'>
                 {titleBlue} <span className='text-black'>{titleWhite}</span>
               </h1>
-              {/* <h1
-                className="text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6"
-                dangerouslySetInnerHTML={{ __html: title }}
-              ></h1> */}
               <div className="mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify mr-6">
                 {text &&
                   text.map((t) => (

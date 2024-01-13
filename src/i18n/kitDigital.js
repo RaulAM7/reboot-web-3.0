@@ -5,7 +5,7 @@ const kitDigital = {
     titleWhite: 'Digitalización PYMES',
     imgSrc: '/kit_digital_logo.jpg',
     desc: [
-      '¿Estás buscando impulsar tu PYME en el mundo digital, pero no sabes por dónde empezar? Te brindamos las herramientas necesarias para tu transformación digital. ',
+      '¿Estás buscando impulsar tu negocio en el mundo digital, pero no sabes por dónde empezar? Te brindamos las herramientas necesarias para tu transformación digital, con ayudas que pueden alcanzar hasta los 12000€.  ',
       'Enfócate en tu negocio, nosotros te apoyamos en la digitalización.'
     ]
   },
@@ -25,21 +25,24 @@ const kitDigital = {
     title: 'Servicios',
     includes: 'Incluye',
     more: '+ Información',
-    segmentTitle: 'Segmento',
-    segmentText: 'Todos',
+    segmentTitle: '¿<span style="color:#36E0D6;">Quién</span> puede beneficiarse?',
+    segmentText: ['PYMES, micropymes y autónomos (de 1 a 2 empleados) según segmento.'],
     information: 'Solicitar información',
     segments: [
       {
         title: 'Segmento I | 0 < 3 empleados',
-        price: 'Límite de financiación hasta 2000€'
+        price: 'Límite de financiación hasta 2000€',
+        logo: 'rocket-launch'
       },
       {
         title: 'Segmento II | 3 < 9 empleados',
-        price: 'Límite de financiación hasta 6000€'
+        price: 'Límite de financiación hasta 6000€',
+        logo: 'globe-alt'
       },
       {
         title: 'Segmento III | 10 < 50 empleados',
-        price: 'Límite de financiación hasta 12000€'
+        price: 'Límite de financiación hasta 12000€',
+        logo: 'server-stack'
       }
     ],
     services: [
@@ -64,7 +67,6 @@ const kitDigital = {
           'Expande la presencia de tu empresa en Internet a través de una web a tu medida.',
         including:
           'Hosting, Diseño responsive, Web autogestionable, Posicionamiento básico, SEO básico',
-        price: 'El límite de financiación alcanza los 2000€, variando según el segmento.',
         more: [
           {
             heading: 'Dominio',
@@ -124,8 +126,7 @@ const kitDigital = {
         description:
           'Vende tus productos o servicios a través de la red desde tu propia tienda online.',
         including:
-          'Tienda online, Métodos de pago, Diseño responsive, Accesibilidad, Posicionamiento, SEO,Autogestionable, Formas de envío',
-        price: 'Desde 1000€ hasta 2000€',
+          'Tienda online, Métodos de pago, Diseño responsive, Accesibilidad, Posicionamiento, SEO, Autogestionable, Formas de envío',
         img: 'mdi-eye',
         more: [
           {
@@ -178,8 +179,7 @@ const kitDigital = {
         description:
           'Digitaliza la emisión y recepción de las facturas de los clientes y proveedores, asegurando la digitalización y securizacion de tus procesos de negocio.',
         including:
-          'Tienda online, Métodos de pago, Diseño responsive, Accesibilidad, Posicionamiento, SEO,Autogestionable, Formas de envío',
-        price: 'Desde 1000€ hasta 2000€',
+          'Sistema de Facturación electrónica, Gestión de cobros y pagos, Almacenamiento Seguro, Soporte Técnico y Formación',
         img: 'mdi-eye',
         more: [
           {
@@ -240,7 +240,7 @@ const kitDigital = {
           },
           {
             heading: 'Cumplimiento',
-            text: 'podrás asegurar el cumplimiento de la normativa aplicable, en concreto el Reglamento por el que se regulan las obligaciones de facturación del Real Decreto 1619/2012, los requisitos del artículo 29.2.j) de la Ley 58/2003, de 17 de diciembre, General Tributaria y su normativa de desarrollo, así como cualquier normativa de aplicación.'
+            text: 'Podrás asegurar el cumplimiento de la normativa aplicable, en concreto el Reglamento por el que se regulan las obligaciones de facturación del Real Decreto 1619/2012, los requisitos del artículo 29.2.j) de la Ley 58/2003, de 17 de diciembre, General Tributaria y su normativa de desarrollo, así como cualquier normativa de aplicación.'
           }
         ]
       }

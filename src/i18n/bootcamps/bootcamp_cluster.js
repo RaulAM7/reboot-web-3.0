@@ -17,7 +17,7 @@ const bootcamp = {
   hours: 'L a V - 18h a 21h',
   description: 'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
   gratis: true,
-  skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'ExpressJS', 'React', 'React Native'],
+  skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'ExpressJS', 'React'],
   info: {
     detalles: {
       items: [
@@ -104,16 +104,16 @@ const bootcamp = {
         ]
       },
       'Full-Stack': {
-        text: 'En este módulo, te formarás en desarrollo Full-Stack y móvil con un enfoque práctico en la creación de Productos Mínimos Viables (MVP). A través de ReactJS, desarrollarás habilidades para construir páginas web dinámicas, mientras que con React Native, adquirirás las competencias para crear aplicaciones móviles eficientes. El módulo integra estas habilidades técnicas con un enfoque en innovación y desarrollo de MVP.',
+        text: 'En este módulo, te formarás en desarrollo Full-Stack y móvil con un enfoque práctico en la creación de Productos Mínimos Viables (MVP). A través de ReactJS, desarrollarás habilidades para construir páginas web dinámicas. El módulo integra estas habilidades técnicas con un enfoque en innovación y desarrollo de MVP.',
         bloques: [
           {
             title: 'ReactJS',
             content: ['Aprende ReactJS para crear páginas web basadas en componentes que se comunican con servidores usando APIs. Añade funcionalidades a tu aplicación como autenticación y más. En este módulo crearás aplicaciones impresionantes usando Google Material Design y Material UI.']
           },
-          {
-            title: 'React Native',
-            content: ['En el bloque final aprenderás progresivamente los fundamentos de React Native, desde los componentes básicos y cómo manejar los eventos nativos, hasta cómo integrar componentes de terceros, debuggear y testear eficientemente tus aplicaciones e incluso como generar los binarios para subir tus aplicaciones a los App Stores más conocidos(Apple Store, Google Play).']
-          },
+          // {
+          //   title: 'React Native',
+          //   content: ['En el bloque final aprenderás progresivamente los fundamentos de React Native, desde los componentes básicos y cómo manejar los eventos nativos, hasta cómo integrar componentes de terceros, debuggear y testear eficientemente tus aplicaciones e incluso como generar los binarios para subir tus aplicaciones a los App Stores más conocidos(Apple Store, Google Play).']
+          // },
           {
             title: 'Proyecto Estudiantil',
             content: ['Para finalizar, una vez aprendidas todas las piezas del puzzle, crearás una aplicación web desde cero como proyecto final usando todas las herramientas vistas durante el curso permitiéndote mostrar de lo que eres capaz y cómo puedes aplicar el aprendizaje en un contexto real y tangible.']
@@ -121,7 +121,7 @@ const bootcamp = {
         ]
       }
     },
-    docentes: 'full-stack',
+    docentes: 'full-stack-mobile',
     salidas: {
       items: [
         {

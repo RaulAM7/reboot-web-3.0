@@ -10,9 +10,9 @@ const bootcamp = {
     //   stageSyllabus: 382
     // },
     {
-      title: 'Octubre 2023',
-      start: '17 Octubre 2023',
-      end: '09 Mayo 2024',
+      title: 'Próximamente',
+      start: '2024',
+      end: 'A concretar',
       activeKey: 49,
       stageKey: 370,
       stageSyllabus: 371

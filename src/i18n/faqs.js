@@ -488,7 +488,7 @@ const faqs = [
   {
     title: '¿Es posible escoger más de una solución tecnolóica por categoría?',
     text: [
-      'No, pero se pueden seleccionar diversas soluciones digitales de categorías diferentes. Además, un Agente Digitalizador puede formar parte de diferentes categorías de soluciones según los servicios que ofrezca. Por ejemplo, una agencia de marketing digital como puede prestar servicios de desarrollo web, posicionamiento SEO, redes sociales, etc.'
+      'No, pero se pueden seleccionar diversas soluciones digitales de categorías diferentes. Además, un Agente Digitalizador puede formar parte de diferentes categorías de soluciones según los servicios que ofrezca.'
     ],
     includedIn: [
       'kit-digital'
