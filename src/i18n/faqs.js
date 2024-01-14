@@ -60,7 +60,9 @@ const faqs = [
       'Necesitas tener tu propio ordenador. Después de los cursos queremos que todas las herramientas y proyectos que hayas creado te acompañen para siempre. Puedes trabajar con sistemas operativos de Mac, Windows y Linux, siempre que tengan  al menos 6 GB de memoria.'
     ],
     includedIn: [
-      'full-stack'
+      'full-stack',
+      'full-stack-desempleados',
+      'full-stack-ocupados'
       // 'digital-product-design'
     ],
     category: 'Sobre los bootcamps'
@@ -100,7 +102,8 @@ const faqs = [
     ],
     includedIn: [
       'full-stack',
-      'full-stack-mobile'
+      'full-stack-desempleados',
+      'full-stack-ocupados'
     ],
     category: 'Admisiones'
   },
@@ -111,7 +114,8 @@ const faqs = [
     ],
     includedIn: [
       'full-stack',
-      'full-stack-mobile'
+      'full-stack-desempleados',
+      'full-stack-ocupados'
     ],
     category: 'Admisiones'
   },
@@ -121,7 +125,9 @@ const faqs = [
       '¡Por supuesto! No solo ofrecemos la modalidad Part Time en streaming. También contamos con partners que ofrecen co-livings con un sinfín de opciones de alojamiento en la isla si no eres residente aquí. Podrás elegir habitaciones individuales o compartidas con zonas comunes para vivir, convivir y trabajar. El valor añadido de este tipo de alojamientos es que todos los que se quedan son personas trabajadoras o emprendedoras con disposición a generar sinergias para sus proyectos y crear una red de contactos.'
     ],
     includedIn: [
-      'full-stack'
+      'full-stack',
+      'full-stack-desempleados',
+      'full-stack-ocupados'
       // 'digital-product-design'
     ],
     category: 'Admisiones'
@@ -170,7 +176,8 @@ const faqs = [
     ],
     includedIn: [
       'full-stack',
-      'full-stack-mobile'
+      'full-stack-desempleados',
+      'full-stack-ocupados'
     ],
     category: 'Sobre los bootcamps'
   },
