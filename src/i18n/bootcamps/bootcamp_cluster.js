@@ -34,7 +34,7 @@ const bootcamp = {
           icon: 'clock'
         },
         {
-          text: 'Grupos reducidos (70 personas)',
+          text: 'Grupos de 70 personas',
           icon: 'chat-bubble-left-right'
         },
         {
