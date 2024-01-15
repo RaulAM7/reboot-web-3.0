@@ -115,7 +115,7 @@ export default function ApplyForm () {
                   key={id()}
                   text={course.title}
                   handleClick={selectBootcamp}
-                  className={`hover:bg-secondary
+                  className={`min-w-[220px] hover:bg-secondary
                   ${bootcamp.title === course.title ? 'bg-secondary' : 'bg-primary'}`} />
               )}
             </div>
