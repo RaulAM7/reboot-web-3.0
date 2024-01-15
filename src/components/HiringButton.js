@@ -37,7 +37,8 @@ export default function HiringButton ({ text, light, black, secondary, className
 
   const router = useRouter()
   const ZappierUrlHiring = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
-  const ZappierUrlKitDigital = 'https://hooks.zapier.com/hooks/catch/4510970/3w709jb/'
+  const ZappierUrlKitDigital = 'https://hooks.zapier.com/hooks/catch/4510970/b84qevt/'
+
   const [company, setCompany] = useState('')
   /* const [service, setService] = useState('') */
   const [name, setName] = useState('')
@@ -124,7 +125,7 @@ export default function HiringButton ({ text, light, black, secondary, className
         await axios.post(
           ZappierUrlKitDigital,
           JSON.stringify({
-            // service: a concretar,
+            service: 190,
             services,
             name,
             surname: lastName,
@@ -133,7 +134,7 @@ export default function HiringButton ({ text, light, black, secondary, className
             phone: `${prefix} ${phone}`,
             description
           }))
-        router.push('/kit/thanks')
+        router.push('/consultoria/thanks')
       } else {
         // Here HiringButton for talent
         await axios.post(

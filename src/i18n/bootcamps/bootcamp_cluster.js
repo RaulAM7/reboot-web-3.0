@@ -5,7 +5,7 @@ const bootcamp = {
       title: 'Febrero 2024',
       start: '5 Febrero 2024',
       end: '28 Junio 2024',
-      activeKey: 54,
+      activeKey: 49,
       stageKey: 422,
       stageSyllabus: 421
     }
@@ -104,7 +104,7 @@ const bootcamp = {
         ]
       },
       'Full-Stack': {
-        text: 'En este módulo, te formarás en desarrollo Full-Stack y móvil con un enfoque práctico en la creación de Productos Mínimos Viables (MVP). A través de ReactJS, desarrollarás habilidades para construir páginas web dinámicas. El módulo integra estas habilidades técnicas con un enfoque en innovación y desarrollo de MVP.',
+        text: 'En este módulo, te formarás en desarrollo Full-Stack  con un enfoque práctico en la creación de Productos Mínimos Viables (MVP). A través de ReactJS, desarrollarás habilidades para construir páginas web dinámicas. El módulo integra estas habilidades técnicas con un enfoque en innovación y desarrollo de MVP.',
         bloques: [
           {
             title: 'ReactJS',

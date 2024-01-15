@@ -5,7 +5,7 @@ const bootcamp = {
       title: 'Enero 2024',
       start: '15 Enero 2024',
       end: '6 Marzo 2024',
-      activeKey: 54,
+      activeKey: 49,
       stageKey: 422,
       stageSyllabus: 421
     },
@@ -13,18 +13,18 @@ const bootcamp = {
       title: 'Marzo 2024',
       start: '8 Marzo 2024',
       end: '3 Mayo 2024',
-      activeKey: 54,
-      stageKey: 422,
-      stageSyllabus: 421
-    },
-    {
-      title: 'Mayo 2024',
-      start: '6 Mayo 2024',
-      end: '27 Junio 2024',
-      activeKey: 54,
+      activeKey: 49,
       stageKey: 422,
       stageSyllabus: 421
     }
+    // {
+    //   title: 'Mayo 2024',
+    //   start: '6 Mayo 2024',
+    //   end: '27 Junio 2024',
+    //   activeKey: 54,
+    //   stageKey: 422,
+    //   stageSyllabus: 421
+    // }
   ],
   imgSrc: '/page_header1.jpeg',
   url: 'full-stack-desempleados',
@@ -120,11 +120,11 @@ const bootcamp = {
         ]
       },
       'Full-Stack': {
-        text: 'En este módulo, te formarás en desarrollo Full-Stack y móvil con un enfoque práctico en la creación de Productos Mínimos Viables (MVP). A través de ReactJS, desarrollarás habilidades para construir páginas web dinámicas. El módulo integra estas habilidades técnicas con un enfoque en innovación y desarrollo de MVP.',
+        text: 'En este módulo, te formarás en desarrollo Full-Stack con un enfoque práctico en la creación de Productos Mínimos Viables (MVP). A través de ReactJS, desarrollarás habilidades para construir páginas web dinámicas. El módulo integra estas habilidades técnicas con un enfoque en innovación y desarrollo de MVP.',
         bloques: [
           {
             title: 'ReactJS',
-            content: ['Aprende ReactJS para crear páginas web basadas en componentes que se comunican con servidores usando APIs. Añade funcionalidades a tu aplicación como autenticación y más. En este módulo crearás aplicaciones impresionantes usando Google Material Design y Material UI.']
+            content: ['Aprende ReactJS para crear páginas web basadas en componentes que se comunican con servidores usando APIs. Añade funcionalidades a tu aplicación como autenticación y más. En este módulo crearás, desarrolarás aplicaciones utilizando principios de diseño moderno..']
           },
           // {
           //   title: 'React Native',
