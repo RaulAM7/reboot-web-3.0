@@ -22,7 +22,7 @@ export default function BootcampCard ({ title, editions, description, skills, mo
         {skills && skills.map(s => <Badge key={id()} text={ s } />)}
       </div>
       <div className='mt-8 flex flex-wrap sm:justify-between'>
-        <div className='text-secondary max-sm:w-full flex items-center font-bold text-xl md:text-3xl'>
+        <div className='text-secondary w-full max-sm:w-full flex items-center font-bold text-xl md:text-3xl'>
           { mode } / { duration }
         </div>
         <div className='mt-4 sm:mt-0'>
