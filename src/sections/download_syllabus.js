@@ -48,8 +48,6 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
         meetReboot: know,
         sendInfo: advertise
       }))
-
-    alert('Form Sent')
   }
 
   // Prevent Scrolling on page when div is showing
