@@ -6,8 +6,8 @@ const bootcamp = {
       start: '5 Febrero 2024',
       end: '28 Junio 2024',
       activeKey: 61,
-      stageKey: 588,
-      stageSyllabus: 590
+      stageKey: 543,
+      stageSyllabus: 543
     }
   ],
   imgSrc: '/page_header1.jpeg',

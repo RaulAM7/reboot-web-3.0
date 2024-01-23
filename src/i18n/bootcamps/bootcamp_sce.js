@@ -7,7 +7,7 @@ const bootcamp = {
       end: '3 Mayo 2024',
       activeKey: 63,
       stageKey: 584,
-      stageSyllabus: 589
+      stageSyllabus: 584
     }
     // {
     //   title: 'Enero 2024',
