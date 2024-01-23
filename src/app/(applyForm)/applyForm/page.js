@@ -33,6 +33,9 @@ export default function ApplyForm () {
   const [email, setEmail] = useState('')
   const [prefix, setPrefix] = useState('+34')
   const [phone, setPhone] = useState('')
+  const [age, setAge] = useState('')
+  const [gender, setGender] = useState([])
+  const [employeeStatus, setEmployeeStatus] = useState([])
   const [know, setKnow] = useState('')
   const [why, setWhy] = useState('')
   const [consent, setConsent] = useState(false)
@@ -71,8 +74,32 @@ export default function ApplyForm () {
     return email.length !== 0 && email.length && !re.test(String(email).toLowerCase())
   }
 
+  const isValidGender = () => {
+    return gender.length > 0
+  }
+
+  const isValidEmployeestatus = () => {
+    return employeeStatus.length > 0
+  }
+
   const formValidated = () => {
-    return bootcamp && edition && name && surname && email && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent
+    return bootcamp && edition && name && surname && email && isValidEmployeestatus() && isValidGender() && age && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent
+  }
+
+  const handleGender = (e, genderInput) => {
+    if (e.target.checked) {
+      setGender([genderInput])
+    } else {
+      setGender([])
+    }
+  }
+
+  const handleEmployeeStatus = (e, employeeStatusInput) => {
+    if (e.target.checked) {
+      setEmployeeStatus([employeeStatusInput])
+    } else {
+      setEmployeeStatus([])
+    }
   }
 
   const validate = async () => {
@@ -87,6 +114,9 @@ export default function ApplyForm () {
           name,
           surname,
           email,
+          age,
+          gender,
+          employeeStatus,
           phone: `${prefix} ${phone}`,
           meetRebootknow: know,
           whyRebootExplain: why,
@@ -183,6 +213,49 @@ export default function ApplyForm () {
             }
             {
               !isInvalidPhone() && phone &&
+              <TextInput
+                label="Edad"
+                value={age}
+                name="age"
+                placeholder="Edad"
+                handleChange={e => { setAge(e.target.value) }} />
+            }
+            {
+              age &&
+              <div className='mt-6 space-y-6'>
+               <label className='block text-xl font-bold font-medium leading-6 text-gray-900 mt-5'>Género </label>
+               <div className="flex flex-row justify-around">
+                  <CheckboxInput
+                    label="Hombre"
+                    value={gender.includes('Hombre')}
+                    handleChange={(e) => handleGender(e, 'Hombre')} />
+                  <CheckboxInput
+                    label="Mujer"
+                    value={gender.includes('Mujer')}
+                    handleChange={(e) => handleGender(e, 'Mujer')} />
+                </div>
+              </div>
+
+            }
+            {
+              gender.length > 0 &&
+              <div className='mt-6 space-y-6'>
+               <label className='block text-xl font-bold font-medium leading-6 text-gray-900 mt-5'>¿Estás desempleado? </label>
+               <div className="flex flex-row justify-around">
+                  <CheckboxInput
+                    label="SI"
+                    value={employeeStatus.includes('SI')}
+                    handleChange={(e) => handleEmployeeStatus(e, 'SI')} />
+                  <CheckboxInput
+                    label="NO"
+                    value={employeeStatus.includes('NO')}
+                    handleChange={(e) => handleEmployeeStatus(e, 'NO')} />
+                </div>
+
+              </div>
+            }
+            {
+              employeeStatus.length > 0 &&
               <SelectInput
                 label="¿Cómo nos conociste?"
                 value={know}
