@@ -271,7 +271,7 @@ export default function ApplyForm () {
             {
               know &&
               <TextAreaInput
-                label="¿Por qué te gustaría estudiar en Reboot Academy?"
+                label="¿Por qué te gustaría estudiar en Reboot Academy? Si tienes cualquier duda, manda un WhatsApp a +34 722 77 75 05"
                 value={why}
                 placeholder="Cuéntanos un poco!"
                 handleChange={e => { setWhy(e.target.value) }} />
