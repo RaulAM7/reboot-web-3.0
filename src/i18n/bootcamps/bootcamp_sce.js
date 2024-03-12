@@ -1,14 +1,14 @@
 const bootcamp = {
   title: 'Desarrollo web full-stack Desempleados',
   editions: [
-    {
-      title: 'Marzo 2024',
-      start: '8 Marzo 2024',
-      end: '3 Mayo 2024',
-      activeKey: 63,
-      stageKey: 584,
-      stageSyllabus: 584
-    }
+    // {
+    //   title: 'Marzo 2024',
+    //   start: '8 Marzo 2024',
+    //   end: '3 Mayo 2024',
+    //   activeKey: 63,
+    //   stageKey: 584,
+    //   stageSyllabus: 584
+    // }
     // {
     //   title: 'Enero 2024',
     //   start: '15 Enero 2024',
@@ -17,14 +17,14 @@ const bootcamp = {
     //   stageKey: número del stage dentro de ese pipeline en Active Campaign (su valor lo puedes encontrar en Zapier),
     //   stageSyllabus: mismo que el stageKey pero en caso de quererlos en stages distintos
     // },
-    // {
-    //   title: 'Mayo 2024',
-    //   start: '6 Mayo 2024',
-    //   end: '27 Junio 2024',
-    //   activeKey: número del pipeline en Active Campaign (valor que aparece en la url de la página),
-    //   stageKey: número del stage dentro de ese pipeline en Active Campaign (su valor lo puedes encontrar por medio de Zapier),
-    //   stageSyllabus: mismo que el stageKey pero en caso de quererlos en stages distintos
-    // }
+    {
+      title: 'Mayo 2024',
+      start: '6 Mayo 2024',
+      end: '27 Junio 2024',
+      activeKey: 65,
+      stageKey: 605,
+      stageSyllabus: 605
+    }
   ],
   imgSrc: '/page_header1.jpeg',
   url: 'full-stack-desempleados',
