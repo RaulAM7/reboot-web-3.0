@@ -11,8 +11,11 @@ function Cookies () {
     return arr.map((section, idx) => {
       return (
         <section key={idx} className="ml-4">
-          <p>
+          <p className="font-semibold">
             {section.title}
+          </p>
+          <p>
+            {section.text}
           </p>
         </section>
       )
@@ -22,8 +25,8 @@ function Cookies () {
   const displaySections = () => {
     return transparency.sections.map((section, idx) => {
       return (
-        <section key={idx} className="w-3/4">
-          <header>
+        <section key={idx} className="w-full">
+          <header className='bg-black text-white'>
             <p className="mt-4 ml-2 font-bold">
               {section.title}
             </p>

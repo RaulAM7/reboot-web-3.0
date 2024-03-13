@@ -304,7 +304,7 @@ const legal = {
         subSections: [
           {
             title: 'Información general',
-            text: ''
+            text: 'Reboot Academy tiene domicilio fiscal en Calle Luis Morote Nº8, con código postal 35007. Estamos inscritos en el Registro Mercantil de Las Palmas, con CIF es B76355965.'
           },
           {
             title: 'Normativa aplicable',
