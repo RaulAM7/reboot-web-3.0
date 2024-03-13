@@ -128,6 +128,9 @@ export default function Footer () {
             <Link href={'/legal/privacy-policy'} key={id()} className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'>
               Política de Privacidad
             </Link>
+            <Link href={'/legal/transparency'} key={id()} className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'>
+              Transparencia
+            </Link>
           </div>
         </div>
       </div>

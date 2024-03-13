@@ -290,6 +290,88 @@ const legal = {
         ]
       }
     ]
+  },
+  transparency: {
+    title: 'TRANSPARENCIA',
+    introduction: 'De acuerdo a las indicaciones del Comisionado de Transparencia del Gobierno de Canarias, se ha creado este portal de transparencia desde la cual se puede acceder a toda la información pública de la empresa.',
+    logo: {
+      img: '/transparencia.png',
+      alt: 'Logo Comisionado de Transparencia'
+    },
+    sections: [
+      {
+        title: 'Organización',
+        subSections: [
+          {
+            title: 'Información general',
+            text: ''
+          },
+          {
+            title: 'Normativa aplicable',
+            text: ''
+          },
+          {
+            title: 'Organigrama',
+            text: ''
+          }
+        ]
+      },
+      {
+        title: 'Servicios y procedimientos',
+        text: 'lorem ipsum'
+      },
+      {
+        title: 'Económico-financiera',
+        subSections: [
+          {
+            title: 'Cuentas Anuales',
+            text: ''
+          },
+          {
+            title: 'Auditorías',
+            text: ''
+          }
+        ]
+      },
+      {
+        title: 'Contratos',
+        subSections: [
+          {
+            title: 'Contratos formalizados con entidades públicas'
+
+          },
+          {
+            title: 'Modificaciones de los contratos formalizados'
+
+          },
+          {
+            title: 'Desistimiento y renunca de contratos'
+
+          },
+          {
+            title: 'Contratos menores'
+
+          }
+        ]
+      },
+      {
+        title: 'Convenios y encomiendas de gestión',
+        subSections: [
+          {
+            title: 'Convenios con entidades públicas',
+            text: ''
+          },
+          {
+            title: 'Modificaciones realizadas durante la vigencia',
+            text: ''
+          }
+        ]
+      },
+      {
+        title: 'Ayudas y subvenciones',
+        text: 'Lorem Ipsum'
+      }
+    ]
   }
 }
 export default legal
