@@ -45,7 +45,7 @@ export default function SecureData () {
           <li>Nuestra actividad principal: I+D+I, Formación no reglada, Consultoría y Desarrollo.</li>
           <li>Nuestra dirección: AVDA. RAFAEL CABRERA, N°1-3B , CP 35002, LAS PALMAS DE GRAN CANARIA (Las Palmas)</li>
           <li>Nuestro teléfono de contacto: 622.45.02.93 / 685.81.06.90</li>
-          <li>Nuestra dirección de correo electrónico de contacto: fer@reboot.academy</li>
+          <li>Nuestra dirección de correo electrónico de contacto: hi@reboot.academy</li>
           <li>Nuestra página web: www.reboot.academy</li>
           <li>Para su confianza y seguridad, le informamos que somos una entidad inscrita en el siente
             Registro Mercantil / Registro Público</li>
