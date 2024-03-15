@@ -304,32 +304,37 @@ const legal = {
         subSections: [
           {
             title: 'Información general',
-            text: 'Reboot Academy tiene domicilio fiscal en Calle Luis Morote Nº8, con código postal 35007. Estamos inscritos en el Registro Mercantil de Las Palmas, con CIF es B76355965.'
+            text: ['Reboot Academy tiene domicilio fiscal en Calle Luis Morote Nº8, con código postal 35007. Estamos inscritos en el Registro Mercantil de Las Palmas, con CIF es B76355965.']
           },
           {
             title: 'Normativa aplicable',
-            text: ''
+            text: ['']
           },
           {
             title: 'Organigrama',
-            text: ''
+            text: ['']
           }
         ]
       },
       {
         title: 'Servicios y procedimientos',
-        text: 'lorem ipsum'
+        subSections: [
+          {
+            title: 'Lorem Ipsum',
+            text: ['lorem ipsum']
+          }
+        ]
       },
       {
         title: 'Económico-financiera',
         subSections: [
           {
             title: 'Cuentas Anuales',
-            text: ''
+            text: ['']
           },
           {
             title: 'Auditorías',
-            text: ''
+            text: ['']
           }
         ]
       },
@@ -337,20 +342,20 @@ const legal = {
         title: 'Contratos',
         subSections: [
           {
-            title: 'Contratos formalizados con entidades públicas'
-
+            title: 'Contratos formalizados con entidades públicas',
+            text: ['']
           },
           {
-            title: 'Modificaciones de los contratos formalizados'
-
+            title: 'Modificaciones de los contratos formalizados',
+            text: ['']
           },
           {
-            title: 'Desistimiento y renunca de contratos'
-
+            title: 'Desistimiento y renunca de contratos',
+            text: ['']
           },
           {
-            title: 'Contratos menores'
-
+            title: 'Contratos menores',
+            text: ['']
           }
         ]
       },
@@ -359,17 +364,22 @@ const legal = {
         subSections: [
           {
             title: 'Convenios con entidades públicas',
-            text: ''
+            text: ['']
           },
           {
             title: 'Modificaciones realizadas durante la vigencia',
-            text: ''
+            text: ['']
           }
         ]
       },
       {
         title: 'Ayudas y subvenciones',
-        text: 'Lorem Ipsum'
+        subSections: [
+          {
+            title: 'Lorem Ipsum',
+            text: ['lorem ipsum']
+          }
+        ]
       }
     ]
   }
