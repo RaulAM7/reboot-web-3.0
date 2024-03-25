@@ -165,16 +165,16 @@ const kitDigital = {
         category: 'Comercio electrónico',
         segments: [
           {
-            title: 'Segmento I | 10 < 50 empleados',
+            title: 'Segmento I | 10 < 50 empleados (incluye 3 usuario)',
             price: 'Límite de financiación hasta 2.000€'
           },
           {
-            title: 'Segmento II | 3 < 10 empleados',
+            title: 'Segmento II | 3 < 10 empleados (incluye 3 usuario)',
             price: 'Límite de financiación hasta 2.000€'
           },
           {
-            title: 'Segmento III | 0 < 3 empleados',
-            price: 'Límite de financiación hasta 2.000€'
+            title: 'Segmento III | 0 < 3 empleados (incluye 1 usuario)',
+            price: 'Límite de financiación hasta 1.000€'
           }
         ],
         description:
