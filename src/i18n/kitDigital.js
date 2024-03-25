@@ -48,7 +48,7 @@ const kitDigital = {
     ],
     services: [
       {
-        title: 'Sitio Web y Presencia en Internet',
+        title: 'Kit Diseño Web',
         category: 'Sitio Web y Presencia básica en Internet',
         segments: [
           {
@@ -108,7 +108,7 @@ const kitDigital = {
         ]
       },
       {
-        title: 'Comercio electrónico',
+        title: 'Kit Comercio electrónico',
         category: 'Comercio electrónico',
         segments: [
           {
@@ -161,7 +161,7 @@ const kitDigital = {
         ]
       },
       {
-        title: 'Factura electrónica',
+        title: 'Kit Factura electrónica',
         category: 'Comercio electrónico',
         segments: [
           {
