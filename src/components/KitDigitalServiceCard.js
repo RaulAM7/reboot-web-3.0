@@ -3,7 +3,7 @@ import { I18N } from '@/i18n'
 import HiringButton from './HiringButton'
 import KitDigitalInfo from './KitDigitalInfo'
 export default function KitDigitalServiceCard ({ service }) {
-  const { title, description, including } = service
+  const { title, description, including, category } = service
 
   return (
     <div className="p-8 w-full flex flex-col items-stretch justify-between lg:w-1/2 lg:even:border-l bootcampCard border-b hover:text-white">
@@ -11,6 +11,8 @@ export default function KitDigitalServiceCard ({ service }) {
         {title}
       </h2>
       <h3 className="my-4 text-xl md:text-2xl">{description}</h3>
+      <h3 className="text-black text-3xl md:text-4xl font-semibold">Categoría de la solución</h3>
+      <h3 className="my-4 text-xl md:text-2xl">{category}</h3>
       <h3 className="text-black text-3xl md:text-4xl font-semibold">
         {I18N.kitDigital.services.includes}
       </h3>

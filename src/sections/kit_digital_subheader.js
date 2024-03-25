@@ -3,21 +3,24 @@ import { v4 as id } from 'uuid'
 
 import { I18N } from '@/i18n'
 import Button from '@/components/Button'
+import Heading from '@/components/Heading'
 
 export default function KitDigitalSubHeader () {
-  const { text, imgSrc, titleBlue, titleWhite } = I18N.kitDigital.introduction
+  const { text, imgSrc, titleBlue, titleWhite, kitDigitalImageSVG } = I18N.kitDigital.introduction
 
   return (
     <>
       <div className="bg-white w-full">
-        <div className="wrapper flex flex-col lg:flex-row lg:h-[800px]">
+        <Heading text={'¿Qué es el Kit Digital?'} />
+
+        <div className="wrapper flex flex-col lg:flex-row lg:h-[900px]">
           {/* TEXT LEFT */}
           <div
             className="py-6 pl-0 pr-4 z-50
           md:max-lg:mt-10
           lg:py-6 lg:flex-1  "
           >
-            <div className="max-w-2xl lg:mx-0">
+            <div className="max-w-2xl lg:mx-0 max-h-[950px]">
               <h1 className='text-6xl md:text-7xl text-primary font-extrabold tracking-tight text-gray-900 mt-6'>
                 {titleBlue} <span className='text-black'>{titleWhite}</span>
               </h1>
@@ -30,6 +33,13 @@ export default function KitDigitalSubHeader () {
                       dangerouslySetInnerHTML={{ __html: t }}
                     ></p>
                   ))}
+              </div>
+              <div>
+                <img
+                  src={kitDigitalImageSVG}
+                  alt="Logos Institucionales"
+                  className="w-full h-full"
+                />
               </div>
               <div className="mt-8">
                 <div className="mt-4 sm:mt-0">

@@ -465,7 +465,7 @@ const faqs = [
   {
     title: '¿Qué es el Kit Digital?',
     text: [
-      'El Kit Digital o Digital Toolkit se enmarca en el Plan de Recuperación, Transformación y Resiliencia, la agenda España Digital 2025 y el Plan de Digitalización de Pymes 2021-2025 y forma parte de los fondos Next Generation que la Unión Europea está repartiendo que están dotados, en el caso de España, de hasta 3.067 millones de euros.'
+      'Kit Digital es una iniciativa del Gobierno de España gestionada por Red.es que tiene como objetivo promover la digitalización de pequeñas empresas, microempresas y autónomos, con ayudas para la adopción de soluciones digitales que aumenten su competitividad y contribuir a modernizar el tejido productivo español. El programa está dotado con un presupuesto de 3.067 millones de euros, financiado por la Unión Europea a través de los fondos NextGenerationEU, en el marco del Plan de Recuperación, Transformación y Resiliencia, la agenda España Digital 2025 y el Plan de Digitalización de Pymes 2021 - 2025, y tiene el objetivo de digitalizar a pymes y autónomos de todos los sectores productivos en todo el territorio nacional durante los próximos tres años.'
     ],
     includedIn: [
       'kit-digital'
@@ -495,7 +495,7 @@ const faqs = [
   {
     title: '¿Es posible escoger más de una solución tecnolóica por categoría?',
     text: [
-      'No, pero se pueden seleccionar diversas soluciones digitales de categorías diferentes. Además, un Agente Digitalizador puede formar parte de diferentes categorías de soluciones según los servicios que ofrezca.'
+      'No, pero se pueden seleccionar diversas soluciones digitales de categorías diferentes. Además, un Agente Digitalizador puede formar parte de diferentes categorías de soluciones según los servicios que ofrezca. En cambio, sí que puede solicitar el bono digital para varias soluciones de digitalización de diferentes categorías, por ejemplo: renovar la página web, poner en marcha una tienda online, implantar un CRM y contratar copias de seguridad en la nube (4 categorías distintas) siempre teniendo en cuenta que el importe máximo del bono digital es de 12.000 €.'
     ],
     includedIn: [
       'kit-digital'
@@ -516,6 +516,16 @@ const faqs = [
     title: 'Si tengo más de una empresa, ¿puedo solicitar un bono para cada una de ellas?',
     text: [
       'Si eres autónomo, solo puedes presentar un único bono. Pero, si tienes varias empresas, puedes solicitar un bono para cada una de ellas.'
+    ],
+    includedIn: [
+      'kit-digital'
+    ],
+    category: 'Kit Digital'
+  },
+  {
+    title: '¿Es posible ser beneficiario y agente digitalizador?',
+    text: [
+      'Esta es una de las preguntas frecuentes sobre el Kit Digital que más escuchamos. No, no es posible ser empresa beneficiaria y agente digitalizador.'
     ],
     includedIn: [
       'kit-digital'

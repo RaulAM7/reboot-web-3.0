@@ -22,7 +22,7 @@ export const I18N = {
     // { name: 'Partners', href: '/reboot-partners', current: false },
     { name: 'Equipo', href: '/equipo', current: false },
     { name: 'Contacto', href: '/contacto', current: false },
-    { name: 'Consultoría', href: '/consultoria', current: false }
+    { name: 'Kit Digital', href: '/kit-digital', current: false }
   ],
 
   home: {

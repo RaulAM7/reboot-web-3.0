@@ -1,31 +1,33 @@
 const kitDigital = {
   heading: {
-    titleBlue: 'Consultoría',
-    titleWhite: 'Digitalización PYMES',
+    titleBlue: 'Kit',
+    titleWhite: 'Digital',
     imgSrc: '/kit_digital_logo.jpg',
+    kitDigitalImageSVG: '/CONBANDERA_KITDIGITAL.svg',
     desc: [
-      '¿Estás buscando impulsar tu negocio en el mundo digital, pero no sabes por dónde empezar? Te brindamos las herramientas necesarias para tu transformación digital, con ayudas que pueden alcanzar hasta los 12.000€.  ',
-      'Enfócate en tu negocio, nosotros te apoyamos en la digitalización.'
+      'Inicia tu camino hacia la digitalización con el Kit Digital 2024, apoyado por los fondos “Next Generation EU".',
+      'Descubre cómo puedes conseguir hasta 12.000€ en ayudas para pymes y autónomos, equipándote con todas las herramientas necesarias para transformar digitalmente tu negocio.'
     ]
   },
   introduction: {
     titleBlue: 'Digitaliza',
     titleWhite: 'tu empresa',
     imgSrc: '/kit_digital_subheader.png',
+    kitDigitalImageSVG: '/CONBANDERA_KITDIGITAL.svg',
     text: [
       'Como <strong>agente digitalizador</strong>, Reboot Academy te ayuda a poner al día tu empresa gracias al programa <strong>KIT DIGITAL</strong>.',
-      'El <strong>Kit Digital</strong> es un programa de ayudas directas del Gobierno de España para la transformación Digital de PYMES, en el que se van a repartir más de 3.000 millones de euros en subvención directa, que tiene como principal objetivo apoyar la implantación de soluciones digitales disponibles en el mercado para conseguir un avance significativo en el nivel de madurez digital.',
-      'Las soluciones digitales que proporciona el Kit Digital están orientadas a las necesidades de las pequeñas empresas, microempresas y trabajadores autónomos, que pertenezcan a cualquier sector o tipología de negocio.'
+      'El Kit Digital es una iniciativa del Gobierno de España gestionada por <b>Red.es</b> que tiene como objetivo promover la digitalización de pequeñas empresas, microempresas y autónomos, con ayudas para la adopción de soluciones digitales que aumenten su competitividad y contribuir a modernizar el tejido productivo español.',
+      'El programa está dotado con un presupuesto de 3.067 millones de euros, financiado por la Unión Europea a través de los fondos <b>NextGenerationEU</b>, en el marco del Plan de Recuperación, Transformación y Resiliencia, la agenda España Digital 2025 y el Plan de Digitalización de Pymes 2021-2025, y tiene el objetivo de digitalizar a pymes y autónomos de todos los sectores productivos en todo el territorio nacional durante los próximos tres años.'
     ],
     bases: true,
     textButton: 'Consultar Bases'
   },
   services: {
-    title: 'Servicios',
+    title: 'Soluciones digitales',
     includes: 'Incluye',
     more: '+ Información',
     segmentTitle: '¿<span style="color:#36E0D6;">Quién</span> puede beneficiarse?',
-    segmentText: ['PYMES, micropymes y autónomos (de 1 a 2 empleados) según segmento.'],
+    segmentText: ['Si cumples con las condiciones establecidas en las bases de la convocatoria de la ayuda del Kit Digital, podrás disponer de un bono digital que te permitirá acceder a las soluciones de digitalización.', 'Las soluciones digitales que proporciona el Kit Digital están orientadas a las necesidades de las pequeñas empresas, microempresas y trabajadores autónomos, que pertenezcan a cualquier sector o tipología de negocio.', 'El importe máximo dependerá del tamaño de tu empresa.'],
     information: 'Solicitar información',
     segments: [
       {
@@ -46,8 +48,8 @@ const kitDigital = {
     ],
     services: [
       {
-        title: 'Kit Diseño Web',
-        category: 'Presencia en Internet',
+        title: 'Sitio Web y Presencia en Internet',
+        category: 'Sitio Web y Presencia básica en Internet',
         segments: [
           {
             title: 'Segmento I | 0 < 3 empleados',
@@ -65,7 +67,7 @@ const kitDigital = {
         description:
           'Expande la presencia de tu empresa en Internet a través de una web a tu medida.',
         including:
-          'Hosting, Diseño responsive, Web autogestionable, Posicionamiento básico, SEO básico',
+          'Dominio, Hosting, Diseño de la página web, Web responsive, Accesibilidad, Posicionamiento básico en internet (SEO básico), Autogestionable, Multidioma',
         more: [
           {
             heading: 'Dominio',
@@ -106,7 +108,7 @@ const kitDigital = {
         ]
       },
       {
-        title: 'Kit E-Commerce',
+        title: 'Comercio electrónico',
         category: 'Comercio electrónico',
         segments: [
           {
@@ -125,7 +127,7 @@ const kitDigital = {
         description:
           'Vende tus productos o servicios a través de la red desde tu propia tienda online.',
         including:
-          'Tienda online, Métodos de pago, Diseño responsive, Accesibilidad, Posicionamiento, SEO, Autogestionable, Formas de envío',
+          'Tienda online, Métodos de pago, Diseño responsive, Accesibilidad, Posicionamiento básico en internet (SEO básico), Autogestionable, Formas de envío',
         img: 'mdi-eye',
         more: [
           {
@@ -159,7 +161,7 @@ const kitDigital = {
         ]
       },
       {
-        title: 'Kit Factura electrónica',
+        title: 'Factura electrónica',
         category: 'Comercio electrónico',
         segments: [
           {
@@ -245,10 +247,7 @@ const kitDigital = {
       }
     ],
     logos: {
-      title:
-        'Programa Kit Digital cofinanciado por los fondos Next Generation (EU) del Mecanismo de Recuperación y Resiliencia',
-      logoImgGob: '/logotipos-institucionales.png',
-      logoImg: '/logotipos-institucionales-2.png'
+      logoImg: '/CONBANDERA_KITDIGITAL.svg'
     }
   }
 }

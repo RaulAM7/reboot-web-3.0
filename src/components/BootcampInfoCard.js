@@ -30,15 +30,13 @@ export default function BootcampInfoCard ({ isDigitalKit = false }) {
             Te ayudamos a escoger el Kit que más se ajuste a tus necesidades.
           </div>
           <div className="my-4 grow text-base md:text-2xl font-normal">
-            ¿Preparado/a para una transformación digital en tu negocio? Explora
-            las posibilidades que te ofrece el Kit Digital. Con una selección de
-            soluciones digitales diseñadas para adaptarse a tus necesidades y
-            objetivos, estamos aquí para ayudarte a dar ese salto tecnológico
-            que tu empresa necesita. Desde herramientas de marketing digital
-            hasta soluciones avanzadas de gestión empresarial, el Kit Digital te
-            brinda la oportunidad de adoptar tecnologías innovadoras y mejorar
-            la eficiencia de tu negocio. ¡Descubre las opciones disponibles y
-            elige el camino digital que catapultará tu empresa hacia el futuro!
+            ¿Estás preparado/a para una transformación digital en tu negocio?
+            Descubre las posibilidades que te ofrece el <b>Kit Digital</b>,
+            un programa financiado por los fondos europeos <b>“Next Generation EU”</b> dentro del Plan de Recuperación,
+            Transformación y Resiliencia. Esta iniciativa está diseñada para adaptarse a tus necesidades y objetivos,
+            proporcionando una selección de soluciones digitales que te ayudarán a dar ese salto tecnológico que tu empresa necesita.
+            El Kit Digital te brinda la oportunidad de adoptar tecnologías innovadoras, mejorando no solo la eficiencia operativa sino también la competitividad en el mercado.
+            Descubre las opciones disponibles y elige cómo catapultar tu empresa hacia el futuro digital.
           </div>
           <div className="mt-8 text-xl">
             <div>
