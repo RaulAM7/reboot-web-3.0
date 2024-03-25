@@ -31,19 +31,19 @@ const kitDigital = {
     information: 'Solicitar información',
     segments: [
       {
-        title: 'Segmento I | 0 < 3 empleados',
-        price: 'Límite de financiación hasta 2.000€',
-        logo: 'rocket-launch'
+        title: 'Segmento I | Pymes de entre 10 y menos de 50 empleados',
+        price: 'Límite de financiación hasta 12.000€',
+        logo: 'server-stack'
       },
       {
-        title: 'Segmento II | 3 < 9 empleados',
+        title: 'Segmento II | Pymes de entre 3 y menos de 10 empleados',
         price: 'Límite de financiación hasta 6.000€',
         logo: 'globe-alt'
       },
       {
-        title: 'Segmento III | 10 < 50 empleados',
-        price: 'Límite de financiación hasta 12.000€',
-        logo: 'server-stack'
+        title: 'Segmento III | Autónomos y pymes de menos de 3 empleados',
+        price: 'Límite de financiación hasta 2.000€',
+        logo: 'rocket-launch'
       }
     ],
     services: [
@@ -52,15 +52,15 @@ const kitDigital = {
         category: 'Sitio Web y Presencia básica en Internet',
         segments: [
           {
-            title: 'Segmento I | 0 < 3 empleados',
+            title: 'Segmento I | 10 < 50 empleados',
             price: 'Límite de financiación hasta 2.000€'
           },
           {
-            title: 'Segmento II | 3 < 9 empleados',
+            title: 'Segmento II | 3 < 10 empleados',
             price: 'Límite de financiación hasta 2.000€'
           },
           {
-            title: 'Segmento III | 10 < 50 empleados',
+            title: 'Segmento III | 0 < 3 empleados',
             price: 'Límite de financiación hasta 2.000€'
           }
         ],
@@ -112,15 +112,15 @@ const kitDigital = {
         category: 'Comercio electrónico',
         segments: [
           {
-            title: 'Segmento I | 0 < 3 empleados',
+            title: 'Segmento I | 10 < 50 empleados',
             price: 'Límite de financiación hasta 2.000€'
           },
           {
-            title: 'Segmento II | 3 < 9 empleados',
+            title: 'Segmento II | 3 < 10 empleados',
             price: 'Límite de financiación hasta 2.000€'
           },
           {
-            title: 'Segmento III | 10 < 50 empleados',
+            title: 'Segmento III | 0 < 3 empleados',
             price: 'Límite de financiación hasta 2.000€'
           }
         ],
@@ -165,15 +165,15 @@ const kitDigital = {
         category: 'Comercio electrónico',
         segments: [
           {
-            title: 'Segmento I | 0 < 3 clientes (incluye 1 usuario)',
-            price: 'Límite de financiación hasta 1.000€'
-          },
-          {
-            title: 'Segmento II | 3 < 9 clientes (incluye 3 usuarios)',
+            title: 'Segmento I | 10 < 50 empleados',
             price: 'Límite de financiación hasta 2.000€'
           },
           {
-            title: 'Segmento III | 10 < 50 clientes (incluye 3 usuarios)',
+            title: 'Segmento II | 3 < 10 empleados',
+            price: 'Límite de financiación hasta 2.000€'
+          },
+          {
+            title: 'Segmento III | 0 < 3 empleados',
             price: 'Límite de financiación hasta 2.000€'
           }
         ],
