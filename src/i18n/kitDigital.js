@@ -5,7 +5,7 @@ const kitDigital = {
     imgSrc: '/kit_digital_logo.jpg',
     kitDigitalImageSVG: '/CONBANDERA_KITDIGITAL.svg',
     desc: [
-      'Inicia tu camino hacia la digitalización con el Kit Digital 2024, apoyado por los fondos “Next Generation EU".',
+      'Inicia tu camino hacia la digitalización con el Kit Digital 2024, apoyado por los fondos “Next Generation EU". ',
       'Descubre cómo puedes conseguir hasta 12.000€ en ayudas para pymes y autónomos, equipándote con todas las herramientas necesarias para transformar digitalmente tu negocio.'
     ]
   },
