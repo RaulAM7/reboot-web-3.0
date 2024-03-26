@@ -1,12 +1,19 @@
 'use client'
+import { useState } from 'react'
 import { I18N } from '@/i18n'
 import CookiesSection from './CookiesSection'
 import CookiesTable from './CookiesTable'
+import CookieConsent from '@/components/CookieConsent'
 import Button from '@/components/Button'
 import NavBar from '@/components/NavBar'
 
 function Cookies () {
   const cookies = I18N.legal.cookies
+  const [displayConsent, setDisplayConsent] = useState(false)
+
+  const handleClick = () => {
+    setDisplayConsent(true)
+  }
 
   return (
     <>
@@ -25,7 +32,12 @@ function Cookies () {
           <CookiesTable cookieTypes={cookies.cookies} />
         </section>
 
-        <Button className="mb-8" text="Gestionar Cookies"></Button>
+        <Button
+          className="mb-8"
+          text="Gestionar Cookies"
+          handleClick={handleClick}
+        />
+       { displayConsent && <CookieConsent display={displayConsent} setDisplay={setDisplayConsent} />}
       </div>
     </>
   )

@@ -56,8 +56,16 @@ const legal = {
         texts: [
           '<strong>¿Qué son las cookies y para qué las usamos?</strong>',
           'Una cookie o galleta informática es un pequeño archivo de información que se guarda en su navegador cada vez que visita nuestra página web.',
-          'La utilidad de las cookies es guardar el historial de su actividad en nuestra página web, de manera que, cuando la visite nuevamente, ésta pueda identificarle y configurar el contenido de la misma en base a sus hábitos de navegación, identidad y preferencias.',
-          'Una cookie es inofensiva, no contiene código malicioso o malintencionado (ej. virus, troyanos, gusanos, etc.) que pueda dañar su terminal (ordenador, smartphone, tableta, etc.), pero sí tiene cierto impacto sobre su derecho a la protección de sus datos, pues recoge determinada información concerniente a su persona (hábitos de navegación, identidad, preferencias, etc.).',
+          'En principio, una cookie es inofensiva: no contiene virus, troyanos, gusanos, etc. que puedan dañar tu terminal, pero sí tiene cierto impacto sobre tu derecho a la protección de tus datos personales, pues recoge determinada información concerniente a tu persona (hábitos de navegación, identidad, preferencias, etc.).',
+          'Es por ello que, en base a lo establecido en la normativa aplicable (LSSI y normativa vigente de protección de datos personales), la activación de determinados tipos de cookies necesitará de tu autorización previa.',
+          'Antes de ello, te daremos alguna información adicional que te ayudará a una mejor toma de decisiones al respecto:',
+          '1. Las cookies pueden ser de varios tipos en función de su finalidad:',
+          '- Las cookies técnicas son necesarias para que nuestra página web pueda funcionar, no necesitan de tu autorización y son las únicas que tenemos activadas por defecto.',
+          '- El resto de cookies sirven para mejorar nuestra página, para personalizarla en base a tus preferencias, o para poder mostrarte publicidad ajustada a tus búsquedas, gustos e intereses personales. Puedes aceptar todas estas cookies pulsando el botón "Aceptar Cookies" o configurarlas o rechazar su uso clicando en el apartado "Configurar Cookies".',
+          '2. Algunas cookies son nuestras (las denominaremos cookies propias) y otras pertenecen a empresas externas que prestan servicios para nuestra página web (las denominaremos cookies de terceros: un ejemplo podrían ser las cookies de proveedores externos como Google). En este sentido, es importante que sepas que algunos de dichos proveedores externos pueden estar ubicados fuera de España. A nivel mundial, no todos los países tienen un mismo nivel de protección de datos, existiendo algunos países más seguros que otros (por ejemplo, la Unión Europea es un entorno seguro para tus datos). Nuestra política es recurrir a proveedores confiables que, con independencia de que se encuentren o no ubicados en la Unión Europea, hayan adoptado las garantías adecuadas para la protección de tu información personal. No obstante, en el apartado denominado ¿QUÉ TIPO DE COOKIES SE UTILIZAN ACTUALMENTE EN NUESTRA PÁGINA WEB?, puedes consultar las distintas Políticas de privacidad y protección de datos de cada uno de los referidos proveedores externos, a fin de tomar una decisión consciente sobre la activación o no de las cookies de terceros que utiliza nuestra página web.',
+          '3. Finalmente, indicarte que, en función del plazo de tiempo que permanecen activas, las cookies pueden ser de dos tipos:',
+          '- Cookies de sesión: expiran automáticamente cuando terminas la sesión en tu ordenador, “smartphone” o tableta. Suelen emplearse para conservar la información necesaria mientras se te presta un servicio en una sola ocasión.',
+          '- Cookies persistentes: permanecen almacenadas en tu ordenador, “smartphone” o tableta durante un periodo determinado, que puede variar desde unos minutos hasta varios años.',
           '<strong>¿Qué información guarda una cookie?</strong>',
           'Las cookies no suelen recoger categorías especiales de datos personales (datos sensibles). Los datos que guardan son de carácter técnico, preferencias personales, personalización de contenidos, etc.'
         ]
@@ -67,23 +75,38 @@ const legal = {
         texts: [
           'Con carácter general, existen cinco tipos de cookies:',
           '<strong>Cookies técnicas:</strong>',
-          'Son las cookies más básicas. Permiten al usuario la navegación a través de una página web, plataforma o aplicación y la utilización de las diferentes opciones o servicios que en ella existan como, por ejemplo, controlar el tráfico y la comunicación de datos, identificar la sesión, acceder a partes de acceso restringido, recordar los elementos que integran un pedido, realizar el proceso de compra de un pedido, realizar la solicitud de inscripción o participación en un evento, utilizar elementos de seguridad durante la navegación, almacenar contenidos para la difusión de videos o sonido o compartir contenidos a través de redes sociales.',
-          '<strong>Cookies de personalización:</strong>',
-          'Son aquéllas que permiten al usuario acceder al servicio con algunas características de carácter general predefinidas en función de una serie de criterios en el terminal del usuario como por ejemplo serian el idioma, el tipo de navegador a través del cual accede al servicio, la configuración regional desde donde accede al servicio, etc.',
+          'Las cookies técnicas son estrictamente necesarias para que nuestra página web funcione y puedas navegar por la misma. Este tipo de cookies son las que, por ejemplo, nos permiten identificarte, darte acceso a determinadas partes restringidas de la página si fuese necesario, o recordar diferentes opciones o servicios ya seleccionados por ti, como tus preferencias de privacidad. Por ello, están activadas por defecto, no siendo necesaria tu autorización al respecto.',
+          'A través de la configuración de tu navegador, puedes bloquear o alertar de la presencia de este tipo de cookies, si bien dicho bloqueo afectará al correcto funcionamiento de las distintas funcionalidades de nuestra página web.',
           '<strong>Cookies de análisis:</strong>',
-          'Son aquéllas que permiten al responsable de las mismas, el seguimiento y análisis del comportamiento de los usuarios de los sitios web a los que están vinculadas. La información recogida mediante este tipo de cookies se utiliza en la medición de la actividad de los sitios web, aplicación o plataforma y para la elaboración de perfiles de navegación de los usuarios de dichos sitios, aplicaciones y plataformas, con el fin de introducir mejoras en función del análisis de los datos de uso que hacen los usuarios del servicio.',
+          'Las cookies de análisis nos permiten estudiar la navegación de los usuarios de nuestra página web en general (por ejemplo, qué secciones de la página son las más visitadas, qué servicios se usan más y si funcionan correctamente, etc.).',
+          'A partir de la información estadística sobre la navegación en nuestra página web, podemos mejorar tanto el propio funcionamiento de la página como los distintos servicios que ofrece. Por tanto, estas cookies no tienen una finalidad publicitaria, sino que únicamente sirven para que nuestra página web funcione mejor, adaptándose a nuestros usuarios en general. Activándolas contribuirás a dicha mejora continua.',
+          '<strong>Puedes activar o desactivar estas cookies marcando la casilla correspondiente, estando desactivadas por defecto.</strong>',
+          '<strong>Cookies de personalización:</strong>',
+          'Las cookies de funcionalidad nos permiten recordar tus preferencias, para personalizar a tu medida determinadas características y opciones generales de nuestra página web, cada vez que accedas a la misma (por ejemplo, el idioma en que se te presenta la información, las secciones marcadas como favoritas, tu tipo de navegador, etc.).',
+          'Por tanto, este tipo de cookies no tienen una finalidad publicitaria, sino que activándolas mejorarás la funcionalidad de la página web (por ejemplo, adaptándose a tu tipo de navegador) y la personalización de la misma en base a tus preferencias (por ejemplo, presentando la información en el idioma que hayas escogido en anteriores ocasiones), lo cual contribuirá a la facilidad, usabilidad y comodidad de nuestra página durante tu navegación',
+          'Son aquéllas que permiten al usuario acceder al servicio con algunas características de carácter general predefinidas en función de una serie de criterios en el terminal del usuario como por ejemplo serian el idioma, el tipo de navegador a través del cual accede al servicio, la configuración regional desde donde accede al servicio, etc.',
+          '<strong>Puedes activar o desactivar estas cookies marcando la casilla correspondiente, estando desactivadas por defecto.</strong>',
           '<strong>Cookies publicitarias:</strong>',
-          'Son aquéllas que permiten la gestión, de la forma más eficaz posible, de los espacios publicitarios que, en su caso, el responsable haya incluido en una página web, aplicación o plataforma desde la que presta el servicio solicitado en base a criterios como el contenido editado o la frecuencia en la que se muestran los anuncios.',
+          'Las cookies de publicidad nos permiten la gestión de los espacios publicitarios incluidos en nuestra página web en base a criterios como el contenido mostrado o la frecuencia en la que se muestran los anuncios.',
+          'Así por ejemplo, si se te ha mostrado varias veces un mismo anuncio en nuestra página web, y no has mostrado un interés personal haciendo clic sobre él, este no volverá a aparecer. En resumen, activando este tipo de cookies, la publicidad mostrada en nuestra página web será más útil y diversa, y menos repetitiva.',
+          '<strong>Puedes activar o desactivar estas cookies marcando la casilla correspondiente, estando desactivadas por defecto.</strong>',
           '<strong>Cookies de publicidad comportamental:</strong>',
-          'Son aquéllas que permiten la gestión, de la forma más eficaz posible, de los espacios publicitarios que, en su caso, el responsable haya incluido en una página web, aplicación o plataforma desde la que presta el servicio solicitado. Estas cookies almacenan información del comportamiento de los usuarios obtenida a través de la observación continuada de sus hábitos de navegación, lo que permite desarrollar un perfil específico para mostrar publicidad en función del mismo.',
+          'Las cookies de publicidad comportamental nos permiten obtener información basada en la observación de tus hábitos y comportamientos de navegación en la web, a fin de poder mostrarte contenidos publicitarios que se ajusten mejor a tus gustos e intereses personales.',
+          'Para que lo entiendas de manera muy sencilla, te pondremos un ejemplo ficticio: si tus últimas búsquedas en la web estuviesen relacionadas con literatura de suspense, te mostraríamos publicidad sobre libros de suspense.',
+          'Por tanto, activando este tipo de cookies, la publicidad que te mostremos en nuestra página web no será genérica, sino que estará orientada a tus búsquedas, gustos e intereses, ajustándose por tanto exclusivamente a ti.',
+          '<strong>Puedes activar o desactivar estas cookies marcando la casilla correspondiente, estando desactivadas por defecto.</strong>',
           '<strong>¿Qué son las cookies propias y las de terceros?</strong>',
           [
             '<strong>Cookies propias:</strong> Las cookies propias son aquellas que se generan y gestionan por el propio responsable que presta el servicio solicitado por el usuario.',
             '<strong>Cookies de terceros:</strong> Son aquellas que se generan por otras entidades distintas al propio responsable (servicios o proveedores externos, como por ejemplo Google).'
           ],
           '<strong>¿Qué puedo hacer con las cookies?</strong>',
-          'Las cookies pueden ser borradas, aceptadas o bloqueadas, según desee, para esto sólo debe configurar convenientemente el navegador web.',
-          'En cualquier momento, puede impedir la instalación de cookies (bloqueo) en su equipo mediante la opción correspondiente de su navegador, pero en dicho caso no podremos asegurarle el correcto funcionamiento de las distintas funcionalidades de nuestra página web.',
+          '-Cuando accedes por primera vez a nuestra página web, se te muestra una ventana en la que te informamos que las cookies pueden ser de varios tipos:',
+          '- Las cookies técnicas son necesarias para que nuestra página web pueda funcionar, no necesitan de tu autorización y son las únicas que tenemos activadas por defecto.',
+          '- El resto de cookies sirven para mejorar nuestra página, para personalizarla en base a tus preferencias, o para poder mostrarte publicidad ajustada a tus búsquedas, gustos e intereses personales.Puedes aceptar todas estas cookies pulsando el botón ACEPTAR, rechazarlas pulsando el botón RECHAZAR o configurarlas clicando en el apartado CONFIGURACIÓN DE COOKIES.',
+          'Informarte también que, una vez que hayas activado cualquier tipo de cookies, tienes la posibilidad de desactivarlas en el momento que desees, con el simple paso de desmarcar la casilla correspondiente en el apartado CONFIGURACIÓN DE COOKIES de nuestra página web. Siempre será tan sencillo para ti activar nuestras cookies propias como desactivarlas.',
+          'Recordarte asimismo que, a través de la configuración de tu navegador, puedes bloquear o alertar de la presencia de cookies, si bien dicho bloqueo puede afectar al correcto funcionamiento de las distintas funcionalidades de nuestra página web en el caso de las cookies técnicas necesarias.',
+          'Por último, indicarte que, si activas cookies de terceros (empresas externas que prestan servicios para nuestra página web) y posteriormente deseas desactivarlas, podrás hacerlo de dos formas: usando las herramientas de desactivación de cookies de tu navegador o a través de los propios sistemas habilitados por dichos proveedores externos.',
           'A continuación, le facilitamos los enlaces para la gestión y bloqueo de cookies dependiendo del navegador que utilice:',
           [
             '<strong>Internet Explorer: </strong>http://windows.microsoft.com/es-xl/internet-explorer/delete-manage-cookies#ie=ie-10',
@@ -195,15 +218,15 @@ const legal = {
       {
         title: '¿Quienes somos?',
         texts: [
-          '•  Nuestra denominación: Reboot Academy SL',
-          '•  Nuestro CIF / NIF: B-76355965',
-          '•  Nuestra actividad principal: Formación no reglada a empresas y consumidores. Servicios de consultoría y desarrollo técnico. Prestación de servicios de aprendizaje a distancia online a través de una plataforma digital. ',
-          '•  Nuestra dirección: Avda. Rafael Cabrera 1, 3B CP: 35001 Las Palmas de Gran Canaria, Canarias.',
-          '•  Nuestro teléfono de contacto: 722 777 505',
-          '•  Nuestra dirección de correo electrónico de contacto:  hi@reboot.academy ',
-          '•  Nuestra página web: reboot.academy',
+          '•  Nuestra denominación: REBOOT ACADEMY, S.L.',
+          '•  Nuestro CIF / NIF: B76355965',
+          '•  Nuestra actividad principal: I+D+I,  Formación no reglada, consultoría y desarrollo.',
+          '•  Nuestra dirección: C/ LUIS MOROTE, Nº6, 1º, OFIC. 8, CP 35007, LAS PALMAS DE GRAN CANARIA (Las Palmas)',
+          '•  Nuestro teléfono de contacto: 610.00.70.91 / 622.45.02.93 / 685.81.06.90',
+          '•  Nuestra dirección de correo electrónico de contacto:  nisa@reboot.academy ',
+          '•  Nuestra página web: www.reboot.academy',
           '•  Para su confianza y seguridad, le informamos que somos una entidad inscrita en el Registro Mercantil de Las Palmas de Gran Canaria el 1 de Octubre de 2019, Tomo 2226, Libro 0, Folio 80, Sección 8, Hoja GC 56076.',
-          '•  Dirección de contacto de nuestro Delegado de Protección de Datos: ilopez@grupoaudidat.com',
+          // '•  Dirección de contacto de nuestro Delegado de Protección de Datos: ilopez@grupoaudidat.com',
           'Estamos a su disposición, no dude en contactar con nosotros.'
         ]
       },
@@ -211,7 +234,7 @@ const legal = {
         title: '¿Para qué vamos a usar sus datos?',
         texts: [
           'Con carácter general, sus datos personales serán usados para poder relacionarnos con usted y poder prestarle nuestros servicios.',
-          'Asimismo, también pueden ser usados para otras actividades, como enviarle publicidad o promocionar nuestras actividades, previo consentimiento por su parte.'
+          'Asimismo, también pueden ser usados para otras actividades, como enviarle publicidad o promocionar nuestras actividades.'
         ]
       },
       {
@@ -350,7 +373,7 @@ const legal = {
             text: ['']
           },
           {
-            title: 'Desistimiento y renunca de contratos',
+            title: 'Desistimiento y renuncia de contratos',
             text: ['']
           },
           {

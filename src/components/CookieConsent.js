@@ -8,8 +8,8 @@ import { Transition } from '@headlessui/react'
 import Button from './Button'
 import { I18N } from '@/i18n'
 
-export default function CookieConsent () {
-  const [showConsent, setShowConsent] = useState(false)
+export default function CookieConsent ({ display = false, setDisplay }) {
+  const [showConsent, setShowConsent] = useState(display)
   const [showConfiguration, setShowConfiguration] = useState(false)
   const [selected, setSelected] = useState(false)
   const { title, texts, settings } = I18N.legal.cookies.banner
@@ -25,11 +25,13 @@ export default function CookieConsent () {
       })
     }
     setShowConsent(false)
+    setDisplay(false)
   }
 
   const rejectCookies = () => {
     setCookie('cookieConsent', 'false', { maxAge: 60 * 60 * 24 * 365 })
     setShowConsent(false)
+    setDisplay(false)
   }
 
   const Information = () => {
@@ -88,7 +90,7 @@ export default function CookieConsent () {
       leaveTo="opacity-0"
     >
       <div
-        className={`fixed z-50 bottom-0 p-5 mx-auto inset-x-0 w-full bg-white border border-opacity-50 border-black shadow-xl  ${showConsent ? '' : 'hidden'}`}
+        className={`fixed z-50 bottom-0 p-5 mx-auto inset-x-0 w-full bg-white border border-opacity-50 border-black shadow-xl text-black ${showConsent ? '' : 'hidden'}`}
       >
         <h1 className='font-bold text-lg mb-4'>{ title }</h1>
         { showConfiguration
