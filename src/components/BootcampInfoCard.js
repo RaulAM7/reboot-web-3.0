@@ -33,8 +33,7 @@ export default function BootcampInfoCard ({ isDigitalKit = false }) {
             ¿Estás preparado/a para una transformación digital en tu negocio?
             Descubre las posibilidades que te ofrece el <b>Kit Digital</b>,
             un programa financiado por los fondos europeos <b>“Next Generation EU”</b> dentro del Plan de Recuperación,
-            Transformación y Resiliencia. Esta iniciativa está diseñada para adaptarse a tus necesidades y objetivos,
-            proporcionando una selección de soluciones digitales que te ayudarán a dar ese salto tecnológico que tu empresa necesita.
+            Transformación y Resiliencia.
             El Kit Digital te brinda la oportunidad de adoptar tecnologías innovadoras, mejorando no solo la eficiencia operativa sino también la competitividad en el mercado.
             Descubre las opciones disponibles y elige cómo catapultar tu empresa hacia el futuro digital.
           </div>

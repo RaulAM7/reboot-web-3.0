@@ -16,7 +16,7 @@ const kitDigital = {
     kitDigitalImageSVG: '/CONBANDERA_KITDIGITAL.svg',
     text: [
       'Como <strong>agente digitalizador</strong>, Reboot Academy te ayuda a poner al día tu empresa gracias al programa <strong>KIT DIGITAL</strong>.',
-      'El Kit Digital es una iniciativa del Gobierno de España gestionada por <b>Red.es</b> que tiene como objetivo promover la digitalización de pequeñas empresas, microempresas y autónomos, con ayudas para la adopción de soluciones digitales que aumenten su competitividad y contribuir a modernizar el tejido productivo español.',
+      'El Kit Digital es una iniciativa del Gobierno de España gestionada por <b><a href="https://www.red.es/es" style="text-decoration: underline" target="_blank">Red.es</a></b> que tiene como objetivo promover la digitalización de pequeñas empresas, microempresas y autónomos, con ayudas para la adopción de soluciones digitales que aumenten su competitividad y contribuir a modernizar el tejido productivo español.',
       'El programa está dotado con un presupuesto de 3.067 millones de euros, financiado por la Unión Europea a través de los fondos <b>NextGenerationEU</b>, en el marco del Plan de Recuperación, Transformación y Resiliencia, la agenda España Digital 2025 y el Plan de Digitalización de Pymes 2021-2025, y tiene el objetivo de digitalizar a pymes y autónomos de todos los sectores productivos en todo el territorio nacional durante los próximos tres años.'
     ],
     bases: true,
@@ -48,22 +48,23 @@ const kitDigital = {
     ],
     services: [
       {
-        title: 'Kit Diseño Web',
+        title: 'Sitio Web y Presencia en Internet',
         category: 'Sitio Web y Presencia básica en Internet',
         segments: [
           {
             title: 'Segmento I | 10 < 50 empleados',
-            price: 'Límite de financiación hasta 2.000€'
+            price: 'Límite de precio hasta 2.000€'
           },
           {
             title: 'Segmento II | 3 < 10 empleados',
-            price: 'Límite de financiación hasta 2.000€'
+            price: 'Límite de precio hasta 2.000€'
           },
           {
             title: 'Segmento III | 0 < 3 empleados',
-            price: 'Límite de financiación hasta 2.000€'
+            price: 'Límite de precio hasta 2.000€'
           }
         ],
+        duration: 'Durante un plazo de 12 meses desde el comienzo de la implantación.',
         description:
           'Expande la presencia de tu empresa en Internet a través de una web a tu medida.',
         including:
@@ -108,20 +109,21 @@ const kitDigital = {
         ]
       },
       {
-        title: 'Kit Comercio electrónico',
+        title: 'Comercio electrónico',
         category: 'Comercio electrónico',
+        duration: 'Durante un plazo de 12 meses desde el comienzo de la implantación.',
         segments: [
           {
             title: 'Segmento I | 10 < 50 empleados',
-            price: 'Límite de financiación hasta 2.000€'
+            price: 'Límite de precio hasta 2.000€'
           },
           {
             title: 'Segmento II | 3 < 10 empleados',
-            price: 'Límite de financiación hasta 2.000€'
+            price: 'Límite de precio hasta 2.000€'
           },
           {
             title: 'Segmento III | 0 < 3 empleados',
-            price: 'Límite de financiación hasta 2.000€'
+            price: 'Límite de precio hasta 2.000€'
           }
         ],
         description:
@@ -161,20 +163,21 @@ const kitDigital = {
         ]
       },
       {
-        title: 'Kit Factura electrónica',
-        category: 'Comercio electrónico',
+        title: 'Factura electrónica',
+        category: 'Factura electrónica',
+        duration: 'Durante un plazo de 12 meses desde el comienzo de la implantación.',
         segments: [
           {
             title: 'Segmento I | 10 < 50 empleados (incluye 3 usuario)',
-            price: 'Límite de financiación hasta 2.000€'
+            price: 'Límite de precio hasta 2.000€'
           },
           {
             title: 'Segmento II | 3 < 10 empleados (incluye 3 usuario)',
-            price: 'Límite de financiación hasta 2.000€'
+            price: 'Límite de precio hasta 2.000€'
           },
           {
             title: 'Segmento III | 0 < 3 empleados (incluye 1 usuario)',
-            price: 'Límite de financiación hasta 1.000€'
+            price: 'Límite de precio hasta 1.000€'
           }
         ],
         description:

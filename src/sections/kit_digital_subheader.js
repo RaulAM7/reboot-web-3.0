@@ -6,7 +6,7 @@ import Button from '@/components/Button'
 import Heading from '@/components/Heading'
 
 export default function KitDigitalSubHeader () {
-  const { text, imgSrc, titleBlue, titleWhite, kitDigitalImageSVG } = I18N.kitDigital.introduction
+  const { text, imgSrc, titleBlue, titleWhite } = I18N.kitDigital.introduction
 
   return (
     <>
@@ -33,13 +33,6 @@ export default function KitDigitalSubHeader () {
                       dangerouslySetInnerHTML={{ __html: t }}
                     ></p>
                   ))}
-              </div>
-              <div>
-                <img
-                  src={kitDigitalImageSVG}
-                  alt="Logos Institucionales"
-                  className="w-full h-full"
-                />
               </div>
               <div className="mt-8">
                 <div className="mt-4 sm:mt-0">

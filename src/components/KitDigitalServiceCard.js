@@ -23,6 +23,7 @@ export default function KitDigitalServiceCard ({ service }) {
         className={'my-4 text-xl underline text-primary font-semibold md:text-2xl flex flex-stretch'}
         moreInfo={service.more}
         segments={service.segments}
+        duration={service.duration}
       />
       <div>
         {/* Here, reusing the HiringButton for the Digital Kit */}

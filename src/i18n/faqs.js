@@ -473,6 +473,16 @@ const faqs = [
     category: 'Kit Digital'
   },
   {
+    title: '¿Quiénes puedesn ser benficiaros del Kit Digital?',
+    text: [
+      'La ayuda Kit Digital va dirigida a pequeñas empresas, microempresas y trabajadores autónomos de cualquier sector que quieran o necesiten unirse al cambio digital para mejorar y agilizar las tareas diarias de su empresa.'
+    ],
+    includedIn: [
+      'kit-digital'
+    ],
+    category: 'Kit Digital'
+  },
+  {
     title: '¿Puedo contratar varias soluciones de digitalización?',
     text: [
       'Sí, una vez concedida la ayuda del Kit Digital, la empresa beneficiaria tiene 6 meses para gastarla en hasta 5 servicios de 1 año de duración. La idea del programa es financiar varias soluciones digitales, siempre que no superen el importe máximo de la ayuda.'

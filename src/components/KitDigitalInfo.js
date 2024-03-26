@@ -5,7 +5,7 @@ import { useState } from 'react'
 
 /* import { I18N } from '@/i18n' */
 
-export default function KitDigitalInfo ({ text, className, moreInfo, title, segments }) {
+export default function KitDigitalInfo ({ text, className, moreInfo, title, segments, duration }) {
   const [showModal, setShowModal] = useState(false)
   // Close form when clicking outside
   const hideModal = (e) => {
@@ -54,6 +54,9 @@ export default function KitDigitalInfo ({ text, className, moreInfo, title, segm
                     <p className="text-gray-900 text-2xl ls:text-lg">{m.text}</p>
                   </div>
                 ))}
+                <div className='text-gray-900 border-b border-gray-900/10 pb-2 pt-2'></div>
+                <h1 className="text-black font-extrabold text-2xl md:text-5xl pb-2 pt-4">Meses de servicio</h1>
+                <h1 className='text-black text-2xl'>{duration}</h1>
               </div>
             </div>
           </div>
