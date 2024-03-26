@@ -27,21 +27,21 @@ const kitDigital = {
     includes: 'Incluye',
     more: '+ Información',
     segmentTitle: '¿<span style="color:#36E0D6;">Quién</span> puede beneficiarse?',
-    segmentText: ['Si cumples con las condiciones establecidas en las bases de la convocatoria de la ayuda del Kit Digital, podrás disponer de un bono digital que te permitirá acceder a las soluciones de digitalización.', 'Las soluciones digitales que proporciona el Kit Digital están orientadas a las necesidades de las pequeñas empresas, microempresas y trabajadores autónomos, que pertenezcan a cualquier sector o tipología de negocio.', 'El importe máximo dependerá del tamaño de tu empresa.'],
+    segmentText: ['Si cumples con las condiciones establecidas en las bases de la convocatoria de la ayuda del Kit Digital, podrás disponer de un bono digital que te permitirá acceder a las soluciones de digitalización.', 'Las soluciones digitales que proporciona el Kit Digital están orientadas a las necesidades de las pequeñas empresas, microempresas y trabajadores autónomos (pertenecientes al Segmento III), que pertenezcan a cualquier sector o tipología de negocio.', 'El importe máximo dependerá del tamaño de tu empresa.'],
     information: 'Solicitar información',
     segments: [
       {
-        title: 'Segmento I | Pymes de entre 10 y menos de 50 empleados',
+        title: 'Segmento I | 10 < 50 empleados',
         price: 'Límite de financiación hasta 12.000€',
         logo: 'server-stack'
       },
       {
-        title: 'Segmento II | Pymes de entre 3 y menos de 10 empleados',
+        title: 'Segmento II | 3 < 10 empleados',
         price: 'Límite de financiación hasta 6.000€',
         logo: 'globe-alt'
       },
       {
-        title: 'Segmento III | Autónomos y pymes de menos de 3 empleados',
+        title: 'Segmento III | 0 < 3 empleados',
         price: 'Límite de financiación hasta 2.000€',
         logo: 'rocket-launch'
       }
