@@ -473,7 +473,7 @@ const faqs = [
     category: 'Kit Digital'
   },
   {
-    title: '¿Quiénes puedesn ser benficiaros del Kit Digital?',
+    title: '¿Quiénes pueden ser benficiaros del Kit Digital?',
     text: [
       'La ayuda Kit Digital va dirigida a pequeñas empresas, microempresas y trabajadores autónomos de cualquier sector que quieran o necesiten unirse al cambio digital para mejorar y agilizar las tareas diarias de su empresa.'
     ],

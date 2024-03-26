@@ -68,7 +68,7 @@ const kitDigital = {
         description:
           'Expande la presencia de tu empresa en Internet a través de una web a tu medida.',
         including:
-          'Dominio, Hosting, Diseño de la página web, Web responsive, Accesibilidad, Posicionamiento básico en internet (SEO básico), Autogestionable, Multidioma',
+          'Dominio, Hosting, Diseño de la página web, Web responsive, Accesibilidad, Posicionamiento básico en internet (SEO), Autogestionable, Multidioma',
         more: [
           {
             heading: 'Dominio',
@@ -129,7 +129,7 @@ const kitDigital = {
         description:
           'Vende tus productos o servicios a través de la red desde tu propia tienda online.',
         including:
-          'Tienda online, Métodos de pago, Diseño responsive, Accesibilidad, Posicionamiento básico en internet (SEO básico), Autogestionable, Formas de envío',
+          'Tienda online, Métodos de pago, Diseño responsive, Accesibilidad, Posicionamiento básico en internet (SEO), Autogestionable, Formas de envío',
         img: 'mdi-eye',
         more: [
           {
