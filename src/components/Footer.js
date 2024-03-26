@@ -4,9 +4,17 @@ import { v4 as id } from 'uuid'
 import Image from 'next/image'
 import Link from 'next/link'
 import { I18N } from '@/i18n'
+import { useState } from 'react'
+import CookieConsent from '@/components/CookieConsent'
+import Button from './Button'
 
 export default function Footer () {
   const logosCss = 'h-[50px]'
+  const [displayConsent, setDisplayConsent] = useState(false)
+
+  const handleClick = () => {
+    setDisplayConsent(true)
+  }
 
   return (
     <footer className="bg-[#000] text-white">
@@ -20,7 +28,6 @@ export default function Footer () {
             alt="Reboot Academy Logo"
             width="200"
           />
-          {/* <Button className="max-md:mt-4 max-md:mx-4" text="Suscribete a Newsletter" /> */}
         </div>
       </div>
 
@@ -119,9 +126,6 @@ export default function Footer () {
         <div className='md:border-b  border-gray-600 grow'>
           <div className='py-6 md:px-10 max-md:ml-4'>
             <div className='font-bold pb-4'>&copy; {I18N.footer.copyright.title}</div>
-            <Link href={'/legal/secure_data'} key={id()} className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'>
-              {I18N.footer.copyright.datosSeguros}
-            </Link>
             <Link href={'/legal/cookies'} key={id()} className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'>
               Politica de Cookies
             </Link>
@@ -133,6 +137,10 @@ export default function Footer () {
             </Link>
           </div>
         </div>
+      </div>
+
+      <div className="flex justify-center">
+        <Button handleClick={handleClick} text="Gestionar Cookies" />
       </div>
 
       {/* COLLABORATORS */}
@@ -182,6 +190,7 @@ export default function Footer () {
           </a>
         </div>
       </div>
+      {displayConsent && <CookieConsent display={displayConsent} setDisplay={ setDisplayConsent } />}
     </footer >
   )
 }

@@ -6,7 +6,7 @@ import Heading from '@/components/Heading'
 
 import { I18N } from '@/i18n'
 
-function Cookies () {
+function Transparency () {
   const transparency = I18N.legal.transparency
   const logo = transparency.logo
 
@@ -89,4 +89,4 @@ function Cookies () {
   )
 }
 
-export default Cookies
+export default Transparency

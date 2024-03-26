@@ -203,7 +203,7 @@ const legal = {
           '•  Nuestra dirección de correo electrónico de contacto:  hi@reboot.academy ',
           '•  Nuestra página web: reboot.academy',
           '•  Para su confianza y seguridad, le informamos que somos una entidad inscrita en el Registro Mercantil de Las Palmas de Gran Canaria el 1 de Octubre de 2019, Tomo 2226, Libro 0, Folio 80, Sección 8, Hoja GC 56076.',
-          '•  Dirección de contacto de nuestro Delegado de Protección de Datos: ilopez@grupoaudidat.com',
+          // '•  Dirección de contacto de nuestro Delegado de Protección de Datos: ilopez@grupoaudidat.com',
           'Estamos a su disposición, no dude en contactar con nosotros.'
         ]
       },
@@ -350,7 +350,7 @@ const legal = {
             text: ['']
           },
           {
-            title: 'Desistimiento y renunca de contratos',
+            title: 'Desistimiento y renuncia de contratos',
             text: ['']
           },
           {
