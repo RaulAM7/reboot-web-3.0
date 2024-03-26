@@ -195,13 +195,13 @@ const legal = {
       {
         title: '¿Quienes somos?',
         texts: [
-          '•  Nuestra denominación: Reboot Academy SL',
-          '•  Nuestro CIF / NIF: B-76355965',
-          '•  Nuestra actividad principal: Formación no reglada a empresas y consumidores. Servicios de consultoría y desarrollo técnico. Prestación de servicios de aprendizaje a distancia online a través de una plataforma digital. ',
-          '•  Nuestra dirección: Avda. Rafael Cabrera 1, 3B CP: 35001 Las Palmas de Gran Canaria, Canarias.',
-          '•  Nuestro teléfono de contacto: 722 777 505',
-          '•  Nuestra dirección de correo electrónico de contacto:  hi@reboot.academy ',
-          '•  Nuestra página web: reboot.academy',
+          '•  Nuestra denominación: REBOOT ACADEMY, S.L.',
+          '•  Nuestro CIF / NIF: B76355965',
+          '•  Nuestra actividad principal: I+D+I,  Formación no reglada, consultoría y desarrollo.',
+          '•  Nuestra dirección: C/ LUIS MOROTE, Nº6, 1º, OFIC. 8, CP 35007, LAS PALMAS DE GRAN CANARIA (Las Palmas)',
+          '•  Nuestro teléfono de contacto: 610.00.70.91 / 622.45.02.93 / 685.81.06.90',
+          '•  Nuestra dirección de correo electrónico de contacto:  nisa@reboot.academy ',
+          '•  Nuestra página web: www.reboot.academy',
           '•  Para su confianza y seguridad, le informamos que somos una entidad inscrita en el Registro Mercantil de Las Palmas de Gran Canaria el 1 de Octubre de 2019, Tomo 2226, Libro 0, Folio 80, Sección 8, Hoja GC 56076.',
           // '•  Dirección de contacto de nuestro Delegado de Protección de Datos: ilopez@grupoaudidat.com',
           'Estamos a su disposición, no dude en contactar con nosotros.'
@@ -211,7 +211,7 @@ const legal = {
         title: '¿Para qué vamos a usar sus datos?',
         texts: [
           'Con carácter general, sus datos personales serán usados para poder relacionarnos con usted y poder prestarle nuestros servicios.',
-          'Asimismo, también pueden ser usados para otras actividades, como enviarle publicidad o promocionar nuestras actividades, previo consentimiento por su parte.'
+          'Asimismo, también pueden ser usados para otras actividades, como enviarle publicidad o promocionar nuestras actividades.'
         ]
       },
       {
