@@ -48,7 +48,7 @@ const kitDigital = {
     ],
     services: [
       {
-        title: 'Sitio Web y Presencia en Internet',
+        title: 'Sitio Web y presencia digital',
         category: 'Sitio Web y Presencia básica en Internet',
         price: 'Hasta 2000 €',
         segments: [
