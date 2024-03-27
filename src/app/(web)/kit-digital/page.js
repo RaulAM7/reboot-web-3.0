@@ -13,7 +13,7 @@ export default function KitDigital() {
   return (
     <>
       <TopHeader {...I18N.kitDigital.heading} />
-      <KitDigitalLogos background={true}/>
+      <KitDigitalLogos />
       <KitDigitalSubHeader />
       <KitDigitalSegments />
       <KitDigitalServices />
