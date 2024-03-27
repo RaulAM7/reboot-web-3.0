@@ -50,18 +50,19 @@ const kitDigital = {
       {
         title: 'Sitio Web y Presencia en Internet',
         category: 'Sitio Web y Presencia básica en Internet',
+        price: 'Hasta 2000 €',
         segments: [
           {
             title: 'Segmento I | 10 < 50 empleados',
-            price: 'Límite de precio hasta 2.000€'
+            price: 'Límite de financiación hasta 2.000€'
           },
           {
             title: 'Segmento II | 3 < 10 empleados',
-            price: 'Límite de precio hasta 2.000€'
+            price: 'Límite de financiación hasta 2.000€'
           },
           {
             title: 'Segmento III | 0 < 3 empleados',
-            price: 'Límite de precio hasta 2.000€'
+            price: 'Límite de financiación hasta 2.000€'
           }
         ],
         duration: 'Durante un plazo de 12 meses desde el comienzo de la implantación.',
@@ -111,19 +112,20 @@ const kitDigital = {
       {
         title: 'Comercio electrónico',
         category: 'Comercio electrónico',
+        price: 'Hasta 2000 €',
         duration: 'Durante un plazo de 12 meses desde el comienzo de la implantación.',
         segments: [
           {
             title: 'Segmento I | 10 < 50 empleados',
-            price: 'Límite de precio hasta 2.000€'
+            price: 'Límite de financiación hasta 2.000€'
           },
           {
             title: 'Segmento II | 3 < 10 empleados',
-            price: 'Límite de precio hasta 2.000€'
+            price: 'Límite de financiación hasta 2.000€'
           },
           {
             title: 'Segmento III | 0 < 3 empleados',
-            price: 'Límite de precio hasta 2.000€'
+            price: 'Límite de financiación hasta 2.000€'
           }
         ],
         description:
@@ -165,19 +167,20 @@ const kitDigital = {
       {
         title: 'Factura electrónica',
         category: 'Factura electrónica',
+        price: 'Hasta 2000 €',
         duration: 'Durante un plazo de 12 meses desde el comienzo de la implantación.',
         segments: [
           {
             title: 'Segmento I | 10 < 50 empleados (incluye 3 usuario)',
-            price: 'Límite de precio hasta 2.000€'
+            price: 'Límite de financiación hasta 2.000€'
           },
           {
             title: 'Segmento II | 3 < 10 empleados (incluye 3 usuario)',
-            price: 'Límite de precio hasta 2.000€'
+            price: 'Límite de financiación hasta 2.000€'
           },
           {
             title: 'Segmento III | 0 < 3 empleados (incluye 1 usuario)',
-            price: 'Límite de precio hasta 1.000€'
+            price: 'Límite de financiación hasta 1.000€'
           }
         ],
         description:
