@@ -20,7 +20,7 @@ export default function KitDigitalSubHeader () {
           md:max-lg:mt-10
           lg:py-6 lg:flex-1  "
           >
-            <div className="max-w-2xl lg:mx-0 max-h-[950px]">
+            <div className="max-w-2xl lg:mx-0 max-h-[1000px]">
               <h1 className='text-6xl md:text-7xl text-primary font-extrabold tracking-tight text-gray-900 mt-6'>
                 {titleBlue} <span className='text-black'>{titleWhite}</span>
               </h1>
