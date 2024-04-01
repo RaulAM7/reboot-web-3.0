@@ -336,6 +336,10 @@ const legal = {
             link: '/transparency/general.txt'
           },
           {
+            title: 'Estatutos',
+            link: '/transparency/estatutos.pdf'
+          },
+          {
             title: 'Normativa aplicable',
             text: [
               'NORMATIVA PRINCIPAL QUE AFECTA AL SERVICIO',
@@ -373,7 +377,7 @@ const legal = {
         subSections: [
           {
             title: 'Cuentas Anuales',
-            download: [
+            downloadText: [
               '<a href="/transparency/cuentas2023.pdf" style="color:blue" download>Año 2023</a>',
               '<a href="/transparency/cuentas2022.pdf" style="color:blue" download>Año 2022</a>'
             ]
@@ -493,6 +497,19 @@ const legal = {
         ],
         link: '/transparency/subvenciones.pdf',
         updated: '18/03/2024'
+      },
+      {
+        title: 'Informes anuales de transparencia',
+        subSections: [
+          {
+            title: '2023',
+            link: 'test'
+          },
+          {
+            title: '2022',
+            link: 'test'
+          }
+        ]
       }
     ]
   }

@@ -35,21 +35,24 @@ export default function Accordion ({ items }) {
                           { i.text && i.text.map(t =>
                             <p key={id()} className="my-4 px-7 text-base lg:text-xl text-black">{ t }</p>
                           )}
-                        {i.download && i.download.map(d =>
-                          <p key={id()} className="my-4 px-7 text-base lg:text-xl text-black" dangerouslySetInnerHTML={{ __html: d }}></p>
-                        )}
-                        {
-                          i.link &&
-                          <>
-                            <a
-                              href={i.link}
-                              className='px-7 mt-0 mb-8 text-blue-700 text-xl'
-                              download
-                            >
-                              Descargar
-                            </a>
-                          </>
-                        }
+                          {i.downloadText && i.downloadText.map(d =>
+                            <p
+                              key={id()}
+                              className="my-4 px-7 text-base lg:text-xl text-black" dangerouslySetInnerHTML={{ __html: d }}
+                            ></p>
+                          )}
+                          {
+                            i.link &&
+                            <>
+                              <a
+                                href={i.link}
+                                className='px-7 mt-0 mb-8 text-blue-700 text-xl'
+                                download
+                              >
+                                Descargar
+                              </a>
+                            </>
+                          }
                         </Disclosure.Panel>
                       </>
                     )}
