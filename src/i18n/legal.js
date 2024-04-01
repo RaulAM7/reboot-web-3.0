@@ -366,19 +366,31 @@ const legal = {
         subSections: [
           {
             title: 'Contratos formalizados con entidades públicas',
-            text: ['']
+            text: [
+              '2023 - No se cuenta con ningún contrato con entidades públicas',
+              '2022 - No se cuenta con ningún contrato con entidades públicas'
+            ]
           },
           {
             title: 'Modificaciones de los contratos formalizados',
-            text: ['']
+            text: [
+              '2023 - No se han realizado modificaciones',
+              '2022 - No se han realizado modificaciones'
+            ]
           },
           {
             title: 'Desistimiento y renuncia de contratos',
-            text: ['']
+            text: [
+              '2023 - No ha habido renuncias',
+              '2022 - No ha habido renuncias'
+            ]
           },
           {
             title: 'Contratos menores',
-            text: ['']
+            text: [
+              '2023 - No se cuenta con ningún contrato menor con entidades públicas',
+              '2022 - No se cuenta con ningún contrato menor con entidades públicas'
+            ]
           }
         ]
       },
@@ -387,11 +399,17 @@ const legal = {
         subSections: [
           {
             title: 'Convenios con entidades públicas',
-            text: ['']
+            text: [
+              '2023 - La empresa no cuenta con ningún convenio/encomienda de gestión con entidades públicas',
+              '2022 - La empresa no cuenta con ningún convenio/encomienda de gestión con entidades públicas'
+            ]
           },
           {
             title: 'Modificaciones realizadas durante la vigencia',
-            text: ['']
+            text: [
+              '2023 - No se han realizado modificaciones',
+              '2022 - No se han realizado modificaciones'
+            ]
           }
         ]
       },
