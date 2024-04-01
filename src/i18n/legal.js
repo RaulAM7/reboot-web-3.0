@@ -340,23 +340,16 @@ const legal = {
             text: [
               'NORMATIVA PRINCIPAL QUE AFECTA AL SERVICIO',
               'Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.',
-              'RD 1 / 1996 12 abril Ley de Propiedad Intelectual.',
               'Ley 26 / 1984 19 julio Defensa de los consumidores y Usuarios.',
               'Ley Orgánica 1 / 85, de 5 de mayo, de Protección Civil al Derecho al Honor, la Intimidad Personal y familiar y a la Propia Imagen.',
               'RD Legislativo 2 / 2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley de Estatutos de los trabajadores.',
               'Ley 31 / 1995, de 8 de noviembre, de prevención de riesgos laborales y su reforma a través de la Ley 54 / 2003, de 12 de diciembre.',
-              'RD 39 / 1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención.',
-              'RD 171 / 2004, de 30 de enero, por el que se desarrolla el artículo 24 de la Ley 31 / 1995, de 8 de noviembre, de Prevención de Riesgos Laborales, en materia de coordinación de actividades empresariales.',
               'NORMATIVA PRINCIPAL QUE AFECTA AL PRODUCTO',
               'Directiva 2016 / 1148, relativa a las medidas destinadas a garantizar un elevado nivel común de seguridad en las redes y sistemas de información de la Unión.',
               'Reglamento Europeo de Protección de Datos 2016 / 679(RGPD).',
               'Ley de Seguridad Cibernética(Cybersecurity Act), aprobada el 27 de junio de 2019 por la UE.',
-              'Código de Derecho de la Ciberseguridad',
-              'Ley 36 / 2015, de 28 de septiembre, de Seguridad Nacional',
               'Orden TIN / 3016 / 2011, de 28 de Octubre, por la que se crea el Comité de Seguridad de las Tecnologías de la Información y las Comunicaciones del Ministerio de Trabajo e Inmigración',
-              'Ley Orgánica 4 / 2015, de 30 de marzo, de protección de la seguridad ciudadana.',
-              'Ley 5 / 2014, de 4 de abril, de Seguridad Privada.',
-              'Ley 34 / 2002, de 11 de julio, de servicios a la sociedad de la información y comercio electrónico.'
+              'Ley 5 / 2014, de 4 de abril, de Seguridad Privada.'
             ],
             link: '/transparency/normativa.txt'
           },
@@ -380,7 +373,10 @@ const legal = {
         subSections: [
           {
             title: 'Cuentas Anuales',
-            text: ['']
+            download: [
+              '<a href="/transparency/cuentas2023.pdf" style="color:blue" download>Año 2023</a>',
+              '<a href="/transparency/cuentas2022.pdf" style="color:blue" download>Año 2022</a>'
+            ]
           },
           {
             title: 'Auditorías',

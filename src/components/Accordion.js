@@ -32,9 +32,12 @@ export default function Accordion ({ items }) {
                           </Disclosure.Button>
                         </dt>
                         <Disclosure.Panel as="dd" className={`py-3 border-l-4 ${open ? 'border-primary bg-gray-200' : 'border-transparent'}`}>
-                          { i && i.text.map(t =>
+                          { i.text && i.text.map(t =>
                             <p key={id()} className="my-4 px-7 text-base lg:text-xl text-black">{ t }</p>
                           )}
+                        {i.download && i.download.map(d =>
+                          <p key={id()} className="my-4 px-7 text-base lg:text-xl text-black" dangerouslySetInnerHTML={{ __html: d }}></p>
+                        )}
                         {
                           i.link &&
                           <>
