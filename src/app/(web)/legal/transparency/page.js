@@ -62,6 +62,9 @@ function Transparency () {
           >
           </p>
         </section>
+        <p className='pl-9 my-8 text-gray-500'>
+          Fecha de última actualización: {transparency.updated}
+        </p>
         { transparency?.sections && displayHeaders() }
       </div>
     </>

@@ -321,17 +321,32 @@ const legal = {
       img: '/transparencia.png',
       alt: 'Logo Comisionado de Transparencia'
     },
+    updated: '18/03/2024',
     sections: [
       {
         title: 'Organización',
         subSections: [
           {
             title: 'Información general',
-            text: ['Reboot Academy tiene domicilio fiscal en Calle Luis Morote Nº8, con código postal 35007. Estamos inscritos en el Registro Mercantil de Las Palmas, con CIF es B76355965.']
+            text: ['Reboot Academy S.L es una empresa fundada el 18/09/2019. experta en formación tecnológica mediante el modelo bootcamp, un innovador sistema de formacion que dota a las personas sin conocimientos previos de todas as habilidades para convertirse en un profesional tecnológico(programación, Ingenieria de datos, diseñadores y diseñadoras expertos enUX / UI, etc.) preparados para incluirse en el mercado laboral.',
+              'La misión de Reboot Academy es ayudar a Canarias a mejorar su situación de vulnerabilidad y desempleo, formando a nuestro talento en las profesiones digitales más demandadas, acelerando así el acceso al mercado laboral global.',
+              'Reboot Academy tiene como misión educar a nuestra población en materia digital, así como reciclar y actualizar a los profesionales actuales, manteniendo a nuestra comunidad en un sistema de aprendizaje continuo, adaptado y personalizado.Se trata de un proyecto abierto y colaborativo con otras entidades públicas y privadas, con el objetivo común de compartir conocimiento y crear empleo.',
+              'Reboot Academy tiene domicilio fiscal en Calle Luis Morote Nº8, con código postal 35007. Estamos inscritos en el Registro Mercantil de Las Palmas, con CIF es B76355965.'
+            ]
           },
           {
             title: 'Normativa aplicable',
-            text: ['']
+            text: ['Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.',
+              'RD 1 / 1996 12 abril Ley de Propiedad Intelectual.',
+              'Ley 26 / 1984 19 julio Defensa de los consumidores y Usuarios.',
+              'Ley 38 / 2003, de 17 de noviembre, General de Subvenciones.',
+              'RD 1543 / 2011, de 31 de octubre, por el que se regulan las prácticas no laborales en empresas.',
+              'Ley Orgánica 1 / 85, de 5 de mayo, de Protección Civil al Derecho al Honor, la Intimidad Personal y familiar y a la Propia Imagen.',
+              'RD Legislativo 2 / 2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley de Estatutos de los trabajadores.',
+              'Ley 31 / 1995, de 8 de noviembre, de prevención de riesgos laborales y su reforma a través de la Ley 54 / 2003, de 12 de diciembre.',
+              'RD 39 / 1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención.',
+              'RD 171 / 2004, de 30 de enero, por el que se desarrolla el artículo 24 de la Ley 31 / 1995, de 8 de noviembre, de Prevención de Riesgos Laborales, en materia de coordinación de actividades empresariales.'
+            ]
           },
           {
             title: 'Organigrama',
