@@ -392,7 +392,8 @@ const legal = {
               '2022 - No se cuenta con ningún contrato menor con entidades públicas'
             ]
           }
-        ]
+        ],
+        updated: '18/03/2024'
       },
       {
         title: 'Convenios y encomiendas de gestión',
@@ -411,7 +412,8 @@ const legal = {
               '2022 - No se han realizado modificaciones'
             ]
           }
-        ]
+        ],
+        updated: '18/03/2024'
       },
       {
         title: 'Ayudas y subvenciones',

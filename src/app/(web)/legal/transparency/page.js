@@ -71,7 +71,7 @@ function Transparency () {
           }
           {
             section.updated &&
-            <p className='pl-9 text-gray-500'>
+            <p className='pl-9 my-8 text-gray-500'>
               Fecha de última actualización: { section.updated }
             </p>
           }
