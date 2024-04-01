@@ -316,7 +316,7 @@ const legal = {
   },
   transparency: {
     title: 'TRANSPARENCIA',
-    introduction: 'De acuerdo a las indicaciones del Comisionado de Transparencia del Gobierno de Canarias, se ha creado este portal de transparencia desde la cual se puede acceder a toda la información pública de la empresa.',
+    introduction: 'De acuerdo a las indicaciones del <a href="https://transparenciacanarias.org/evaluacion/entidades-privadas/" style="color:blue" target="_blank">Comisionado de Transparencia</a> del Gobierno de Canarias y en cumplimiento con la <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2015-1114" style="color:blue" target="_blank">Ley 12/2014 del 26 de diciembre</a>, de transparencia y de acceso a la información pública del Gobierno de Canarias, se ha creado este portal de transparencia desde la cual se puede acceder a toda la información pública de la empresa.',
     logo: {
       img: '/transparencia.png',
       alt: 'Logo Comisionado de Transparencia'
