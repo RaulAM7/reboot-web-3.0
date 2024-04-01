@@ -399,10 +399,57 @@ const legal = {
         title: 'Ayudas y subvenciones',
         subSections: [
           {
-            title: 'Lorem Ipsum',
-            text: ['lorem ipsum']
+            title: 'Año 2023',
+            text: [
+              'Convocatoria de subvenciones al impulso de proyectos de innovación disruptiva en Canarias - Fecha de concesión: 17/7/2023',
+              'Proyectos de promoción exterior e internac. pymes Canarias y proyectos de internacionalización digital - Fecha de concesión: 28/12/2023'
+            ]
+          },
+          {
+            title: 'Año 2022',
+            text: [
+              'Convocatoria de acciones formativas con compromiso de contratación AFCC 2022 - Fecha de concesión: 28/9/2022',
+              'GC convocatoria de incentivos destinados a la contratación de personas en situación de desempleo pertenecientes a colectivos de difícil inserción (Anualidad 2022) - Fecha de concesión: 17/10/2022',
+              'GC convocatoria de incentivos destinados a la contratación de personas en situación de desempleo pertenecientes a colectivos de difícil inserción (Anualidad 2022) - Fecha de concesión: 17/10/2022',
+              'GC convocatoria de incentivos destinados a la contratación de personas en situación de desempleo pertenecientes a colectivos de difícil inserción (Anualidad 2022) - Fecha de concesión: 17/10/2022',
+              'Convocatoria de acciones formativas con compromiso de contratación AFCC 2022 - Fecha de concesión: 22/11/2022',
+              'Programa de internacionalización de empresas Canarias (CA2022) - Fecha de concesión: 14/12/2022'
+            ]
+          },
+          {
+            title: 'Año 2021',
+            text: [
+              `Avales a financiación a
+              empresas y autónomos
+              concedidos por el
+              Ministerio de Asuntos
+              Económicos y
+              Transformación Digital
+              para paliar efectos del
+              COVID19, gestionados
+              por el ICO por cuenta del
+              Ministerio. Artículo 1 RDL
+              25/2020 - Fecha de concesión: 27/9/2021`
+            ]
+          },
+          {
+            title: 'Año 2020',
+            text: [
+              `Avales a financiación a empresas y autónomos
+              concedidos por el
+              Ministerio de Asuntos
+              Económicos y
+              Transformación Digital
+              para paliar efectos del
+              COVID19, gestionados
+              por el ICO por cuenta del
+              Ministerio. Artículo 29
+              RDL 8/2020. - Fecha de concesión: 10/9/2020`
+            ]
           }
-        ]
+        ],
+        link: '/transparency/subvenciones.pdf',
+        updated: '18/03/2024'
       }
     ]
   }

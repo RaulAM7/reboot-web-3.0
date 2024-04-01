@@ -58,7 +58,23 @@ function Transparency () {
             key={id()}
             text={ section.title }
           />
-          <Accordion items={ section.subSections } />
+          <Accordion items={section.subSections} />
+          {
+            section.link &&
+            <a
+              href={section.link}
+              className='pl-9 mt-0 mb-8 text-blue-700 text-xl'
+              download
+            >
+              Enlace de descarga
+            </a>
+          }
+          {
+            section.updated &&
+            <p className='pl-9 text-gray-500'>
+              Fecha de última actualización: { section.updated }
+            </p>
+          }
         </>
       )
     })
