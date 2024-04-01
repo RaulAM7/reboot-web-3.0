@@ -35,6 +35,18 @@ export default function Accordion ({ items }) {
                           { i && i.text.map(t =>
                             <p key={id()} className="my-4 px-7 text-base lg:text-xl text-black">{ t }</p>
                           )}
+                        {
+                          i.link &&
+                          <>
+                            <a
+                              href={i.link}
+                              className='px-7 mt-0 mb-8 text-blue-700 text-xl'
+                              download
+                            >
+                              Descargar
+                            </a>
+                          </>
+                        }
                         </Disclosure.Panel>
                       </>
                     )}

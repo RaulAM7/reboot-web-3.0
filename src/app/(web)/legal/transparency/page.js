@@ -26,7 +26,7 @@ function Transparency () {
               className='pl-9 mt-0 mb-8 text-blue-700 text-xl'
               download
             >
-              Enlace de descarga
+              Descargar
             </a>
           }
           {
