@@ -372,7 +372,8 @@ const legal = {
               '"En el ámbito privado, siguiendo la previsión de la Directiva, estarán obligadas a configurar un Sistema interno de información todas aquellas empresas que tengan más de cincuenta trabajadores."'
             ]
           }
-        ]
+        ],
+        updated: '18/03/2024'
       },
       {
         title: 'Económico-financiera',
@@ -394,7 +395,8 @@ const legal = {
             'c) Que el número medio de trabajadores empleados durante el ejercicio no sea superior a cincuenta."',
             'La empresa no reúne ninguna de las circunstancias reflejadas en los apartados anteriores.']
           }
-        ]
+        ],
+        updated: '18/03/2024'
       },
       {
         title: 'Contratos',
