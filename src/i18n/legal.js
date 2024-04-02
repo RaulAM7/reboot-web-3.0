@@ -340,6 +340,17 @@ const legal = {
             link: '/transparency/estatutos.pdf'
           },
           {
+            title: 'Funciones y Competencias',
+            text: [
+              'El objeto de la Sociedad será:',
+              'Como actividad principal:',
+              '1.- Formación no reglada a empresas y consumidores (CNAE 8558).',
+              'Otras actividades:',
+              '2.- Servicios de consultoría y desarrollo técnico.',
+              '3.- Prestación de servicios de aprendizaje a distancia online a través de una plataforma digital.'
+            ]
+          },
+          {
             title: 'Normativa aplicable',
             linkText: [
               'NORMATIVA PRINCIPAL QUE AFECTA AL SERVICIO',
