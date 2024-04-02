@@ -341,19 +341,19 @@ const legal = {
           },
           {
             title: 'Normativa aplicable',
-            text: [
+            linkText: [
               'NORMATIVA PRINCIPAL QUE AFECTA AL SERVICIO',
-              'Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.',
-              'Ley 26 / 1984 19 julio Defensa de los consumidores y Usuarios.',
-              'Ley Orgánica 1 / 85, de 5 de mayo, de Protección Civil al Derecho al Honor, la Intimidad Personal y familiar y a la Propia Imagen.',
-              'RD Legislativo 2 / 2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley de Estatutos de los trabajadores.',
-              'Ley 31 / 1995, de 8 de noviembre, de prevención de riesgos laborales y su reforma a través de la Ley 54 / 2003, de 12 de diciembre.',
+              '<a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2018-16673" style="color:blue" target="_blank">Ley Orgánica 3/2018, de 5 de diciembre</a>, de Protección de Datos Personales y garantía de los derechos digitales.',
+              '<a href="https://boe.es/buscar/doc.php?id=BOE-A-1984-16737" style="color:blue" target="_blank">Ley 26 / 1984 19 julio </a> Defensa de los consumidores y Usuarios.',
+              '<a href="https://boe.es/buscar/act.php?id=BOE-A-1982-11196" style="color:blue" target="_blank">Ley Orgánica 1 / 85, de 5 de mayo</a>, de Protección Civil al Derecho al Honor, la Intimidad Personal y familiar y a la Propia Imagen.',
+              '<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430" style="color:blue" target="_blank">RD Legislativo 2 / 2015, de 23 de octubre</a>, por el que se aprueba el texto refundido de la Ley de Estatutos de los trabajadores.',
+              '<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292" style="color:blue" target="_blank">Ley 31 / 1995, de 8 de noviembre</a>, de prevención de riesgos laborales y su reforma a través de la Ley 54 / 2003, de 12 de diciembre.',
               'NORMATIVA PRINCIPAL QUE AFECTA AL PRODUCTO',
-              'Directiva 2016 / 1148, relativa a las medidas destinadas a garantizar un elevado nivel común de seguridad en las redes y sistemas de información de la Unión.',
-              'Reglamento Europeo de Protección de Datos 2016 / 679(RGPD).',
-              'Ley de Seguridad Cibernética(Cybersecurity Act), aprobada el 27 de junio de 2019 por la UE.',
-              'Orden TIN / 3016 / 2011, de 28 de Octubre, por la que se crea el Comité de Seguridad de las Tecnologías de la Información y las Comunicaciones del Ministerio de Trabajo e Inmigración',
-              'Ley 5 / 2014, de 4 de abril, de Seguridad Privada.'
+              '<a href="https://www.boe.es/doue/2016/194/L00001-00030.pdf" style="color:blue" target="_blank">Directiva 2016 / 1148</a>, relativa a las medidas destinadas a garantizar un elevado nivel común de seguridad en las redes y sistemas de información de la Unión.',
+              '<a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807" style="color:blue" target="_blank">Reglamento Europeo de Protección de Datos 2016 / 679(RGPD)</a>.',
+              '<a href="https://eur-lex.europa.eu/eli/reg/2019/881/oj" style="color:blue" target="_blank">Ley de Seguridad Cibernética(Cybersecurity Act)</a>, aprobada el 27 de junio de 2019 por la UE.',
+              '<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2011-17656" style="color:blue" target="_blank">Orden TIN / 3016 / 2011, de 28 de Octubre</a>, por la que se crea el Comité de Seguridad de las Tecnologías de la Información y las Comunicaciones del Ministerio de Trabajo e Inmigración',
+              '<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649" style="color:blue" target="_blank">Ley 5 / 2014, de 4 de abril</a>, de Seguridad Privada.'
             ],
             link: '/transparency/normativa.txt'
           },
