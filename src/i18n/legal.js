@@ -367,8 +367,10 @@ const legal = {
         title: 'Servicios y procedimientos',
         subSections: [
           {
-            title: 'Lorem Ipsum',
-            text: ['lorem ipsum']
+            title: 'Canal interno de información',
+            linkText: ['La empresa no dispone de prodecimiento interno de información al no estar obligada por la <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2023-4513" style="color:blue" target="_blank">Ley 2/2023, de 20 de febrero</a>',
+              '"En el ámbito privado, siguiendo la previsión de la Directiva, estarán obligadas a configurar un Sistema interno de información todas aquellas empresas que tengan más de cincuenta trabajadores."'
+            ]
           }
         ]
       },
@@ -377,14 +379,20 @@ const legal = {
         subSections: [
           {
             title: 'Cuentas Anuales',
-            downloadText: [
+            linkText: [
               '<a href="/transparency/cuentas2023.pdf" style="color:blue" download>Año 2023</a>',
               '<a href="/transparency/cuentas2022.pdf" style="color:blue" download>Año 2022</a>'
             ]
           },
           {
             title: 'Auditorías',
-            text: ['']
+            linkText: ['La empresa se encuentra excenta de realizar auditorías de cuentas según se especifica en el artículo 263 del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" style="color:blue" target="_blank">Real Decreto Legislativo 1/2010, de 2 de julio</a>, por el que se aprueba el texto refundido de la Ley de Sociedades de Capital:',
+            `"Las cuentas anuales y, en su caso, el informe de gestión deberá ser revisados por auditor de cuentas.
+            Se exceptúa de esta obligación a las sociedades que durante dos ejercicios consecutivos reúnan, a la fecha de cierre de cada uno de ellos, al menos dos de las circunstancias siguientes:`,
+            'a) Que el total de las partidas del activo no supere los dos millones ochocientos cincuenta mil euros.',
+            'b) Que el importe neto de su cifra anual de negocios no supere los cinco millones setecientos mil euros.',
+            'c) Que el número medio de trabajadores empleados durante el ejercicio no sea superior a cincuenta."',
+            'La empresa no reúne ninguna de las circunstancias reflejadas en los apartados anteriores.']
           }
         ]
       },

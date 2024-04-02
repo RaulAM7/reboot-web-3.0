@@ -35,7 +35,7 @@ export default function Accordion ({ items }) {
                           { i.text && i.text.map(t =>
                             <p key={id()} className="my-4 px-7 text-base lg:text-xl text-black">{ t }</p>
                           )}
-                          {i.downloadText && i.downloadText.map(d =>
+                          {i.linkText && i.linkText.map(d =>
                             <p
                               key={id()}
                               className="my-4 px-7 text-base lg:text-xl text-black" dangerouslySetInnerHTML={{ __html: d }}
