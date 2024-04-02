@@ -340,7 +340,7 @@ const legal = {
             link: '/transparency/estatutos.pdf'
           },
           {
-            title: 'Funciones y Competencias',
+            title: 'Funciones y competencias',
             text: [
               'El objeto de la Sociedad será:',
               'Como actividad principal:',
@@ -370,7 +370,7 @@ const legal = {
           },
           {
             title: 'Organigrama',
-            text: ['']
+            link: '/transparency/organigrama.pdf'
           }
         ]
       },
