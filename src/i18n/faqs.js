@@ -122,7 +122,7 @@ const faqs = [
   {
     title: '¿Aceptan estudiantes que no sean de Canarias?',
     text: [
-      '¡Por supuesto! No solo ofrecemos la modalidad Part Time en streaming. También contamos con partners que ofrecen co-livings con un sinfín de opciones de alojamiento en la isla si no eres residente aquí. Podrás elegir habitaciones individuales o compartidas con zonas comunes para vivir, convivir y trabajar. El valor añadido de este tipo de alojamientos es que todos los que se quedan son personas trabajadoras o emprendedoras con disposición a generar sinergias para sus proyectos y crear una red de contactos.'
+      'Los cursos privados están abiertos a personas de cualquier procedencia. Sin embargo, para acceder a los cursos subvencionados, es esencial que los candidatos residan en Canarias.'
     ],
     includedIn: [
       'full-stack',
