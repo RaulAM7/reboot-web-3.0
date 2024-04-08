@@ -1,8 +1,10 @@
 'use client'
 import { v4 as id } from 'uuid'
+import { useState } from 'react'
 import NavBar from '@/components/NavBar'
 import Accordion from '@/components/Accordion'
 import Heading from '@/components/Heading'
+import SearchBar from '@/components/SearchBar'
 
 import { I18N } from '@/i18n'
 
@@ -10,8 +12,21 @@ function Transparency () {
   const transparency = I18N.legal.transparency
   const logo = transparency.logo
 
+  const [search, setSearch] = useState({})
+  const [searchValue, setSearchValue] = useState('')
+
+  const isSearch = () => {
+    if (Object.keys(search).length === 0 && !searchValue) {
+      return transparency.sections
+    } else if (Object.keys(search).length !== 0) {
+      return search
+    } else {
+      return []
+    }
+  }
+
   const displayHeaders = () => {
-    return transparency.sections.map(section => {
+    return isSearch().map(section => {
       return (
         <>
           <Heading
@@ -40,6 +55,23 @@ function Transparency () {
     })
   }
 
+  const handleChange = (e) => {
+    const searchValue = e.target.value.toLowerCase()
+
+    const result = transparency?.sections.filter(section => {
+      const titleMatch = section.title?.toLowerCase().includes(searchValue)
+
+      const subSectionMatch = section.subSections.some(subSection =>
+        subSection.title.toLowerCase().includes(searchValue)
+      )
+
+      return titleMatch || subSectionMatch
+    })
+
+    setSearch(result)
+    setSearchValue(e.target.value)
+  }
+
   return (
     <>
       <NavBar dark />
@@ -65,6 +97,7 @@ function Transparency () {
         <p className='pl-2 my-8 text-gray-500'>
           Fecha de última actualización: {transparency.updated}
         </p>
+        <SearchBar searchValue={handleChange}/>
         { transparency?.sections && displayHeaders() }
       </div>
     </>
