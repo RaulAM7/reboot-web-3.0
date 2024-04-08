@@ -523,12 +523,12 @@ const legal = {
         title: 'Informes anuales de transparencia',
         subSections: [
           {
-            title: '2023',
-            link: 'test'
+            title: 'Informe de Cumplimiento de la Información Obligatoria 2023 y 2022',
+            link: '/transparency/informe_obligaciones.pdf'
           },
           {
-            title: '2022',
-            link: 'test'
+            title: 'Informe de Transparencia Voluntaria 2023 y 2022',
+            link: '/transparency/informe_voluntaria.pdf'
           }
         ]
       }
