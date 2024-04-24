@@ -239,7 +239,7 @@ export default function HiringButton ({ text, light, black, secondary, className
                     label="Cuéntanos"
                     value={description}
                     name="description"
-                    placeholder="Describe brevemente tu proyecto"
+                    placeholder="Describe brevemente tu empresa"
                     handleChange={handleDescription}
                   />
                 )}
