@@ -2,9 +2,12 @@ import { v4 as id } from 'uuid'
 import HorizontalCard from '@/components/HorizontalCard'
 import Heading from '../components/Heading'
 
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function CursosAdvantages () {
+  const { I18N } = useLanguage()
+
   const { advantages, title } = I18N.cursos.advantages
 
   return (

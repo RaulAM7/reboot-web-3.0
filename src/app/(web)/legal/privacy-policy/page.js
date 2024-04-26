@@ -1,9 +1,11 @@
 'use client'
 import NavBar from '@/components/NavBar'
-import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
+// import { I18N } from '@/i18n'
 import { v4 as id } from 'uuid'
 
 function Privacy () {
+  const { I18N } = useLanguage()
   const privacyPolicy = I18N.legal.privacy_policy
 
   return (

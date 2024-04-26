@@ -9,8 +9,10 @@ import PhoneInput from '@/components/PhoneInput'
 import SelectInput from '@/components/SelectInput'
 import CheckboxInput from '@/components/CheckboxInput'
 import Button from '@/components/Button'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function DownloadSyllabus ({ courseName, setVisible, courseEditions }) {
+  const { I18N } = useLanguage()
   const background = useRef(null)
 
   const [edition, setEdition] = useState('')
@@ -69,101 +71,119 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
           closeDiv()
         }
       }}
-      className="fixed top-0 left-0 w-full h-full z-40
+      className='fixed top-0 left-0 w-full h-full z-40
       bg-white md:bg-black md:bg-opacity-90 text-black
-      flex items-start md:items-center md:justify-center overflow-auto">
-
+      flex items-start md:items-center md:justify-center overflow-auto'
+    >
       <div className='md:w-[700px] bg-white bg-opacity-100 relative'>
         <XMarkIcon
           onClick={() => closeDiv()}
-          className=" absolute top-3 right-3 h-6 w-6"
-          aria-hidden="true" />
-        <h1
-          className='text-2xl md:text-3xl text-center mt-6 mb-2 uppercase text-primary font-bold'>
-          ¡DA EL GRAN SALTO!
+          className=' absolute top-3 right-3 h-6 w-6'
+          aria-hidden='true'
+        />
+        <h1 className='text-2xl md:text-3xl text-center mt-6 mb-2 uppercase text-primary font-bold'>
+          {I18N.misc.jump}
         </h1>
 
         <h2 className='text-center font-light mb-0'>
-          Descargue programa completo de <br />
+          {I18N.misc.full} <br />
           <strong> {courseName}</strong>
         </h2>
 
         <div className='px-3 md:w-2/3 mx-auto py-6'>
           <SelectInput
-            label="Edición"
+            label='Edición'
             value={edition}
-            handleChange={(e) => { setEdition(e.target.value) }}
+            handleChange={(e) => {
+              setEdition(e.target.value)
+            }}
             options={[
               'Selecciona una opción',
-              ...courseEditions.map(e => e.title)
+              ...courseEditions.map((e) => e.title)
             ]}
-            />
+          />
 
           <TextInput
-            label="Nombre"
+            label={I18N.misc.applyForm.inputNombre}
             value={name}
-            name="first-name"
-            placeholder="Elon"
+            name='first-name'
+            placeholder='Elon'
             autofocus={true}
-            handleChange={(e) => { setName(e.target.value) }} />
+            handleChange={(e) => {
+              setName(e.target.value)
+            }}
+          />
 
           <TextInput
-            label="Apellidos"
+            label={I18N.misc.applyForm.inputApellido}
             value={lastName}
-            name="last-name"
-            placeholder="Musk"
+            name='last-name'
+            placeholder='Musk'
             autofocus={true}
-            handleChange={(e) => { setLastName(e.target.value) }} />
+            handleChange={(e) => {
+              setLastName(e.target.value)
+            }}
+          />
 
           <EmailInput
             value={email}
-            handleChange={(e) => { setEmail(e.target.value) }}
-            validation={isInvalidEmail} />
+            handleChange={(e) => {
+              setEmail(e.target.value)
+            }}
+            validation={isInvalidEmail}
+          />
 
           <PhoneInput
             prefixValue={prefix}
             phoneValue={phone}
             validation={isInvalidPhone}
-            handlePrefixChange={(e) => { setPrefix(e.target.value) }}
-            handlePhoneChange={(e) => { setPhone(e.target.value) }} />
+            handlePrefixChange={(e) => {
+              setPrefix(e.target.value)
+            }}
+            handlePhoneChange={(e) => {
+              setPhone(e.target.value)
+            }}
+          />
 
           <SelectInput
-            label="¿Cómo nos conociste?"
+            label={I18N.misc.applyForm.how.heading}
             value={know}
-            handleChange={(e) => { setKnow(e.target.value) }}
-            options={[
-              'Selecciona una opción',
-              'Redes sociales',
-              'Youtube o Google',
-              'Radio, prensa o TV',
-              'Familia o amigo/as'
-            ]} />
+            handleChange={(e) => {
+              setKnow(e.target.value)
+            }}
+            options={Object.values(I18N.misc.applyForm.how.options)}
+          />
 
-          <div className="mt-8 space-y-6">
+          <div className='mt-8 space-y-6'>
             <CheckboxInput
-              label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.*"
+              label={I18N.misc.applyForm.know.consent}
               value={consent}
-              handleChange={(e) => { setConsent(e.target.checked) }}
-              autofocus={true} />
+              handleChange={(e) => {
+                setConsent(e.target.checked)
+              }}
+              autofocus={true}
+            />
 
             <CheckboxInput
-              label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento."
+              label={I18N.misc.applyForm.know.advertise}
               value={advertise}
-              handleChange={(e) => { setAdvertise(e.target.checked) }} />
+              handleChange={(e) => {
+                setAdvertise(e.target.checked)
+              }}
+            />
           </div>
-          <div className="py-5 flex justify-center">
+          <div className='py-5 flex justify-center'>
             <Button
               disabled={!formValidated()}
               black={!formValidated()}
               primary={formValidated()}
-              text="DESCARGAR"
+              text={I18N.misc.buttons.download}
               handleClick={validate}
               className={formValidated() ? 'hover:bg-secondary' : ''}
             />
           </div>
         </div>
       </div>
-
     </div>
   )
 }

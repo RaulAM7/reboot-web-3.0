@@ -6,8 +6,9 @@ import faqs from './faqs'
 import hiringPartners from './hiringPartners'
 import talent from './talent'
 import kitDigital from './kitDigital'
+import misc from './misc'
 
-export const I18N = {
+export const I18NESP = {
   bootcamps,
   testimonials,
   faqs,
@@ -16,6 +17,8 @@ export const I18N = {
   hiringPartners,
   talent,
   kitDigital,
+  misc,
+
   navigation: [
     { name: 'Bootcamps', href: '/cursos', current: true },
     { name: 'Talent', href: '/talent', current: false },

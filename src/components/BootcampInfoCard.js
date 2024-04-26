@@ -1,45 +1,42 @@
 import Button from './Button'
 import HiringButton from './HiringButton'
+import useLanguage from '@/hooks/useLanguage'
+
 export default function BootcampInfoCard ({ isDigitalKit = false }) {
+  const { I18N } = useLanguage()
+
   return (
     <>
       {!isDigitalKit && (
-        <div className="hidden lg:flex flex-col p-8 w-full lg:w-1/2 bg-primary">
-          <div className="text-black text-3xl md:text-5xl font-extrabold">
-            Te ayudamos a escoger el bootcamp que más te representa.
+        <div className='hidden lg:flex flex-col p-8 w-full lg:w-1/2 bg-primary'>
+          <div className='text-black text-3xl md:text-5xl font-extrabold'>
+            {I18N.misc.kitD.boot.title}
           </div>
-          <div className="my-4 grow text-base md:text-xl font-normal">
-            ¿Estás listo/a para dar un paso importante en tu carrera
-            profesional? Descubre nuestros bootcamps y elige el que se adapte
-            mejor a tus metas y aspiraciones. Desde desarrollo web hasta
-            tecnologías móviles, te ofrecemos una oportunidad única para
-            aprender las habilidades más demandadas del sector. ¡Explora
-            nuestras ediciones y encuentra el bootcamp que te impulsará hacia el
-            éxito!
+          <div className='my-4 grow text-base md:text-xl font-normal'>
+            {I18N.misc.kitD.boot.text}
           </div>
-          <div className="mt-8 text-xl">
+          <div className='mt-8 text-xl'>
             <div>
-              <Button black text="Escoge tu bootcamp" />
+              <Button black text={I18N.misc.buttons.choose} />
             </div>
           </div>
         </div>
       )}
       {isDigitalKit && (
-        <div className="hidden lg:flex flex-col p-8 w-full lg:w-1/2 bg-primary">
-          <div className="text-black text-3xl md:text-5xl font-extrabold">
-            Te ayudamos a escoger el Kit que más se ajuste a tus necesidades.
+        <div className='hidden lg:flex flex-col p-8 w-full lg:w-1/2 bg-primary'>
+          <div className='text-black text-3xl md:text-5xl font-extrabold'>
+            {I18N.misc.kitD.kit.title}
           </div>
-          <div className="my-4 grow text-base md:text-2xl font-normal">
-            ¿Estás preparado/a para una transformación digital en tu negocio?
-            Descubre las posibilidades que te ofrece el <b>Kit Digital</b>,
-            un programa financiado por los fondos europeos <b>“Next Generation EU”</b> dentro del Plan de Recuperación,
-            Transformación y Resiliencia.
-            El Kit Digital te brinda la oportunidad de adoptar tecnologías innovadoras, mejorando no solo la eficiencia operativa sino también la competitividad en el mercado.
-            Descubre las opciones disponibles y elige cómo catapultar tu empresa hacia el futuro digital.
+          <div className='my-4 grow text-base md:text-2xl font-normal'>
+            {I18N.misc.kitD.kit.title}
           </div>
-          <div className="mt-8 text-xl">
+          <div className='mt-8 text-xl'>
             <div>
-             <HiringButton text='Solicitar Información' isDigitalKit={true} black={true}/>
+              <HiringButton
+                text={I18N.misc.buttons.ask}
+                isDigitalKit={true}
+                black={true}
+              />
             </div>
           </div>
         </div>

@@ -1,6 +1,6 @@
 'use client'
 
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
 import TopHeader from '@/components/TopHeader'
 import CourseInfo from '@/sections/course_info'
 import CourseUpcoming from '@/sections/course_upcoming'
@@ -8,8 +8,10 @@ import CourseLogos from '@/sections/course_logos'
 import DownloadSyllabus from '@/sections/download_syllabus'
 import CourseFAQ from '@/sections/course_faq'
 import { useState } from 'react'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function Curso ({ params }) {
+  const { I18N } = useLanguage()
   const [course] = I18N.bootcamps.filter((c) => c.url === params.course)
   const [downloadSyllabusVisible, setVisible] = useState(false)
   return (

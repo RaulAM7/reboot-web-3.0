@@ -14,7 +14,10 @@ import SelectInput from '@/components/SelectInput'
 import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
 
+import useLanguage from '@/hooks/useLanguage'
+
 export default function ContactForm () {
+  const { I18N } = useLanguage()
   const router = useRouter()
   const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/oz1cuoy/'
 
@@ -41,8 +44,13 @@ export default function ContactForm () {
   }
 
   const isInvalidEmail = () => {
-    const re = /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
-    return email.length !== 0 && email.length && !re.test(String(email).toLowerCase())
+    const re =
+      /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
+    return (
+      email.length !== 0 &&
+      email.length &&
+      !re.test(String(email).toLowerCase())
+    )
   }
 
   const handlePrefix = (e) => {
@@ -74,7 +82,16 @@ export default function ContactForm () {
   }
 
   const formValidated = () => {
-    return name && lastName && email && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent
+    return (
+      name &&
+      lastName &&
+      email &&
+      !isInvalidEmail() &&
+      phone &&
+      !isInvalidPhone() &&
+      know &&
+      consent
+    )
   }
 
   const validate = async () => {
@@ -89,7 +106,8 @@ export default function ContactForm () {
           phone: `${prefix} ${phone}`,
           sendInfo: advertise,
           meetReboot: `${know}`
-        }))
+        })
+      )
       router.push('/contacto/thanks')
     }
   }
@@ -100,135 +118,146 @@ export default function ContactForm () {
       {
         <>
           <FormHeader
-            title="¡Hola!"
-            desc="Déjanos tus datos para poder ponernos en contacto contigo."
+            title={I18N.misc.buttons.hi}
+            desc={I18N.misc.applyForm.contact}
           />
           <form className='flex-column m-auto max-w-2xl wrapper'>
-            <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
+            <div className='border-b border-gray-900/10 pb-12 flex-column mb-10'>
               {
                 <TextInput
-                  label="Nombre"
+                  label={I18N.misc.applyForm.inputNombre}
                   value={name}
-                  name="first-name"
-                  placeholder="Reboot"
+                  name='first-name'
+                  placeholder='Reboot'
                   autofocus={true}
-                  handleChange={handleName} />
+                  handleChange={handleName}
+                />
               }
-              {
-                name &&
+              {name && (
                 <TextInput
-                  label="Apellidos"
+                  label={I18N.misc.applyForm.inputApellido}
                   value={lastName}
-                  name="last-name"
-                  placeholder="Academy"
-                  handleChange={handleLastName} />
-
-              }
-              {
-                lastName &&
+                  name='last-name'
+                  placeholder='Academy'
+                  handleChange={handleLastName}
+                />
+              )}
+              {lastName && (
                 <EmailInput
                   value={email}
                   handleChange={handleEmail}
-                  validation={isInvalidEmail} />
-              }
-              {
-                !isInvalidEmail() && email &&
+                  validation={isInvalidEmail}
+                />
+              )}
+              {!isInvalidEmail() && email && (
                 <PhoneInput
                   prefixValue={prefix}
                   phoneValue={phone}
                   validation={isInvalidPhone}
                   handlePrefixChange={handlePrefix}
-                  handlePhoneChange={handlePhone} />
-              }
-              {
-                !isInvalidPhone() && phone &&
+                  handlePhoneChange={handlePhone}
+                />
+              )}
+              {!isInvalidPhone() && phone && (
                 <SelectInput
-                  label="¿Cómo nos conociste?"
+                  label={I18N.misc.applyForm.how.heading}
                   value={know}
                   handleChange={handleKnow}
-                  options={[
-                    'Selecciona una opción',
-                    'Redes sociales',
-                    'Youtube o Google',
-                    'Radio, prensa o TV',
-                    'Familia o amigo/as'
-                  ]} />
-              }
-              {
-                know &&
+                  options={Object.values(I18N.misc.applyForm.how.options)}
+                />
+              )}
+              {know && (
                 <TextAreaInput
-                  label="Cuéntanos en qué te podemos ayudar"
+                  label={I18N.misc.applyForm.helpLabel}
                   value={request}
-                  placeholder="Escribe tu consulta aquí..."
-                  handleChange={handleRequest} />
-              }
+                  placeholder={I18N.misc.applyForm.helpPlace}
+                  handleChange={handleRequest}
+                />
+              )}
             </div>
-            {
-              know &&
-              <div className="border-b border-gray-900/10 pb-12">
-                <div className="mt-5 space-y-10">
-                  <div className="mt-6 space-y-6">
+            {know && (
+              <div className='border-b border-gray-900/10 pb-12'>
+                <div className='mt-5 space-y-10'>
+                  <div className='mt-6 space-y-6'>
                     <CheckboxInput
-                      label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy."
+                      label={I18N.misc.applyForm.know.consent}
                       value={consent}
                       handleChange={handleConsent}
-                      autofocus={true} />
+                      autofocus={true}
+                    />
                     <CheckboxInput
-                      label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento."
+                      label={I18N.misc.applyForm.know.advertise}
                       value={advertise}
-                      handleChange={handleAdvertise} />
+                      handleChange={handleAdvertise}
+                    />
                   </div>
                 </div>
-                <div className="py-5 flex justify-center">
+                <div className='py-5 flex justify-center'>
                   <Button
                     disabled={!formValidated()}
                     black={!formValidated()}
                     primary={formValidated()}
-                    text="CONTACTAR"
+                    text={I18N.misc.buttons.contact}
                     handleClick={validate}
-                    className={`w-3/5 min-w-2/5 h-16 ${formValidated() ? 'hover:bg-secondary' : ''}`}
+                    className={`w-3/5 min-w-2/5 h-16 ${
+                      formValidated() ? 'hover:bg-secondary' : ''
+                    }`}
                   />
                 </div>
               </div>
-            }
-
+            )}
           </form>
-          <div className="wrapper pb-10 max-w-2xl m-auto text-[10px] text-gray-500 text-left">
+          <div className='wrapper pb-10 max-w-2xl m-auto text-[10px] text-gray-500 text-left'>
             <h2 className='mb-3 text-[16px] font-bold  mt-16'>
-              Información básica sobre la protección de datos
+              {I18N.misc.applyForm.know.basic}
             </h2>
             <p>
-              <strong className='mt-2'>Responsable del tratamiento</strong> Reboot Academy SL.
+              <strong className='mt-2'>
+                {I18N.misc.applyForm.know.responsible}
+              </strong>{' '}
+              {I18N.misc.company.name}
             </p>
 
             <p>
-              <strong className='mt-2'>Dirección del responsable</strong> Avda. Rafael Cabrera 1, 3B CP 35001 Las Palmas
+              <strong className='mt-2'>
+                {I18N.misc.applyForm.know.direccion}
+              </strong>{' '}
+              {I18N.misc.company.address}
             </p>
 
             <p>
-              <strong className='mt-2'>Finalidad</strong> Sus datos serán usados para poder atender sus solicitudes y prestarle nuestros servicios.
+              <strong className='mt-2'>{I18N.misc.applyForm.know.end}</strong>{' '}
+              {I18N.misc.data.d1}
             </p>
             <p>
-              <strong className='mt-2'>Publicidad</strong> Solo le enviaremos publicidad con su autorización previa, que podrá facilitarnos mediante la casilla correspondiente establecida al efecto.
-            </p>
-
-            <p>
-              <strong className='mt-2'>Legitimación</strong> Únicamente trataremos sus datos con su consentimiento previo, que podrá facilitarnos mediante la casilla correspondiente establecida al efecto.
+              <strong className='mt-2'>{I18N.misc.applyForm.know.publi}</strong>{' '}
+              {I18N.misc.data.d2}
             </p>
 
             <p>
-              <strong className='mt-2'>Destinatarios</strong> Con carácter general, sólo el personal de nuestra entidad que esté debidamente autorizado podrá tener conocimiento de la información que le pedimos.
+              <strong className='mt-2'>{I18N.misc.applyForm.know.legal}</strong>{' '}
+              {I18N.misc.data.d3}
             </p>
 
             <p>
-              <strong className='mt-2'>Derechos</strong> Tiene derecho a saber qué información tenemos sobre usted, corregirla y eliminarla, tal y como se explica en la información adicional disponible en nuestra página web. Así mismo, también podrá ejercer el derecho de Portabilidad, solicitando el traspaso de su información a otra entidad.
+              <strong className='mt-2'>{I18N.misc.applyForm.know.dest}</strong>{' '}
+              {I18N.misc.data.d4}
             </p>
 
             <p>
-              <strong className='mt-2'>Información adicional</strong> Más información en el apartado “Política de privacidad” de nuestra página web.
+              <strong className='mt-2'>
+                {I18N.misc.applyForm.know.rights}
+              </strong>{' '}
+              {I18N.misc.data.d5}
+            </p>
+
+            <p>
+              <strong className='mt-2'>{I18N.misc.applyForm.know.info}</strong>{' '}
+              {I18N.misc.data.d6}
             </p>
           </div>
-        </>}
+        </>
+      }
     </>
   )
 }

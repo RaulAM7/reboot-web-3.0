@@ -12,9 +12,11 @@ import EmailInput from '@/components/EmailInput'
 import PhoneInput from '@/components/PhoneInput'
 import CheckboxInput from '@/components/CheckboxInput'
 
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
 
 export const HiringForm = forwardRef(function HiringForm (props, ref) {
+  const { I18N } = useLanguage()
   const { title, services } = I18N.hiringPartners.partners_page.form
 
   const router = useRouter()
@@ -104,89 +106,93 @@ export const HiringForm = forwardRef(function HiringForm (props, ref) {
       <Heading text={title} ref={ref} />
 
       <form className='flex-column w-4/5 lg:w-3/5 max-w-[600px] m-auto '>
-        <div className="border-b border-gray-900/10 pb-12 flex-column mb-10">
+        <div className='border-b border-gray-900/10 pb-12 flex-column mb-10'>
           {
             <TextInput
-              label="Empresa"
+              label={I18N.misc.company.label}
               value={company}
-              name="company"
-              placeholder="Reboot Academy"
+              name='company'
+              placeholder='Reboot Academy'
               autofocus={true}
-              handleChange={handleCompany} />
+              handleChange={handleCompany}
+            />
           }
           {
             <SelectList
-              label="¿Qué servicio te interesa?"
-              items={services.map(s => s.text)}
+              label={I18N.misc.company.service}
+              items={services.map((s) => s.text)}
               value={service}
-              name="service"
-              placeholder="Seleccione uno..."
-              handleChange={handleService} />
+              name='service'
+              placeholder={I18N.misc.select}
+              handleChange={handleService}
+            />
           }
-          {
-            company &&
+          {company && (
             <TextInput
-              label="Nombre"
+              label={I18N.misc.applyForm.inputNombre}
               value={name}
-              name="first-name"
-              placeholder="Reboot"
-              handleChange={handleName} />
-          }
-          {
-            name &&
+              name='first-name'
+              placeholder='Reboot'
+              handleChange={handleName}
+            />
+          )}
+          {name && (
             <TextInput
-              label="Apellidos"
+              label={I18N.misc.applyForm.inputApellido}
               value={lastName}
-              name="last-name"
-              placeholder="Academy"
-              handleChange={handleLastName} />
-
-          }
-          {
-            lastName &&
+              name='last-name'
+              placeholder='Academy'
+              handleChange={handleLastName}
+            />
+          )}
+          {lastName && (
             <EmailInput
               value={email}
               handleChange={handleEmail}
-              validation={isInvalidEmail} />
-          }
-          {
-            !isInvalidEmail() && email &&
+              validation={isInvalidEmail}
+            />
+          )}
+          {!isInvalidEmail() && email && (
             <PhoneInput
               prefixValue={prefix}
               phoneValue={phone}
               validation={isInvalidPhone}
               handlePrefixChange={handlePrefix}
-              handlePhoneChange={handlePhone} />
-          }
+              handlePhoneChange={handlePhone}
+            />
+          )}
         </div>
-        {
-          phone && !isInvalidPhone() &&
-          <div className="border-b border-gray-900/10 pb-12">
-            <div className="mt-5 space-y-10">
-              <div className="mt-6 space-y-6">
+        {phone && !isInvalidPhone() && (
+          <div className='border-b border-gray-900/10 pb-12'>
+            <div className='mt-5 space-y-10'>
+              <div className='mt-6 space-y-6'>
                 <CheckboxInput
-                  label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy."
+                  label={I18N.misc.applyForm.know.consent}
                   value={consent}
                   handleChange={handleConsent}
-                  autofocus={true} />
+                  autofocus={true}
+                />
                 <CheckboxInput
-                  label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento."
+                  label={I18N.misc.applyForm.know.advertise}
                   value={advertise}
-                  handleChange={handleAdvertise} />
+                  handleChange={handleAdvertise}
+                />
               </div>
             </div>
-            <div className="py-5 flex justify-center">
+            <div className='py-5 flex justify-center'>
               <Button
                 disabled={!formValidated()}
                 black={!formValidated()}
                 primary={formValidated()}
-                text="ÚNETE"
+                text={I18N.misc.buttons.join}
                 handleClick={validate}
-                className={`w-3/5 min-w-2/5 h-16 ${formValidated() ? 'hover:bg-secondary' : ''}`}
+                className={`w-3/5 min-w-2/5 h-16 ${
+                  formValidated() ? 'hover:bg-secondary' : ''
+                }`}
               />
             </div>
           </div>
-        }
+        )}
       </form>
     </>
   )

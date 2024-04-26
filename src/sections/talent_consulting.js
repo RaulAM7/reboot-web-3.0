@@ -1,16 +1,18 @@
 'use client'
 
 import { v4 as id } from 'uuid'
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
 import Heading from '@/components/Heading.js'
 import Icon from '@/components/Icon'
 
 export default function TalentConsulting () {
+  const { I18N } = useLanguage()
   const { title, text, list } = I18N.talent.consulting
 
   return (
     <>
-      <Heading text="Consultoría" className="my-12" />
+      <Heading text={I18N.misc.consult} className="my-12" />
       <div className="wrapper">
         <h1
           className='text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6'

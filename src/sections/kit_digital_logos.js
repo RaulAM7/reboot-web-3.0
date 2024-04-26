@@ -1,6 +1,8 @@
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function KitDigitalLogos ({ scrollToForm }) {
+  const { I18N } = useLanguage()
   const { services } = I18N.kitDigital
 
   return (

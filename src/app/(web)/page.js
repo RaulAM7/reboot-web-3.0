@@ -1,3 +1,5 @@
+'use client'
+
 import PageHeader from '@/sections/page_header.js'
 import PageSubHeader from '@/sections/page_subheader.js'
 import PageBootcamps from '@/sections/page_bootcamps.js'
@@ -6,9 +8,11 @@ import PageWhyReboot from '@/sections/page_whyreboot.js'
 import PageRebootVideo from '@/sections/page_reboot_video.js'
 import PageHiringPartners from '@/sections/page_hiring_partners.js'
 import Image from 'next/image'
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function Home () {
+  const { I18N } = useLanguage()
   const home = I18N.home
 
   return (

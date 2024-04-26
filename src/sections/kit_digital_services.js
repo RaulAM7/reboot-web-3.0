@@ -1,11 +1,13 @@
 import { v4 as id } from 'uuid'
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
 
 import Heading from '@/components/Heading'
 import KitDigitalServicecard from '@/components/KitDigitalServiceCard'
 import BootcampInfoCard from '@/components/BootcampInfoCard'
 
 export default function KitDigitalServices () {
+  const { I18N } = useLanguage()
   const { title, services } = I18N.kitDigital.services
 
   return (

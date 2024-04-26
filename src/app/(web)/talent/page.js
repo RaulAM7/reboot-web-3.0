@@ -9,8 +9,11 @@ import TalentHiring from '@/sections/talent_hiring'
 import TalentConsulting from '@/sections/talent_consulting'
 import AnimatedCarousel from '@/components/AnimatedCarousel'
 
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
+
 export default function ContactForm () {
+  const { I18N } = useLanguage()
   const { logos } = I18N.hiringPartners
   return (
     <>
@@ -23,7 +26,7 @@ export default function ContactForm () {
       {/* <TalentTestimonials testimonials={I18N.talent.testimonials} /> */}
       <div className="wrapper mb-6">
         <h1 className='text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6'>
-          Confían en nosotros</h1>
+          {I18N.misc.trust}</h1>
         <AnimatedCarousel items={logos} />
       </div>
     </>

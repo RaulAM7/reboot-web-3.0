@@ -3,8 +3,11 @@ import { v4 as id } from 'uuid'
 import Heading from '@/components/Heading'
 import Button from '@/components/Button'
 import Link from 'next/link'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function CourseUpcoming ({ title, course }) {
+  const { I18N } = useLanguage()
+
   return (
     <>
       <Heading text={title} />
@@ -24,12 +27,12 @@ export default function CourseUpcoming ({ title, course }) {
                       edition: e.title
                     }
                   }}>
-                    <Button text="Aplicar" secondary></Button>
+                    <Button text={I18N.misc.buttons.applyMinus} secondary></Button>
                   </Link>
                 </div>
                 <div className='flex justify-between mt-2'>
                   <p className='text-xl md:text-3xl'>
-                    <span className='font-semibold'>Fechas: </span>
+                    <span className='font-semibold'>{I18N.misc.dates}: </span>
                     { `${e.start} - ${e.end}` }
                   </p>
                   <p className='text-secondary text-xl md:text-3xl font-semibold'>

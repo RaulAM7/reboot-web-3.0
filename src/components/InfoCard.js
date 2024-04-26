@@ -3,8 +3,11 @@ import { v4 as id } from 'uuid'
 import Link from 'next/link'
 import Button from './Button'
 import Icon from './Icon'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function InfoCard ({ title, intro, list, scrollToForm }) {
+  const { I18N } = useLanguage()
+
   return (
     <div className="p-8 w-full flex flex-col items-stretch lg:w-1/2 lg:even:border-l bootcampCard">
       <h2 className='text-black text-3xl md:text-5xl font-extrabold'>{ title }</h2>
@@ -25,7 +28,7 @@ export default function InfoCard ({ title, intro, list, scrollToForm }) {
       <div className='mt-8'>
         <div className='mt-4 sm:mt-0'>
           <Link href="">
-            <Button secondary text="Más Info" handleClick={scrollToForm} />
+            <Button secondary text={I18N.misc.buttons.more} handleClick={scrollToForm} />
           </Link>
         </div>
       </div>

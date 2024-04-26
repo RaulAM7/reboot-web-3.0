@@ -1,6 +1,6 @@
 'use client'
 
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
 import { v4 as id } from 'uuid'
 import { useEffect, useState } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
@@ -15,8 +15,10 @@ import PhoneInput from '@/components/PhoneInput'
 import SelectInput from '@/components/SelectInput'
 import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function ApplyForm () {
+  const { I18N } = useLanguage()
   const courses = I18N.bootcamps
   const router = useRouter()
   const query = useSearchParams()
@@ -130,182 +132,227 @@ export default function ApplyForm () {
     <>
       <FormBar />
       <FormHeader
-        title="Reinicia tu carrera"
-        desc="Todo gran viaje empieza con un simple paso. ¿Estás listo/a?"
+        title={I18N.misc.applyForm.header}
+        desc={I18N.misc.applyForm.desc}
       />
-      <div className="h-full">
+      <div className='h-full'>
         <form className='flex-column w-4/5 lg:w-3/5 m-auto'>
-          <div className="pt-10 mb-5">
-
+          <div className='pt-10 mb-5'>
             {/* MOSTRAR OPCIONES DE CURSOS */}
-            <h2 className='text-black text-center text-3xl mt-10'>¿En qué curso quieres participar?</h2>
+            <h2 className='text-black text-center text-3xl mt-10'>
+              {I18N.misc.applyForm.curso}
+            </h2>
             <div className='mt-10 flex flex-col space-y-1 gap-6 lg:flex-row lg:space-y-0 justify-around'>
-              {courses.map(course =>
+              {courses.map((course) => (
                 <Button
                   key={id()}
                   text={course.title}
                   handleClick={selectBootcamp}
                   className={`min-w-[220px] hover:bg-secondary
-                  ${bootcamp.title === course.title ? 'bg-secondary' : 'bg-primary'}`} />
-              )}
+                  ${
+                    bootcamp.title === course.title
+                      ? 'bg-secondary'
+                      : 'bg-primary'
+                  }`}
+                />
+              ))}
             </div>
 
-            {// MOSTRAR OPCIONES DE EDICIONES
-              bootcamp && bootcamp.editions &&
-              <>
-                <h2 className='text-black text-center text-xl mt-10'>¿En qué edición quieres participar?</h2>
-                <div className='mt-5 flex justify-around'>
-                  {bootcamp.editions.map(edition1 =>
-                    <button
-                      key={id()}
-                      type="button"
-                      className={`hover:bg-secondary text-center gap-x-1.5 px-3 py-2
+            {
+              // MOSTRAR OPCIONES DE EDICIONES
+              bootcamp && bootcamp.editions && (
+                <>
+                  <h2 className='text-black text-center text-xl mt-10'>
+                    {I18N.misc.applyForm.edicion}
+                  </h2>
+                  <div className='mt-5 flex justify-around'>
+                    {bootcamp.editions.map((edition1) => (
+                      <button
+                        key={id()}
+                        type='button'
+                        className={`hover:bg-secondary text-center gap-x-1.5 px-3 py-2
                       text-sm font-semibold  shadow-sm text-black
-                      ${edition === edition1.title ? 'bg-secondary' : 'bg-primary'}`}
-                      onClick={selectEdition}
-                      data-activekey={edition1.activeKey}
-                      data-stagekey={edition1.stageKey}
-                    >
-                      {edition1.title}
-                    </button>
-                  )}
-                </div>
-              </>
+                      ${
+                        edition === edition1.title
+                          ? 'bg-secondary'
+                          : 'bg-primary'
+                      }`}
+                        onClick={selectEdition}
+                        data-activekey={edition1.activeKey}
+                        data-stagekey={edition1.stageKey}
+                      >
+                        {edition1.title}
+                      </button>
+                    ))}
+                  </div>
+                </>
+              )
             }
           </div>
 
-          <div className="border-b border-gray-900/10 pb-12 flex-column">
-            {
-              edition &&
+          <div className='border-b border-gray-900/10 pb-12 flex-column'>
+            {edition && (
               <TextInput
-                label="Nombre"
+                label={I18N.misc.applyForm.inputNombre}
                 value={name}
-                name="first-name"
-                placeholder="Reboot"
+                name='first-name'
+                placeholder='Reboot'
                 autofocus={true}
-                handleChange={e => { setName(e.target.value) }} />
-            }
-            {
-              name &&
+                handleChange={(e) => {
+                  setName(e.target.value)
+                }}
+              />
+            )}
+            {name && (
               <TextInput
-                label="Apellidos"
+                label={I18N.misc.applyForm.inputApellido}
                 value={surname}
-                name="last-name"
-                placeholder="Academy"
-                handleChange={e => { setSurname(e.target.value) }} />
-
-            }
-            {
-              surname &&
+                name='last-name'
+                placeholder='Academy'
+                handleChange={(e) => {
+                  setSurname(e.target.value)
+                }}
+              />
+            )}
+            {surname && (
               <EmailInput
                 value={email}
-                handleChange={e => { setEmail(e.target.value) }}
-                validation={isInvalidEmail} />
-            }
-            {
-              !isInvalidEmail() && email &&
+                handleChange={(e) => {
+                  setEmail(e.target.value)
+                }}
+                validation={isInvalidEmail}
+              />
+            )}
+            {!isInvalidEmail() && email && (
               <PhoneInput
                 prefixValue={prefix}
                 phoneValue={phone}
                 validation={() => phone.length !== 0 && phone.length < 9}
-                handlePrefixChange={e => { setPrefix(e.target.value) }}
-                handlePhoneChange={e => { setPhone(e.target.value) }} />
-            }
-            {
-              !isInvalidPhone() && phone &&
+                handlePrefixChange={(e) => {
+                  setPrefix(e.target.value)
+                }}
+                handlePhoneChange={(e) => {
+                  setPhone(e.target.value)
+                }}
+              />
+            )}
+            {!isInvalidPhone() && phone && (
               <TextInput
-                label="Edad"
+                label={I18N.misc.applyForm.inputEdad}
                 value={age}
-                name="age"
-                placeholder="Edad"
-                handleChange={e => { setAge(e.target.value) }} />
-            }
-            {
-              age &&
+                name='age'
+                placeholder={I18N.misc.applyForm.inputEdad}
+                handleChange={(e) => {
+                  setAge(e.target.value)
+                }}
+              />
+            )}
+            {age && (
               <div className='mt-6 space-y-6'>
-               <label className='block text-xl font-bold font-medium leading-6 text-gray-900 mt-5'>Género </label>
-               <div className="flex flex-row justify-around">
+                <label className='block text-xl font-bold font-medium leading-6 text-gray-900 mt-5'>
+                  {I18N.misc.applyForm.genero.label}
+                </label>
+                <div className='flex flex-row justify-around'>
                   <CheckboxInput
-                    label="Hombre"
-                    value={gender.includes('Hombre')}
-                    handleChange={(e) => handleGender(e, 'Hombre')} />
+                    label={I18N.misc.applyForm.genero.gen1}
+                    value={gender.includes(
+                      `${I18N.misc.applyForm.genero.gen1}`
+                    )}
+                    handleChange={(e) =>
+                      handleGender(e, `${I18N.misc.applyForm.genero.gen1}`)
+                    }
+                  />
                   <CheckboxInput
-                    label="Mujer"
-                    value={gender.includes('Mujer')}
-                    handleChange={(e) => handleGender(e, 'Mujer')} />
+                    label={I18N.misc.applyForm.genero.gen2}
+                    value={gender.includes(
+                      `${I18N.misc.applyForm.genero.gen2}`
+                    )}
+                    handleChange={(e) =>
+                      handleGender(e, `${I18N.misc.applyForm.genero.gen2}`)
+                    }
+                  />
                 </div>
               </div>
-
-            }
-            {
-              gender.length > 0 &&
+            )}
+            {gender.length > 0 && (
               <div className='mt-6 space-y-6'>
-               <label className='block text-xl font-bold font-medium leading-6 text-gray-900 mt-5'>¿Estás desempleado? </label>
-               <div className="flex flex-row justify-around">
+                <label className='block text-xl font-bold font-medium leading-6 text-gray-900 mt-5'>
+                  {I18N.misc.applyForm.empleo}
+                </label>
+                <div className='flex flex-row justify-around'>
                   <CheckboxInput
-                    label="SI"
-                    value={employeeStatus.includes('SI')}
-                    handleChange={(e) => handleEmployeeStatus(e, 'SI')} />
+                    label={I18N.misc.buttons.yes}
+                    value={employeeStatus.includes(`${I18N.misc.buttons.yes}`)}
+                    handleChange={(e) =>
+                      handleEmployeeStatus(e, `${I18N.misc.buttons.yes}`)
+                    }
+                  />
                   <CheckboxInput
-                    label="NO"
-                    value={employeeStatus.includes('NO')}
-                    handleChange={(e) => handleEmployeeStatus(e, 'NO')} />
+                    label={I18N.misc.buttons.no}
+                    value={employeeStatus.includes(`${I18N.misc.buttons.no}`)}
+                    handleChange={(e) =>
+                      handleEmployeeStatus(e, `${I18N.misc.buttons.no}`)
+                    }
+                  />
                 </div>
-
               </div>
-            }
-            {
-              employeeStatus.length > 0 &&
+            )}
+            {employeeStatus.length > 0 && (
               <SelectInput
-                label="¿Cómo nos conociste?"
+                label={I18N.misc.applyForm.how.heading}
                 value={know}
-                handleChange={e => { setKnow(e.target.value) }}
-                options={[
-                  'Selecciona una opción',
-                  'Redes sociales',
-                  'Youtube o Google',
-                  'Radio, prensa o TV',
-                  'Familia o amigo/as'
-                ]} />
-            }
-            {
-              know &&
+                handleChange={(e) => {
+                  setKnow(e.target.value)
+                }}
+                options={Object.values(I18N.misc.applyForm.how.options)}
+              />
+            )}
+            {know && (
               <TextAreaInput
-                label="¿Por qué te gustaría estudiar en Reboot Academy? Si tienes cualquier duda, manda un WhatsApp a +34 722 77 75 05"
+                label={I18N.misc.applyForm.know.label}
                 value={why}
-                placeholder="Cuéntanos un poco!"
-                handleChange={e => { setWhy(e.target.value) }} />
-            }
+                placeholder={I18N.misc.applyForm.know.placeholder}
+                handleChange={(e) => {
+                  setWhy(e.target.value)
+                }}
+              />
+            )}
           </div>
-          {
-            know &&
-            <div className="border-b border-gray-900/10 pb-12">
-              <div className="mt-5 space-y-10">
-                <div className="mt-6 space-y-6">
+          {know && (
+            <div className='border-b border-gray-900/10 pb-12'>
+              <div className='mt-5 space-y-10'>
+                <div className='mt-6 space-y-6'>
                   <CheckboxInput
-                    label="Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy."
+                    label={I18N.misc.applyForm.know.consent}
                     value={consent}
-                    handleChange={e => { setConsent(e.target.checked) }}
-                    autofocus={true} />
+                    handleChange={(e) => {
+                      setConsent(e.target.checked)
+                    }}
+                    autofocus={true}
+                  />
                   <CheckboxInput
-                    label="Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento."
+                    label={I18N.misc.applyForm.know.advertise}
                     value={advertise}
-                    handleChange={e => { setAdvertise(e.target.checked) }} />
+                    handleChange={(e) => {
+                      setAdvertise(e.target.checked)
+                    }}
+                  />
                 </div>
               </div>
-              <div className="py-5 flex justify-center">
+              <div className='py-5 flex justify-center'>
                 <Button
                   disabled={!formValidated()}
                   black={!formValidated()}
                   primary={formValidated()}
-                  text="APLICAR"
+                  text={I18N.misc.buttons.apply}
                   handleClick={validate}
-                  className={`w-3/5 min-w-2/5 h-16 ${formValidated() ? 'hover:bg-secondary' : ''}`}
+                  className={`w-3/5 min-w-2/5 h-16 ${
+                    formValidated() ? 'hover:bg-secondary' : ''
+                  }`}
                 />
               </div>
             </div>
-          }
-
+          )}
         </form>
       </div>
     </>

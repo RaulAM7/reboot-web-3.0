@@ -1,18 +1,21 @@
 import ThanksHeader from '@/sections/thanks_header'
 import Link from 'next/link'
 import Button from '@/components/Button'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function ThanksPage () {
+  const { I18N } = useLanguage()
+
   return (
     <>
       <ThanksHeader
-        title="¡Muchas gracias!"
-        desc="Nuestro equipo de Admisiones se pondrá en contacto contigo lo antes posible para aclarar todas las preguntas que puedas tener sobre el bootcamp y contarte nuestras novedades mas recientes: nuevos cursos, becas, etc."
+        title={I18N.misc.thanks.title}
+        desc={ I18N.misc.thanks.desc }
       />
       <div className="my-5 flex justify-center">
         <Link href="/" className='w-full flex justify-center'>
           <Button
-            text="Volver"
+            text={ I18N.misc.buttons.back }
             className="hover:bg-secondary w-1/5 h-16" />
         </Link>
       </div>

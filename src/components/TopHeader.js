@@ -31,7 +31,7 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, se
       }
 
       <main className=''>
-        <div className="wrapper flex flex-col justify-between lg:gap-10 lg:flex-row py-10">
+        <div className="wrapper flex flex-col justify-between lg:gap-10 lg:flex-row py-8">
           {/* TEXT LEFT */}
           <div className='w-96 min-w-[400px] text-white grow mb-16'>
             <h1 className='text-6xl md:text-7xl font-extrabold leading-[65px]'>

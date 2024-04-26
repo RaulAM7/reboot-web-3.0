@@ -3,9 +3,11 @@ import { useRef, useState } from 'react'
 
 import TeacherCard from '@/components/TeacherCard'
 
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function CourseInfoProfesores ({ item }) {
+  const { I18N } = useLanguage()
   const containerRef = useRef(null)
   const [isMouseDown, setIsMouseDown] = useState(false)
   const [startX, setStartX] = useState(0)

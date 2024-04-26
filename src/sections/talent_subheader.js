@@ -1,10 +1,12 @@
 import { v4 as id } from 'uuid'
 // import HorizontalCard from '@/components/HorizontalCard'
 
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
 import HiringButton from '@/components/HiringButton'
 
 export default function TalentSubheader () {
+  const { I18N } = useLanguage()
   const { title, text, button, imgSrc } = I18N.talent.subheader
 
   return (

@@ -2,9 +2,12 @@ import { v4 as id } from 'uuid'
 import Link from 'next/link'
 import Heading from '@/components/Heading.js'
 import Button from '@/components/Button.js'
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function PageBootcamps ({ title, masInfo, ediciones }) {
+  const { I18N } = useLanguage()
+
   return (
     <>
       <Heading text={title} />

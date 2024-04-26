@@ -6,9 +6,11 @@ import Accordion from '@/components/Accordion'
 import Heading from '@/components/Heading'
 import SearchBar from '@/components/SearchBar'
 
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
 
 function Transparency () {
+  const { I18N } = useLanguage()
   const transparency = I18N.legal.transparency
   const logo = transparency.logo
 
@@ -41,13 +43,13 @@ function Transparency () {
               className='pl-9 mt-0 mb-8 text-blue-700 text-xl'
               download
             >
-              Descargar
+                {I18N.misc.buttons.download }
             </a>
           }
           {
             section.updated &&
             <p className='pl-9 my-8 text-gray-500'>
-              Fecha de última actualización: { section.updated }
+                {I18N.misc.buttons.date } { section.updated }
             </p>
           }
         </>

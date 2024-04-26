@@ -1,17 +1,23 @@
 import ThanksHeader from '@/sections/thanks_header'
 import Link from 'next/link'
 import Button from '@/components/Button'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function ThanksPage () {
+  const { I18N } = useLanguage()
+
   return (
     <>
       <ThanksHeader
-        title="Muchas gracias"
-        desc="Muchas gracias por confiar en Reboot Academy. Nuestra misión es proporcionar a empresas como la tuya el talento que necesitan. Nos pondremos en contacto contigo muy pronto."
+        title={I18N.misc.thanks.title}
+        desc={I18N.misc.thanks.descKit}
       />
-      <div className="my-5 flex justify-center">
-        <Link href="/" className="w-full flex justify-center">
-          <Button text="Volver" className="hover:bg-secondary w-1/5 h-16" />
+      <div className='my-5 flex justify-center'>
+        <Link href='/' className='w-full flex justify-center'>
+          <Button
+            text={I18N.misc.buttons.back}
+            className='hover:bg-secondary w-1/5 h-16'
+          />
         </Link>
       </div>
     </>

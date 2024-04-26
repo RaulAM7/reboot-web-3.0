@@ -3,12 +3,13 @@
 
 import TopHeader from '@/components/TopHeader'
 import TeamCard from '@/components/TeamCard'
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
 import { useState } from 'react'
 import { v4 as id } from 'uuid'
 import { classNames, capitalize } from '@/utils/'
+import useLanguage from '@/hooks/useLanguage'
 
-function getUniqueTags(objects) {
+function getUniqueTags (objects) {
   const uniqueTags = new Set()
 
   for (const obj of objects) {
@@ -30,6 +31,7 @@ function getUniqueTags(objects) {
 }
 
 export default function Team () {
+  const { I18N } = useLanguage()
   const members = I18N.team.members
   const [filter, setFilter] = useState(0)
   const tabs = getUniqueTags(members)

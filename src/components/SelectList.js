@@ -2,8 +2,10 @@ import { v4 as id } from 'uuid'
 import { Fragment, useState } from 'react'
 import { Listbox, Transition } from '@headlessui/react'
 import { CheckIcon, ChevronUpDownIcon } from '@heroicons/react/20/solid'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function SelectList ({ label, value, name, placeholder, autofocus, handleChange, items }) {
+  const { I18N } = useLanguage()
   const [selected, setSelected] = useState('')
 
   const handleSelection = (e) => {
@@ -25,7 +27,7 @@ export default function SelectList ({ label, value, name, placeholder, autofocus
           <Listbox.Button
             className="flex justify-between items-center w-full cursor-default rounded-md ring-1 ring-inset ring-gray-300  text-left px-3 py-1.5 shadow-sm focus:outline-none focus:ring-2 focus:ring-primary sm:text-sm sm:leading-6"
           >
-            <span>{selected || <span className='text-gray-400'>Seleccione uno...</span>}</span>
+            <span>{selected || <span className='text-gray-400'>{I18N.misc.select}</span>}</span>
             <span>
               <ChevronUpDownIcon className="h-5 w-5" aria-hidden="true"/>
             </span>

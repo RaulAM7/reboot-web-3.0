@@ -1,13 +1,15 @@
 'use client'
 import { useState } from 'react'
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
 import CookiesSection from './CookiesSection'
 import CookiesTable from './CookiesTable'
 import CookieConsent from '@/components/CookieConsent'
 import Button from '@/components/Button'
 import NavBar from '@/components/NavBar'
+import useLanguage from '@/hooks/useLanguage'
 
 function Cookies () {
+  const { I18N } = useLanguage()
   const cookies = I18N.legal.cookies
   const [displayConsent, setDisplayConsent] = useState(false)
 
@@ -34,7 +36,7 @@ function Cookies () {
 
         <Button
           className="mb-8"
-          text="Gestionar Cookies"
+          text={I18N.misc.cookie.manage}
           handleClick={handleClick}
         />
        { displayConsent && <CookieConsent display={displayConsent} setDisplay={setDisplayConsent} />}

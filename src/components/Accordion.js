@@ -2,8 +2,10 @@
 import { v4 as id } from 'uuid'
 import { Disclosure } from '@headlessui/react'
 import { MinusSmallIcon, PlusSmallIcon } from '@heroicons/react/24/outline'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function Accordion ({ items }) {
+  const { I18N } = useLanguage()
   return (
     <>
       {
@@ -49,7 +51,7 @@ export default function Accordion ({ items }) {
                                 className='px-7 mt-0 mb-8 text-blue-700 text-xl'
                                 download
                               >
-                                Descargar
+                              {I18N.misc.buttons.download}
                               </a>
                             </>
                           }

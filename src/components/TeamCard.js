@@ -1,8 +1,11 @@
 import Badge from './Badge'
 import Image from 'next/image'
 import { v4 as id } from 'uuid'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function TeamCard ({ tags, linkedinUrl, name, position, info, imgList, img }) {
+  const { I18N } = useLanguage()
+
   return (
     <div className='p-8 w-full lg:w-1/2 border-b lg:even:border-l flex flex-col justify-between'>
       {/* photo */}
@@ -42,7 +45,7 @@ export default function TeamCard ({ tags, linkedinUrl, name, position, info, img
       </div>
 
       {/* Experiencia profesional  */}
-      <div className='text-black font-black text-xs md:text-md my-4'>Experiencia Profesional en</div>
+      <div className='text-black font-black text-xs md:text-md my-4'>{I18N.misc.profesion}</div>
       <div className='flex flex-wrap'>
         {imgList && imgList.map(img => (
           <Image

@@ -6,12 +6,14 @@ import { hasCookie, setCookie } from 'cookies-next'
 import { Transition } from '@headlessui/react'
 
 import Button from './Button'
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function CookieConsent ({ display = false, setDisplay }) {
   const [showConsent, setShowConsent] = useState(display)
   const [showConfiguration, setShowConfiguration] = useState(false)
   const [selected, setSelected] = useState(false)
+  const { I18N } = useLanguage()
   const { title, texts, settings } = I18N.legal.cookies.banner
 
   const acceptCookies = (value) => {
@@ -37,13 +39,26 @@ export default function CookieConsent ({ display = false, setDisplay }) {
   const Information = () => {
     return (
       <>
-        {texts && texts.map(t => (
-          <p key={id()} className='mb-2' dangerouslySetInnerHTML={{ __html: t }}></p>
-        ))}
+        {texts &&
+          texts.map((t) => (
+            <p
+              key={id()}
+              className='mb-2'
+              dangerouslySetInnerHTML={{ __html: t }}
+            ></p>
+          ))}
 
-        <div className="flex align-middle justify-end mt-5">
-          <Button text='Configurar Cookies' className="mr-2" black handleClick={() => setShowConfiguration(true)} />
-          <Button text='Aceptar Cookies' handleClick={() => acceptCookies('all')} />
+        <div className='flex align-middle justify-end mt-5'>
+          <Button
+            text={I18N.misc.cookie.config}
+            className='mr-2'
+            black
+            handleClick={() => setShowConfiguration(true)}
+          />
+          <Button
+            text={I18N.misc.cookie.accept}
+            handleClick={() => acceptCookies('all')}
+          />
         </div>
       </>
     )
@@ -53,23 +68,46 @@ export default function CookieConsent ({ display = false, setDisplay }) {
     return (
       <>
         <div>
-          {settings && settings.map((s, idx) => (
-            <div key={id()} className={`flex gap-2 pb-2 justify-between ${idx !== 0 && 'divide-y'}`}>
-              <div className='w-52'>{s.title}</div>
-              <div>
-                { s.description.map(d => (
-                  <p key={id()} className='mb-2' dangerouslySetInnerHTML={{ __html: d }}></p>
-                ))}
+          {settings &&
+            settings.map((s, idx) => (
+              <div
+                key={id()}
+                className={`flex gap-2 pb-2 justify-between ${
+                  idx !== 0 && 'divide-y'
+                }`}
+              >
+                <div className='w-52'>{s.title}</div>
+                <div>
+                  {s.description.map((d) => (
+                    <p
+                      key={id()}
+                      className='mb-2'
+                      dangerouslySetInnerHTML={{ __html: d }}
+                    ></p>
+                  ))}
+                </div>
+                <div className='w-52 flex justify-center items-center'>
+                  <input
+                    type='checkbox'
+                    checked={s.accepted}
+                    disabled={s.accepted}
+                    onChange={(e) => setSelected(e.target.checked)}
+                  />
+                </div>
               </div>
-              <div className='w-52 flex justify-center items-center'>
-                <input type="checkbox" checked={s.accepted} disabled={s.accepted} onChange={(e) => setSelected(e.target.checked)} />
-              </div>
-            </div>
-          ))}
+            ))}
         </div>
-        <div className="flex align-middle justify-end mt-5">
-          <Button text='Rechazar Cookies' className="mr-2" black handleClick={rejectCookies} />
-          <Button text='Aceptar Selección' handleClick={() => acceptCookies('some')} />
+        <div className='flex align-middle justify-end mt-5'>
+          <Button
+            text={I18N.misc.cookie.revoke}
+            className='mr-2'
+            black
+            handleClick={rejectCookies}
+          />
+          <Button
+            text={I18N.misc.cookie.select}
+            handleClick={() => acceptCookies('some')}
+          />
         </div>
       </>
     )

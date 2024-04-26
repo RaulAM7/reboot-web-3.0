@@ -2,9 +2,11 @@
 
 import Accordion from '@/components/Accordion'
 import Heading from '@/components/Heading'
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function KitDigitalFAQ () {
+  const { I18N } = useLanguage()
   const { faqs } = I18N
 
   return (

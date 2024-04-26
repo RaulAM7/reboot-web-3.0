@@ -3,9 +3,11 @@ import Link from 'next/link'
 import Button from '@/components/Button'
 // import HorizontalCard from '@/components/HorizontalCard'
 
-import { I18N } from '@/i18n'
+// import { I18N } from '@/i18n'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function HiringPartners ({ scrollToForm }) {
+  const { I18N } = useLanguage()
   const { title, intro, services, outro, imgSrc } = I18N.hiringPartners.partners_page.partners
 
   return (
