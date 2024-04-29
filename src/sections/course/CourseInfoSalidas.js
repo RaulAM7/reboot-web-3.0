@@ -6,7 +6,7 @@ export default function CursosCourseSalidas ({ items }) {
     <>
       <div className='bg-white'>
         <div className='flex max-lg:flex-col lg:grid grid-cols-3 gap-6 justify-stretch'>
-          {items.items.map(salida =>
+          {items?.items?.map(salida =>
             <div
               key={id()}
               className=''
@@ -20,7 +20,7 @@ export default function CursosCourseSalidas ({ items }) {
               </div>
 
               {/* TEXTOS SALIDAS */}
-              {salida.text.map(p =>
+              {salida?.text?.map(p =>
                 <div
                   key={id()}
                   dangerouslySetInnerHTML={{ __html: p }}

@@ -19,7 +19,7 @@ const bootcamp = {
   gratis: true,
   skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'ExpressJS', 'React'],
   info: {
-    detalles: {
+    details: {
       items: [
         {
           text: 'Onsite',
@@ -55,7 +55,7 @@ const bootcamp = {
         }
       ]
     },
-    contenidos: {
+    contents: {
       frontend: {
         text: 'The first block will provide you with the foundations of web programming and the tools used by web development professionals. We will focus on HTML and CSS to create responsive web pages and learn the basics of algorithm design and data structures with JavaScript. Finally, you will learn to create interactive sites by manipulating the DOM.',
         bloques: [
@@ -113,8 +113,8 @@ const bootcamp = {
         ]
       }
     },
-    docentes: 'full-stack-mobile',
-    salidas: {
+    teachers: 'full-stack-mobile',
+    careers: {
       items: [
         {
           icon: 'code-bracket',
@@ -149,7 +149,7 @@ const bootcamp = {
         }
       ]
     },
-    admision: {
+    admission: {
       items: [
         {
           title: 'Apply',

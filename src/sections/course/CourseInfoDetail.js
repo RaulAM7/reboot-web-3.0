@@ -4,7 +4,7 @@ import Icon from '@/components/Icon.js'
 export default function CourseInfoDetails ({ items }) {
   return (
     <div className='bg-white grid md:grid-cols-2 py-3 md:py-6'>
-      { items.map(item => (
+      { items?.map(item => (
         <div
           key={id()}
           className='border-b last:border-0 flex items-center py-4 md:py-6 courseInfoDetail'

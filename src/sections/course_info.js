@@ -9,6 +9,7 @@ export const CourseContext = createContext(null)
 export default function CourseInfo ({ course }) {
   const [currentTab, setCurrentTab] = useState(0)
   const tabs = Object.keys(course.info)
+  console.log(tabs)
 
   return (
     <>

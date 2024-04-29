@@ -3,17 +3,29 @@ import CourseInfoContenidos from '@/sections/course/CourseInfoContenidos.js'
 import CourseInfoProfesores from '@/sections/course/CourseInfoProfesores.js'
 import CourseInfoSalidas from '@/sections/course/CourseInfoSalidas.js'
 import CourseInfoAdmissions from '@/sections/course/CourseInfoAdmissions.js'
-import CourseInfoFinanciacion from '@/sections/course/CourseInfoFinanciacion'
+// import CourseInfoFinanciacion from '@/sections/course/CourseInfoFinanciacion'
 
 export default function SectionInfo ({ name, info }) {
   return (
-    <div className="w-full bg-white">
-      {name === 'detalles' && <CourseInfoDetails items={ info.items } /> }
-      {name === 'contenidos' && <CourseInfoContenidos items={ info } /> }
-      {name === 'docentes' && <CourseInfoProfesores item={ info } />}
-      {name === 'salidas' && <CourseInfoSalidas items={ info } /> }
-      {name === 'admision' && <CourseInfoAdmissions items={ info } />}
-      {name === 'financiacion' && <CourseInfoFinanciacion items={ info } /> }
-    </div>
+    info && (
+      <div className='w-full bg-white'>
+        {['detalles', 'details'].includes(name) && (
+          <CourseInfoDetails items={info.items} />
+        )}
+        {['contenidos', 'contents'].includes(name) && (
+          <CourseInfoContenidos items={info} />
+        )}
+        {['docentes', 'teachers'].includes(name) && (
+          <CourseInfoProfesores item={info} />
+        )}
+        {['salidas', 'careers'].includes(name) && (
+          <CourseInfoSalidas items={info} />
+        )}
+        {['admision', 'admission'].includes(name) && (
+          <CourseInfoAdmissions items={info} />
+        )}
+        {/* {name === 'financiacion' && <CourseInfoFinanciacion items={info} />} */}
+      </div>
+    )
   )
 }
