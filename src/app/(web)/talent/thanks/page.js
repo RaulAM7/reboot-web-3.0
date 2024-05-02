@@ -1,3 +1,4 @@
+'use client'
 import ThanksHeader from '@/sections/thanks_header'
 import Link from 'next/link'
 import Button from '@/components/Button'

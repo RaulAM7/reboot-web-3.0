@@ -1,3 +1,4 @@
+'use client'
 import Accordion from '@/components/Accordion'
 import TopHeader from '@/components/TopHeader'
 import Heading from '@/components/Heading'

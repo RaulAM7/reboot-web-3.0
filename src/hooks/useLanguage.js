@@ -44,14 +44,21 @@ const useLanguage = () => {
   }, [currentLang])
 
   const setLanguage = (newLang) => {
-    setCurrentLang(newLang)
-    localStorage.setItem('lang', newLang)
-    window.location.reload()
+    // Server side components cannot access localStorage
+    if (typeof window !== 'undefined') {
+      setCurrentLang(newLang)
+      localStorage.setItem('lang', newLang)
+      window.location.reload()
+    }
   }
 
   const I18N = currentLang === 'Español' ? I18NESP : I18NENG
 
-  return { currentLang, I18N, setLanguage }
+  if (typeof window === 'undefined') {
+    return { I18N }
+  } else {
+    return { currentLang, I18N, setLanguage }
+  }
 }
 
 export default useLanguage
