@@ -469,19 +469,20 @@ const legal = {
           {
             title: 'Año 2023',
             text: [
-              'Convocatoria de subvenciones al impulso de proyectos de innovación disruptiva en Canarias - Fecha de concesión: 17/7/2023',
-              'Proyectos de promoción exterior e internac. pymes Canarias y proyectos de internacionalización digital - Fecha de concesión: 28/12/2023'
+              'Convocatoria de subvenciones al impulso de proyectos de innovación disruptiva en Canarias - Fecha de concesión: 17/7/2023 - 49.805,55€',
+              'Proyectos de promoción exterior e internac. pymes Canarias y proyectos de internacionalización digital - Fecha de concesión: 28/12/2023 - 31.108,00€',
+              'Convocatoria de acciones formativas con compromiso de contratación AFCC 2023 - Fecha de concesión: 2023 - 110.600,00€',
+              'Programa Investigo para la contratación de desempleados inscritos en el SCE menores de 30 años en la realización de iniciativas de investigación e innovación - Fecha de concesión: 2023 - 179.247,36€',
+              'GC convocatoria de incentivos destinados a la contratación de personas en situación de desempleo pertenecientes a colectivos de difícil inserción - Fecha de concesión: 2023 - 35.000€'
             ]
           },
           {
             title: 'Año 2022',
             text: [
-              'Convocatoria de acciones formativas con compromiso de contratación AFCC 2022 - Fecha de concesión: 28/9/2022',
-              'GC convocatoria de incentivos destinados a la contratación de personas en situación de desempleo pertenecientes a colectivos de difícil inserción (Anualidad 2022) - Fecha de concesión: 17/10/2022',
-              'GC convocatoria de incentivos destinados a la contratación de personas en situación de desempleo pertenecientes a colectivos de difícil inserción (Anualidad 2022) - Fecha de concesión: 17/10/2022',
-              'GC convocatoria de incentivos destinados a la contratación de personas en situación de desempleo pertenecientes a colectivos de difícil inserción (Anualidad 2022) - Fecha de concesión: 17/10/2022',
-              'Convocatoria de acciones formativas con compromiso de contratación AFCC 2022 - Fecha de concesión: 22/11/2022',
-              'Programa de internacionalización de empresas Canarias (CA2022) - Fecha de concesión: 14/12/2022'
+              'Convocatoria de acciones formativas con compromiso de contratación AFCC 2022 - Fecha de concesión: 28/9/2022 - 96.704,00€',
+              'GC convocatoria de incentivos destinados a la contratación de personas en situación de desempleo pertenecientes a colectivos de difícil inserción - Fecha de concesión: 17/10/2022 - 21.000,00€',
+              'Convocatoria de acciones formativas con compromiso de contratación AFCC 2022 - Fecha de concesión: 22/11/2022 - 82.953,00€',
+              'Programa de internacionalización de empresas Canarias (CA2022) - Fecha de concesión: 14/12/2022 - 53.000,00€'
             ]
           },
           {
