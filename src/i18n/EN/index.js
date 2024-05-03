@@ -27,6 +27,10 @@ export const I18NENG = {
     { name: 'Digital Kit', href: '/kit-digital', current: false }
   ],
 
+  landing: [
+
+  ],
+
   home: {
     faq_key: 'pageHome',
     header: {
@@ -154,7 +158,7 @@ export const I18NENG = {
       contact_title: 'Contact'
     },
     copyright: {
-      title: '2023 Reboot Academy',
+      title: '2024 Reboot Academy',
       datosSeguros: 'Your data safe',
       terms: 'Terms and Conditions',
       privacy: 'Privacy Policy'

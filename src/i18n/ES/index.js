@@ -28,6 +28,10 @@ export const I18NESP = {
     { name: 'Kit Digital', href: '/kit-digital', current: false }
   ],
 
+  landing: [
+
+  ],
+
   home: {
     faq_key: 'pageHome',
     header: {
@@ -159,7 +163,7 @@ export const I18NESP = {
       contact_title: 'Contacto'
     },
     copyright: {
-      title: '2023 Reboot Academy',
+      title: '2024 Reboot Academy',
       datosSeguros: 'Tus datos seguros',
       terms: 'Términos y Condiciones',
       privacy: 'Politica de Privacidad'

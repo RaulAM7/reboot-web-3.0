@@ -1,38 +1,37 @@
 'use client'
 
-import PageHeader from '@/sections/page_header.js'
-import PageSubHeader from '@/sections/page_subheader.js'
-import PageBootcamps from '@/sections/page_bootcamps.js'
-import PageTestimonials from '@/sections/page_testimonials.js'
-import PageWhyReboot from '@/sections/page_whyreboot.js'
-import PageRebootVideo from '@/sections/page_reboot_video.js'
-import PageHiringPartners from '@/sections/page_hiring_partners.js'
-import Image from 'next/image'
 // import { I18N } from '@/i18n'
-import useLanguage from '@/hooks/useLanguage'
+import SelectLanguage from '@/components/SelectLanguage'
+// import useLanguage from '@/hooks/useLanguage'
 
 export default function Home () {
-  const { I18N } = useLanguage()
-  const home = I18N.home
+  // const { I18N } = useLanguage()
+  // const landing = I18N.landing
 
   return (
-    <>
-      <PageHeader {...home.header} />
-      <PageSubHeader {...home.subheader} />
-      <PageBootcamps {...home.bootcamps} />
-      <PageTestimonials testimonials={I18N.testimonials} />
-      <PageWhyReboot />
-      <PageRebootVideo />
-      <PageHiringPartners {...I18N.hiringPartners} />
-
-      <div className='relative w-full h-80 md:h-[400px] lg:h-[500px]'>
-        <Image
-          src="/page_bottom.png"
-          alt="Reboot Academy"
-          className='object-cover'
-          fill
-        />
-      </div>
-    </>
+    <div className='h-screen bg-black opacity-[0.99]'>
+      <div className='gradient absolute h-screen w-full -z-10 top-0m flex justify-center' />
+      <main className='flex flex-col items-center w-full h-screen absolute'>
+        {/* MAIN HEADER */}
+        <div className="self-end pr-4">
+          <SelectLanguage />
+        </div>
+        <div
+          className='flex w-full justify-center items-center'
+        >
+          <img
+            className='w-1/2 h-auto py-4 max-w-4xl'
+            src="/logo_reboot2.svg"
+            alt="Reboot Logo"
+          />
+        </div>
+        {/* REBOOT LOGO */}
+        <div className="w-1/6 max-w-md h-auto justify-self-center relative top-48">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="hsl(176, 73%, 55%)">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5.636 5.636a9 9 0 1 0 12.728 0M12 3v9" />
+          </svg>
+        </div>
+      </main>
+    </div>
   )
 }
