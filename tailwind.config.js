@@ -13,6 +13,9 @@ module.exports = {
       },
       fontFamily: {
         sans: ['Darker Grotesque', 'sans-serif']
+      },
+      screens: {
+        'tablet': '800px'
       }
     }
   },

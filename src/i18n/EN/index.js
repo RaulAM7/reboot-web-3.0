@@ -27,9 +27,9 @@ export const I18NENG = {
     { name: 'Digital Kit', href: '/kit-digital', current: false }
   ],
 
-  landing: [
-
-  ],
+  landing: {
+    title: 'Take a look at what we can offer!'
+  },
 
   home: {
     faq_key: 'pageHome',

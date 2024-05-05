@@ -28,9 +28,9 @@ export const I18NESP = {
     { name: 'Kit Digital', href: '/kit-digital', current: false }
   ],
 
-  landing: [
-
-  ],
+  landing: {
+    title: 'Echa un vistazo a lo que podemos ofrecerte!'
+  },
 
   home: {
     faq_key: 'pageHome',
