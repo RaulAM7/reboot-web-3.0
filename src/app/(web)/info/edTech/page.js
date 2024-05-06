@@ -31,7 +31,7 @@ export default function LandingEdTech() {
         <div className='flex flex-col justify-start items-start py-8'>
           <div className='flex flex-col md:flex-row md:justify-between md:w-full'>
           <Image
-            className='block'
+              className='block ml-[-8px]'
             src={landing.titleImg}
             height='70'
             alt='Reboot Academy Logo'

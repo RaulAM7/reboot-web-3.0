@@ -28,16 +28,16 @@ export default function LandingAcademy() {
         </div>
       </div>
       <div className='wrapper'>
-        <div className='flex flex-col justify-start items-start py-8 '>
+        <div className='flex flex-col justify-start items-start py-8'>
           <div className='flex flex-col md:flex-row md:justify-between md:w-full'>
             <Image
-              className='block'
+              className='block ml-[-8px]'
               src={landing.titleImg}
               height='70'
               alt='Reboot Academy Logo'
               width='550'
             />
-            <SelectLanguage className=''/>
+            <SelectLanguage className='mx-4'/>
           </div>
           <p className="text-white text-32 font-normal leading-30 text-left">
             {landing.description}
