@@ -65,7 +65,7 @@ export default function LandingTalent() {
             alt='Reboot Academy Image'
             width='500'
           />
-          <div className='flex gap-4 h-24 items-start md:mr-10 mx-2'>
+          <div className='flex gap-4 h-24 items-start'>
             <>
               <Link href='/info/academy'>
                 <Button text={landing.redirectButtons[0]} className='bg-transparent border border-[#36E0D6] !text-[#36E0D6]' />
