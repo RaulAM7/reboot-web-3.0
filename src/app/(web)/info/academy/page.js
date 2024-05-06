@@ -17,7 +17,7 @@ export default function LandingAcademy() {
   return (
     <div className='relative bg-black opacity-[0.99]'>
       <div className='wrapper'>
-        <div className='flex justify-start items-center py-8'>
+        <div className='flex justify-start items-center py-8 gap-y-4'>
           <Image
             className='block h-8 w-auto'
             src='/logo_reboot2.svg'
@@ -28,7 +28,7 @@ export default function LandingAcademy() {
         </div>
       </div>
       <div className='wrapper'>
-        <div className='flex flex-col justify-start items-start py-8'>
+        <div className='flex flex-col justify-start items-start gap-y-4 py-12'>
           <div className='flex flex-col md:flex-row md:justify-between md:w-full'>
             <Image
               className='block ml-[-8px]'
@@ -39,10 +39,10 @@ export default function LandingAcademy() {
             />
             <SelectLanguage className='mx-4'/>
           </div>
-          <p className="text-white text-32 font-normal leading-30 text-left">
+          <p className="text-white text-2xl font-normal leading-30 text-left">
             {landing.description}
           </p>
-          <h3 className="text-white text-3xl font-normal leading-30 text-left">
+          <h3 className="text-white font-bold text-3xl leading-30 text-left">
             {landing.subTitle}
           </h3>
           <div className='flex gap-4 w-full mt-4'>

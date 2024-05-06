@@ -28,7 +28,7 @@ export default function LandingEdTech() {
         </div>
       </div>
       <div className='wrapper'>
-        <div className='flex flex-col justify-start items-start py-8'>
+        <div className='flex flex-col justify-start items-start py-8 gap-y-4'>
           <div className='flex flex-col md:flex-row md:justify-between md:w-full'>
           <Image
               className='block ml-[-8px]'
@@ -37,12 +37,12 @@ export default function LandingEdTech() {
             alt='Reboot Academy Logo'
             width='550'
           />
-            <SelectLanguage className=''/>
+            <SelectLanguage />
           </div>
-          <p className="text-white text-32 font-normal leading-30 text-left">
+          <p className="text-white text-2xl font-normal leading-30 text-left">
             {landing.description}
           </p>
-          <h3 className="text-white text-3xl font-normal leading-30 text-left">
+          <h3 className="text-white font-bold text-3xl leading-30 text-left">
             {landing.subTitle}
           </h3>
           <div className='flex gap-4 w-full mt-4'>
