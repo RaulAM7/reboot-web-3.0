@@ -28,7 +28,40 @@ export const I18NENG = {
   ],
 
   landing: {
-    title: 'Take a look at what we can offer!'
+    title: 'Take a look at what we can offer!',
+    academy: {
+      title: 'Reboot Academy',
+      titleImg: '/landing_images/academy_title.svg',
+      description: `rain in the world's most in-demand professions and land your first job as a Full-Stack Web Developer,
+       E-commerce Developer, or Artificial Intelligence Expert with our Bootcamp method—a rapid, intensive,
+       and practical training program, no prior knowledge required.`,
+      subTitle: 'Seize the moment and restart your career!',
+      moreInfo: ['Book your spot', 'View more'],
+      redirectButtons: ['TALENT', 'EDTECH'],
+      imgSrc: '/landing_images/landing_academy.svg'
+    },
+    talent: {
+      title: 'Reboot Talent',
+      titleImg: '/landing_images/reboot_talent_title.svg',
+      description: `Find the professionals you need to add to your team
+       so that your company can continue growing, or rely on a skilled external
+       team capable of shaping and launching the project you want to develop.`,
+      subTitle: 'Make your project take off with strength!',
+      moreInfo: ['Register your project', 'View more'],
+      redirectButtons: ['ACADEMY', 'EDTECH'],
+      imgSrc: '/landing_images/landing_academy.svg'
+    },
+    edTech: {
+      title: 'Reboot EdTech',
+      titleImg: '/landing_images/edTech_title.svg',
+      description: `A tool to generate updated content for teaching in various formats, facilitating learning.
+       With it, you can also track all your students and, above all,
+      save time to practice teaching with greater quality and personal interaction.`,
+      subTitle: 'Start improving your content now!',
+      moreInfo: ['View more'],
+      redirectButtons: ['ACADEMY', 'TALENT'],
+      imgSrc: '/landing_images/landing_academy.svg'
+    }
   },
 
   home: {

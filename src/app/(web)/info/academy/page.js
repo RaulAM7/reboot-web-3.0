@@ -8,6 +8,7 @@ import Image from 'next/image'
 import academy from '../../../../../public/landing_images/landing_academy.svg'
 import Link from 'next/link'
 import Button from '@/components/Button'
+import SelectLanguage from '@/components/SelectLanguage'
 
 export default function LandingAcademy() {
   const { I18N } = useLanguage()
@@ -26,15 +27,18 @@ export default function LandingAcademy() {
           />
         </div>
       </div>
-      <div>
-        <div className='wrapper flex flex-col justify-start items-start py-8'>
-          <Image
-            className='block'
-            src={landing.titleImg}
-            height='70'
-            alt='Reboot Academy Logo'
-            width='550'
-          />
+      <div className='wrapper'>
+        <div className='flex flex-col justify-start items-start py-8 '>
+          <div className='flex flex-col md:flex-row md:justify-between md:w-full'>
+            <Image
+              className='block'
+              src={landing.titleImg}
+              height='70'
+              alt='Reboot Academy Logo'
+              width='550'
+            />
+            <SelectLanguage className=''/>
+          </div>
           <p className="text-white text-32 font-normal leading-30 text-left">
             {landing.description}
           </p>
@@ -59,7 +63,7 @@ export default function LandingAcademy() {
             alt='Reboot Academy Image'
             width='500'
           />
-          <div className='flex gap-4 h-24 items-start md:mr-10 mx-2'>
+          <div className='flex gap-4 h-24 items-start'>
             <>
               <Link href='/info/talent'>
                 <Button text={landing.redirectButtons[0]} className='bg-transparent border border-[#36E0D6] !text-[#36E0D6]' />

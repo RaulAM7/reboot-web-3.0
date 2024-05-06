@@ -5,9 +5,10 @@
 
 import useLanguage from '@/hooks/useLanguage'
 import Image from 'next/image'
-import academy from '../../../../../public/landing_images/landing_academy.svg'
+import talent from '../../../../../public/landing_images/landing_talent.svg'
 import Link from 'next/link'
 import Button from '@/components/Button'
+import SelectLanguage from '@/components/SelectLanguage'
 
 export default function LandingTalent() {
   const { I18N } = useLanguage()
@@ -28,15 +29,18 @@ export default function LandingTalent() {
           </Link>
         </div>
       </div>
-      <div>
-        <div className='wrapper flex flex-col justify-start items-start py-8'>
+      <div className='wrapper'>
+        <div className='flex flex-col justify-start items-start py-8'>
+          <div className='flex flex-col md:flex-row md:justify-between md:w-full'>
           <Image
             className='block'
             src={landing.titleImg}
             height='70'
             alt='Reboot Academy Logo'
             width='550'
-          />
+            />
+            <SelectLanguage />
+            </div>
           <p className="text-white text-32 font-normal leading-30 text-left">
             {landing.description}
           </p>
@@ -56,7 +60,7 @@ export default function LandingTalent() {
         </div>
         <div className='text-white w-full flex flex-col gap-4 md:flex-row md:justify-between md:items-end h-full'>
           <Image
-            src={academy}
+            src={talent}
             height='50'
             alt='Reboot Academy Image'
             width='500'
