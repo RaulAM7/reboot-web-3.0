@@ -118,3 +118,7 @@ body, html {
 .hover-block {
  @apply hover:bg-gray-800 hover:text-white border-l-8 border-l-transparent hover:border-l-primary;
 }
+
+.clickable-svg {
+  cursor: pointer;
+}
