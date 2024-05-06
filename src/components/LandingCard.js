@@ -5,18 +5,20 @@
 
 import useLanguage from '@/hooks/useLanguage'
 import Image from 'next/image'
-import academy from '../../public/landing_images/landing_academy.svg'
 import Link from 'next/link'
 import Button from '@/components/Button'
 import SelectLanguage from '@/components/SelectLanguage'
 
-export default function LandingAcademy({ selected }) {
-  console.log(selected)
+export default function LandingAcademy({ selected, fn }) {
   const { I18N } = useLanguage()
-  const landing = I18N.landing.academy
+  const landing = I18N.landing[selected]
+
+  const checkSelected = () => {
+    return selected === 'talent' ? '/talent' : '/learn'
+  }
 
   return (
-    <div className='relative bg-black opacity-[0.99]'>
+    <div className='relative bg-black opacity-[0.99] transition-transform duration-5000 translate-x-0'>
       <div className='wrapper'>
         <div className='flex justify-start items-center py-8'>
           <Image
@@ -48,30 +50,30 @@ export default function LandingAcademy({ selected }) {
           </h3>
           <div className='flex gap-4 w-full mt-4'>
             <>
-              <Link href='/learn'>
+              <Link href={checkSelected()}>
                 <Button text={landing?.moreInfo[0]} className='text-white' />
               </Link>
               {
-                landing.moreInfo.length === 2 ? <Link href='/learn'><Button text={landing.moreInfo[1]} className='bg-white text-black' /> </Link> : null
+                landing.moreInfo.length === 2 ? <Link href={checkSelected()}><Button text={landing.moreInfo[1]} className='bg-white text-black' /> </Link> : null
               }
             </>
           </div>
         </div>
         <div className='text-white w-full flex flex-col gap-4 md:flex-row md:justify-between md:items-end h-full'>
           <Image
-            src={academy}
+            src={landing.imgSrc}
             height='50'
             alt='Reboot Academy Image'
             width='500'
           />
           <div className='flex gap-4 h-24 items-start'>
             <>
-              <Link href='/info/talent'>
-                <Button text={landing.redirectButtons[0]} className='bg-transparent border border-[#36E0D6] !text-[#36E0D6]' />
-              </Link>
-              <Link href='/info/edTech'>
-                <Button text={landing.redirectButtons[1]} className='bg-transparent border border-[#36E0D6] !text-[#36E0D6]' />
-              </Link>
+              <Button
+                handleClick={() => fn(landing.redirectButtons[0])} text={landing.redirectButtons[0].toUpperCase()} className='bg-transparent border border-[#36E0D6] !text-[#36E0D6]'
+              />
+              <Button
+                handleClick={() => fn(landing.redirectButtons[1])} text={landing.redirectButtons[1].toUpperCase()} className='bg-transparent border border-[#36E0D6] !text-[#36E0D6]'
+              />
             </>
           </div>
         </div>

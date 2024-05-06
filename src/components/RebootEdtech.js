@@ -1,6 +1,6 @@
 const RebootEdtech = ({ handleFn }) => {
   const selectCard = () => {
-    handleFn('edtech')
+    handleFn('edTech')
   }
 
   return (

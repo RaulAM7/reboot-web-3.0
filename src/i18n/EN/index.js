@@ -37,7 +37,7 @@ export const I18NENG = {
        and practical training program, no prior knowledge required.`,
       subTitle: 'Seize the moment and restart your career!',
       moreInfo: ['Book your spot', 'View more'],
-      redirectButtons: ['TALENT', 'EDTECH'],
+      redirectButtons: ['talent', 'edTech'],
       imgSrc: '/landing_images/landing_academy.svg'
     },
     talent: {
@@ -48,8 +48,8 @@ export const I18NENG = {
        team capable of shaping and launching the project you want to develop.`,
       subTitle: 'Make your project take off with strength!',
       moreInfo: ['Register your project', 'View more'],
-      redirectButtons: ['ACADEMY', 'EDTECH'],
-      imgSrc: '/landing_images/landing_academy.svg'
+      redirectButtons: ['academy', 'edTech'],
+      imgSrc: '/landing_images/landing_talent.svg'
     },
     edTech: {
       title: 'Reboot EdTech',
@@ -59,8 +59,8 @@ export const I18NENG = {
       save time to practice teaching with greater quality and personal interaction.`,
       subTitle: 'Start improving your content now!',
       moreInfo: ['View more'],
-      redirectButtons: ['ACADEMY', 'TALENT'],
-      imgSrc: '/landing_images/landing_academy.svg'
+      redirectButtons: ['academy', 'talent'],
+      imgSrc: '/landing_images/edTech_landing.svg'
     }
   },
 

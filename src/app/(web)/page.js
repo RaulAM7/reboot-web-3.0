@@ -74,7 +74,7 @@ export default function Home () {
             <LandingLogos fn={handleSelect} />
           </div>
           </main>
-          : <LandingCard selected={selected} />
+          : <LandingCard selected={selected} fn={handleSelect} />
       }
     </div>
   )

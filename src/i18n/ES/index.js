@@ -38,7 +38,7 @@ export const I18NESP = {
          intensiva y práctica, sin necesidad de conocimientos previos.`,
       subTitle: '¡Aprovecha el momento y reinicia tu carrera!',
       moreInfo: ['Reserva tu plaza', 'Saber más'],
-      redirectButtons: ['TALENT', 'EDTECH'],
+      redirectButtons: ['talent', 'edTech'],
       imgSrc: '/landing_images/landing_academy.svg'
     },
     talent: {
@@ -50,8 +50,8 @@ export const I18NESP = {
        y poner en marcha ese proyecto que quieres desarrollar.`,
       subTitle: '¡Haz que tu proyecto despegue con fuerza!',
       moreInfo: ['Inscribe tu proyecto', 'Saber más'],
-      redirectButtons: ['ACADEMY', 'EDTECH'],
-      imgSrc: '/landing_images/landing_academy.svg'
+      redirectButtons: ['academy', 'edTech'],
+      imgSrc: '/landing_images/landing_talent.svg'
     },
     edTech: {
       title: 'Reboot EdTech',
@@ -62,8 +62,8 @@ export const I18NESP = {
        ganar tiempo para ejercer la docencia con mayor calidad y trato humano.`,
       subTitle: '¡Empieza ya mejorar tus contenidos!',
       moreInfo: ['Saber más'],
-      redirectButtons: ['ACADEMY', 'TALENT'],
-      imgSrc: '/landing_images/landing_academy.svg'
+      redirectButtons: ['academy', 'talent'],
+      imgSrc: '/landing_images/edTech_landing.svg'
     }
   },
 
