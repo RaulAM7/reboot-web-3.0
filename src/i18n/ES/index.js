@@ -29,7 +29,42 @@ export const I18NESP = {
   ],
 
   landing: {
-    title: 'Echa un vistazo a lo que podemos ofrecerte!'
+    title: 'Echa un vistazo a lo que podemos ofrecerte!',
+    academy: {
+      title: 'Reboot Academy',
+      titleImg: '/landing_images/academy_title.svg',
+      description: `Fórmate en las profesiones más demandadas del mundo y consigue tu primer empleo como Desarrollador/a Web Full-Stack,
+         Desarrollador de e-commerce o Experto en inteligencia artificial con el método Bootcamp de formación acelerada,
+         intensiva y práctica, sin necesidad de conocimientos previos.`,
+      subTitle: '¡Aprovecha el momento y reinicia tu carrera!',
+      moreInfo: ['Reserva tu plaza', 'Saber más'],
+      redirectButtons: ['TALENT', 'EDTECH'],
+      imgSrc: '/landing_images/landing_academy.svg'
+    },
+    talent: {
+      title: 'Reboot Talent',
+      titleImg: '/landing_images/reboot_talent_title.svg',
+      description: `Encuentra a los profesionales que necesitas añadir
+       a tu equipo para que tu empresa continúe creciendo
+      o cuenta con un equipo externo formado capaz de dar forma
+       y poner en marcha ese proyecto que quieres desarrollar.`,
+      subTitle: '¡Haz que tu proyecto despegue con fuerza!',
+      moreInfo: ['Inscribe tu proyecto', 'Saber más'],
+      redirectButtons: ['ACADEMY', 'EDTECH'],
+      imgSrc: '/landing_images/landing_academy.svg'
+    },
+    edTech: {
+      title: 'Reboot EdTech',
+      titleImg: '/landing_images/edTech_title.svg',
+      description: `Una herramienta con la que poder generar contenidos actualizados
+       para la enseñanza en diferentes formatos facilitando el aprendizaje.
+      Con la que además, podrás hacer seguimiento de todos tus alumnos y sobre todo,
+       ganar tiempo para ejercer la docencia con mayor calidad y trato humano.`,
+      subTitle: '¡Empieza ya mejorar tus contenidos!',
+      moreInfo: ['Saber más'],
+      redirectButtons: ['ACADEMY', 'TALENT'],
+      imgSrc: '/landing_images/landing_academy.svg'
+    }
   },
 
   home: {

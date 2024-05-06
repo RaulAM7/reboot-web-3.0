@@ -15,7 +15,7 @@ module.exports = {
         sans: ['Darker Grotesque', 'sans-serif']
       },
       screens: {
-        'tablet': '800px'
+        tablet: '800px'
       }
     }
   },

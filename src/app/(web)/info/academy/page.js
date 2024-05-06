@@ -1,0 +1,76 @@
+/* eslint-disable space-before-function-paren */
+'use client'
+
+// import { I18N } from '@/i18n'
+
+import useLanguage from '@/hooks/useLanguage'
+import Image from 'next/image'
+import academy from '../../../../../public/landing_images/landing_academy.svg'
+import Link from 'next/link'
+import Button from '@/components/Button'
+
+export default function LandingAcademy() {
+  const { I18N } = useLanguage()
+  const landing = I18N.landing.academy
+
+  return (
+    <div className='relative bg-black opacity-[0.99]'>
+      <div className='wrapper'>
+        <div className='flex justify-start items-center py-8'>
+          <Image
+            className='block h-8 w-auto'
+            src='/logo_reboot2.svg'
+            height='50'
+            alt='Reboot Academy Logo'
+            width='200'
+          />
+        </div>
+      </div>
+      <div>
+        <div className='wrapper flex flex-col justify-start items-start py-8'>
+          <Image
+            className='block'
+            src={landing.titleImg}
+            height='70'
+            alt='Reboot Academy Logo'
+            width='550'
+          />
+          <p className="text-white text-32 font-normal leading-30 text-left">
+            {landing.description}
+          </p>
+          <h3 className="text-white text-3xl font-normal leading-30 text-left">
+            {landing.subTitle}
+          </h3>
+          <div className='flex gap-4 w-full mt-4'>
+            <>
+              <Link href='/learn'>
+                <Button text={landing?.moreInfo[0]} className='text-white' />
+              </Link>
+              {
+                landing.moreInfo.length === 2 ? <Link href='/learn'><Button text={landing.moreInfo[1]} className='bg-white text-black' /> </Link> : null
+              }
+            </>
+          </div>
+        </div>
+        <div className='text-white w-full flex flex-col gap-4 md:flex-row md:justify-between md:items-end h-full'>
+          <Image
+            src={academy}
+            height='50'
+            alt='Reboot Academy Image'
+            width='500'
+          />
+          <div className='flex gap-4 h-24 items-start md:mr-10 mx-2'>
+            <>
+              <Link href='/info/talent'>
+                <Button text={landing.redirectButtons[0]} className='bg-transparent border border-[#36E0D6] !text-[#36E0D6]' />
+              </Link>
+              <Link href='/info/edTech'>
+                <Button text={landing.redirectButtons[1]} className='bg-transparent border border-[#36E0D6] !text-[#36E0D6]' />
+              </Link>
+            </>
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
