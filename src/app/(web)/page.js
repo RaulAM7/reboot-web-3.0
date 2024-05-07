@@ -18,6 +18,7 @@ export default function Home () {
   return (
     <div className='relative h-screen md:h-[100vmin] bg-black opacity-[0.99]'>
       <div className='gradient absolute h-screen md:h-full -z-10 w-full top-0m flex justify-center' />
+      {/* <img src="/Landing.svg" alt="la puta madre" /> */}
       {
         !selected
           ? <main className='flex flex-col items-center w-full h-full'>
