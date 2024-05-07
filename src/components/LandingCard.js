@@ -1,26 +1,31 @@
 /* eslint-disable space-before-function-paren */
 'use client'
 
-// import { I18N } from '@/i18n'
-
-import useLanguage from '@/hooks/useLanguage'
 import Image from 'next/image'
 import Link from 'next/link'
 import Button from '@/components/Button'
-import SelectLanguage from '@/components/SelectLanguage'
+import { I18NENG } from '@/i18n/EN'
+import { I18NESP } from '@/i18n/ES'
 
-export default function LandingAcademy({ selected, fn }) {
-  const { I18N } = useLanguage()
+export default function LandingAcademy({ selected, fn, lang, setLang }) {
+  const I18N = lang === 'Español' ? I18NESP : I18NENG
   const landing = I18N.landing[selected]
-
   const checkSelected = () => {
     return selected === 'talent' ? '/talent' : '/learn'
+  }
+
+  const handleClick = (lang) => {
+    setLang(lang)
+  }
+
+  const checkLang = (l) => {
+    return l === lang ? 'bg-primary' : 'border border-primary text-primary'
   }
 
   return (
     <div key={selected} className={'relative bg-black opacity-[0.99] slide-in'}>
       <div className='wrapper'>
-        <div className='flex justify-start items-center py-8'>
+        <div className='flex justify-start items-center py-8 clickable-svg' onClick={() => fn('')}>
           <Image
             className='block h-8 w-auto'
             src='/logo_reboot2.svg'
@@ -40,7 +45,19 @@ export default function LandingAcademy({ selected, fn }) {
               alt='Reboot Academy Logo'
               width='550'
             />
-            <SelectLanguage className='' />
+            <div className="self-end pr-">
+              <button
+                className={`rounded px-2 mr-2 ${checkLang('Español')}`}
+                onClick={() => handleClick('Español')}
+              >
+                ES
+              </button>
+              <button
+                className={`rounded px-2 ${checkLang('English')}`}
+                onClick={() => handleClick('English')}>
+                EN
+              </button>
+            </div>
           </div>
           <p className="text-white text-2xl font-normal leading-30 text-left">
             {landing.description}

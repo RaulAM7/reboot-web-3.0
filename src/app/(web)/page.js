@@ -1,29 +1,48 @@
 'use client'
 import { useState } from 'react'
-import SelectLanguage from '@/components/SelectLanguage'
-import useLanguage from '@/hooks/useLanguage'
-
 import LandingLogos from '@/components/LandingLogos'
 import LandingCard from '@/components/LandingCard'
+import { I18NENG } from '@/i18n/EN'
+import { I18NESP } from '@/i18n/ES'
 
 export default function Home () {
-  const { I18N } = useLanguage()
-  const landing = I18N.landing
+  const [language, setLanguage] = useState('Español')
   const [selected, setSelected] = useState('')
+  const I18N = language === 'Español' ? I18NESP : I18NENG
+  const landing = I18N.landing
 
   const handleSelect = (name) => {
     setSelected(name)
   }
 
+  const handleClick = (lang) => {
+    setLanguage(lang)
+  }
+
+  const checkLang = (lang) => {
+    return lang === language ? 'bg-primary' : 'border border-primary text-primary'
+  }
+
   return (
     <div className='relative bg-black opacity-[0.99]'>
-      <div className='gradient absolute h-screen md:h-full  -z-10 w-full top-0m flex justify-center' />
+      <div className='gradient absolute h-screen md:h-full -z-10 w-full top-0m flex justify-center' />
       {
         !selected
           ? <main className='flex flex-col items-center w-full h-full'>
           {/* MAIN HEADER */}
-          <div className="self-end pr-4">
-            <SelectLanguage />
+          <div className="self-end pr-8 mt-4">
+            {/* <SelectLanguage /> */}
+              <button
+                className={`rounded px-2 mr-2 ${checkLang('Español')}`}
+                onClick={() => handleClick('Español')}
+              >
+                ES
+              </button>
+              <button
+                className={`rounded px-2 ${checkLang('English')}`}
+                onClick={() => handleClick('English')}>
+                EN
+              </button>
           </div>
           <div
             className='flex flex-col w-full justify-center items-center md:-mb-32'
@@ -74,7 +93,7 @@ export default function Home () {
             <LandingLogos fn={handleSelect} />
           </div>
           </main>
-          : <LandingCard selected={selected} fn={handleSelect} />
+          : <LandingCard selected={selected} fn={handleSelect} lang={language} setLang={handleClick} />
       }
     </div>
   )
