@@ -2,7 +2,7 @@
 
 import { v4 as id } from 'uuid'
 
-import { Fragment } from 'react'
+import { Fragment, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -13,12 +13,28 @@ import NavBarDropdown from './NavBarDropdown'
 
 import { classNames } from '@/utils/'
 // import { I18N } from '@/i18n'
-import SelectLanguage from './SelectLanguage'
-import useLanguage from '@/hooks/useLanguage'
+// import SelectLanguage from './SelectLanguage'
+// import useLanguage from '@/hooks/useLanguage'
+import { I18NESP } from '@/i18n/ES'
+import { I18NENG } from '@/i18n/EN'
+import ToggleLanguage from './ToggleLanguage'
 
 export default function NavBar ({ hidden, dark }) {
-  const { I18N } = useLanguage()
+  const lang = localStorage.getItem('lang') || 'Español'
+  const [language, setLanguage] = useState(lang)
+  const I18N = language === 'Español' ? I18NESP : I18NENG
+  // const { I18N } = useLanguage()
   const current = usePathname()
+
+  const handleClick = (lang) => {
+    setLanguage(lang)
+    localStorage.setItem('lang', lang)
+    window.location.reload()
+  }
+
+  const checkLang = (l) => {
+    return l === language ? 'bg-primary' : 'border border-primary text-primary'
+  }
 
   return (
     <Disclosure
@@ -87,7 +103,21 @@ export default function NavBar ({ hidden, dark }) {
                         </Link>
                       )
                   )}
-                  <SelectLanguage />
+                  {/* <SelectLanguage /> */}
+                  <ToggleLanguage handleButton={handleClick} checkStyle={checkLang}/>
+                  {/* <div className="self-start">
+                    <button
+                      className={`rounded px-2 mr-2 ${checkLang('Español')}`}
+                      onClick={() => handleClick('Español')}
+                    >
+                      ES
+                    </button>
+                    <button
+                      className={`rounded px-2 ${checkLang('English')}`}
+                      onClick={() => handleClick('English')}>
+                      EN
+                    </button>
+                  </div> */}
                 </div>
 
                 <div className='flex-shrink-0'>
@@ -100,7 +130,21 @@ export default function NavBar ({ hidden, dark }) {
           </div>
 
           <Disclosure.Panel className='md:hidden'>
-            <SelectLanguage />
+            {/* <SelectLanguage /> */}
+            <ToggleLanguage handleButton={handleClick} checkStyle={checkLang} />
+            {/* <div className="self-start">
+              <button
+                className={`rounded px-2 mr-2 ${checkLang('Español')}`}
+                onClick={() => handleClick('Español')}
+              >
+                ES
+              </button>
+              <button
+                className={`rounded px-2 ${checkLang('English')}`}
+                onClick={() => handleClick('English')}>
+                EN
+              </button>
+            </div> */}
             <div className='space-y-1 px-2 pb-3 pt-2 bg-black sm:px-3'>
               {I18N.navigation.map((item) => (
                 <Link
