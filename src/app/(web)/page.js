@@ -28,9 +28,9 @@ export default function Home () {
       <div className='gradient absolute h-full md:h-screen -z-10 w-full top-0m flex justify-center'/>
       {
         !selected
-          ? <main className='flex flex-col items-center w-full h-screen'>
+          ? <main className='flex flex-col items-center w-full h-full md:h-screen'>
           {/* MAIN HEADER */}
-          <div className="w-full">
+          <div className="w-full ml-2">
             <img
               className='w-5/6 md:w-1/6 h-auto py-4 max-w-4xl self-center md:self-start md:pl-8'
               src="/logo_reboot2.svg"
@@ -40,14 +40,14 @@ export default function Home () {
           <div
             className='flex flex-col w-full justify-center items-center md:items-start md:-mb-32 md:pl-8'
           >
-              <div className="flex w-full items-center">
+              <div className="flex flex-col md:flex-row w-full items-center ml-4">
                 <div className="w-full flex align-baseline">
-                  <p className="text-white text-6xl mr-4 font-bold">
+                  <p className="text-white text-3xl md:text-6xl mr-2 md:mr-4 font-bold">
                     { landing.welcome }
                   </p>
-                  <img className='h-12 self-center' src="/reboot.svg" alt="Reboot" />
+                  <img className='h-6 md:h-12 self-center' src="/reboot.svg" alt="Reboot" />
                 </div>
-                <div className="self-start w-[10vw]">
+                <div className="flex justify-end pr-8 self-end md:self-start w-40 md:w-[10vw]">
                   <button
                     className={`rounded px-2 mr-2 ${checkLang('Español')}`}
                     onClick={() => handleClick('Español')}
@@ -62,7 +62,7 @@ export default function Home () {
                 </div>
               </div>
 
-            <p className="text-white text-2xl text-center font-semibold ml-2">
+            <p className="text-white text-xl md:text-2xl self-start font-semibold ml-2 md:ml-4">
               { landing.title }
             </p>
           </div>
