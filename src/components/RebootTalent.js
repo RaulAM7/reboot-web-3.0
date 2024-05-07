@@ -17,7 +17,7 @@ const RebootTalent = ({ handleFn }) => {
       <path d="M1030.42 746.615H1011.39V757.306H1028.07V759.17H1011.39V777.805H1030.42V779.669H1009.43V744.752H1030.42V746.615Z" fill="white" />
       <path d="M1073.97 779.669L1052.68 748.233V779.669H1050.72V744.752H1052.68L1074.01 776.236V744.752H1075.98V779.669H1073.97Z" fill="white" />
       <path d="M1117.63 744.752V746.615H1107.67V779.669H1105.71V746.615H1095.76V744.752H1117.63Z" fill="white" />
-      <rect x="22%" y="67%" width="250" height="100" fill="transparent" />
+      <rect x="73%" y="67%" width="250" height="100" fill="transparent" />
     </svg>
   )
 }
