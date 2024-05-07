@@ -29,6 +29,7 @@ export const I18NESP = {
   ],
 
   landing: {
+    welcome: 'Bienvenidos a',
     title: 'Echa un vistazo a lo que podemos ofrecerte!',
     academy: {
       title: 'Reboot Academy',

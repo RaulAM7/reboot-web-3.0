@@ -28,6 +28,7 @@ export const I18NENG = {
   ],
 
   landing: {
+    welcome: 'Welcome to',
     title: 'Take a look at what we can offer!',
     academy: {
       title: 'Reboot Academy',

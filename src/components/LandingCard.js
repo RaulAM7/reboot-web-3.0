@@ -45,7 +45,7 @@ export default function LandingAcademy({ selected, fn, lang, setLang }) {
               alt='Reboot Academy Logo'
               width='550'
             />
-            <div className="self-end pr-">
+            <div className="self-start">
               <button
                 className={`rounded px-2 mr-2 ${checkLang('Español')}`}
                 onClick={() => handleClick('Español')}

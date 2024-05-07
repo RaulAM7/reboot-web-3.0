@@ -25,62 +25,80 @@ export default function Home () {
 
   return (
     <div className='relative bg-black opacity-[0.99]'>
-      <div className='gradient absolute h-full md:h-full -z-10 w-full top-0m flex justify-center' />
+      <div className='gradient absolute h-full md:h-screen -z-10 w-full top-0m flex justify-center'/>
       {
         !selected
-          ? <main className='flex flex-col items-center w-full h-full'>
+          ? <main className='flex flex-col items-center w-full h-screen'>
           {/* MAIN HEADER */}
-          <div className="self-end pr-8 mt-4">
-              <button
-                className={`rounded px-2 mr-2 ${checkLang('Español')}`}
-                onClick={() => handleClick('Español')}
-              >
-                ES
-              </button>
-              <button
-                className={`rounded px-2 ${checkLang('English')}`}
-                onClick={() => handleClick('English')}>
-                EN
-              </button>
-          </div>
-          <div
-            className='flex flex-col w-full justify-center items-center md:-mb-32'
-          >
+          <div className="w-full">
             <img
-              className='w-5/6 md:w-1/2 h-auto py-4 max-w-4xl'
+              className='w-5/6 md:w-1/6 h-auto py-4 max-w-4xl self-center md:self-start md:pl-8'
               src="/logo_reboot2.svg"
               alt="Reboot Logo"
             />
-            <p className="text-white text-2xl">
+          </div>
+          <div
+            className='flex flex-col w-full justify-center items-center md:items-start md:-mb-32 md:pl-8'
+          >
+              <div className="flex w-full items-center">
+                <div className="w-full flex align-baseline">
+                  <p className="text-white text-6xl mr-4 font-bold">
+                    { landing.welcome }
+                  </p>
+                  <img className='h-12 self-center' src="/reboot.svg" alt="Reboot" />
+                </div>
+                <div className="self-start w-[10vw]">
+                  <button
+                    className={`rounded px-2 mr-2 ${checkLang('Español')}`}
+                    onClick={() => handleClick('Español')}
+                  >
+                    ES
+                  </button>
+                  <button
+                    className={`rounded px-2 ${checkLang('English')}`}
+                    onClick={() => handleClick('English')}>
+                    EN
+                  </button>
+                </div>
+              </div>
+
+            <p className="text-white text-2xl text-center font-semibold ml-2">
               { landing.title }
             </p>
           </div>
           {/* SMALL DEVICES */}
-          <div className='flex flex-col w-full items-center justify-center h-screen md:hidden'>
-            <img
-              className="max-w-36 max-h-36"
-              src="/rebootLogo.svg"
-              alt="Reboot Logo"
-            />
-              <div
-                className="flex flex-col gap-2 my-4"
-                onClick={() => handleSelect('academy')}
+          <div className='flex flex-col w-full items-center justify-center h-full py-8 md:hidden'>
+            <div
+              className="flex flex-col gap-2 my-4"
+              onClick={() => handleSelect('academy')}
             >
-              <img src="/reboot.svg" alt="Reboot logo" />
+              <img
+                className="max-w-20 max-h-20"
+                src="/rebootLogo.svg"
+                alt="Reboot Logo"
+              />
               <img className='h-8' src="/academy.svg" alt="Reboot logo" />
             </div>
-              <div
-                className="flex flex-col gap-2 my-4"
-                onClick={() => handleSelect('talent')}
-              >
-              <img src="/reboot.svg" alt="Reboot logo" />
+            <div
+              className="flex flex-col gap-2 my-4"
+              onClick={() => handleSelect('talent')}
+            >
+              <img
+                className="max-w-20 max-h-20"
+                src="/rebootLogo.svg"
+                alt="Reboot Logo"
+              />
               <img className='h-8' src="/talent.svg" alt="Reboot logo" />
             </div>
               <div
                 className="flex flex-col gap-2 my-4"
                 onClick={() => handleSelect('edTech')}
               >
-              <img src="/reboot.svg" alt="Reboot logo" />
+                <img
+                  className="max-w-20 max-h-20"
+                  src="/rebootLogo.svg"
+                  alt="Reboot Logo"
+                />
               <img className='h-8' src="/edtech.svg" alt="Reboot logo" />
             </div>
           </div>
