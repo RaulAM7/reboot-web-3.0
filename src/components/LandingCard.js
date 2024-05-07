@@ -30,8 +30,8 @@ export default function LandingAcademy({ selected, fn }) {
           />
         </div>
       </div>
-      <div className='wrapper'>
-        <div className='flex flex-col justify-start items-start py-8 '>
+      <div className='wrapper h-full'>
+        <div className='flex flex-col justify-start items-start py-8 gap-y-2'>
           <div className='flex flex-col md:flex-row md:justify-between md:w-full'>
             <Image
               className='block'
@@ -42,7 +42,7 @@ export default function LandingAcademy({ selected, fn }) {
             />
             <SelectLanguage className='' />
           </div>
-          <p className="text-white text-32 font-normal leading-30 text-left">
+          <p className="text-white text-2xl font-normal leading-30 text-left">
             {landing.description}
           </p>
           <h3 className="text-white text-3xl font-normal leading-30 text-left">
@@ -59,7 +59,7 @@ export default function LandingAcademy({ selected, fn }) {
             </>
           </div>
         </div>
-        <div className='text-white w-full flex flex-col gap-4 md:flex-row md:justify-between md:items-end h-full'>
+        <div className='text-white w-full h-full flex flex-col gap-4 md:flex-row md:justify-between md:items-end'>
           <Image
             src={landing.imgSrc}
             height='50'

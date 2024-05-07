@@ -32,7 +32,7 @@ export const I18NENG = {
     academy: {
       title: 'Reboot Academy',
       titleImg: '/landing_images/academy_title.svg',
-      description: `rain in the world's most in-demand professions and land your first job as a Full-Stack Web Developer,
+      description: `Train in the world's most in-demand professions and land your first job as a Full-Stack Web Developer,
        E-commerce Developer, or Artificial Intelligence Expert with our Bootcamp method—a rapid, intensive,
        and practical training program, no prior knowledge required.`,
       subTitle: 'Seize the moment and restart your career!',

@@ -55,7 +55,7 @@ export const I18NESP = {
     },
     edTech: {
       title: 'Reboot EdTech',
-      titleImg: '/landing_images/edTech_title.svg',
+      titleImg: '/landing_images/EdTechVt.svg',
       description: `Una herramienta con la que poder generar contenidos actualizados
        para la enseñanza en diferentes formatos facilitando el aprendizaje.
       Con la que además, podrás hacer seguimiento de todos tus alumnos y sobre todo,
