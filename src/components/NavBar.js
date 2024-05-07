@@ -100,6 +100,7 @@ export default function NavBar ({ hidden, dark }) {
           </div>
 
           <Disclosure.Panel className='md:hidden'>
+            <SelectLanguage />
             <div className='space-y-1 px-2 pb-3 pt-2 bg-black sm:px-3'>
               {I18N.navigation.map((item) => (
                 <Link
