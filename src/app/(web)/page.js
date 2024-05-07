@@ -6,7 +6,7 @@ import { I18NENG } from '@/i18n/EN'
 import { I18NESP } from '@/i18n/ES'
 
 export default function Home () {
-  const [language, setLanguage] = useState('Español')
+  const [language, setLanguage] = useState(localStorage.getItem('lang') || 'Español')
   const [selected, setSelected] = useState('')
   const I18N = language === 'Español' ? I18NESP : I18NENG
   const landing = I18N.landing
@@ -17,6 +17,7 @@ export default function Home () {
 
   const handleClick = (lang) => {
     setLanguage(lang)
+    localStorage.setItem('lang', lang)
   }
 
   const checkLang = (lang) => {
