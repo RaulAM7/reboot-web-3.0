@@ -18,7 +18,7 @@ export default function LandingAcademy({ selected, fn }) {
   }
 
   return (
-    <div className='relative bg-black opacity-[0.99] transition-transform duration-5000 translate-x-0'>
+    <div key={selected} className={'relative bg-black opacity-[0.99] slide-in'}>
       <div className='wrapper'>
         <div className='flex justify-start items-center py-8'>
           <Image

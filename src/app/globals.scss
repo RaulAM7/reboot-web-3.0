@@ -122,3 +122,16 @@ body, html {
 .clickable-svg {
   cursor: pointer;
 }
+
+@keyframes slideInFromRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.slide-in {
+  animation: slideInFromRight 1s forwards;
+}
