@@ -10,6 +10,8 @@ export default function Home () {
   let lang
   if (typeof window !== 'undefined') {
     lang = localStorage?.getItem('lang') || 'Español'
+  } else {
+    lang = 'Español'
   }
   const [language, setLanguage] = useState(lang)
   const [selected, setSelected] = useState('')
