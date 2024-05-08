@@ -68,56 +68,12 @@ export default function Home () {
             </p>
           </div>
           {/* SMALL DEVICES */}
-          <div className='flex flex-col w-full items-center justify-center h-full py-8 md:hidden'>
-            <div
-              className="flex flex-col gap-2 my-4"
-              onClick={() => handleSelect('academy')}
-            >
-              <img
-                className="max-w-20 max-h-20"
-                src="/rebootLogo.svg"
-                alt="Reboot Logo"
-              />
-              <img className='h-8' src="/academy.svg" alt="Reboot logo" />
-            </div>
-            <div
-              className="flex flex-col gap-2 my-4"
-              onClick={() => handleSelect('talent')}
-            >
-              <img
-                className="max-w-20 max-h-20"
-                src="/rebootLogo.svg"
-                alt="Reboot Logo"
-              />
-              <img className='h-8' src="/talent.svg" alt="Reboot logo" />
-            </div>
-              <div
-                className="flex flex-col gap-2 my-4"
-                onClick={() => handleSelect('edTech')}
-              >
-                <img
-                  className="max-w-20 max-h-20"
-                  src="/rebootLogo.svg"
-                  alt="Reboot Logo"
-                />
-              <img className='h-8' src="/edtech.svg" alt="Reboot logo" />
-            </div>
+            <div className='flex w-full items-center justify-center h-full py-8 md:hidden'>
+              <LandingLogos fn={handleSelect} width="5000" height="500" view="150 200 1150 1000" id="1" />
           </div>
-          <div className="hidden w-1/2 h-full md:flex justify-center items-center relative">
-            {/* <img src="/Landing ES 9.svg" alt="Me mato" /> */}
-            {/* <div className="absolute top-20 md:top-28 flex flex-col gap-2 hover:opacity-100 opacity-50 w-1/5">
-              <img src="/reboot.svg" alt="Reboot logo" />
-              <img className='h-8' src="/academy.svg" alt="Reboot logo" />
-            </div>
-            <div className="absolute bottom-28 right-28 flex flex-col gap-2 hover:opacity-100 opacity-50 w-1/5">
-              <img src="/reboot.svg" alt="Reboot logo" />
-              <img className='h-8' src="/talent.svg" alt="Reboot logo" />
-            </div>
-            <div className="absolute bottom-28 left-28 flex flex-col gap-2 hover:opacity-100 opacity-50 w-1/5">
-              <img src="/reboot.svg" alt="Reboot logo" />
-              <img className='h-8' src="/edtech.svg" alt="Reboot logo" />
-            </div> */}
-            <LandingLogos fn={handleSelect} />
+          {/* OTHER DEVICES */}
+          <div className="hidden w-1/2 h-full md:flex justify-center items-center">
+              <LandingLogos fn={handleSelect} width="5000" height="700" view="130 0 1200 1024" id="2" />
           </div>
           </main>
           : <LandingCard selected={selected} fn={handleSelect} lang={language} setLang={handleClick} />
