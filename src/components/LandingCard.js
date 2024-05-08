@@ -25,7 +25,7 @@ export default function LandingAcademy({ selected, fn, lang, setLang }) {
   return (
     <div key={selected} className={'relative bg-black opacity-[0.99] slide-in'}>
       <div className='wrapper'>
-        <div className='flex justify-start items-center py-8 clickable-svg' onClick={() => fn('')}>
+        <div className='flex justify-start items-center py-8 clickable-img w-fit' onClick={() => fn('')}>
           <Image
             className='block h-8 w-auto'
             src='/logo_reboot2.svg'
