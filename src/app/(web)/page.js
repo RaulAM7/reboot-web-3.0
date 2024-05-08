@@ -1,4 +1,5 @@
 'use client'
+
 import { useState } from 'react'
 import LandingLogos from '@/components/LandingLogos'
 import LandingCard from '@/components/LandingCard'
@@ -6,7 +7,11 @@ import { I18NENG } from '@/i18n/EN'
 import { I18NESP } from '@/i18n/ES'
 
 export default function Home () {
-  const [language, setLanguage] = useState(localStorage.getItem('lang') || 'Español')
+  let lang
+  if (typeof window !== 'undefined') {
+    lang = localStorage?.getItem('lang') || 'Español'
+  }
+  const [language, setLanguage] = useState(lang)
   const [selected, setSelected] = useState('')
   const I18N = language === 'Español' ? I18NESP : I18NENG
   const landing = I18N.landing

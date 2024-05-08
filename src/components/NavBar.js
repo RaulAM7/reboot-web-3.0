@@ -20,7 +20,10 @@ import { I18NENG } from '@/i18n/EN'
 import ToggleLanguage from './ToggleLanguage'
 
 export default function NavBar ({ hidden, dark }) {
-  const lang = localStorage.getItem('lang') || 'Español'
+  let lang
+  if (typeof window !== 'undefined') {
+    lang = localStorage?.getItem('lang') || 'Español'
+  }
   const [language, setLanguage] = useState(lang)
   const I18N = language === 'Español' ? I18NESP : I18NENG
   // const { I18N } = useLanguage()
