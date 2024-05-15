@@ -30,13 +30,15 @@ export default function ApplyForm () {
   const [edition, setEdition] = useState('')
 
   // USER DATA
+  // const [age, setAge] = useState('')
   const [name, setName] = useState('')
   const [surname, setSurname] = useState('')
   const [email, setEmail] = useState('')
   const [prefix, setPrefix] = useState('+34')
   const [phone, setPhone] = useState('')
-  const [age, setAge] = useState('')
   const [gender, setGender] = useState([])
+  const [knowledge, setKnowledge] = useState([])
+  const [english, setEnglish] = useState([])
   const [employeeStatus, setEmployeeStatus] = useState([])
   const [know, setKnow] = useState('')
   const [why, setWhy] = useState('')
@@ -85,7 +87,7 @@ export default function ApplyForm () {
   }
 
   const formValidated = () => {
-    return bootcamp && edition && name && surname && email && isValidEmployeestatus() && isValidGender() && age && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent
+    return bootcamp && edition && name && surname && email && isValidEmployeestatus() && isValidGender() && knowledge && english && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent
   }
 
   const handleGender = (e, genderInput) => {
@@ -93,6 +95,22 @@ export default function ApplyForm () {
       setGender([genderInput])
     } else {
       setGender([])
+    }
+  }
+
+  const handleEnglish = (e, englishInput) => {
+    if (e.target.checked) {
+      setEnglish([englishInput])
+    } else {
+      setEnglish([])
+    }
+  }
+
+  const handleKnowledge = (e, knowledgeInput) => {
+    if (e.target.checked) {
+      setKnowledge([knowledgeInput])
+    } else {
+      setKnowledge([])
     }
   }
 
@@ -236,7 +254,7 @@ export default function ApplyForm () {
                 }}
               />
             )}
-            {!isInvalidPhone() && phone && (
+            {/* {!isInvalidPhone() && phone && (
               <TextInput
                 label={I18N.misc.applyForm.inputEdad}
                 value={age}
@@ -246,8 +264,8 @@ export default function ApplyForm () {
                   setAge(e.target.value)
                 }}
               />
-            )}
-            {age && (
+            )} */}
+            {!isInvalidPhone() && phone && (
               <div className='mt-6 space-y-6'>
                 <label className='block text-xl font-bold font-medium leading-6 text-gray-900 mt-5'>
                   {I18N.misc.applyForm.genero.label}
@@ -275,6 +293,78 @@ export default function ApplyForm () {
               </div>
             )}
             {gender.length > 0 && (
+              <div className='mt-6 space-y-6'>
+                <label className='block text-xl font-bold font-medium leading-6 text-gray-900 mt-5'>
+                  {I18N.misc.applyForm.inputEstudios.label}
+                </label>
+                <div className='flex flex-row justify-around'>
+                  <CheckboxInput
+                    label={I18N.misc.applyForm.inputEstudios.grado}
+                    value={knowledge.includes(
+                      `${I18N.misc.applyForm.inputEstudios.grado}`
+                    )}
+                    handleChange={(e) =>
+                      handleKnowledge(e, `${I18N.misc.applyForm.inputEstudios.grado}`)
+                    }
+                  />
+                  <CheckboxInput
+                    label={I18N.misc.applyForm.inputEstudios.fp}
+                    value={knowledge.includes(
+                      `${I18N.misc.applyForm.inputEstudios.fp}`
+                    )}
+                    handleChange={(e) =>
+                      handleKnowledge(e, `${I18N.misc.applyForm.inputEstudios.fp}`)
+                    }
+                  />
+                  <CheckboxInput
+                    label={I18N.misc.applyForm.inputEstudios.otros}
+                    value={knowledge.includes(
+                      `${I18N.misc.applyForm.inputEstudios.otros}`
+                    )}
+                    handleChange={(e) =>
+                      handleKnowledge(e, `${I18N.misc.applyForm.inputEstudios.otros}`)
+                    }
+                  />
+                </div>
+              </div>
+            )}
+            {knowledge.length > 0 && (
+              <div className='mt-6 space-y-6'>
+                <label className='block text-xl font-bold font-medium leading-6 text-gray-900 mt-5'>
+                  {I18N.misc.applyForm.inputIngles.label}
+                </label>
+                <div className='flex flex-row justify-around'>
+                  <CheckboxInput
+                    label={I18N.misc.applyForm.inputIngles.alto}
+                    value={english.includes(
+                      `${I18N.misc.applyForm.inputIngles.alto}`
+                    )}
+                    handleChange={(e) =>
+                      handleEnglish(e, `${I18N.misc.applyForm.inputIngles.alto}`)
+                    }
+                  />
+                  <CheckboxInput
+                    label={I18N.misc.applyForm.inputIngles.medio}
+                    value={english.includes(
+                      `${I18N.misc.applyForm.inputIngles.medio}`
+                    )}
+                    handleChange={(e) =>
+                      handleEnglish(e, `${I18N.misc.applyForm.inputIngles.medio}`)
+                    }
+                  />
+                  <CheckboxInput
+                    label={I18N.misc.applyForm.inputIngles.bajo}
+                    value={english.includes(
+                      `${I18N.misc.applyForm.inputIngles.bajo}`
+                    )}
+                    handleChange={(e) =>
+                      handleEnglish(e, `${I18N.misc.applyForm.inputIngles.bajo}`)
+                    }
+                  />
+                </div>
+              </div>
+            )}
+            {english.length > 0 && (
               <div className='mt-6 space-y-6'>
                 <label className='block text-xl font-bold font-medium leading-6 text-gray-900 mt-5'>
                   {I18N.misc.applyForm.empleo}
