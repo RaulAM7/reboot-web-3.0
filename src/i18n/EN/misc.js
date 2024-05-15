@@ -35,6 +35,18 @@ const misc = {
     edicion: 'Which edition do you want to participate in?',
     inputNombre: 'Name',
     inputApellido: 'Surname',
+    inputIngles: {
+      label: 'English level',
+      alto: 'HIGH',
+      medio: 'MEDIUM',
+      bajo: 'LOW'
+    },
+    inputEstudios: {
+      label: 'Education level',
+      grado: 'University Degree',
+      fp: 'Vocational Training (FP)',
+      otros: 'Others'
+    },
     inputEdad: 'Age',
     genero: {
       label: 'Gender',

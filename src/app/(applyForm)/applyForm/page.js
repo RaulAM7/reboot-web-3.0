@@ -134,7 +134,6 @@ export default function ApplyForm () {
           name,
           surname,
           email,
-          age,
           gender,
           employeeStatus,
           phone: `${prefix} ${phone}`,

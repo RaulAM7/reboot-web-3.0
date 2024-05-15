@@ -4,10 +4,10 @@ const bootcamp = {
     {
       title: 'Julio 2024',
       start: '22 Julio 2024',
-      end: '27 Enero 2025',
-      activeKey: 65,
-      stageKey: 605,
-      stageSyllabus: 605
+      end: '27 Enero 2025'
+      // activeKey: 65,
+      // stageKey: 605,
+      // stageSyllabus: 605
     }
   ],
   imgSrc: '/page_header1.jpeg',
@@ -87,15 +87,29 @@ const bootcamp = {
         bloques: [
           {
             title: 'PHP',
-            content: []
+            content: [
+              `En este bloque, nos enfocaremos en los fundamentos de PHP, un lenguaje de programación ampliamente utilizado en el desarrollo web. 
+         Aprenderemos a configurar el entorno de desarrollo, entender la sintaxis básica y estructuras de control, y explorar la programación orientada a objetos en PHP. 
+         También nos adentraremos en la gestión de formularios, validación de datos, y el manejo de archivos y sesiones, proporcionando las bases necesarias para construir aplicaciones web dinámicas.`
+            ]
           },
           {
             title: 'MySQL',
-            content: []
+            content: [
+              `Este bloque se centra en MySQL, un sistema de gestión de bases de datos relacional crucial para el almacenamiento y gestión de datos en aplicaciones web. 
+         Comenzaremos con los conceptos básicos de bases de datos y SQL, y progresaremos hacia el diseño y normalización de bases de datos. 
+         Aprenderemos a realizar consultas básicas y avanzadas, manipular datos, y gestionar usuarios y permisos en MySQL. 
+         Además, cubriremos técnicas de optimización y mantenimiento de bases de datos para asegurar un rendimiento eficiente.`
+            ]
           },
           {
             title: 'Symfony',
-            content: []
+            content: [
+              `En este bloque, exploraremos Symfony, un framework de PHP que facilita el desarrollo de aplicaciones web robustas y escalables. 
+         Comenzaremos con una introducción a Symfony y su ecosistema, seguido de la configuración y estructura de proyectos. 
+         Aprenderemos a crear controladores y rutas, trabajar con plantillas Twig, y gestionar bases de datos utilizando Doctrine ORM. 
+         También abordaremos la implementación de formularios y validación, la seguridad y gestión de usuarios, y las mejores prácticas para el despliegue y mantenimiento de aplicaciones Symfony.`
+            ]
           }
         ]
       },
@@ -105,15 +119,30 @@ const bootcamp = {
         bloques: [
           {
             title: 'Wordpress y WooCommerce',
-            content: []
+            content: [
+              `En este bloque, aprenderás a utilizar WordPress junto con WooCommerce para crear y gestionar tiendas en línea. 
+         Comenzaremos con la instalación y configuración de WordPress, seguido de la integración de WooCommerce. 
+         Exploraremos la gestión de productos, la configuración de métodos de pago y envío, y la personalización de la tienda mediante temas y plugins. 
+         Además, aprenderás a optimizar tu tienda para mejorar el rendimiento y la experiencia del usuario.`
+            ]
           },
           {
             title: 'PrestaShop',
-            content: []
+            content: [
+              `Este bloque se centra en PrestaShop, una plataforma de comercio electrónico robusta y flexible. 
+         Aprenderás a instalar y configurar PrestaShop, a gestionar productos y categorías, y a personalizar la apariencia de la tienda mediante temas. 
+         También exploraremos la gestión de pedidos, la configuración de pagos y envíos, y la optimización de la tienda para mejorar el rendimiento y la seguridad. 
+         Además, te adentrarás en el desarrollo de módulos personalizados para añadir funcionalidades específicas a tu tienda.`
+            ]
           },
           {
             title: 'Magento 2',
             content: [
+              `En este bloque, exploraremos Magento 2, una de las plataformas de comercio electrónico más poderosas y escalables. 
+         Comenzaremos con la instalación y configuración de Magento 2, seguido de la gestión de productos, clientes y pedidos. 
+         Aprenderás a personalizar temas y a utilizar extensiones para añadir funcionalidades a tu tienda. 
+         Además, nos enfocaremos en la optimización del rendimiento, la seguridad y la escalabilidad de la tienda. 
+         También cubrirás el desarrollo de módulos personalizados y la integración con otros sistemas.`
             ]
           }
         ]
@@ -143,7 +172,7 @@ const bootcamp = {
           header: '¿Qué podré hacer al terminar?',
           text: [
             'El bootcamp de Desarrollo Web te brinda la oportunidad de especializarte y trabajar en diversas áreas del desarrollo digital, ya sea como freelance o integrándote en equipos profesionales',
-                        `
+            `
             <ul>
               <li>Desarrollador de aplicaciones web con Symfony y PHP</li>
               <li>Ingeniero de bases de datos MySQL</li>

@@ -4,10 +4,10 @@ const bootcamp = {
     {
       title: 'July 2024',
       start: 'July 22 2024',
-      end: 'January 27 2025',
-      activeKey: 65,
-      stageKey: 605,
-      stageSyllabus: 605
+      end: 'January 27 2025'
+      // activeKey: 65,
+      // stageKey: 605,
+      // stageSyllabus: 605
     }
   ],
   imgSrc: '/page_header1.jpeg',
@@ -88,15 +88,35 @@ const bootcamp = {
         bloques: [
           {
             title: 'PHP',
-            content: []
+            content: [
+              `In this module, we will focus on the fundamentals of PHP, a widely-used programming language in web development.
+         We will learn how to set up the development environment, understand basic syntax and control structures, and explore object-oriented programming in PHP.
+         We will also delve into form management, data validation, and handling files and sessions, providing the essential skills to build dynamic web applications.`
+            ]
           },
           {
             title: 'MySQL',
-            content: []
+            content: [
+              `This module focuses on MySQL, a relational database management system crucial for data storage and management in web applications.
+         We will start with the basic concepts of databases and SQL, and progress to database design and normalization.
+         We will learn to perform basic and advanced queries, manipulate data, and manage users and permissions in MySQL.
+         Additionally, we will cover techniques for optimizing and maintaining databases to ensure efficient performance.`
+            ]
           },
           {
             title: 'Symfony',
-            content: []
+            content: [
+              `In this module, we will explore Symfony, a PHP framework that facilitates the development of robust and scalable web applications.
+         We will begin with an introduction to Symfony and its ecosystem, followed by project setup and structure.
+         We will learn to create controllers and routes, work with Twig templates, and manage databases using Doctrine ORM.
+         We will also cover form implementation and validation, security and user management, and best practices for deploying and maintaining Symfony applications.`
+            ]
+          },
+          {
+            title: 'Student Project',
+            content: [
+              'After a month full of new knowledge, you will face the challenge of creating a browser game using only JavaScript, CSS, and the DOM. Most importantly, you will use your individual creativity, encouraging you to use ingenuity and originality to develop something that is both entertaining and visually appealing.'
+            ]
           }
         ]
       },
@@ -106,15 +126,36 @@ const bootcamp = {
         bloques: [
           {
             title: 'Wordpress and WooCommerce',
-            content: []
+            content: [
+              `In this module, you will learn to use WordPress along with WooCommerce to create and manage online stores. 
+         We will start with the installation and configuration of WordPress, followed by the integration of WooCommerce. 
+         We will explore product management, payment and shipping method configuration, and store customization through themes and plugins. 
+         Additionally, you will learn to optimize your store to improve performance and user experience.`
+            ]
           },
           {
             title: 'PrestaShop',
-            content: []
+            content: [
+              `This module focuses on PrestaShop, a robust and flexible e-commerce platform. 
+         You will learn to install and configure PrestaShop, manage products and categories, and customize the store's appearance using themes. 
+         We will also explore order management, payment and shipping configuration, and store optimization to improve performance and security. 
+         Additionally, you will delve into the development of custom modules to add specific functionalities to your store.`
+            ]
           },
           {
             title: 'Magento 2',
             content: [
+              `In this module, we will explore Magento 2, one of the most powerful and scalable e-commerce platforms. 
+         We will start with the installation and configuration of Magento 2, followed by product, customer, and order management. 
+         You will learn to customize themes and use extensions to add functionalities to your store. 
+         Additionally, we will focus on performance optimization, security, and store scalability. 
+         You will also cover custom module development and integration with other systems.`
+            ]
+          },
+          {
+            title: 'Student Project',
+            content: [
+              'After a month full of new knowledge, you will face the challenge of creating a browser game using only JavaScript, CSS, and the DOM. Most importantly, you will use your individual creativity, encouraging you to use ingenuity and originality to develop something that is both entertaining and visually appealing.'
             ]
           }
         ]
