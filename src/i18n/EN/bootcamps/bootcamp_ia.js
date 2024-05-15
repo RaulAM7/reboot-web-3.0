@@ -1,0 +1,218 @@
+const bootcamp = {
+  title: 'Artificial Intelligence',
+  editions: [
+    {
+      title: 'July 2024',
+      start: 'July 22 2024',
+      end: 'January 29 2025'
+      // activeKey: 65,
+      // stageKey: 605,
+      // stageSyllabus: 605
+    }
+  ],
+  imgSrc: '/page_header1.jpeg',
+  url: 'ia',
+  mode: 'Full-time / In-person',
+  duration: '760 hours',
+  hours: 'M to F 9:00 AM to 5:00 PM',
+  description: '',
+  gratis: true,
+  skills: ['Excel', 'Python', 'Data Analysis', 'Tensorflow', 'Jupyter', 'AWS Sagemaker', 'Keras'],
+  info: {
+    detalles: {
+      items: [
+        {
+          text: 'In-person',
+          icon: 'map-pin'
+        },
+        {
+          text: '6 months',
+          icon: 'calendar'
+        },
+        {
+          text: 'Monday to Friday: 9:00 AM - 5:00 PM (GMT)',
+          icon: 'clock'
+        },
+        {
+          text: 'Small groups',
+          icon: 'chat-bubble-left-right'
+        },
+        {
+          text: 'Bootcamp method',
+          icon: 'power-icon'
+        },
+        {
+          text: 'AI Development',
+          icon: 'computer-desktop'
+        },
+        {
+          text: 'Limited spots',
+          icon: 'information-circle'
+        },
+        {
+          text: 'Free. 100% Funded',
+          icon: 'currency-euro'
+        }
+      ]
+    },
+    contenidos: {
+      excel: {
+        text: 'In this first block, we will acquire the fundamental skills needed to master Excel in the workplace. From basic skills such as handling formulas, cell formatting, and cell referencing in spreadsheets, to more advanced techniques in "Excel for Data Analysis". We will learn to perform data analysis, connect to databases, create charts and pivot tables, as well as import and export CSV files.',
+        bloques: [
+          {
+            title: 'Basic Excel',
+            content: [
+              'We will learn to manage the Excel interface, handle workbooks and spreadsheets, enter and edit data, use basic formulas and functions, format cells, manage relative and absolute references, and configure printing and page management. This block will provide the fundamental skills needed to use Excel efficiently in the workplace.'
+            ]
+          },
+          {
+            title: 'Excel for Data Analysis',
+            content: [
+              'In this block, we will focus on using advanced functions and complex formulas, analyzing data with statistical functions, creating and customizing charts, using pivot tables for data analysis, connecting and handling external databases, importing and exporting CSV files, and automating tasks with basic macros. This block is designed to equip you with the advanced techniques necessary for data analysis in a professional environment.'
+            ]
+          }
+        ]
+      },
+      'Bases de Datos': {
+        text: 'We will start by exploring fundamental concepts for organizing and visualizing data clearly, using SQL as the main tool. We will progress by learning to maintain data accuracy and integrity, using SQL to update and manage information effectively. We will delve into advanced techniques to handle complex operations and make precise adjustments to data structures. Developing skills to manage and maintain complex databases, prepared to face real challenges in professional environments and improve efficiency in data management.',
+        bloques: [
+          {
+            title: 'Database Theory',
+            content: ['We will start by exploring fundamental concepts for organizing and visualizing data clearly. We will learn about different database models, schemas, and database design, providing a solid foundation for understanding how to structure and organize information efficiently.']
+          },
+          {
+            title: 'SQL',
+            content: ['We will use SQL as the main tool to manage databases. We will learn to perform basic queries, insert, update, and delete data, as well as maintain data accuracy and integrity. This block will allow us to manage information effectively and accurately.']
+          },
+          {
+            title: 'Advanced SQL',
+            content: [
+              'In this block, we will delve into advanced techniques to handle complex operations and make precise adjustments to data structures. We will learn about advanced joins, subqueries, aggregation functions, and query optimization, developing the skills necessary to manage and maintain complex databases in professional environments.'
+            ]
+          },
+          {
+            title: 'Student Project',
+            content: [
+              'Finally, we will apply everything learned in a practical project by developing a realistic project involving the creation, management, and optimization of a database, preparing us to face real challenges and improve efficiency in data management in the professional environment.'
+            ]
+          }
+        ]
+      },
+      Python: {
+        text: 'We will focus on the basic principles of programming in Python for data analysis, starting with fundamental concepts and advancing towards more specialized techniques. As we progress, we will focus on optimizing your approach to problem-solving and organizing solutions in a more structured and efficient manner. Implementing more sophisticated and scalable solutions. This approach will allow you to handle complex data structures and optimize code cleanliness and maintainability while familiarizing ourselves with effective strategies for resource and data management.',
+        bloques: [
+          {
+            title: 'Basic Python',
+            content: ['We will focus on the fundamental principles of programming in Python. We will learn about variables, data types, control structures, functions, and error handling, providing a solid foundation for development in Python.']
+          },
+          {
+            title: 'Advanced Python',
+            content: ['Once we have covered the basic concepts, we will explore more advanced topics such as object-oriented programming, exception handling, and advanced data structures. This block is designed to optimize your approach to problem-solving and organizing solutions in a more structured and efficient manner.']
+          },
+          {
+            title: 'Python for Data Analysis',
+            content: ['We will focus on using Python for data manipulation and analysis. We will learn to use libraries such as Pandas, NumPy, and Matplotlib to handle complex data structures, perform statistical analysis, and create informative visualizations.']
+          },
+          {
+            title: 'Student Project',
+            content: [
+              'We will develop a realistic project involving data analysis, optimizing code cleanliness and maintainability, and managing resources and data effectively. This approach will prepare us to face real challenges in the professional environment.'
+            ]
+          }
+        ]
+      },
+      IA: {
+        text: 'In this final block, we enter the world of artificial intelligence with Python. We will start with data analysis, learning to manage and visualize large volumes of information efficiently. We will continue with machine learning, mastering techniques to develop and train predictive models, both supervised and unsupervised, and explore automation in the development of these models to optimize AI projects. We will conclude by exploring advanced language models, using the necessary tools to tackle challenges in professional environments, equipping ourselves with a deep practical knowledge of effective AI implementation.',
+        bloques: [
+          {
+            title: 'Python for Machine Learning',
+            content: ['In this block, we will learn the basic concepts of machine learning, including types of learning and data processing techniques such as scaling and normalization. We will use Scikit-Learn to build and evaluate supervised and unsupervised learning models, addressing regression, classification, clustering, and dimensionality reduction. We will also cover model validation and hyperparameter tuning.']
+          },
+          {
+            title: 'Auto Machine Learning',
+            content: ['With the basic concepts of Machine Learning already established, we will learn to automate the development and optimization of machine learning models. We will explore tools and techniques that allow automatic feature selection, hyperparameter search, and model evaluation, facilitating the creation of effective predictive models without constant manual intervention.']
+          },
+          {
+            title: 'Introduction to Neural Networks and Deep Learning',
+            content: ['We will delve into the fundamentals of neural networks and deep learning techniques. We will learn to build, train, and evaluate neural networks using popular libraries like TensorFlow and Keras. This block will allow us to tackle complex problems and develop advanced AI models.']
+          },
+          {
+            title: 'Python for LLMs',
+            content: ['Finally, we will dive into advanced language models and their implementation in Python. We will explore techniques and tools to handle large volumes of textual data, develop and train language models, and apply these models to tasks such as natural language processing and text generation.']
+          },
+          {
+            title: 'Student Project',
+            content: ['We will develop a realistic project involving data analysis, implementing machine learning and deep learning models, and using advanced AI techniques. This project will prepare us to face real challenges in professional environments and equip us with a deep practical knowledge of effective AI implementation.']
+          }
+        ]
+      }
+    },
+    docentes: 'bootcamp-ia',
+    salidas: {
+      items: [
+        {
+          icon: 'code-bracket',
+          header: 'The Most In-Demand Profession',
+          text: [
+            'Training in artificial intelligence provides a solid foundation to enter a constantly expanding job market. The growing demand for AI professionals is evident in a wide range of sectors, from healthcare to e-commerce. This technology has become a fundamental component for companies looking to improve efficiency, decision-making, and user experience. The versatility of artificial intelligence allows experts in this field to explore various job opportunities and apply their knowledge in global environments, regardless of their physical location.'
+          ]
+        },
+        {
+          icon: 'chat-bubble-left-right',
+          header: 'Hiring Commitment',
+          text: [
+            'During the Bootcamp, we will evaluate your performance and progress, and select some individuals to join the Reboot Academy SL team.',
+            'However, all students will have access to our job board and post-bootcamp hiring support to help you secure your first job as a Programmer.'
+          ]
+        },
+        {
+          icon: 'arrow-top-right-on-square',
+          header: 'What Can I Do After Finishing?',
+          text: [
+            'Upon completing the Bootcamp, you will have sufficient knowledge and experience to start a professional career as a freelancer or join a team in a tech company.', 'These are some of the job positions you can apply for after the Bootcamp:',
+                        `
+            <ul>
+              <li>Software Developer</li>
+              <li>Data Scientist</li>
+              <li>Data Analyst</li>
+              <li>Business Intelligence Analyst</li>
+              <li>Machine Learning / AI Developer</li>
+              <li>Backend Developer</li>
+              <li>Process Automation Specialist</li>
+              <li>Technology Educator</li>
+            </ul>`]
+        }
+      ]
+    },
+    admision: {
+      items: [
+        {
+          title: 'Apply',
+          text: 'Register through our website. Our admissions team will call you to get to know you and discuss your application.'
+        },
+        {
+          title: 'Personal Interview',
+          text: 'Our admissions team will call you to understand your needs, professional goals, and together determine if our program is what you need to take the next step.'
+        },
+        {
+          title: 'Technical Interview',
+          text: 'Without requiring prior knowledge, you will face a fun technical test where we will evaluate your logical skills and your experience completing it. To program, you need to enjoy programming!'
+        },
+        {
+          title: 'Acceptance',
+          text: 'If your interviews are successful and your enthusiasm grows, we will officially welcome you to the Reboot family.'
+        },
+        {
+          title: 'Prework',
+          text: 'We will give you access to a basic course so you can prepare at your own pace or refresh concepts before starting the bootcamp, ensuring that every student begins with the same knowledge.'
+        },
+        {
+          title: 'Let\'s Start!',
+          text: 'Get ready to embark on a professional and personal growth journey with no end. Welcome to a transformative experience. Let\'s begin!'
+        }
+      ]
+    }
+  }
+}
+
+export default bootcamp

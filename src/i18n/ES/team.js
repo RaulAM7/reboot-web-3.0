@@ -139,7 +139,9 @@ const team = {
       courses: {
         'full-stack': true,
         'summer-codecamp': true,
-        'full-stack-mobile': true
+        'full-stack-mobile': true,
+        'bootcamp-ia': true,
+        'bootcamp-ecommerce': true
       }
     },
     {
@@ -172,7 +174,9 @@ const team = {
       courses: {
         'full-stack': true,
         'summer-codecamp': true,
-        'full-stack-mobile': true
+        'full-stack-mobile': true,
+        'bootcamp-ia': true,
+        'bootcamp-ecommerce': true
       }
     },
     {
@@ -199,7 +203,9 @@ const team = {
       courses: {
         'full-stack': true,
         'full-stack-mobile': true,
-        'summer-codecamp': true
+        'summer-codecamp': true,
+        'bootcamp-ia': true,
+        'bootcamp-ecommerce': true
       }
     },
     {
@@ -226,7 +232,9 @@ const team = {
       courses: {
         'full-stack': true,
         'summer-codecamp': true,
-        'full-stack-mobile': true
+        'full-stack-mobile': true,
+        'bootcamp-ecommerce': true,
+        'bootcamp-ia': true
       }
     },
     {
