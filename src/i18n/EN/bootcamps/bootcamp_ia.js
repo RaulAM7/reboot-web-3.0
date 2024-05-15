@@ -19,7 +19,7 @@ const bootcamp = {
   gratis: true,
   skills: ['Excel', 'Python', 'Data Analysis', 'Tensorflow', 'Jupyter', 'AWS Sagemaker', 'Keras'],
   info: {
-    detalles: {
+    details: {
       items: [
         {
           text: 'In-person',
@@ -55,7 +55,7 @@ const bootcamp = {
         }
       ]
     },
-    contenidos: {
+    contents: {
       excel: {
         text: 'In this first block, we will acquire the fundamental skills needed to master Excel in the workplace. From basic skills such as handling formulas, cell formatting, and cell referencing in spreadsheets, to more advanced techniques in "Excel for Data Analysis". We will learn to perform data analysis, connect to databases, create charts and pivot tables, as well as import and export CSV files.',
         bloques: [
@@ -147,8 +147,8 @@ const bootcamp = {
         ]
       }
     },
-    docentes: 'bootcamp-ia',
-    salidas: {
+    teachers: 'bootcamp-ia',
+    careers: {
       items: [
         {
           icon: 'code-bracket',
@@ -184,7 +184,7 @@ const bootcamp = {
         }
       ]
     },
-    admision: {
+    admission: {
       items: [
         {
           title: 'Apply',
