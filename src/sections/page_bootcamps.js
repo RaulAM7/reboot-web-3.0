@@ -4,6 +4,7 @@ import Heading from '@/components/Heading.js'
 import Button from '@/components/Button.js'
 // import { I18N } from '@/i18n'
 import useLanguage from '@/hooks/useLanguage'
+import React from 'react'
 
 export default function PageBootcamps ({ title, masInfo, ediciones }) {
   const { I18N } = useLanguage()
@@ -14,7 +15,7 @@ export default function PageBootcamps ({ title, masInfo, ediciones }) {
 
       <div className='my-0 wrapper-no-padding'>
         {I18N.bootcamps.map((bootcamp, index, array) => (
-          <>
+          <React.Fragment key={id()}>
             {/* TABLET & DESKTOP */}
             <div key={id()}
               className={`max-sm:hidden hover-block py-6 pr-2
@@ -32,10 +33,10 @@ export default function PageBootcamps ({ title, masInfo, ediciones }) {
                     <span className='text-xl md:text-3xl font-semibold'>{ediciones}: </span>
                     {bootcamp.editions
                       .map((edition, idx, arr) => (
-                        <>
+                        <React.Fragment key={id()}>
                           <span key={id()} className='text-xl md:text-3xl font-light'>{edition.title}</span>
                           {idx !== arr.length - 1 && ' - '}
-                        </>
+                        </React.Fragment>
                       ))
                     }
                   </p>
@@ -58,10 +59,10 @@ export default function PageBootcamps ({ title, masInfo, ediciones }) {
                     <span className='font-semibold'>{ediciones}: </span>
                     {bootcamp.editions
                       .map((edition, idx, arr) => (
-                        <>
+                        <React.Fragment key={id()}>
                           <span key={id()} className='font-light'>{edition.title}</span>
                           {idx !== arr.length - 1 && ' - '}
-                        </>
+                        </React.Fragment>
                       ))
                     }
                   </p>
@@ -76,7 +77,7 @@ export default function PageBootcamps ({ title, masInfo, ediciones }) {
                 </div>
               </div>
             </div>
-          </>
+          </React.Fragment>
         ))}
 
       </div>
