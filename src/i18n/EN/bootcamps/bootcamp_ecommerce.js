@@ -42,7 +42,7 @@ const bootcamp = {
           icon: 'power-icon'
         },
         {
-          text: 'Web Development',
+          text: 'E-commerce Development',
           icon: 'computer-desktop'
         },
         {
