@@ -110,6 +110,14 @@ const bootcamp = {
          Aprenderemos a crear controladores y rutas, trabajar con plantillas Twig, y gestionar bases de datos utilizando Doctrine ORM. 
          También abordaremos la implementación de formularios y validación, la seguridad y gestión de usuarios, y las mejores prácticas para el despliegue y mantenimiento de aplicaciones Symfony.`
             ]
+          },
+          {
+            title: 'Proyecto Estudiantil',
+            content: [
+              `Después de un mes a tope con los nuevos conocimientos, afrontarás el desafío de realizar un sitio web de ecommerce utilizando Symfony. 
+          Este proyecto implicará todo, desde la configuración de la base de datos con MySQL. 
+          El enfoque estará en aplicar tus nuevos conocimientos de manera creativa y práctica, animándote a utilizar tu ingenio y originalidad para construir una plataforma de ecommerce funcional y visualmente atractiva.`
+            ]
           }
         ]
       },
@@ -143,6 +151,14 @@ const bootcamp = {
          Aprenderás a personalizar temas y a utilizar extensiones para añadir funcionalidades a tu tienda. 
          Además, nos enfocaremos en la optimización del rendimiento, la seguridad y la escalabilidad de la tienda. 
          También cubrirás el desarrollo de módulos personalizados y la integración con otros sistemas.`
+            ]
+          },
+          {
+            title: 'Proyecto Estudiantil',
+            content: [
+              `Después de un mes de intensa formación en comercio electrónico, enfrentarás el desafío de crear una tienda en línea utilizando Wordpress, Prestashop o Magento 2. 
+          Este proyecto incluirá todo, desde la configuración de productos hasta la personalización de temas y la integración de métodos de pago. 
+          El objetivo es aplicar tus nuevos conocimientos de manera práctica y creativa, desarrollando una tienda en línea funcional y atractiva que esté lista para lanzarse al mercado.`
             ]
           }
         ]

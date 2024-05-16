@@ -115,7 +115,9 @@ const bootcamp = {
           {
             title: 'Student Project',
             content: [
-              'After a month full of new knowledge, you will face the challenge of creating a browser game using only JavaScript, CSS, and the DOM. Most importantly, you will use your individual creativity, encouraging you to use ingenuity and originality to develop something that is both entertaining and visually appealing.'
+              `After a month of intensive learning, you will face the challenge of creating an ecommerce website using Symfony. 
+          This project will involve everything from setting up the database with MySQL. 
+          The focus will be on applying your new knowledge creatively and practically, encouraging you to use your ingenuity and originality to build a functional and visually appealing ecommerce platform.`
             ]
           }
         ]
@@ -155,7 +157,9 @@ const bootcamp = {
           {
             title: 'Student Project',
             content: [
-              'After a month full of new knowledge, you will face the challenge of creating a browser game using only JavaScript, CSS, and the DOM. Most importantly, you will use your individual creativity, encouraging you to use ingenuity and originality to develop something that is both entertaining and visually appealing.'
+              `After a month of intensive e-commerce training, you will face the challenge of creating an online store using Wordpress, Prestashop or Magento 2. 
+          This project will include everything from product setup to theme customization and payment method integration. 
+          The goal is to apply your new knowledge in a practical and creative way, developing a functional and attractive online store that is ready to launch.`
             ]
           }
         ]
