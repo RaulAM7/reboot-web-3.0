@@ -1,13 +1,13 @@
 const bootcamp = {
-  title: 'Ecommerce',
+  title: 'E-commerce',
   editions: [
     {
       title: 'July 2024',
       start: 'July 22 2024',
-      end: 'January 27 2025'
-      // activeKey: 65,
-      // stageKey: 605,
-      // stageSyllabus: 605
+      end: 'January 27 2025',
+      activeKey: 68,
+      stageKey: 633,
+      stageSyllabus: 633
     }
   ],
   imgSrc: '/page_header1.jpeg',
@@ -15,7 +15,7 @@ const bootcamp = {
   mode: 'Full-time / Presencial',
   duration: '760 horas',
   hours: 'L a V 9h00 a 17h00',
-  description: '',
+  description: 'Training aimed at individuals enthusiastic about technology and interested in changing their professional sector or complementing their current job or education. Exclusive to unemployed individuals registered with the Canary Islands Employment Service. Passing a technical test to assess logical thinking ability, English level B1 or higher, prior education, and a positive attitude will be valued.',
   gratis: true,
   skills: [],
   info: {
@@ -184,13 +184,13 @@ const bootcamp = {
           icon: 'arrow-top-right-on-square',
           header: 'What Can I Do After Finishing?',
           text: [
-            'The Web Development Bootcamp gives you the opportunity to specialize and work in various areas of digital development, either as a freelancer or by joining professional teams',
-                        `
+            'The E-commerce Development Bootcamp gives you the opportunity to specialize and work in various areas of digital development, either as a freelancer or by joining professional teams',
+            `
                         <ul>
                             <li>Web application developer with Symfony and PHP</li>
                             <li>MySQL database engineer</li>
-                            <li>User interface design specialist with Tailwind CSS</li>
-                            <li>Software analyst</li>
+                            <li>Ecommerce data analyst</li>
+                            <li>Ecommerce platform administrator</li>
                             <li>E-commerce development expert with Prestashop and Magento 2</li>
                         </ul>`
           ]

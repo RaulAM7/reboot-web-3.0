@@ -1,13 +1,13 @@
 const bootcamp = {
-  title: 'Ecommerce',
+  title: 'E-commerce',
   editions: [
     {
       title: 'Julio 2024',
       start: '22 Julio 2024',
-      end: '27 Enero 2025'
-      // activeKey: 65,
-      // stageKey: 605,
-      // stageSyllabus: 605
+      end: '27 Enero 2025',
+      activeKey: 68,
+      stageKey: 633,
+      stageSyllabus: 633
     }
   ],
   imgSrc: '/page_header1.jpeg',
@@ -15,7 +15,7 @@ const bootcamp = {
   mode: 'Full-time / Presencial',
   duration: '760 horas',
   hours: 'L a V 9h00 a 17h00',
-  description: '',
+  description: 'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
   gratis: true,
   skills: [],
   info: {
@@ -42,7 +42,7 @@ const bootcamp = {
           icon: 'power-icon'
         },
         {
-          text: 'Desarrollo web',
+          text: 'Desarrollo E-commerce',
           icon: 'computer-desktop'
         },
         {
@@ -163,7 +163,7 @@ const bootcamp = {
           icon: 'chat-bubble-left-right',
           header: 'Compromiso de contratación',
           text: [
-            'Durante el Bootcamp valoraremos tu desempeño y el avance que has tenido en la formación, y seleccionaremos a 8 personas para que se unan al equipo de Reboot Academy SL.',
+            'Durante el Bootcamp valoraremos tu desempeño y el avance que has tenido en la formación, y seleccionaremos a algunas personas para que se unan al equipo de Reboot Academy SL.',
             'Sin embargo, todo el alumnado tendrá acceso a nuestra bolsa de empleo y seguimiento de Hiring post-bootcamp para ayudarte a conseguir tu primer empleo como Programador/a.'
           ]
         },
@@ -171,13 +171,13 @@ const bootcamp = {
           icon: 'arrow-top-right-on-square',
           header: '¿Qué podré hacer al terminar?',
           text: [
-            'El bootcamp de Desarrollo Web te brinda la oportunidad de especializarte y trabajar en diversas áreas del desarrollo digital, ya sea como freelance o integrándote en equipos profesionales',
+            'El bootcamp de Desarrollo E-commerce te brinda la oportunidad de especializarte y trabajar en diversas áreas del desarrollo digital, ya sea como freelance o integrándote en equipos profesionales',
             `
             <ul>
               <li>Desarrollador de aplicaciones web con Symfony y PHP</li>
               <li>Ingeniero de bases de datos MySQL</li>
-              <li>Especialista en diseño de interfaces con Tailwind CSS</li>
-              <li>Analista de Software</li>
+              <li>Analista de datos de ecommerce</li>
+              <li>Administrador de plataformas de ecommerce</li>
               <li>Experto en desarrollo de ecommerce con Prestashop y Magento 2</li>
             </ul>`]
         }

@@ -10,10 +10,12 @@ import SelectInput from '@/components/SelectInput'
 import CheckboxInput from '@/components/CheckboxInput'
 import Button from '@/components/Button'
 import useLanguage from '@/hooks/useLanguage'
+import { useRouter } from 'next/navigation'
 
 export default function DownloadSyllabus ({ courseName, setVisible, courseEditions }) {
   const { I18N } = useLanguage()
   const background = useRef(null)
+  const router = useRouter()
 
   const [edition, setEdition] = useState('')
   const [name, setName] = useState('')
@@ -50,6 +52,7 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
         meetReboot: know,
         sendInfo: advertise
       }))
+    router.push('/applyForm/thanks')
   }
 
   // Prevent Scrolling on page when div is showing

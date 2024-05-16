@@ -4,10 +4,10 @@ const bootcamp = {
     {
       title: 'Julio 2024',
       start: '22 Julio 2024',
-      end: '29 Enero 2025'
-      // activeKey: 65,
-      // stageKey: 605,
-      // stageSyllabus: 605
+      end: '29 Enero 2025',
+      activeKey: 67,
+      stageKey: 622,
+      stageSyllabus: 622
     }
   ],
   imgSrc: '/page_header1.jpeg',
@@ -15,7 +15,7 @@ const bootcamp = {
   mode: 'Full-time / Presencial',
   duration: '760 horas',
   hours: 'L a V 9h00 a 17h00',
-  description: '',
+  description: 'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
   gratis: true,
   skills: ['Excel', 'Python', 'Analisis de datos', 'Tensorflow', 'Jupyter', 'AWS Sagemaker', 'Keras'],
   info: {
@@ -173,13 +173,13 @@ const bootcamp = {
           header: '¿Qué podré hacer al terminar?',
           text: [
             'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica.', 'Estos son algunos de los puestos de trabajo a los que puedes optar después del Bootcamp:',
-                        `
+            `
             <ul>
               <li>Desarrollador/a de Software</li>
               <li>Científico de Datos</li>
               <li>Analista de Datos</li>
               <li>Analista de Inteligenia de Negocios</li>
-              <li>Desarrollador de MAchine Learning / AI </li>
+              <li>Desarrollador de Machine Learning / AI </li>
               <li>Desarrollador Backend</li>
               <li>Especialita en Automatización de Procesos</li>
               <li>Educador en Tecnología</li>

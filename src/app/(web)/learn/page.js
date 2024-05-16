@@ -9,14 +9,14 @@ import PageRebootVideo from '@/sections/page_reboot_video.js'
 import PageHiringPartners from '@/sections/page_hiring_partners.js'
 import Image from 'next/image'
 // import { I18N } from '@/i18n'
-// import useLanguage from '@/hooks/useLanguage'
-import { I18NESP } from '@/i18n/ES'
-import { I18NENG } from '@/i18n/EN'
+import useLanguage from '@/hooks/useLanguage'
+// import { I18NESP } from '@/i18n/ES'
+// import { I18NENG } from '@/i18n/EN'
 
 export default function Home () {
-  // const { I18N } = useLanguage()
-  const language = localStorage.getItem('lang') || 'Español'
-  const I18N = language === 'Español' ? I18NESP : I18NENG
+  const { I18N } = useLanguage()
+  // const language = localStorage.getItem('lang') || 'Español'
+  // const I18N = language === 'Español' ? I18NESP : I18NENG
   const home = I18N.home
 
   return (
