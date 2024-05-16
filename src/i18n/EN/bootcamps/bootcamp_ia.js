@@ -137,7 +137,7 @@ const bootcamp = {
             content: ['We will delve into the fundamentals of neural networks and deep learning techniques. We will learn to build, train, and evaluate neural networks using popular libraries like TensorFlow and Keras. This block will allow us to tackle complex problems and develop advanced AI models.']
           },
           {
-            title: 'Python for LLMs',
+            title: 'Python for Large Language Models (LLMs)',
             content: ['Finally, we will dive into advanced language models and their implementation in Python. We will explore techniques and tools to handle large volumes of textual data, develop and train language models, and apply these models to tasks such as natural language processing and text generation.']
           },
           {

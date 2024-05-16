@@ -140,7 +140,7 @@ const bootcamp = {
             content: ['Nos adentraremos en los fundamentos de las redes neuronales y las técnicas de aprendizaje profundo. Aprenderemos a construir, entrenar y evaluar redes neuronales utilizando bibliotecas populares como TensorFlow y Keras. Este bloque nos permitirá abordar problemas complejos y desarrollar modelos avanzados de IA.']
           },
           {
-            title: 'Python para LLMs',
+            title: 'Python para Modelos de Lenguaje Grande (LLMs)',
             content: ['Por último, nos adentraremos en los modelos de lenguaje avanzados y su implementación en Python. Exploraremos técnicas y herramientas para manejar grandes volúmenes de datos textuales, desarrollar y entrenar modelos de lenguaje, y aplicar estos modelos en tareas como el procesamiento del lenguaje natural y la generación de texto.']
           },
           {
