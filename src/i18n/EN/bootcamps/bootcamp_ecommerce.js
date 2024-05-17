@@ -11,13 +11,13 @@ const bootcamp = {
     }
   ],
   imgSrc: '/page_header1.jpeg',
-  url: 'ecommerce',
+  url: 'e-commerce',
   mode: 'Full-time / Presencial',
   duration: '760 horas',
   hours: 'L a V 9h00 a 17h00',
   description: 'Training aimed at individuals enthusiastic about technology and interested in changing their professional sector or complementing their current job or education. Exclusive to unemployed individuals registered with the Canary Islands Employment Service. Passing a technical test to assess logical thinking ability, English level B1 or higher, prior education, and a positive attitude will be valued.',
   gratis: true,
-  skills: [],
+  skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'Magento', 'Wordpress', 'Prestashop'],
   info: {
     details: {
       items: [

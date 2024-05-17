@@ -10,8 +10,15 @@ import { I18NESP } from '@/i18n/ES'
 export default function LandingAcademy({ selected, fn, lang, setLang }) {
   const I18N = lang === 'Español' ? I18NESP : I18NENG
   const landing = I18N.landing[selected]
-  const checkSelected = () => {
-    return selected === 'talent' ? '/talent' : '/learn'
+
+  const checkSelected = (buttonIndex) => {
+    if (selected === 'academy') {
+      return buttonIndex === 0 ? '/applyForm' : '/learn'
+    } else if (selected === 'edTech') {
+      return '/learn'
+    } else {
+      return '/talent'
+    }
   }
 
   const handleClick = (lang) => {
@@ -67,11 +74,11 @@ export default function LandingAcademy({ selected, fn, lang, setLang }) {
           </h3>
           <div className='flex gap-4 w-full mt-4'>
             <>
-              <Link href={checkSelected()}>
+              <Link href={checkSelected(0)}>
                 <Button text={landing?.moreInfo[0]} className='text-white' />
               </Link>
               {
-                landing.moreInfo.length === 2 ? <Link href={checkSelected()}><Button text={landing.moreInfo[1]} className='bg-white text-black' /> </Link> : null
+                landing.moreInfo.length === 2 ? <Link href={checkSelected(1)}><Button text={landing.moreInfo[1]} className='bg-white text-black' /> </Link> : null
               }
             </>
           </div>

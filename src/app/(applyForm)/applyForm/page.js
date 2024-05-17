@@ -59,16 +59,34 @@ export default function ApplyForm () {
     }
   }, [])
 
-  const selectBootcamp = e => {
-    setBootcamp(courses.filter(course => course.title === e.target.innerText)[0])
-    setEdition(null)
+  // const selectBootcamp = e => {
+  //   setBootcamp(courses.filter(course => course.title === e.target.innerText)[0])
+  //   setActiveKey(bootcamp?.editions[0].activeKey)
+  //   // setStageKey(bootcamp.editions[0].stagekey)
+  //   setEdition(null)
+  // }
+
+  const selectBootcamp = async (e) => {
+    const selectedTitle = e.target.innerText
+    const selectedCourse = courses.find(course => course.title === selectedTitle)
+
+    if (selectedCourse) {
+      setBootcamp(selectedCourse)
+
+      // Asegúrate de que hay ediciones disponibles
+      if (selectedCourse.editions && selectedCourse.editions.length > 0) {
+        const editionSelected = selectedCourse.editions[0]
+        setActiveKey(editionSelected.activeKey)
+        setStageKey(editionSelected.stageKey)
+      }
+    }
   }
 
-  const selectEdition = e => {
-    setEdition(e.target.innerText)
-    setActiveKey(e.target.dataset.activekey)
-    setStageKey(e.target.dataset.stagekey)
-  }
+  // const selectEdition = e => {
+  //   setEdition(e.target.innerText)
+  //   setActiveKey(e.target.dataset.activekey)
+  //   setStageKey(e.target.dataset.stagekey)
+  // }
 
   const isInvalidPhone = () => {
     return phone.length !== 0 && phone.length < 9
@@ -87,7 +105,7 @@ export default function ApplyForm () {
   }
 
   const formValidated = () => {
-    return bootcamp && edition && name && surname && email && isValidEmployeestatus() && isValidGender() && knowledge && english && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent
+    return bootcamp && name && surname && email && isValidEmployeestatus() && isValidGender() && knowledge && english && !isInvalidEmail() && phone && !isInvalidPhone() && know && consent
   }
 
   const handleGender = (e, genderInput) => {
@@ -177,7 +195,7 @@ export default function ApplyForm () {
               ))}
             </div>
 
-            {
+            {/* {
               // MOSTRAR OPCIONES DE EDICIONES
               bootcamp && bootcamp.editions && (
                 <>
@@ -206,11 +224,11 @@ export default function ApplyForm () {
                   </div>
                 </>
               )
-            }
+            } */}
           </div>
 
           <div className='border-b border-gray-900/10 pb-12 flex-column'>
-            {edition && (
+            {bootcamp && bootcamp.editions && (
               <TextInput
                 label={I18N.misc.applyForm.inputNombre}
                 value={name}
