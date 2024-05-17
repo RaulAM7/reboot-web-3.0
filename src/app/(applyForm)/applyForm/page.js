@@ -66,6 +66,9 @@ export default function ApplyForm () {
   //   setEdition(null)
   // }
 
+  // Descomentar las otras dos funciones cuando tengamos mas de una edición
+  // La función de abajo maneja para seleccionar la primera edicin que hay, para volver a lo anterior
+  // descomentar ambas funciones y borrar esta
   const selectBootcamp = async (e) => {
     const selectedTitle = e.target.innerText
     const selectedCourse = courses.find(course => course.title === selectedTitle)
