@@ -240,37 +240,37 @@ const team = {
         'bootcamp-ecommerce': true
       }
     },
-    {
-      name: 'Maica Amador',
-      position: 'Marketing Manager',
-      img: '/team/maica.jpg',
-      summary:
-        'Designer and digital marketer with experience in the education, fashion, and research sectors. As a designer, she has carried out various rebranding, branding, web design (Wordpress), corporate design, and social media content projects. She has also managed to increase the net profit of the campaigns in which she has participated by creating and developing advertising and marketing strategies.',
-      info: [
-        'Designer and digital marketer with experience in the education, fashion, and research sectors. As a designer, she has carried out various projects involving rebranding, branding, web design (Wordpress), corporate design, and social media content. Additionally, she has succeeded in increasing the net profit of the campaigns she has been involved in by creating and developing advertising and marketing strategies.',
-        'Awarded for her collaboration on the Open Innovation 2017 project organized by the Technological Institute of the Canary Islands and the University of Las Palmas de Gran Canaria. Her final degree project was selected in the fourth edition of Boxlab.',
-        'Fashion Design, Postgraduate in Urban Commerce Management, Specialist in Digital Transformation, Master in Marketing & International Commerce, and PhD candidate in Video Game & Fashion Marketing.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        },
-        {
-          logo: '/team/logos/maica-ceperic.jpg',
-          name: 'ceperic'
-        },
-        {
-          logo: '/team/logos/maica-ulpgc.jpg',
-          name: 'ulpgc'
-        }
-      ],
-      tags: ['marketing & admissions'],
-      linkedinUrl: 'https://www.linkedin.com/in/maica-a-57a041186/',
-      courses: {
-        'summer-codecamp': true
-      }
-    },
+    // {
+    //   name: 'Maica Amador',
+    //   position: 'Marketing Manager',
+    //   img: '/team/maica.jpg',
+    //   summary:
+    //     'Designer and digital marketer with experience in the education, fashion, and research sectors. As a designer, she has carried out various rebranding, branding, web design (Wordpress), corporate design, and social media content projects. She has also managed to increase the net profit of the campaigns in which she has participated by creating and developing advertising and marketing strategies.',
+    //   info: [
+    //     'Designer and digital marketer with experience in the education, fashion, and research sectors. As a designer, she has carried out various projects involving rebranding, branding, web design (Wordpress), corporate design, and social media content. Additionally, she has succeeded in increasing the net profit of the campaigns she has been involved in by creating and developing advertising and marketing strategies.',
+    //     'Awarded for her collaboration on the Open Innovation 2017 project organized by the Technological Institute of the Canary Islands and the University of Las Palmas de Gran Canaria. Her final degree project was selected in the fourth edition of Boxlab.',
+    //     'Fashion Design, Postgraduate in Urban Commerce Management, Specialist in Digital Transformation, Master in Marketing & International Commerce, and PhD candidate in Video Game & Fashion Marketing.'
+    //   ],
+    //   imgList: [
+    //     {
+    //       logo: '/team/logos/all-reboot.png',
+    //       name: 'reboot'
+    //     },
+    //     {
+    //       logo: '/team/logos/maica-ceperic.jpg',
+    //       name: 'ceperic'
+    //     },
+    //     {
+    //       logo: '/team/logos/maica-ulpgc.jpg',
+    //       name: 'ulpgc'
+    //     }
+    //   ],
+    //   tags: ['marketing & admissions'],
+    //   linkedinUrl: 'https://www.linkedin.com/in/maica-a-57a041186/',
+    //   courses: {
+    //     'summer-codecamp': true
+    //   }
+    // },
     {
       name: 'Rut Sananes',
       position: 'Hiring Manager',

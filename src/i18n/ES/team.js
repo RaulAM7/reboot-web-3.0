@@ -237,36 +237,36 @@ const team = {
         'bootcamp-ia': true
       }
     },
-    {
-      name: 'Maica Amador',
-      position: 'Marketing Manager',
-      img: '/team/maica.jpg',
-      summary: 'Diseñadora y mercadóloga digital con experiencia en el sector de la educación, moda e investigación. Como diseñadora ha realizado varios proyectos de rebranding, branding, diseño web (Wordpress), diseño corporativo y contenido para redes sociales. Asimismo, ha conseguido aumentar el beneficio neto de las campañas en las que ha participado creando y desarrollando estrategias publicitarias y marketing.',
-      info: [
-        'Diseñadora y mercadóloga digital con experiencia en el sector de la educación, moda e investigación. Como diseñadora ha realizado varios proyectos de rebranding, branding, diseño web (Wordpress), diseño corporativo y contenido para redes sociales. Asimismo, ha conseguido aumentar el beneficio neto de las campañas en las que ha participado creando y desarrollando estrategias publicitarias y marketing.',
-        'Premiada por su colaboración en el proyecto Innovación Abierta 2017 organizado por Instituto Tecnológico de Canarias y la Universidad de Las Palmas de Gran Canaria. Su proyecto final de carrera, Trabajo Fin de Grado, fue seleccionado en la cuarta edición de Boxlab',
-        'Diseño de Moda, Posgrado en Gerencia del Comercio Urbano, Especialista en Transformación Digital, Máster en Marketing & Comercio Internacional y Doctoranda en Marketing de Videojuegos & Moda.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        },
-        {
-          logo: '/team/logos/maica-ceperic.jpg',
-          name: 'ceperic'
-        },
-        {
-          logo: '/team/logos/maica-ulpgc.jpg',
-          name: 'ulpgc'
-        }
-      ],
-      tags: ['marketing & admissions'],
-      linkedinUrl: 'https://www.linkedin.com/in/maica-a-57a041186/',
-      courses: {
-        'summer-codecamp': true
-      }
-    },
+    // {
+    //   name: 'Maica Amador',
+    //   position: 'Marketing Manager',
+    //   img: '/team/maica.jpg',
+    //   summary: 'Diseñadora y mercadóloga digital con experiencia en el sector de la educación, moda e investigación. Como diseñadora ha realizado varios proyectos de rebranding, branding, diseño web (Wordpress), diseño corporativo y contenido para redes sociales. Asimismo, ha conseguido aumentar el beneficio neto de las campañas en las que ha participado creando y desarrollando estrategias publicitarias y marketing.',
+    //   info: [
+    //     'Diseñadora y mercadóloga digital con experiencia en el sector de la educación, moda e investigación. Como diseñadora ha realizado varios proyectos de rebranding, branding, diseño web (Wordpress), diseño corporativo y contenido para redes sociales. Asimismo, ha conseguido aumentar el beneficio neto de las campañas en las que ha participado creando y desarrollando estrategias publicitarias y marketing.',
+    //     'Premiada por su colaboración en el proyecto Innovación Abierta 2017 organizado por Instituto Tecnológico de Canarias y la Universidad de Las Palmas de Gran Canaria. Su proyecto final de carrera, Trabajo Fin de Grado, fue seleccionado en la cuarta edición de Boxlab',
+    //     'Diseño de Moda, Posgrado en Gerencia del Comercio Urbano, Especialista en Transformación Digital, Máster en Marketing & Comercio Internacional y Doctoranda en Marketing de Videojuegos & Moda.'
+    //   ],
+    //   imgList: [
+    //     {
+    //       logo: '/team/logos/all-reboot.png',
+    //       name: 'reboot'
+    //     },
+    //     {
+    //       logo: '/team/logos/maica-ceperic.jpg',
+    //       name: 'ceperic'
+    //     },
+    //     {
+    //       logo: '/team/logos/maica-ulpgc.jpg',
+    //       name: 'ulpgc'
+    //     }
+    //   ],
+    //   tags: ['marketing & admissions'],
+    //   linkedinUrl: 'https://www.linkedin.com/in/maica-a-57a041186/',
+    //   courses: {
+    //     'summer-codecamp': true
+    //   }
+    // },
     {
       name: 'Rut Sananes',
       position: 'Hiring Manager',
