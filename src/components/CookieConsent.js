@@ -67,7 +67,7 @@ export default function CookieConsent ({ display = false, setDisplay }) {
   const Configuration = () => {
     return (
       <>
-        <div>
+        <div className='h-full'>
           {settings &&
             settings.map((s, idx) => (
               <div
@@ -128,13 +128,15 @@ export default function CookieConsent ({ display = false, setDisplay }) {
       leaveTo="opacity-0"
     >
       <div
-        className={`fixed z-50 bottom-0 p-5 mx-auto inset-x-0 w-full bg-white border border-opacity-50 border-black shadow-xl text-black ${showConsent ? '' : 'hidden'}`}
+        className={`fixed z-50 bottom-0 p-5 mx-auto inset-x-0 h-full md:h-fit w-full bg-white border border-opacity-50 border-black shadow-xl text-black ${showConsent ? '' : 'hidden'} overflow-y-auto`}
       >
-        <h1 className='font-bold text-lg mb-4'>{ title }</h1>
-        { showConfiguration
-          ? <Configuration />
-          : <Information />
-        }
+        <h1 className='font-bold text-lg mb-4'>{title}</h1>
+        <div>
+          { showConfiguration
+            ? <Configuration />
+            : <Information />
+          }
+        </div>
       </div>
     </Transition>
   )
