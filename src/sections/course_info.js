@@ -15,7 +15,7 @@ export default function CourseInfo ({ course }) {
       {/* Tablet & Desktop */}
       <div className='hidden md:block'>
         <CourseContext.Provider value={{ currentTab, setCurrentTab }}>
-          <div className='w-full bg-white'>
+          <div className='w-full wrapper bg-white'>
             <div className='lg:mx-auto mb-6 bg-white'>
               <TabNav tabs={tabs} />
 
