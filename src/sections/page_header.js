@@ -50,7 +50,7 @@ export default function PageHeader ({ title, text, button1, button2, image1, ima
 
       {/* REBOOT.ACADEMY GIGANTE */}
       <div className='
-        absolute block font-black z-40 noselect
+        absolute block font-black z-50 noselect
         left-[50%] -translate-x-1/2
         text-[150px] md:text-[300px] lg:text-[380px]
         top-[590px] md:top-[450px] lg:top-[410px] pointer-events-none'>

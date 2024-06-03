@@ -1,12 +1,14 @@
 'use client'
 
 import Button from '@/components/Button.js'
+import Image from 'next/image'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { v4 as id } from 'uuid'
 
 export default function PageSubHeader ({ title, text, button, photos }) {
   const [photoIdx, setPhotoIdx] = useState(0)
+  const [loaded, setLoaded] = useState(false)
 
   useEffect(() => {
     if (photos.length > 1) {
@@ -46,20 +48,40 @@ export default function PageSubHeader ({ title, text, button, photos }) {
 
         {/* IMAGE RIGHT */}
         {photos.map((photo, idx) => (
+          // <div
+          //   key={id()}
+          //   className={
+          //     `w-[100%] max-lg:h-[250px] lg:flex-1 lg:-mr-8 ${
+          //       photoIdx === idx
+          //       ? 'block'
+          //       : 'hidden'
+          //     }`
+          //   }
+          //   style={{
+          //     backgroundImage: `url(/${photo})`,
+          //     backgroundSize: 'cover',
+          //     backgroundPosition: 'center'
+          //   }}>
+          // </div>
+
           <div
             key={id()}
-            className={
-              `w-[100%] max-lg:h-[250px] lg:flex-1 lg:-mr-8 ${
-                photoIdx === idx
-                ? 'block'
-                : 'hidden'
-              }`
-            }
-            style={{
-              backgroundImage: `url(/${photo})`,
-              backgroundSize: 'cover',
-              backgroundPosition: 'center'
-            }}>
+            className={`image-container ${loaded ? 'loaded' : ''}
+            w-[100%]
+            max-lg:h-[250px]
+            lg:flex-1 lg:-mr-8 ${photoIdx === idx
+              ? 'block'
+              : 'hidden'
+            } relative`} >
+            <Image
+              src={`/${photo}`}
+              alt={photo}
+              quality={50}
+              priority
+              fill
+              onLoadingComplete={() => setLoaded(true)}
+              objectFit="cover"
+            />
           </div>
         ))}
       </div>

@@ -149,3 +149,13 @@ body, html {
 .slide-in {
   animation: slideInFromRight 1s forwards;
 }
+
+.image-container {
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.image-container.loaded {
+  opacity: 1;
+  z-index: 1;
+}

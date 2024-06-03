@@ -89,6 +89,8 @@ export default function LandingAcademy({ selected, fn, lang, setLang }) {
             height='50'
             alt='Reboot Academy Image'
             width='500'
+            quality={25}
+            priority={true}
           />
           <div className='flex gap-4 h-24 items-start'>
             <>
