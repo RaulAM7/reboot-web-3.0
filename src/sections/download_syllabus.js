@@ -78,7 +78,7 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
       bg-white md:bg-black md:bg-opacity-90 text-black
       flex items-start md:items-center md:justify-center overflow-auto'
     >
-      <div className='md:w-[700px] bg-white bg-opacity-100 relative'>
+      <div className='h-full md:h-4/5 bg-white bg-opacity-100 relative overflow-y-scroll'>
         <XMarkIcon
           onClick={() => closeDiv()}
           className=' absolute top-3 right-3 h-6 w-6'
@@ -111,7 +111,6 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
             value={name}
             name='first-name'
             placeholder='Elon'
-            autofocus={true}
             handleChange={(e) => {
               setName(e.target.value)
             }}
@@ -122,7 +121,6 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
             value={lastName}
             name='last-name'
             placeholder='Musk'
-            autofocus={true}
             handleChange={(e) => {
               setLastName(e.target.value)
             }}
@@ -164,7 +162,6 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
               handleChange={(e) => {
                 setConsent(e.target.checked)
               }}
-              autofocus={true}
             />
 
             <CheckboxInput
