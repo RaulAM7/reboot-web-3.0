@@ -14,7 +14,7 @@ export default function CourseInfoDetails ({ items }) {
       <div className='sm:hidden mb-6'>
         <select
           onChange={(e) => setCurrentTab(e.target.selectedIndex)}
-          className='bg-primary w-full text-2xl font-semibold'
+          className='bg-primary w-full text-xl font-semibold'
           value={currentTab}
         >
           {tabs.map((tab, idx) =>
@@ -28,7 +28,7 @@ export default function CourseInfoDetails ({ items }) {
         </select>
       </div>
 
-      <div className='hidden sm:flex sm:flex-col gap-3 col-span-3 text-right text-4xl'>
+      <div className='hidden sm:flex sm:flex-col gap-3 col-span-3 text-right text-2xl'>
         {tabs.map((tab, idx) =>
           <div
             key={id()}
@@ -48,10 +48,10 @@ export default function CourseInfoDetails ({ items }) {
 
       {/* CONTENT */}
       <div className='col-span-8 sm:px-9'>
-        <p className='text-2xl sm:text-4xl font-light'>{contenidos.text}</p>
+        <p className='text-xl sm:text-2xl font-light'>{contenidos.text}</p>
         {contenidos.bloques.map((bloque, idx) =>
           <div className='mt-4 sm:mt-8' key={id()}>
-            <div className='text-primary text-xl md:text-3xl font-medium'>Block 0{ idx + 1 }</div>
+            <div className='text-primary text-xl md:text-2xl font-medium'>Block 0{ idx + 1 }</div>
             <div className='text-black text-xl md:text-3xl font-semibold'>{bloque.title}</div>
             {bloque.content.map(parrafo =>
               <div

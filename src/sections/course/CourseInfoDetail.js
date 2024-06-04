@@ -7,10 +7,10 @@ export default function CourseInfoDetails ({ items }) {
       { items?.map(item => (
         <div
           key={id()}
-          className='border-b last:border-0 flex items-center py-4 md:py-6 courseInfoDetail'
+          className='border-b last:border-0 flex items-center py-2 md:py-4 courseInfoDetail'
         >
           <Icon icon={item.icon} className='text-primary w-9 h-9' />
-          <p className=' text-2xl lg:text-4xl font-thin tracking-wider pl-3'>{item.text}</p>
+          <p className='text-md lg:text-xl font-thin tracking-wider pl-3'>{item.text}</p>
         </div>
       )) }
     </div>
