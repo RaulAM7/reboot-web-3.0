@@ -39,6 +39,7 @@ export default function LandingAcademy({ selected, fn, lang, setLang }) {
             height='50'
             alt='Reboot Academy Logo'
             width='200'
+            priority={true}
           />
         </div>
       </div>
@@ -83,7 +84,7 @@ export default function LandingAcademy({ selected, fn, lang, setLang }) {
             </>
           </div>
         </div>
-        <div className='text-white w-full h-full flex flex-col gap-4 md:flex-row md:justify-between md:items-end'>
+        <div className='text-white w-full h-full flex flex-col gap-4 md:flex-row md:justify-between md:items-end min-h-[500px]'>
           <Image
             src={landing.imgSrc}
             height='50'

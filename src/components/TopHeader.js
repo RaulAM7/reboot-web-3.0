@@ -7,8 +7,6 @@ import Image from 'next/image'
 export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, setVisible, imgSrc, imgSrcArr, courseMode }) {
   const [loaded, setLoaded] = useState(false)
 
-  console.log(imgSrc)
-
   // Main div and gradient have same height
   const fixedHeight = () => {
     return courseMode

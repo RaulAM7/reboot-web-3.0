@@ -78,14 +78,31 @@ export default function Home () {
           </div>
           {/* SMALL DEVICES */}
             <div className='flex w-full items-center justify-center h-full py-8 md:hidden'>
-              <LandingLogos fn={handleSelect} width="5000" height="500" view="150 200 1150 1000" id="1" />
+              <LandingLogos
+                fn={handleSelect}
+                width="5000"
+                height="500"
+                view="150 200 1150 1000"
+                id="1"
+              />
           </div>
           {/* OTHER DEVICES */}
           <div className="hidden w-1/2 h-full md:flex justify-center items-center">
-              <LandingLogos fn={handleSelect} width="5000" height="700" view="130 0 1200 1024" id="2" />
+            <LandingLogos
+              fn={handleSelect}
+              width="5000"
+              height="700"
+              view="130 0 1200 1024"
+              id="2"
+            />
           </div>
           </main>
-          : <LandingCard selected={selected} fn={handleSelect} lang={language} setLang={handleClick} />
+          : <LandingCard
+              selected={selected}
+              fn={handleSelect}
+              lang={language}
+              setLang={handleClick}
+            />
       }
     </div>
   )
