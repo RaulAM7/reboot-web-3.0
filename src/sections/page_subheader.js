@@ -23,7 +23,7 @@ export default function PageSubHeader ({ title, text, button, photos }) {
   }, [photos])
 
   return (
-    <div className="bg-white w-full">
+    <div className="bg-white w-fullc -z-10 relative">
       <div className="wrapper flex flex-col lg:flex-row lg:h-[600px]">
 
         {/* TEXT LEFT */}
@@ -72,15 +72,15 @@ export default function PageSubHeader ({ title, text, button, photos }) {
             lg:flex-1 lg:-mr-8 ${photoIdx === idx
               ? 'block'
               : 'hidden'
-            } relative`} >
+            } relative z-[0]`} >
             <Image
               src={`/${photo}`}
               alt={photo}
               quality={50}
-              priority
+              className={'object-cover z-[0]'}
               fill
               onLoadingComplete={() => setLoaded(true)}
-              objectFit="cover"
+              // objectFit="cover"
             />
           </div>
         ))}
