@@ -20,7 +20,7 @@ export const I18NENG = {
   misc,
 
   navigation: [
-    { name: 'Bootcamps', href: '/cursos/ia', current: true },
+    { name: 'Bootcamps', href: '/cursos', current: true },
     { name: 'Talent', href: '/talent', current: false },
     { name: 'Team', href: '/equipo', current: false },
     { name: 'Contact', href: '/contacto', current: false },
@@ -128,7 +128,7 @@ export const I18NENG = {
       titleBlue: 'Bootcamps',
       titleWhite: 'Accelerated training',
       desc: 'Train in the world\'s most demanded professions and get your first job with the Bootcamp method of accelerated, intensive and practical training, no prior knowledge needed.',
-      imgSrcArr: ['/page_header1.jpeg', '/page_header2.jpeg']
+      imgSrcArr: ['page_header1.jpeg', 'page_header2.jpeg']
     },
     advantages: {
       title: 'Advantages',
