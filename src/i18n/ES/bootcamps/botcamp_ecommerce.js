@@ -10,7 +10,7 @@ const bootcamp = {
       stageSyllabus: 633
     }
   ],
-  imgSrc: '/page_header1.jpeg',
+  imgSrc: '/ecommerce.jpeg',
   url: 'e-commerce',
   mode: 'Full-time / Presencial',
   duration: '760 horas',

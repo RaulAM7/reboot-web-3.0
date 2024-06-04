@@ -1,13 +1,28 @@
+import { useState } from 'react'
 import ImageCarousel from './ImageCarousel'
 import Button from '@/components/Button.js'
 import NavBar from '@/components/NavBar.js'
+import Image from 'next/image'
 
 export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, setVisible, imgSrc, imgSrcArr, courseMode }) {
+  const [loaded, setLoaded] = useState(false)
+
+  console.log(imgSrc)
+
   // Main div and gradient have same height
   const fixedHeight = () => {
     return courseMode
       ? 'h-[750px] md:h-[854px] lg:h-[604px]'
       : 'h-[850px] md:h-[1050px] lg:h-[600px]'
+  }
+
+  const topPosition = () => {
+    switch (imgSrc) {
+      case '/AI-Developer.jpg':
+        return 'object-top'
+      default:
+        return ''
+    }
   }
 
   return (
@@ -55,13 +70,24 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, se
           {imgSrc &&
             <div className='w-[100%] max-lg:h-[250px]'>
               <div
-                className="w-[100%] h-[100%] max-lg:h-[250px] lg:max-h-[440px] lg:flex-1"
-                style={{
-                  backgroundImage: `url(${imgSrc})`,
-                  backgroundSize: 'cover',
-                  backgroundPosition: 'center'
-                }}
-              />
+                className={`w-[100%] h-[100%] max-lg:h-[250px] lg:max-h-[440px] lg:flex-1
+                image-container ${loaded ? 'loaded' : ''} relative`}
+                // style={{
+                //   backgroundImage: `url(${imgSrc})`,
+                //   backgroundSize: 'cover',
+                //   backgroundPosition: 'center'
+                // }}
+              >
+                <Image
+                  src={imgSrc}
+                  alt={imgSrc}
+                  quality={75}
+                  className={`object-cover ${topPosition()} w-auto z-[0]`}
+                  fill
+                  priority
+                  onLoadingComplete={() => setLoaded(true)}
+                />
+              </div>
             </div>
           }
 

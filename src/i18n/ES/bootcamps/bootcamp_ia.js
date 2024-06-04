@@ -10,7 +10,7 @@ const bootcamp = {
       stageSyllabus: 622
     }
   ],
-  imgSrc: '/page_header1.jpeg',
+  imgSrc: '/AI-Developer.jpg',
   url: 'ia',
   mode: 'Full-time / Presencial',
   duration: '760 horas',

@@ -20,7 +20,7 @@ export const I18NENG = {
   misc,
 
   navigation: [
-    { name: 'Bootcamps', href: '/cursos', current: true },
+    { name: 'Bootcamps', href: '/cursos/ia', current: true },
     { name: 'Talent', href: '/talent', current: false },
     { name: 'Team', href: '/equipo', current: false },
     { name: 'Contact', href: '/contacto', current: false },
