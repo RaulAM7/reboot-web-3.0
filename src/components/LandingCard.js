@@ -1,6 +1,7 @@
 /* eslint-disable space-before-function-paren */
 'use client'
 
+// COMPONENT NOT BEING USED. KEEPING IT FOR THE MOMENT JUST IN CASE
 import Image from 'next/image'
 import Link from 'next/link'
 import Button from '@/components/Button'
