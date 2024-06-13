@@ -3,9 +3,11 @@ import ImageCarousel from './ImageCarousel'
 import Button from '@/components/Button.js'
 import NavBar from '@/components/NavBar.js'
 import Image from 'next/image'
+import { useRouter } from 'next/navigation'
 
 export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, setVisible, imgSrc, imgSrcArr, courseMode }) {
   const [loaded, setLoaded] = useState(false)
+  const router = useRouter()
 
   // Main div and gradient have same height
   const fixedHeight = () => {
@@ -21,6 +23,11 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, se
       default:
         return ''
     }
+  }
+
+  const checkFunction = () => {
+    if (setVisible) return setVisible(true)
+    else router.push('contacto')
   }
 
   return (
@@ -57,7 +64,7 @@ export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, se
             { buttonText &&
               <div className='flex mt-6 space-between'>
                 <Button
-                  handleClick={() => setVisible && setVisible(true)}
+                  handleClick={checkFunction}
                   text={buttonText}
                   className='mr-4' />
               </div>
