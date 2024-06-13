@@ -22,6 +22,15 @@ export default function PageSubHeader ({ title, text, button, photos }) {
     }
   }, [photos])
 
+  const setPosition = (src) => {
+    switch (src) {
+      case 'edtech_sub.jpeg':
+        return 'object-right'
+      default:
+        return ''
+    }
+  }
+
   return (
     <div className="bg-white w-fullc -z-10 relative">
       <div className="wrapper flex flex-col lg:flex-row lg:h-[600px]">
@@ -32,12 +41,14 @@ export default function PageSubHeader ({ title, text, button, photos }) {
           lg:pb-56 lg:pt-36 lg:flex-1  ">
           <div className="max-w-2xl lg:mx-0">
 
-            <h1 className="mt-6 text-6xl md:text-7xl font-extrabold leading-[65px] tracking-tight text-gray-900">
-              { title }
-            </h1>
-            <p className="mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify mr-6">
-              { text }
-            </p>
+            <h1
+              className="mt-6 text-6xl md:text-7xl font-extrabold leading-[65px] tracking-tight text-gray-900"
+              dangerouslySetInnerHTML={{ __html: title }}
+            />
+            <p
+              className="mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify mr-6"
+              dangerouslySetInnerHTML={{ __html: text }}
+            />
             <div className="mt-10 flex items-center gap-x-6">
               <Link href={button.url}>
                 <Button text={button.text}></Button>
@@ -77,10 +88,9 @@ export default function PageSubHeader ({ title, text, button, photos }) {
               src={`/${photo}`}
               alt={photo}
               quality={50}
-              className={'object-cover z-[0]'}
+              className={`object-cover z-[0] ${setPosition(photo)}`}
               fill
               onLoadingComplete={() => setLoaded(true)}
-              // objectFit="cover"
             />
           </div>
         ))}

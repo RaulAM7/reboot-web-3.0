@@ -6,6 +6,7 @@ import faqs from './faqs'
 import hiringPartners from './hiringPartners'
 import talent from './talent'
 import kitDigital from './kitDigital'
+import edtech from './edtech'
 import misc from './misc'
 
 export const I18NENG = {
@@ -17,6 +18,7 @@ export const I18NENG = {
   hiringPartners,
   talent,
   kitDigital,
+  edtech,
   misc,
 
   navigation: [
