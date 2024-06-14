@@ -21,14 +21,24 @@ import ToggleLanguage from './ToggleLanguage'
 
 export default function NavBar ({ hidden, dark }) {
   let lang
+  if (typeof window !== 'undefined') {
+    lang = localStorage?.getItem('lang') || 'Español'
+  } else {
+    lang = 'Español'
+  }
+  // const [selected, setSelected] = useState()
+  const [language, setLanguage] = useState(lang)
+  const I18N = language === 'Español' ? I18NESP : I18NENG
+  // const { I18N } = useLanguage()
+  const current = usePathname()
+
   let page
   const learnOptions = ['learn', 'cursos']
   const talentOptions = ['talent', 'kit-digital']
   const edtechOptions = ['edtech']
-  if (typeof window !== 'undefined') {
-    lang = localStorage?.getItem('lang') || 'Español'
-    page = localStorage?.getItem('option')
 
+  if (typeof window !== 'undefined') {
+    page = localStorage?.getItem('option')
     if (learnOptions.some(o => current?.slice(1).includes(o))) {
       page = 'learn'
       localStorage.option = page
@@ -40,14 +50,8 @@ export default function NavBar ({ hidden, dark }) {
       localStorage.option = page
     }
   } else {
-    lang = 'Español'
     page = 'learn'
   }
-  // const [selected, setSelected] = useState()
-  const [language, setLanguage] = useState(lang)
-  const I18N = language === 'Español' ? I18NESP : I18NENG
-  // const { I18N } = useLanguage()
-  const current = usePathname()
 
   const navigation = I18N.navigation[page] || []
   const common = I18N.navigation.common
