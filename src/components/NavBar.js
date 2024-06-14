@@ -21,8 +21,24 @@ import ToggleLanguage from './ToggleLanguage'
 
 export default function NavBar ({ hidden, dark }) {
   let lang
+  let page
+  const learnOptions = ['learn', 'cursos']
+  const talentOptions = ['talent', 'kit-digital']
+  const edtechOptions = ['edtech']
   if (typeof window !== 'undefined') {
     lang = localStorage?.getItem('lang') || 'Español'
+    page = localStorage?.getItem('option')
+
+    if (learnOptions.some(o => current?.slice(1).includes(o))) {
+      page = 'learn'
+      localStorage.option = page
+    } else if (talentOptions.some(o => current?.slice(1).includes(o))) {
+      page = 'talent'
+      localStorage.option = page
+    } else if (edtechOptions.some(o => current?.slice(1).includes(o))) {
+      page = 'edtech'
+      localStorage.option = page
+    }
   } else {
     lang = 'Español'
   }
@@ -31,22 +47,6 @@ export default function NavBar ({ hidden, dark }) {
   const I18N = language === 'Español' ? I18NESP : I18NENG
   // const { I18N } = useLanguage()
   const current = usePathname()
-
-  const learnOptions = ['learn', 'cursos']
-  const talentOptions = ['talent', 'kit-digital']
-  const edtechOptions = ['edtech']
-
-  let page = localStorage.option
-  if (learnOptions.some(o => current?.slice(1).includes(o))) {
-    page = 'learn'
-    localStorage.option = page
-  } else if (talentOptions.some(o => current?.slice(1).includes(o))) {
-    page = 'talent'
-    localStorage.option = page
-  } else if (edtechOptions.some(o => current?.slice(1).includes(o))) {
-    page = 'edtech'
-    localStorage.option = page
-  }
 
   const navigation = I18N.navigation[page] || []
   const common = I18N.navigation.common
