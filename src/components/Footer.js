@@ -15,7 +15,12 @@ export default function Footer () {
   const logosCss = 'h-[50px]'
   const [displayConsent, setDisplayConsent] = useState(false)
 
-  const page = localStorage.option
+  let page
+  if (typeof window !== 'undefined') {
+    page = localStorage?.getItem('option')
+  } else {
+    page = 'learn'
+  }
 
   const navigation = I18N.navigation[page] || []
   const common = I18N.navigation.common
