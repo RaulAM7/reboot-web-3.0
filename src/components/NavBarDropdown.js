@@ -13,9 +13,9 @@ export default function NavBarDropdown ({ item, current, list }) {
   return (
     <div className="relative">
       <Link
-        href={item.href}
+        href={item?.href}
         className={classNames(
-          item.href === current
+          item?.href === current
             ? 'text-primary font-bold border-b-[1px] border-primary'
             : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white',
           'px-3 py-2 text-lg md:text-xl font-medium'
@@ -24,7 +24,7 @@ export default function NavBarDropdown ({ item, current, list }) {
         onMouseEnter={() => setDropdown(true)}
         onMouseLeave={() => setDropdown(false)}
       >
-        { item.name }
+        { item?.name }
       </Link>
 
       <Transition

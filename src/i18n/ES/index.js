@@ -21,14 +21,22 @@ export const I18NESP = {
   edtech,
   misc,
 
-  navigation: [
-    { name: 'Bootcamps', href: '/cursos', current: true },
-    { name: 'Talent', href: '/talent', current: false },
-    // { name: 'Partners', href: '/reboot-partners', current: false },
-    { name: 'Equipo', href: '/equipo', current: false },
-    { name: 'Contacto', href: '/contacto', current: false },
-    { name: 'Kit Digital', href: '/kit-digital', current: false }
-  ],
+  navigation: {
+    learn: [
+      { name: 'Bootcamps', href: '/cursos', current: true }
+    ],
+    talent: [
+      { name: 'Talent', href: '/talent', current: false },
+      { name: 'Kit Digital', href: '/kit-digital', current: false }
+    ],
+    edtech: [
+      { name: 'Edtech', href: '/edtech', current: false }
+    ],
+    common: [
+      { name: 'Equipo', href: '/equipo', current: false },
+      { name: 'Contacto', href: '/contacto', current: false }
+    ]
+  },
 
   landing: {
     welcome: 'Bienvenidos a',

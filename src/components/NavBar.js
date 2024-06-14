@@ -26,17 +26,29 @@ export default function NavBar ({ hidden, dark }) {
   } else {
     lang = 'Español'
   }
+  // const [selected, setSelected] = useState()
   const [language, setLanguage] = useState(lang)
   const I18N = language === 'Español' ? I18NESP : I18NENG
   // const { I18N } = useLanguage()
   const current = usePathname()
 
-  const options = {
-    '/learn': ['Bootcamps', 'Equipo', 'Contacto'],
-    '/talent': ['Talent', 'Equipo', 'Kit Digital', 'Contacto'],
-    '/edtech': ['Equipo', 'Contacto']
+  const learnOptions = ['learn', 'cursos']
+  const talentOptions = ['talent', 'kit-digital']
+  const edtechOptions = ['edtech']
+  // const commonOptions = ['equipo', 'contacto']
+
+  let page
+
+  if (learnOptions.some(o => current?.slice(1).includes(o))) {
+    page = 'learn'
+  } else if (talentOptions.some(o => current?.slice(1).includes(o))) {
+    page = 'talent'
+  } else if (edtechOptions.some(o => current?.slice(1).includes(o))) {
+    page = 'edtech'
   }
-  const navigation = I18N.navigation.filter(o => options[current]?.includes(o.name))
+
+  const navigation = I18N.navigation[page] || []
+  const common = I18N.navigation.common
 
   const handleClick = (lang) => {
     setLanguage(lang)
@@ -88,13 +100,16 @@ export default function NavBar ({ hidden, dark }) {
 
               <div className='flex items-center'>
                 <div className='hidden md:flex ml-6  items-center space-x-4 mr-6'>
-                  <NavBarDropdown
-                    item={I18N.navigation[0]}
-                    current={current}
-                    list={I18N.bootcamps.filter(
-                      (item) => item.title !== `${I18N.misc.soon}`
-                    )}
-                  />
+                  {
+                    page === 'learn' &&
+                    <NavBarDropdown
+                      item={I18N.navigation[page][0]}
+                      current={current}
+                      list={I18N.bootcamps.filter(
+                        (item) => item.title !== `${I18N.misc.soon}`
+                      )}
+                    />
+                  }
                   {navigation.map(
                     (item) =>
                       item.name !== 'Bootcamps' && (
@@ -114,6 +129,24 @@ export default function NavBar ({ hidden, dark }) {
                           {item.name}
                         </Link>
                       )
+                  )}
+                  {common.map(
+                    (item) =>
+                      <Link
+                        key={id()}
+                        href={item.href}
+                        className={classNames(
+                          item.href === current
+                            ? 'text-primary font-bold border-b-[1px] border-primary'
+                            : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white',
+                          'px-3 py-2 text-lg md:text-xl font-medium'
+                        )}
+                        aria-current={
+                          item.href === current ? 'page' : undefined
+                        }
+                      >
+                        {item.name}
+                      </Link>
                   )}
                   {/* <SelectLanguage /> */}
                   <ToggleLanguage handleButton={handleClick} checkStyle={checkLang}/>

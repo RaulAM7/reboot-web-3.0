@@ -1,6 +1,7 @@
 'use client'
 
 import { v4 as id } from 'uuid'
+
 import Image from 'next/image'
 import Link from 'next/link'
 // import { I18N } from '@/i18n'
@@ -8,11 +9,30 @@ import { useState } from 'react'
 import CookieConsent from '@/components/CookieConsent'
 import Button from './Button'
 import useLanguage from '@/hooks/useLanguage'
+import { usePathname } from 'next/navigation'
 
 export default function Footer () {
   const { I18N } = useLanguage()
   const logosCss = 'h-[50px]'
   const [displayConsent, setDisplayConsent] = useState(false)
+
+  const current = usePathname()
+
+  const learnOptions = ['learn', 'cursos']
+  const talentOptions = ['talent', 'kit-digital']
+  const edtechOptions = ['edtech']
+  let page
+
+  if (learnOptions.some(o => current?.slice(1).includes(o))) {
+    page = 'learn'
+  } else if (talentOptions.some(o => current?.slice(1).includes(o))) {
+    page = 'talent'
+  } else if (edtechOptions.some(o => current?.slice(1).includes(o))) {
+    page = 'edtech'
+  }
+
+  const navigation = I18N.navigation[page] || []
+  const common = I18N.navigation.common
 
   const handleClick = () => {
     setDisplayConsent(true)
@@ -37,7 +57,17 @@ export default function Footer () {
       <div className='wrapper flex flex-col md:flex-row content-stretch justify-between md:items-center  border-b border-gray-600 min-md:h-24 max-md:px-4'>
         {/* NAVBAR */}
         <div className='uppercase grow flex flex-col md:flex-row gap-y-2 max-md:my-4'>
-          {I18N.navigation.map((item) => (
+          {navigation.map((item) => (
+            <a
+              key={id()}
+              href={item.href}
+              className='text-white rounded-md pr-5 py-2 text-sm font-medium text-left hover:font-bold hover:text-primary'
+              aria-current={item.current ? 'page' : undefined}
+            >
+              {item.name}
+            </a>
+          ))}
+          {common.map((item) => (
             <a
               key={id()}
               href={item.href}

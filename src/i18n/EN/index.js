@@ -21,13 +21,22 @@ export const I18NENG = {
   edtech,
   misc,
 
-  navigation: [
-    { name: 'Bootcamps', href: '/cursos', current: true },
-    { name: 'Talent', href: '/talent', current: false },
-    { name: 'Team', href: '/equipo', current: false },
-    { name: 'Contact', href: '/contacto', current: false },
-    { name: 'Digital Kit', href: '/kit-digital', current: false }
-  ],
+  navigation: {
+    learn: [
+      { name: 'Bootcamps', href: '/cursos', current: true }
+    ],
+    talent: [
+      { name: 'Talent', href: '/talent', current: false },
+      { name: 'Digital Kit', href: '/kit-digital', current: false }
+    ],
+    edtech: [
+      { name: 'Edtech', href: '/edtech', current: false }
+    ],
+    common: [
+      { name: 'Team', href: '/equipo', current: false },
+      { name: 'Contact', href: '/contacto', current: false }
+    ]
+  },
 
   landing: {
     welcome: 'Welcome to',
