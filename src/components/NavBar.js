@@ -35,16 +35,17 @@ export default function NavBar ({ hidden, dark }) {
   const learnOptions = ['learn', 'cursos']
   const talentOptions = ['talent', 'kit-digital']
   const edtechOptions = ['edtech']
-  // const commonOptions = ['equipo', 'contacto']
 
-  let page
-
+  let page = localStorage.option
   if (learnOptions.some(o => current?.slice(1).includes(o))) {
     page = 'learn'
+    localStorage.option = page
   } else if (talentOptions.some(o => current?.slice(1).includes(o))) {
     page = 'talent'
+    localStorage.option = page
   } else if (edtechOptions.some(o => current?.slice(1).includes(o))) {
     page = 'edtech'
+    localStorage.option = page
   }
 
   const navigation = I18N.navigation[page] || []

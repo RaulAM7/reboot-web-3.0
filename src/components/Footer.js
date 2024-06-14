@@ -9,27 +9,13 @@ import { useState } from 'react'
 import CookieConsent from '@/components/CookieConsent'
 import Button from './Button'
 import useLanguage from '@/hooks/useLanguage'
-import { usePathname } from 'next/navigation'
 
 export default function Footer () {
   const { I18N } = useLanguage()
   const logosCss = 'h-[50px]'
   const [displayConsent, setDisplayConsent] = useState(false)
 
-  const current = usePathname()
-
-  const learnOptions = ['learn', 'cursos']
-  const talentOptions = ['talent', 'kit-digital']
-  const edtechOptions = ['edtech']
-  let page
-
-  if (learnOptions.some(o => current?.slice(1).includes(o))) {
-    page = 'learn'
-  } else if (talentOptions.some(o => current?.slice(1).includes(o))) {
-    page = 'talent'
-  } else if (edtechOptions.some(o => current?.slice(1).includes(o))) {
-    page = 'edtech'
-  }
+  const page = localStorage.option
 
   const navigation = I18N.navigation[page] || []
   const common = I18N.navigation.common
