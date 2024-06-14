@@ -41,6 +41,7 @@ export default function NavBar ({ hidden, dark }) {
     }
   } else {
     lang = 'Español'
+    page = 'learn'
   }
   // const [selected, setSelected] = useState()
   const [language, setLanguage] = useState(lang)
