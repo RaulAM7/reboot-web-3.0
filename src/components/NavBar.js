@@ -36,7 +36,7 @@ export default function NavBar ({ hidden, dark }) {
     '/talent': ['Talent', 'Equipo', 'Kit Digital', 'Contacto'],
     '/edtech': ['Equipo', 'Contacto']
   }
-  const navigation = I18N.navigation.filter(o => options[current].includes(o.name))
+  const navigation = I18N.navigation.filter(o => options[current]?.includes(o.name))
 
   const handleClick = (lang) => {
     setLanguage(lang)
