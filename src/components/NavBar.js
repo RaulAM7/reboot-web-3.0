@@ -31,6 +31,13 @@ export default function NavBar ({ hidden, dark }) {
   // const { I18N } = useLanguage()
   const current = usePathname()
 
+  const options = {
+    '/learn': ['Bootcamps', 'Equipo', 'Contacto'],
+    '/talent': ['Talent', 'Equipo', 'Kit Digital', 'Contacto'],
+    '/edtech': ['Equipo', 'Contacto']
+  }
+  const navigation = I18N.navigation.filter(o => options[current].includes(o.name))
+
   const handleClick = (lang) => {
     setLanguage(lang)
     localStorage.setItem('lang', lang)
@@ -88,7 +95,7 @@ export default function NavBar ({ hidden, dark }) {
                       (item) => item.title !== `${I18N.misc.soon}`
                     )}
                   />
-                  {I18N.navigation.map(
+                  {navigation.map(
                     (item) =>
                       item.name !== 'Bootcamps' && (
                         <Link
@@ -151,7 +158,7 @@ export default function NavBar ({ hidden, dark }) {
               </button>
             </div> */}
             <div className='space-y-1 px-2 pb-3 pt-2 bg-black sm:px-3'>
-              {I18N.navigation.map((item) => (
+              {navigation.map((item) => (
                 <Link
                   href={item.href}
                   key={id()}

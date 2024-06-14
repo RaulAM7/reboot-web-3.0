@@ -5,7 +5,16 @@ import NavBar from '@/components/NavBar.js'
 import Image from 'next/image'
 import { useRouter } from 'next/navigation'
 
-export default function TopHeader ({ titleBlue, titleWhite, desc, buttonText, setVisible, imgSrc, imgSrcArr, courseMode }) {
+export default function TopHeader ({
+  titleBlue,
+  titleWhite,
+  desc,
+  buttonText,
+  setVisible,
+  imgSrc,
+  imgSrcArr,
+  courseMode
+}) {
   const [loaded, setLoaded] = useState(false)
   const router = useRouter()
 
