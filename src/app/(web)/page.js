@@ -40,7 +40,7 @@ export default function Home () {
                   {landing.welcome}
                 </p>
                 {/* <img className='h-6 md:h-12 self-center' src="/reboot.svg" alt="Reboot" /> */}
-                <img className='h-6 md:h-12 self-center' src="/logos/RB_TECHS.svg" alt="Reboot" />
+                <img className='h-6 md:h-12 self-center' src="/reboot.svg" alt="Reboot" />
               </div>
               <p className="text-white text-xl md:text-2xl self-start font-semibold">
                 {landing.title}

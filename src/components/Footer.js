@@ -16,7 +16,7 @@ export default function Footer () {
   const logosCss = 'h-[50px]'
   const [displayConsent, setDisplayConsent] = useState(false)
   const current = usePathname()
-
+  console.log(current)
   let page
   const learnOptions = ['learn', 'cursos']
   const talentOptions = ['talent', 'kit-digital']
@@ -33,6 +33,8 @@ export default function Footer () {
     } else if (edtechOptions.some(o => current?.slice(1).includes(o))) {
       page = 'edtech'
       localStorage.option = page
+    } else if (current === '/') {
+      page = 'learn'
     }
   } else {
     page = 'learn'
