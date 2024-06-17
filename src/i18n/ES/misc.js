@@ -26,7 +26,8 @@ const misc = {
     all: 'Ver Todos',
     register: 'Inscríbete',
     students: 'Nuestros/as Estudiantes',
-    choose: 'Escoge tu bootcamp'
+    choose: 'Escoge tu bootcamp',
+    talent: 'Cuéntanos'
   },
   applyForm: {
     header: 'Reinicia tu carrera',

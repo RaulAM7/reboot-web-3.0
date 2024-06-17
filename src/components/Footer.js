@@ -16,7 +16,7 @@ export default function Footer () {
   const logosCss = 'h-[50px]'
   const [displayConsent, setDisplayConsent] = useState(false)
   const current = usePathname()
-  console.log(current)
+
   let page
   const learnOptions = ['learn', 'cursos']
   const talentOptions = ['talent', 'kit-digital']

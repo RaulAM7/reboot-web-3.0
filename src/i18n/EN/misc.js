@@ -26,7 +26,8 @@ const misc = {
     register: 'Register',
     students: 'Our Students',
     choose: 'Choose your bootcamp',
-    applyMinus: 'Apply'
+    applyMinus: 'Apply',
+    talent: 'Tell us'
   },
   applyForm: {
     header: 'Restart your career',

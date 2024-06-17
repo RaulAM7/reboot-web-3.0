@@ -10,6 +10,7 @@ import { Disclosure } from '@headlessui/react'
 import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 import Button from '@/components/Button.js'
 import NavBarDropdown from './NavBarDropdown'
+import HiringButton from './HiringButton'
 
 import { classNames } from '@/utils/'
 // import { I18N } from '@/i18n'
@@ -19,7 +20,7 @@ import { I18NESP } from '@/i18n/ES'
 import { I18NENG } from '@/i18n/EN'
 import ToggleLanguage from './ToggleLanguage'
 
-export default function NavBar ({ hidden, dark }) {
+export default function NavBar ({ hidden, dark, fn, btnText }) {
   let lang
   if (typeof window !== 'undefined') {
     lang = localStorage?.getItem('lang') || 'Español'
@@ -183,9 +184,17 @@ export default function NavBar ({ hidden, dark }) {
                 </div>
 
                 <div className='flex-shrink-0'>
-                  <Link href='/applyForm'>
-                    <Button narrow text={I18N.misc.buttons.register} />
-                  </Link>
+                  {
+                    page === 'learn'
+                      ? <Link href='/applyForm'>
+                          <Button narrow text={I18N.misc.buttons.register} />
+                        </Link>
+                      : page === 'talent'
+                        ? <HiringButton text={I18N.misc.buttons.talent} narrow />
+                        : <Link href='/contacto'>
+                            <Button narrow text={I18N.edtech.heading.buttonText} />
+                          </Link>
+                  }
                 </div>
               </div>
             </div>
