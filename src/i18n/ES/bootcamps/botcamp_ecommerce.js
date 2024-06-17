@@ -199,6 +199,22 @@ const bootcamp = {
         }
       ]
     },
+    requisitos: {
+      text: [
+        'Los requisitos para poder acceder a este Bootcamp son estar en posesión o tener al menos uno de estos títulos:',
+        `
+          <ul>
+            <li>Título de Bachiller o equivalente</li>
+            <li>Título de Técnico Superior (FP Grado Superior) o equivalente</li>
+            <li>Haber superado la prueba de acceso a Ciclos Formativos de Grado Superior</li>
+            <li>Haber superado cualquier prueba oficial de acceso a la universidad</li>
+            <li>Certificado de profesionalidad de nivel 3</li>
+            <li>Título de Grado o equivalente</li>
+            <li>Título de Postgrado (Máster) o equivalente</li>
+            <li>Técnico Auxiliar (FP 1) o equivalente</li>
+          </ul>`
+      ]
+    },
     admision: {
       items: [
         {

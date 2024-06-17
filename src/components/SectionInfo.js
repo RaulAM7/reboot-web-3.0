@@ -3,6 +3,7 @@ import CourseInfoContenidos from '@/sections/course/CourseInfoContenidos.js'
 import CourseInfoProfesores from '@/sections/course/CourseInfoProfesores.js'
 import CourseInfoSalidas from '@/sections/course/CourseInfoSalidas.js'
 import CourseInfoAdmissions from '@/sections/course/CourseInfoAdmissions.js'
+import CourseInfoRequisitos from '@/sections/course/CourseInfoRequisitos'
 // import CourseInfoFinanciacion from '@/sections/course/CourseInfoFinanciacion'
 
 export default function SectionInfo ({ name, info }) {
@@ -20,6 +21,9 @@ export default function SectionInfo ({ name, info }) {
         )}
         {['salidas', 'careers'].includes(name) && (
           <CourseInfoSalidas items={info} />
+        )}
+        {['requisitos', 'requirements'].includes(name) && (
+          <CourseInfoRequisitos items={info} />
         )}
         {['admision', 'admission'].includes(name) && (
           <CourseInfoAdmissions items={info} />

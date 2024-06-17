@@ -201,6 +201,22 @@ const bootcamp = {
         }
       ]
     },
+    requirements: {
+      text: [
+        'The requirements to be able to access this Bootcamp are to be in possession of or have at least one of these titles:',
+        `
+          <ul>
+            <li>Degreen in Bachiller or equivalent</li>
+            <li>Advanced Tecnician Diploma (FP Higher Degree) or equivalent</li>
+            <li>Have passed the entrance exam for Higher Level Vocational Training for High Degree Vocational Training (Ciclo Formativo de Grado Superior)</li>
+            <li>Have passed any official university entrance exam</li>
+            <li>Level 3 Professional Certificate</li>
+            <li>Degree or equivalent</li>
+            <li>Postgraduate Degree (Master's) or equivalent</li>
+            <li>Auxiliary Technician (FP 1) or equivalent</li>
+          </ul>`
+      ]
+    },
     admission: {
       items: [
         {
