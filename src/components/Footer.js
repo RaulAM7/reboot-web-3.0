@@ -38,6 +38,17 @@ export default function Footer () {
     page = 'learn'
   }
 
+  const checkLogo = () => {
+    switch (page) {
+      case 'learn':
+        return '/landing_images/academy_title.svg'
+      case 'talent':
+        return '/landing_images/reboot_talent_title.svg'
+      case 'edtech':
+        return '/landing_images/edTech_title.svg'
+    }
+  }
+
   const navigation = I18N.navigation[page] || []
   const common = I18N.navigation.common
 
@@ -52,7 +63,7 @@ export default function Footer () {
         <div className='flex justify-center items-center py-8 flex-col md:flex-row'>
           <Image
             className='block h-8 w-auto'
-            src='/logo_reboot2.svg'
+            src={checkLogo()}
             height='50'
             alt='Reboot Academy Logo'
             width='200'

@@ -66,6 +66,17 @@ export default function NavBar ({ hidden, dark }) {
     return l === language ? 'bg-primary' : 'border border-primary text-primary'
   }
 
+  const checkLogo = () => {
+    switch (page) {
+      case 'learn':
+        return '/landing_images/academy_title.svg'
+      case 'talent':
+        return '/landing_images/reboot_talent_title.svg'
+      case 'edtech':
+        return '/landing_images/edTech_title.svg'
+    }
+  }
+
   return (
     <Disclosure
       as='nav'
@@ -94,7 +105,7 @@ export default function NavBar ({ hidden, dark }) {
                   <Link href='/'>
                     <Image
                       className='block h-6 md:h-8 lg:w-auto'
-                      src='/logo_reboot2.svg'
+                      src={checkLogo()}
                       height='50'
                       width='200'
                       priority
