@@ -27,7 +27,7 @@ export default function Home () {
 
   return (
     <div className='relative bg-black opacity-[0.99]'>
-      <div className='gradient absolute h-full md:h-full -z-10 w-full top-0m flex justify-center' />
+      <div className='gradient absolute h-full md:h-full -z-10 w-full top-0m flex justify-center animated-bg' />
       <main className='pt-4 flex flex-col items-center w-full h-full md:h-screen'>
         {/* MAIN HEADER */}
         <div
@@ -39,7 +39,8 @@ export default function Home () {
                 <p className="text-white text-3xl md:text-6xl mr-2 md:mr-4 font-bold">
                   {landing.welcome}
                 </p>
-                <img className='h-6 md:h-12 self-center' src="/reboot.svg" alt="Reboot" />
+                {/* <img className='h-6 md:h-12 self-center' src="/reboot.svg" alt="Reboot" /> */}
+                <img className='h-6 md:h-12 self-center' src="/logos/RB_TECHS.svg" alt="Reboot" />
               </div>
               <p className="text-white text-xl md:text-2xl self-start font-semibold">
                 {landing.title}
