@@ -6,6 +6,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 // import { I18N } from '@/i18n'
 import { useState } from 'react'
+import { usePathname } from 'next/navigation'
 import CookieConsent from '@/components/CookieConsent'
 import Button from './Button'
 import useLanguage from '@/hooks/useLanguage'
@@ -14,10 +15,25 @@ export default function Footer () {
   const { I18N } = useLanguage()
   const logosCss = 'h-[50px]'
   const [displayConsent, setDisplayConsent] = useState(false)
+  const current = usePathname()
 
   let page
+  const learnOptions = ['learn', 'cursos']
+  const talentOptions = ['talent', 'kit-digital']
+  const edtechOptions = ['edtech']
+
   if (typeof window !== 'undefined') {
     page = localStorage?.getItem('option')
+    if (learnOptions.some(o => current?.slice(1).includes(o))) {
+      page = 'learn'
+      localStorage.option = page
+    } else if (talentOptions.some(o => current?.slice(1).includes(o))) {
+      page = 'talent'
+      localStorage.option = page
+    } else if (edtechOptions.some(o => current?.slice(1).includes(o))) {
+      page = 'edtech'
+      localStorage.option = page
+    }
   } else {
     page = 'learn'
   }

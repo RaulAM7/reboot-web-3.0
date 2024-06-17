@@ -212,6 +212,21 @@ export default function NavBar ({ hidden, dark }) {
                   {item.name}
                 </Link>
               ))}
+              {common.map((item) => (
+                <Link
+                  href={item.href}
+                  key={id()}
+                  className={classNames(
+                    item.href === current
+                      ? 'bg-gray-800 text-white'
+                      : 'text-gray-300 hover:bg-gray-700 hover:text-white',
+                    'block rounded-md px-3 py-2 text-base font-medium'
+                  )}
+                  aria-current={item.href === current ? 'page' : undefined}
+                >
+                  {item.name}
+                </Link>
+              ))}
             </div>
           </Disclosure.Panel>
         </>
