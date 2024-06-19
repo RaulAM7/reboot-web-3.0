@@ -182,7 +182,7 @@ const team = {
     {
       name: 'Iratze Eizaguirre',
       position: 'Profesora De Tech',
-      img: '/team/iratze.jpg',
+      img: '/team/iratze2.jpg',
       summary: 'Habiendo dedicado prácticamente toda su vida a la enseñanza, siempre tuvo muy clara la importancia del aprendizaje continuo y la capacidad de adaptación en un mundo tan cambiante. Considera fundamental el desarrollo del espíritu crítico y el autoaprendizaje.',
       info: [
         'Habiendo dedicado prácticamente toda su vida a la enseñanza, siempre tuvo muy clara la importancia del aprendizaje continuo y la capacidad de adaptación en un mundo tan cambiante. Considera fundamental el desarrollo del espíritu crítico y el autoaprendizaje.',
@@ -211,7 +211,7 @@ const team = {
     {
       name: 'Yeray Peñate',
       position: 'Profesor De Tech',
-      img: '/team/yeray.jpg',
+      img: '/team/yeray2.jpg',
       summary: 'Con más de 20 años de experiencia administrando redes y sistemas informáticos decide reorientar su carrera profesional y centrarse en el área de la programación web con tecnologías como React, Vue, Node, Mongo, SQL, JavaScript, PHP, entre otras.',
       info: [
         'Con más de 20 años de experiencia administrando redes y sistemas informáticos decide reorientar su carrera profesional y centrarse en el área de la programación web con tecnologías como React, Vue, Node, Mongo, SQL, JavaScript, PHP, entre otras.',
@@ -304,244 +304,244 @@ const team = {
       },
       linkedinUrl: 'https://www.linkedin.com/in/rutsananeszrihen/'
     },
-    {
-      name: 'Ale Cabrera',
-      position: 'Profesor de Negocio',
-      img: '/team/ale.png',
-      summary: 'Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Ha trabajado y dirigido equipos de venta para grandes empresas como Google o Microsoft.',
-      info: [
-        "Desde hace unos años y hasta hoy, Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Comenzó su carrera profesional en una startup de software en Berlín. Más tarde se unió a la 'Academia de Ventas' de Cisco Systems en Amsterdam. Cuando Webex fue comprada por Cisco en 2007, profundizó en la importancia del Software como Modelo de Servicio y comenzó su andadura en Google, en Madrid, para vender las soluciones de Google Cloud. Más adelante, Ale desarrolló las ventas de Google Apps en distribuidores de gran escala en Dublín. A la misma vez formó parte del programa de Marketing Digital de Google en la Universidad de Duke. Además, ha sido director de un extenso equipo de especialistas en ventas y consultores técnicos en Microsoft, responsables de la creación de soluciones digitales y mejores prácticas de adopción en torno a la colaboración, la movilidad y la seguridad cibernética."
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        },
-        {
-          logo: '/team/logos/alecabrera-google.png',
-          name: 'google'
-        },
-        {
-          logo: '/team/logos/alecabrera-microsoft.png',
-          name: 'microsoft'
-        },
-        {
-          logo: '/team/logos/alecabrera-cisco.png',
-          name: 'cisco'
-        },
-        {
-          logo: '/team/logos/alecabrera-duke.jpeg',
-          name: 'duke'
-        },
-        {
-          logo: '/team/logos/alecabrera-esade.jpeg',
-          name: 'esade'
-        },
-        {
-          logo: '/team/logos/alecabrera-sun.png',
-          name: 'sun'
-        },
-        {
-          logo: '/team/logos/alecabrera-windelivery.jpg',
-          name: 'windelivery'
-        },
-        {
-          logo: '/team/logos/alecabrera-cabreramc.jpg',
-          name: 'cabreramc'
-        }
-      ],
-      tags: ['instructor'],
-      linkedinUrl: 'https://www.linkedin.com/in/cabreraale/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Silvia Langa',
-      position: 'Profesora de Diseño UX/UI',
-      img: '/team/silvia.jpg',
-      summary: 'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
-      info: [
-        'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
-        'Jefa de Diseño en Innocells, Venture Builder del Banco Sabadell y desarrolló Nomo Banking. Durante su carrera, ha creado trabajos relevantes para marcas globales como IDEO, H&M, Designit UK, Banco Sabadell, Cynergy Connect, SCPF, Mr John Sample, 080 Fashion Week Bcn, Gencat, Loctite, Privalia y Vente Privée.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        },
-        {
-          logo: '/team/logos/silvia-slv.png',
-          name: 'slv'
-        },
-        {
-          logo: '/team/logos/silvia-guindastudio.png',
-          name: 'guindastudio'
-        },
-        {
-          logo: '/team/logos/silvia-nomo.png',
-          name: 'nomo'
-        },
-        {
-          logo: '/team/logos/silvia-innocells.png',
-          name: 'innocells'
-        },
-        {
-          logo: '/team/logos/silvia-thewallery.png',
-          name: 'thewallery'
-        },
-        {
-          logo: '/team/logos/silvia-privalia.png',
-          name: 'privalia'
-        },
-        {
-          logo: '/team/logos/silvia-tedxyouth.png',
-          name: 'tedxyouth'
-        },
-        {
-          logo: '/team/logos/silvia-elisava.png',
-          name: 'elisava'
-        }
-      ],
-      tags: ['instructor'],
-      linkedinUrl: 'https://www.linkedin.com/in/silvialanga/',
-      courses: {
-        'full-stack': true,
-        'digital-product-design': true
-      }
-    },
-    {
-      name: 'Arantza Montero',
-      position: 'Profesora de Diseño UX/UI',
-      img: '/team/arantza.jpeg',
-      summary: 'Gracias a sus años de experiencia, ha conseguido trabajar en diferentes áreas como banca, cultura, salud, automoción y más con diferentes marcas, incluyendo: La Caixa, Banc Sabadell, MNAC, OSHA & CEDEFOP (Por la Comisión Europea), Novartis, Moventia, Privalia, Decathlon, Sanytol y muchos más.',
-      info: [
-        'Gracias a sus años de experiencia, ha conseguido trabajar en diferentes áreas como banca, cultura, salud, automoción y más con diferentes marcas, incluyendo: La Caixa, Banc Sabadell, MNAC, OSHA & CEDEFOP (Por la Comisión Europea), Novartis, Moventia, Privalia, Decathlon, Sanytol y muchos más.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }, {
-          logo: '/team/logos/arantza-mitto.jpg',
-          name: 'mitto'
-        },
-        {
-          logo: '/team/logos/arantza-guindastudio.jpg',
-          name: 'guindastudio'
-        },
-        {
-          logo: '/team/logos/arantza-innocells.jpg',
-          name: 'innocells'
-        },
-        {
-          logo: '/team/logos/arantza-privalia.jpg',
-          name: 'privalia'
-        },
-        {
-          logo: '/team/logos/arantza-eunoia.jpg',
-          name: 'eunoia'
-        },
-        {
-          logo: '/team/logos/arantza-kingeclient.jpg',
-          name: 'kingeclient'
-        }
-      ],
-      tags: ['instructor'],
-      linkedinUrl: 'https://www.linkedin.com/in/arantza-montero/',
-      courses: {
-        'digital-product-design': true
-      }
-    },
-    {
-      name: 'Ivan Bruque',
-      position: 'Profesor de Diseño UX/UI',
-      img: '/team/ivan.jpeg',
-      summary: 'Posee una sólida formación tecnológica, centrada en crear y ofrecer grandes productos y experiencias a los clientes de forma ágil. Actualmente, es jefe de tecnología en Nomo Bank, Iván tiene una larga trayectoria liderando equipos en empresas como Mitto, Innocells, Billy Mobile, TedX o UPC.',
-      info: [
-        'Posee una sólida formación tecnológica, centrada en crear y ofrecer grandes productos y experiencias a los clientes de forma ágil. Actualmente, es jefe de tecnología en Nomo Bank, Iván tiene una larga trayectoria liderando equipos en empresas como Mitto, Innocells, Billy Mobile, TedX o UPC.',
-        'Especializado en Figma, Mixpanel, Google Analytics, Metabase o Tableau, y en lenguajes de programación, como Node.js, Java, React, React Native or SQL, entre otros.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        },
-        {
-          logo: '/team/logos/ivan-mitto.jpg',
-          name: 'mitto'
-        },
-        {
-          logo: '/team/logos/ivan-innocells.jpg',
-          name: 'innocells'
-        },
-        {
-          logo: '/team/logos/ivan-telenom.jpg',
-          name: 'telenom'
-        },
-        {
-          logo: '/team/logos/ivan-billy.jpg',
-          name: 'billy'
-        },
-        {
-          logo: '/team/logos/ivan-tedxyouth.jpg',
-          name: 'tedxyouth'
-        }
-      ],
-      tags: ['instructor'],
-      linkedinUrl: 'https://www.linkedin.com/in/ibruque/',
-      courses: {
-        'digital-product-design': true
-      }
-    },
-    {
-      name: 'Antonio Guadalupi',
-      position: 'Profesor de Marketing',
-      img: '/team/antonio.png',
-      summary: 'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales, es el fundador de Markitella, una empresa de consultoría en estrategia de marketing digital. Antonio ha ayudado a organizar las acciones de marketing en compañías como AXA y Kraft Foods.',
-      info: [
-        'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales trabajando para Multinacionales, es el fundador de Markitella, una empresa de consultoría de marketing centrada en la estrategia, la planificación y el marketing digital para ayudar a organizaciones a crear y desarrollar su estrategia de marketing digital. Antes de Markitella, Antonio trabajó para compañías multinacionales como AXA y Kraft Foods, ayudando a organizar su estrategia y acciones de marketing. Además, es miembro de la organización del Nomad City.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        },
-        {
-          logo: '/team/logos/antonio-markitella.png',
-          name: 'markitella'
-        },
-        {
-          logo: '/team/logos/antonio-automatiking.jpg',
-          name: 'automatiking'
-        },
-        {
-          logo: '/team/logos/antonio-axa.png',
-          name: 'axa'
-        },
-        {
-          logo: '/team/logos/antonio-kraft.png',
-          name: 'kraft'
-        },
-        {
-          logo: '/team/logos/antonio-citi.jpg',
-          name: 'citi'
-        },
-        {
-          logo: '/team/logos/antonio-astra.jpg',
-          name: 'astra'
-        },
-        {
-          logo: '/team/logos/antonio-nomadcity.png',
-          name: 'nomadcity'
-        }
-      ],
-      tags: ['instructor'],
-      linkedinUrl: 'https://www.linkedin.com/in/antonio-guadalupi/',
-      courses: {
-        'full-stack': true
-      }
-    },
+    // {
+    //   name: 'Ale Cabrera',
+    //   position: 'Profesor de Negocio',
+    //   img: '/team/ale.png',
+    //   summary: 'Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Ha trabajado y dirigido equipos de venta para grandes empresas como Google o Microsoft.',
+    //   info: [
+    //     "Desde hace unos años y hasta hoy, Ale es Consultor Transformador de Negocio en Cabrera Management Consultants, experto en Transformación Ágil, Aceleración de Ventas y Nuevos entornos de Trabajo. Comenzó su carrera profesional en una startup de software en Berlín. Más tarde se unió a la 'Academia de Ventas' de Cisco Systems en Amsterdam. Cuando Webex fue comprada por Cisco en 2007, profundizó en la importancia del Software como Modelo de Servicio y comenzó su andadura en Google, en Madrid, para vender las soluciones de Google Cloud. Más adelante, Ale desarrolló las ventas de Google Apps en distribuidores de gran escala en Dublín. A la misma vez formó parte del programa de Marketing Digital de Google en la Universidad de Duke. Además, ha sido director de un extenso equipo de especialistas en ventas y consultores técnicos en Microsoft, responsables de la creación de soluciones digitales y mejores prácticas de adopción en torno a la colaboración, la movilidad y la seguridad cibernética."
+    //   ],
+    //   imgList: [
+    //     {
+    //       logo: '/team/logos/all-reboot.png',
+    //       name: 'reboot'
+    //     },
+    //     {
+    //       logo: '/team/logos/alecabrera-google.png',
+    //       name: 'google'
+    //     },
+    //     {
+    //       logo: '/team/logos/alecabrera-microsoft.png',
+    //       name: 'microsoft'
+    //     },
+    //     {
+    //       logo: '/team/logos/alecabrera-cisco.png',
+    //       name: 'cisco'
+    //     },
+    //     {
+    //       logo: '/team/logos/alecabrera-duke.jpeg',
+    //       name: 'duke'
+    //     },
+    //     {
+    //       logo: '/team/logos/alecabrera-esade.jpeg',
+    //       name: 'esade'
+    //     },
+    //     {
+    //       logo: '/team/logos/alecabrera-sun.png',
+    //       name: 'sun'
+    //     },
+    //     {
+    //       logo: '/team/logos/alecabrera-windelivery.jpg',
+    //       name: 'windelivery'
+    //     },
+    //     {
+    //       logo: '/team/logos/alecabrera-cabreramc.jpg',
+    //       name: 'cabreramc'
+    //     }
+    //   ],
+    //   tags: ['instructor'],
+    //   linkedinUrl: 'https://www.linkedin.com/in/cabreraale/',
+    //   courses: {
+    //     'full-stack': true
+    //   }
+    // },
+    // {
+    //   name: 'Silvia Langa',
+    //   position: 'Profesora de Diseño UX/UI',
+    //   img: '/team/silvia.jpg',
+    //   summary: 'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
+    //   info: [
+    //     'Líder de proyectos desde el concepto hasta la producción, coordinadora de equipos con distintos perfiles. Primeramente dedicada a la producción de diseño, UX & UI y diseño de marca.',
+    //     'Jefa de Diseño en Innocells, Venture Builder del Banco Sabadell y desarrolló Nomo Banking. Durante su carrera, ha creado trabajos relevantes para marcas globales como IDEO, H&M, Designit UK, Banco Sabadell, Cynergy Connect, SCPF, Mr John Sample, 080 Fashion Week Bcn, Gencat, Loctite, Privalia y Vente Privée.'
+    //   ],
+    //   imgList: [
+    //     {
+    //       logo: '/team/logos/all-reboot.png',
+    //       name: 'reboot'
+    //     },
+    //     {
+    //       logo: '/team/logos/silvia-slv.png',
+    //       name: 'slv'
+    //     },
+    //     {
+    //       logo: '/team/logos/silvia-guindastudio.png',
+    //       name: 'guindastudio'
+    //     },
+    //     {
+    //       logo: '/team/logos/silvia-nomo.png',
+    //       name: 'nomo'
+    //     },
+    //     {
+    //       logo: '/team/logos/silvia-innocells.png',
+    //       name: 'innocells'
+    //     },
+    //     {
+    //       logo: '/team/logos/silvia-thewallery.png',
+    //       name: 'thewallery'
+    //     },
+    //     {
+    //       logo: '/team/logos/silvia-privalia.png',
+    //       name: 'privalia'
+    //     },
+    //     {
+    //       logo: '/team/logos/silvia-tedxyouth.png',
+    //       name: 'tedxyouth'
+    //     },
+    //     {
+    //       logo: '/team/logos/silvia-elisava.png',
+    //       name: 'elisava'
+    //     }
+    //   ],
+    //   tags: ['instructor'],
+    //   linkedinUrl: 'https://www.linkedin.com/in/silvialanga/',
+    //   courses: {
+    //     'full-stack': true,
+    //     'digital-product-design': true
+    //   }
+    // },
+    // {
+    //   name: 'Arantza Montero',
+    //   position: 'Profesora de Diseño UX/UI',
+    //   img: '/team/arantza.jpeg',
+    //   summary: 'Gracias a sus años de experiencia, ha conseguido trabajar en diferentes áreas como banca, cultura, salud, automoción y más con diferentes marcas, incluyendo: La Caixa, Banc Sabadell, MNAC, OSHA & CEDEFOP (Por la Comisión Europea), Novartis, Moventia, Privalia, Decathlon, Sanytol y muchos más.',
+    //   info: [
+    //     'Gracias a sus años de experiencia, ha conseguido trabajar en diferentes áreas como banca, cultura, salud, automoción y más con diferentes marcas, incluyendo: La Caixa, Banc Sabadell, MNAC, OSHA & CEDEFOP (Por la Comisión Europea), Novartis, Moventia, Privalia, Decathlon, Sanytol y muchos más.'
+    //   ],
+    //   imgList: [
+    //     {
+    //       logo: '/team/logos/all-reboot.png',
+    //       name: 'reboot'
+    //     }, {
+    //       logo: '/team/logos/arantza-mitto.jpg',
+    //       name: 'mitto'
+    //     },
+    //     {
+    //       logo: '/team/logos/arantza-guindastudio.jpg',
+    //       name: 'guindastudio'
+    //     },
+    //     {
+    //       logo: '/team/logos/arantza-innocells.jpg',
+    //       name: 'innocells'
+    //     },
+    //     {
+    //       logo: '/team/logos/arantza-privalia.jpg',
+    //       name: 'privalia'
+    //     },
+    //     {
+    //       logo: '/team/logos/arantza-eunoia.jpg',
+    //       name: 'eunoia'
+    //     },
+    //     {
+    //       logo: '/team/logos/arantza-kingeclient.jpg',
+    //       name: 'kingeclient'
+    //     }
+    //   ],
+    //   tags: ['instructor'],
+    //   linkedinUrl: 'https://www.linkedin.com/in/arantza-montero/',
+    //   courses: {
+    //     'digital-product-design': true
+    //   }
+    // },
+    // {
+    //   name: 'Ivan Bruque',
+    //   position: 'Profesor de Diseño UX/UI',
+    //   img: '/team/ivan.jpeg',
+    //   summary: 'Posee una sólida formación tecnológica, centrada en crear y ofrecer grandes productos y experiencias a los clientes de forma ágil. Actualmente, es jefe de tecnología en Nomo Bank, Iván tiene una larga trayectoria liderando equipos en empresas como Mitto, Innocells, Billy Mobile, TedX o UPC.',
+    //   info: [
+    //     'Posee una sólida formación tecnológica, centrada en crear y ofrecer grandes productos y experiencias a los clientes de forma ágil. Actualmente, es jefe de tecnología en Nomo Bank, Iván tiene una larga trayectoria liderando equipos en empresas como Mitto, Innocells, Billy Mobile, TedX o UPC.',
+    //     'Especializado en Figma, Mixpanel, Google Analytics, Metabase o Tableau, y en lenguajes de programación, como Node.js, Java, React, React Native or SQL, entre otros.'
+    //   ],
+    //   imgList: [
+    //     {
+    //       logo: '/team/logos/all-reboot.png',
+    //       name: 'reboot'
+    //     },
+    //     {
+    //       logo: '/team/logos/ivan-mitto.jpg',
+    //       name: 'mitto'
+    //     },
+    //     {
+    //       logo: '/team/logos/ivan-innocells.jpg',
+    //       name: 'innocells'
+    //     },
+    //     {
+    //       logo: '/team/logos/ivan-telenom.jpg',
+    //       name: 'telenom'
+    //     },
+    //     {
+    //       logo: '/team/logos/ivan-billy.jpg',
+    //       name: 'billy'
+    //     },
+    //     {
+    //       logo: '/team/logos/ivan-tedxyouth.jpg',
+    //       name: 'tedxyouth'
+    //     }
+    //   ],
+    //   tags: ['instructor'],
+    //   linkedinUrl: 'https://www.linkedin.com/in/ibruque/',
+    //   courses: {
+    //     'digital-product-design': true
+    //   }
+    // },
+    // {
+    //   name: 'Antonio Guadalupi',
+    //   position: 'Profesor de Marketing',
+    //   img: '/team/antonio.png',
+    //   summary: 'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales, es el fundador de Markitella, una empresa de consultoría en estrategia de marketing digital. Antonio ha ayudado a organizar las acciones de marketing en compañías como AXA y Kraft Foods.',
+    //   info: [
+    //     'Con más de 10 años de experiencia en Marketing, Estrategia y Negocios Digitales trabajando para Multinacionales, es el fundador de Markitella, una empresa de consultoría de marketing centrada en la estrategia, la planificación y el marketing digital para ayudar a organizaciones a crear y desarrollar su estrategia de marketing digital. Antes de Markitella, Antonio trabajó para compañías multinacionales como AXA y Kraft Foods, ayudando a organizar su estrategia y acciones de marketing. Además, es miembro de la organización del Nomad City.'
+    //   ],
+    //   imgList: [
+    //     {
+    //       logo: '/team/logos/all-reboot.png',
+    //       name: 'reboot'
+    //     },
+    //     {
+    //       logo: '/team/logos/antonio-markitella.png',
+    //       name: 'markitella'
+    //     },
+    //     {
+    //       logo: '/team/logos/antonio-automatiking.jpg',
+    //       name: 'automatiking'
+    //     },
+    //     {
+    //       logo: '/team/logos/antonio-axa.png',
+    //       name: 'axa'
+    //     },
+    //     {
+    //       logo: '/team/logos/antonio-kraft.png',
+    //       name: 'kraft'
+    //     },
+    //     {
+    //       logo: '/team/logos/antonio-citi.jpg',
+    //       name: 'citi'
+    //     },
+    //     {
+    //       logo: '/team/logos/antonio-astra.jpg',
+    //       name: 'astra'
+    //     },
+    //     {
+    //       logo: '/team/logos/antonio-nomadcity.png',
+    //       name: 'nomadcity'
+    //     }
+    //   ],
+    //   tags: ['instructor'],
+    //   linkedinUrl: 'https://www.linkedin.com/in/antonio-guadalupi/',
+    //   courses: {
+    //     'full-stack': true
+    //   }
+    // },
     {
       name: 'Fermín Monzón',
       position: 'Co-fundador y Profesor de Negocio',
@@ -576,7 +576,7 @@ const team = {
           name: 'idda'
         }
       ],
-      tags: ['instructor', 'founder'],
+      tags: ['founder'],
       linkedinUrl: 'https://www.linkedin.com/in/ferminmonzon/'
     },
     {
@@ -605,92 +605,113 @@ const team = {
       tags: ['marketing & admissions'],
       linkedinUrl: 'https://www.linkedin.com/in/nisa-santana-socorro-1365101b0/'
     },
-
     {
-      name: 'Bentagai Umpiérrez',
-      position: 'Profesor de Diseño UX/UI',
-      img: '/team/bentagai.png',
-      summary: 'Diseñador UX/UI con más de XX año de experiencia. Enfocado en proyectos de desarrollo web y diseño digital. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.',
-      info: [
-        'Diseñador UX/UI con más de XX año de experiencia. Enfocado en proyectos de desarrollo web y diseño digital. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.',
-        'Enfocado en proyectos de desarrollo web y diseño digital, usa el lenguaje computacional para explorar la combinación entre tecnología y comunicación visual, con el objetivo de crear experiencias digitales cautivadoras, marcas y productos accesibles centrados en las personas.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        },
-        {
-          logo: '/team/logos/bentagai-bioderma.png',
-          name: 'bioderma'
-        },
-        {
-          logo: '/team/logos/bentagai-dbarcelona.png',
-          name: 'diputación barcelona'
-        },
-        {
-          logo: '/team/logos/bentagai-fjb.png',
-          name: 'fundacion jaume bofill'
-        },
-        {
-          logo: '/team/logos/bentagai-labasad.png',
-          name: 'labasad'
-        },
-        {
-          logo: '/team/logos/bentagai-pajara.png',
-          name: 'pajara'
-        },
-        {
-          logo: '/team/logos/bentagai-uterque.png',
-          name: 'uterqüe'
-        }
-      ],
-      tags: ['instructor'],
-      linkedinUrl: 'https://www.linkedin.com/in/bentagai/',
-      courses: {
-        'full-stack': true
-      }
-    },
-
-    {
-      name: 'Alfonso García',
+      name: 'Aarón González',
       position: 'Profesor De Tech',
-      clases: 'Desarrollo Web',
-      img: '/team/fon.jpg',
-      summary: 'Desarrollador web con más de 20 años de experiencia a sus espaldas. CEO y co-fundador de Sirokko Open Source Solutions, una empresa de desarrollo de software en la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter.',
+      img: '/team/aaron.jpg',
+      summary: 'Habiendo dedicado prácticamente toda su vida a la enseñanza, siempre tuvo muy clara la importancia del aprendizaje continuo y la capacidad de adaptación en un mundo tan cambiante. Considera fundamental el desarrollo del espíritu crítico y el autoaprendizaje.',
       info: [
-        'Desarrollador web con casi 20 años de experiencia a sus espaldas, es CEO y co-fundador de Sirokko Open Source Solutions, una pequeña empresa de desarrollo de software, en la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter. Durante este tiempo ha liderado y desarrollado más de 100 proyectos de diversas casuísticas y diversos sectores.',
-        'Entre sus clientes destacan empresas como Lopesan, Pronatec, CIB o Ardent, el Ministerio de Turismo de Ecuador, PROEXCA, la ULPGC o colegios profesionales como el Colegio Oficial de Arquirectos de Gran Canaria y el Colegio Oficial de Veterinarios de Las Palmas. Actualmente, centra su trabajo en enseñar e introducir a los nuevos desarrolladores en el mundo real del desarrollador.',
-        'Enamorado de su trabajo y siempre atento a la novedad del sector, nunca para de aprender para enseñar a otros.'
+        'Se introdujo a los fundamentos de la programación durante su estancia en Inglaterra, pero una vez llegado a España continuó su formación en Reboot Academy. Su desempeño le hizo ganarse un hueco rápidamente como miembro del equipo. ',
+        'Ha demostrado una rápida capacidad de aprendizaje y adaptación, ampliando sus habilidades en nuevas tecnologías como Vue.js, Tailwind CSS y MongoDB.Su entusiasmo por la programación y su compromiso con la educación le permiten contribuir tanto al desarrollo de proyectos como al apoyo en la formación de nuevos talentos en el mundo del desarrollo web'
       ],
       imgList: [
         {
           logo: '/team/logos/all-reboot.png',
           name: 'reboot'
-        },
-        {
-          logo: '/team/logos/foncho-sirokko.png',
-          name: 'sirokko'
-        },
-        {
-          logo: '/team/logos/foncho-ceje.png',
-          name: 'ceje'
-        },
-        {
-          logo: '/team/logos/foncho-excelencia.png',
-          name: 'excelencia'
-        },
-        {
-          logo: '/team/logos/foncho-ulpgc.png',
-          name: 'ulpgc'
         }
       ],
-      tags: ['instructor'],
-      linkedinUrl: 'https://www.linkedin.com/in/foncho/',
+      tags: ['instructor', 'tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/iratze-eizaguirre/',
       courses: {
         'full-stack': true
       }
     }
+
+    // {
+    //   name: 'Bentagai Umpiérrez',
+    //   position: 'Profesor de Diseño UX/UI',
+    //   img: '/team/bentagai.png',
+    //   summary: 'Diseñador UX/UI con más de XX año de experiencia. Enfocado en proyectos de desarrollo web y diseño digital. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.',
+    //   info: [
+    //     'Diseñador UX/UI con más de XX año de experiencia. Enfocado en proyectos de desarrollo web y diseño digital. Actualmente desarrolla su actividad profesional como cofundador de Bipolab, un estudio de diseño de producto digital y desarrollo web Full Stack.',
+    //     'Enfocado en proyectos de desarrollo web y diseño digital, usa el lenguaje computacional para explorar la combinación entre tecnología y comunicación visual, con el objetivo de crear experiencias digitales cautivadoras, marcas y productos accesibles centrados en las personas.'
+    //   ],
+    //   imgList: [
+    //     {
+    //       logo: '/team/logos/all-reboot.png',
+    //       name: 'reboot'
+    //     },
+    //     {
+    //       logo: '/team/logos/bentagai-bioderma.png',
+    //       name: 'bioderma'
+    //     },
+    //     {
+    //       logo: '/team/logos/bentagai-dbarcelona.png',
+    //       name: 'diputación barcelona'
+    //     },
+    //     {
+    //       logo: '/team/logos/bentagai-fjb.png',
+    //       name: 'fundacion jaume bofill'
+    //     },
+    //     {
+    //       logo: '/team/logos/bentagai-labasad.png',
+    //       name: 'labasad'
+    //     },
+    //     {
+    //       logo: '/team/logos/bentagai-pajara.png',
+    //       name: 'pajara'
+    //     },
+    //     {
+    //       logo: '/team/logos/bentagai-uterque.png',
+    //       name: 'uterqüe'
+    //     }
+    //   ],
+    //   tags: ['instructor'],
+    //   linkedinUrl: 'https://www.linkedin.com/in/bentagai/',
+    //   courses: {
+    //     'full-stack': true
+    //   }
+    // },
+
+    // {
+    //   name: 'Alfonso García',
+    //   position: 'Profesor De Tech',
+    //   clases: 'Desarrollo Web',
+    //   img: '/team/fon.jpg',
+    //   summary: 'Desarrollador web con más de 20 años de experiencia a sus espaldas. CEO y co-fundador de Sirokko Open Source Solutions, una empresa de desarrollo de software en la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter.',
+    //   info: [
+    //     'Desarrollador web con casi 20 años de experiencia a sus espaldas, es CEO y co-fundador de Sirokko Open Source Solutions, una pequeña empresa de desarrollo de software, en la que se manejan tecnologías tan dispares como Ruby on Rails, Laravel, NodeJS, Angular, Ionic, Vue o Flutter. Durante este tiempo ha liderado y desarrollado más de 100 proyectos de diversas casuísticas y diversos sectores.',
+    //     'Entre sus clientes destacan empresas como Lopesan, Pronatec, CIB o Ardent, el Ministerio de Turismo de Ecuador, PROEXCA, la ULPGC o colegios profesionales como el Colegio Oficial de Arquirectos de Gran Canaria y el Colegio Oficial de Veterinarios de Las Palmas. Actualmente, centra su trabajo en enseñar e introducir a los nuevos desarrolladores en el mundo real del desarrollador.',
+    //     'Enamorado de su trabajo y siempre atento a la novedad del sector, nunca para de aprender para enseñar a otros.'
+    //   ],
+    //   imgList: [
+    //     {
+    //       logo: '/team/logos/all-reboot.png',
+    //       name: 'reboot'
+    //     },
+    //     {
+    //       logo: '/team/logos/foncho-sirokko.png',
+    //       name: 'sirokko'
+    //     },
+    //     {
+    //       logo: '/team/logos/foncho-ceje.png',
+    //       name: 'ceje'
+    //     },
+    //     {
+    //       logo: '/team/logos/foncho-excelencia.png',
+    //       name: 'excelencia'
+    //     },
+    //     {
+    //       logo: '/team/logos/foncho-ulpgc.png',
+    //       name: 'ulpgc'
+    //     }
+    //   ],
+    //   tags: ['instructor'],
+    //   linkedinUrl: 'https://www.linkedin.com/in/foncho/',
+    //   courses: {
+    //     'full-stack': true
+    //   }
+    // }
   ]
 }
 

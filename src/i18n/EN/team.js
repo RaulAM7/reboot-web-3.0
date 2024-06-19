@@ -183,7 +183,7 @@ const team = {
     {
       name: 'Iratze Eizaguirre',
       position: 'Tech Teacher',
-      img: '/team/iratze.jpg',
+      img: '/team/iratze2.jpg',
       summary:
         'Having dedicated all her life to teaching, she has always been very clear about the importance of continuous learning and adaptability in such a changing world. She considers the development of critical thinking and self-learning to be fundamental.',
       info: [

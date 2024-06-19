@@ -10,6 +10,7 @@ import { usePathname } from 'next/navigation'
 import CookieConsent from '@/components/CookieConsent'
 import Button from './Button'
 import useLanguage from '@/hooks/useLanguage'
+import { checkPage, checkLogo } from '@/utils/'
 
 export default function Footer () {
   const { I18N } = useLanguage()
@@ -17,39 +18,7 @@ export default function Footer () {
   const [displayConsent, setDisplayConsent] = useState(false)
   const current = usePathname()
 
-  let page
-  const learnOptions = ['learn', 'cursos']
-  const talentOptions = ['talent', 'kit-digital']
-  const edtechOptions = ['edtech']
-
-  if (typeof window !== 'undefined') {
-    page = localStorage?.getItem('option')
-    if (learnOptions.some(o => current?.slice(1).includes(o))) {
-      page = 'learn'
-      localStorage.option = page
-    } else if (talentOptions.some(o => current?.slice(1).includes(o))) {
-      page = 'talent'
-      localStorage.option = page
-    } else if (edtechOptions.some(o => current?.slice(1).includes(o))) {
-      page = 'edtech'
-      localStorage.option = page
-    } else if (current === '/') {
-      page = 'learn'
-    }
-  } else {
-    page = 'learn'
-  }
-
-  const checkLogo = () => {
-    switch (page) {
-      case 'learn':
-        return '/landing_images/academy_title.svg'
-      case 'talent':
-        return '/landing_images/reboot_talent_title.svg'
-      case 'edtech':
-        return '/landing_images/edTech_title.svg'
-    }
-  }
+  const page = checkPage(current)
 
   const navigation = I18N.navigation[page] || []
   const common = I18N.navigation.common
@@ -65,7 +34,7 @@ export default function Footer () {
         <div className='flex justify-center items-center py-8 flex-col md:flex-row'>
           <Image
             className='block h-8 w-auto'
-            src={checkLogo()}
+            src={checkLogo(page)}
             height='50'
             alt='Reboot Academy Logo'
             width='200'

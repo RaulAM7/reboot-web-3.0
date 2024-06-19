@@ -12,10 +12,7 @@ import Button from '@/components/Button.js'
 import NavBarDropdown from './NavBarDropdown'
 import HiringButton from './HiringButton'
 
-import { classNames } from '@/utils/'
-// import { I18N } from '@/i18n'
-// import SelectLanguage from './SelectLanguage'
-// import useLanguage from '@/hooks/useLanguage'
+import { classNames, checkPage, checkLogo } from '@/utils/'
 import { I18NESP } from '@/i18n/ES'
 import { I18NENG } from '@/i18n/EN'
 import ToggleLanguage from './ToggleLanguage'
@@ -27,32 +24,12 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
   } else {
     lang = 'Español'
   }
-  // const [selected, setSelected] = useState()
+
   const [language, setLanguage] = useState(lang)
   const I18N = language === 'Español' ? I18NESP : I18NENG
-  // const { I18N } = useLanguage()
   const current = usePathname()
 
-  let page
-  const learnOptions = ['learn', 'cursos']
-  const talentOptions = ['talent', 'kit-digital']
-  const edtechOptions = ['edtech']
-
-  if (typeof window !== 'undefined') {
-    page = localStorage?.getItem('option')
-    if (learnOptions.some(o => current?.slice(1).includes(o))) {
-      page = 'learn'
-      localStorage.option = page
-    } else if (talentOptions.some(o => current?.slice(1).includes(o))) {
-      page = 'talent'
-      localStorage.option = page
-    } else if (edtechOptions.some(o => current?.slice(1).includes(o))) {
-      page = 'edtech'
-      localStorage.option = page
-    }
-  } else {
-    page = 'learn'
-  }
+  const page = checkPage(current)
 
   const navigation = I18N.navigation[page] || []
   const common = I18N.navigation.common
@@ -65,17 +42,6 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
 
   const checkLang = (l) => {
     return l === language ? 'bg-primary' : 'border border-primary text-primary'
-  }
-
-  const checkLogo = () => {
-    switch (page) {
-      case 'learn':
-        return '/landing_images/academy_title.svg'
-      case 'talent':
-        return '/landing_images/reboot_talent_title.svg'
-      case 'edtech':
-        return '/landing_images/edTech_title.svg'
-    }
   }
 
   return (
@@ -106,7 +72,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                   <Link href='/'>
                     <Image
                       className='block h-6 md:h-8 lg:w-auto'
-                      src={checkLogo()}
+                      src={checkLogo(page)}
                       height='50'
                       width='200'
                       priority
@@ -168,19 +134,6 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                   )}
                   {/* <SelectLanguage /> */}
                   <ToggleLanguage handleButton={handleClick} checkStyle={checkLang}/>
-                  {/* <div className="self-start">
-                    <button
-                      className={`rounded px-2 mr-2 ${checkLang('Español')}`}
-                      onClick={() => handleClick('Español')}
-                    >
-                      ES
-                    </button>
-                    <button
-                      className={`rounded px-2 ${checkLang('English')}`}
-                      onClick={() => handleClick('English')}>
-                      EN
-                    </button>
-                  </div> */}
                 </div>
 
                 <div className='flex-shrink-0'>

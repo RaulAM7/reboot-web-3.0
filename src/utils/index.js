@@ -24,3 +24,37 @@ export function shuffle () {
 
   return this
 }
+
+export function checkPage (current) {
+  const learnOptions = ['learn', 'cursos']
+  const talentOptions = ['talent', 'kit-digital']
+  const edtechOptions = ['edtech']
+
+  if (typeof window !== 'undefined') {
+    if (learnOptions.some(o => current?.slice(1).includes(o))) {
+      localStorage.option = 'learn'
+      return 'learn'
+    } else if (talentOptions.some(o => current?.slice(1).includes(o))) {
+      localStorage.option = 'talent'
+      return 'talent'
+    } else if (edtechOptions.some(o => current?.slice(1).includes(o))) {
+      localStorage.option = 'edtech'
+      return 'edtech'
+    } else if (current === '/') {
+      return 'learn'
+    }
+  } else {
+    return 'learn'
+  }
+}
+
+export const checkLogo = (page) => {
+  switch (page) {
+    case 'learn':
+      return '/landing_images/academy_title.svg'
+    case 'talent':
+      return '/landing_images/reboot_talent_title.svg'
+    case 'edtech':
+      return '/landing_images/edTech_title.svg'
+  }
+}
