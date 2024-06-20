@@ -815,11 +815,11 @@ const team = {
       name: 'Alberto Rodríguez',
       position: 'Developer',
       img: '/team/alberto.jpg',
-      summary: "He is passionate about facing challenges and finding innovative solutions, always focused on creating robust and scalable applications. His goal is to continue growing as a developer, tackling new challenges and contributing to the success of innovative projects.",
+      summary: 'He is passionate about facing challenges and finding innovative solutions, always focused on creating robust and scalable applications. His goal is to continue growing as a developer, tackling new challenges and contributing to the success of innovative projects.',
       info: [
-        "After participating in one of Reboot Academy's bootcamps, he joined the team developing both frontend and backend.",
-        "He is passionate about facing challenges and finding innovative solutions, always focused on creating robust and scalable applications. He enjoys collaborating with multidisciplinary teams to ensure that each project meets its objectives and exceeds expectations.",
-        "His goal is to continue growing as a developer, tackling new challenges and contributing to the success of innovative projects."
+        'After participating in one of Reboot Academy's bootcamps, he joined the team developing both frontend and backend.',
+        'He is passionate about facing challenges and finding innovative solutions, always focused on creating robust and scalable applications. He enjoys collaborating with multidisciplinary teams to ensure that each project meets its objectives and exceeds expectations.',
+        'His goal is to continue growing as a developer, tackling new challenges and contributing to the success of innovative projects.'
       ],
       imgList: [
         {
@@ -839,8 +839,8 @@ const team = {
       img: '/team/alfredo.jpg',
       summary: 'UX/UI designer with experience in both digital product design and graphic design in general. He currently coordinates the UX/UI design team at Reboot Academy where he also plans and designs digital products.',
       info: [
-        "UX/UI designer with experience in both digital product design and graphic design in general. He currently coordinates the UX/UI design team at Reboot Academy where he also plans and designs digital products.",
-        "He combines his knowledge in design and communication to create digital experiences centered on the needs and expectations of the user, as interactions with people will determine the success or failure of any technological development proposal."
+        'UX/UI designer with experience in both digital product design and graphic design in general. He currently coordinates the UX/UI design team at Reboot Academy where he also plans and designs digital products.',
+        'He combines his knowledge in design and communication to create digital experiences centered on the needs and expectations of the user, as interactions with people will determine the success or failure of any technological development proposal.'
       ],
       imgList: [
         {
@@ -858,10 +858,10 @@ const team = {
       name: 'Alma Cruz',
       position: 'Developer',
       img: '/team/alma.jpg',
-      summary: "After closely following programming for years, she decided to take the step to formalize her knowledge. Passionate about technology and with an insatiable thirst for knowledge, she wants to help provide others with the same opportunity she had.",
+      summary: 'After closely following programming for years, she decided to take the step to formalize her knowledge. Passionate about technology and with an insatiable thirst for knowledge, she wants to help provide others with the same opportunity she had.',
       info: [
-        "After closely following programming for years, she decided to take the step to formalize her knowledge. Passionate about technology and with an insatiable thirst for knowledge, she wants to help provide others with the same opportunity she had.",
-        "The combination of her emotional and logical sides, along with her passion for programming and teaching, has allowed her to carve out a place in the team."
+        'After closely following programming for years, she decided to take the step to formalize her knowledge. Passionate about technology and with an insatiable thirst for knowledge, she wants to help provide others with the same opportunity she had.',
+        'The combination of her emotional and logical sides, along with her passion for programming and teaching, has allowed her to carve out a place in the team.'
       ],
       imgList: [
         {
@@ -879,10 +879,10 @@ const team = {
       name: 'Álvaro Estévez',
       position: 'Developer',
       img: '/team/alvaroestevez.jpg',
-      summary: "He is now a Full Stack developer with knowledge in technologies such as Node.js, React.js, Vue.js, MongoDB, Tailwind, among others. His adaptability and fascination with this sector drive him not only to constantly seek new knowledge but also to share what he has learned with others who want to take the same leap he did.",
+      summary: 'He is now a Full Stack developer with knowledge in technologies such as Node.js, React.js, Vue.js, MongoDB, Tailwind, among others. His adaptability and fascination with this sector drive him not only to constantly seek new knowledge but also to share what he has learned with others who want to take the same leap he did.',
       info: [
-        "After completing his studies as a Senior Technician in Networked Computer Systems Administration, Álvaro decided to take on a new challenge and reorient his career towards development.",
-        "He is now a Full Stack developer with knowledge in technologies such as Node.js, React.js, Vue.js, MongoDB, Tailwind, among others. His adaptability and fascination with this sector drive him not only to constantly seek new knowledge but also to share what he has learned with others who want to take the same leap he did."
+        'After completing his studies as a Senior Technician in Networked Computer Systems Administration, Álvaro decided to take on a new challenge and reorient his career towards development.',
+        'He is now a Full Stack developer with knowledge in technologies such as Node.js, React.js, Vue.js, MongoDB, Tailwind, among others. His adaptability and fascination with this sector drive him not only to constantly seek new knowledge but also to share what he has learned with others who want to take the same leap he did.'
       ],
       imgList: [
         {
@@ -900,10 +900,10 @@ const team = {
       name: 'Diana Tabraue',
       position: 'Developer',
       img: '/team/diana.jpg',
-      summary: "Enthusiastic Full Stack Developer, she made a radical change in her career, after spending more than a decade dedicated to tourism, to focus on the technology sector, which provides so many challenges today. She not only excels in designing innovative and adaptive web solutions but also drives the future success of students through active tutoring and the guidance and supervision of their projects.",
+      summary: 'Enthusiastic Full Stack Developer, she made a radical change in her career, after spending more than a decade dedicated to tourism, to focus on the technology sector, which provides so many challenges today. She not only excels in designing innovative and adaptive web solutions but also drives the future success of students through active tutoring and the guidance and supervision of their projects.',
       info: [
-        "Enthusiastic Full Stack Developer, she made a radical change in her career, after spending more than a decade dedicated to tourism, to focus on the technology sector, which provides so many challenges today. She not only excels in designing innovative and adaptive web solutions but also drives the future success of students through active tutoring and the guidance and supervision of their projects.",
-        "Her persistent spirit and adaptability demonstrate that with passion and dedication, change is not only possible but also extraordinarily rewarding."
+        'Enthusiastic Full Stack Developer, she made a radical change in her career, after spending more than a decade dedicated to tourism, to focus on the technology sector, which provides so many challenges today. She not only excels in designing innovative and adaptive web solutions but also drives the future success of students through active tutoring and the guidance and supervision of their projects.',
+        'Her persistent spirit and adaptability demonstrate that with passion and dedication, change is not only possible but also extraordinarily rewarding.'
       ],
       imgList: [
         {
@@ -919,12 +919,12 @@ const team = {
     },
     {
       name: 'Fernando Castro',
-      position: "Developer",
-      img: "/team/fernandocastro.jpg",
-      summary: "With a focus on continuous learning and adaptability, Fernando is dedicated to integrating his knowledge with his emerging competencies in web development. His analytical perspective and commitment to professional development drive him to explore new opportunities and contribute innovatively at the intersection of technology and geography.",
+      position: 'Developer',
+      img: '/team/fernandocastro.jpg',
+      summary: 'With a focus on continuous learning and adaptability, Fernando is dedicated to integrating his knowledge with his emerging competencies in web development. His analytical perspective and commitment to professional development drive him to explore new opportunities and contribute innovatively at the intersection of technology and geography.',
       info: [
-        "Fernando is a physical geographer, currently a Ph.D. candidate in Physical Geography and a junior web developer trained in the Full-Stack bootcamp at Reboot Academy. He has acquired initial programming skills using technologies such as JavaScript, React, Node.js, and Vue among others.",
-        "With a focus on continuous learning and adaptability, Fernando is dedicated to integrating his knowledge with his emerging competencies in web development. His analytical perspective and commitment to professional development drive him to explore new opportunities and contribute innovatively at the intersection of technology and geography."
+        'Fernando is a physical geographer, currently a Ph.D. candidate in Physical Geography and a junior web developer trained in the Full-Stack bootcamp at Reboot Academy. He has acquired initial programming skills using technologies such as JavaScript, React, Node.js, and Vue among others.',
+        'With a focus on continuous learning and adaptability, Fernando is dedicated to integrating his knowledge with his emerging competencies in web development. His analytical perspective and commitment to professional development drive him to explore new opportunities and contribute innovatively at the intersection of technology and geography.'
       ],
       imgList: [
         {
@@ -954,10 +954,10 @@ const team = {
       name: 'Fernando Sosa',
       position: 'Developer',
       img: '/team/fernandososa.jpg',
-      summary: "With experiences in electricity and electronics and several degrees in this sector, he wanted to change direction and face a challenge. He joined Reboot Academy to develop himself in the programming sector.",
+      summary: 'With experiences in electricity and electronics and several degrees in this sector, he wanted to change direction and face a challenge. He joined Reboot Academy to develop himself in the programming sector.',
       info: [
-        "With experiences in electricity and electronics and several degrees in this sector, he wanted to change direction and face a challenge. He joined Reboot Academy to develop himself in the programming sector.",
-        "Full-stack web developer with a special passion for technology and a strong desire to continue developing and improving education in general."
+        'With experiences in electricity and electronics and several degrees in this sector, he wanted to change direction and face a challenge. He joined Reboot Academy to develop himself in the programming sector.',
+        'Full-stack web developer with a special passion for technology and a strong desire to continue developing and improving education in general.'
       ],
       imgList: [
         {
@@ -975,10 +975,10 @@ const team = {
     //   name: 'Guayasén Ojeda',
     //   position: 'UX/UI Designer',
     //   img: '/team/guayasen.jpg',
-    //   summary: "His passion and dedication have allowed him to acquire solid skills in design and usability. His main focus is understanding user needs and translating them into functional and visually appealing interfaces.",
+    //   summary: 'His passion and dedication have allowed him to acquire solid skills in design and usability. His main focus is understanding user needs and translating them into functional and visually appealing interfaces.',
     //   info: [
-    //    "After making a complete career change, he joined the Reboot Academy team as a designer. His passion and dedication have allowed him to acquire solid skills in design and usability. His main focus is understanding user needs and translating them into functional and visually appealing interfaces.",
-    //    "Specialized in tools like Figma, he has experience in user research, wireframing, and prototyping. His goal is always to improve the end-user experience, ensuring that each project is attractive, effective, and innovative."
+    //    'After making a complete career change, he joined the Reboot Academy team as a designer. His passion and dedication have allowed him to acquire solid skills in design and usability. His main focus is understanding user needs and translating them into functional and visually appealing interfaces.',
+    //    'Specialized in tools like Figma, he has experience in user research, wireframing, and prototyping. His goal is always to improve the end-user experience, ensuring that each project is attractive, effective, and innovative.'
     //   ],
     //   imgList: [
     //     {
@@ -996,10 +996,10 @@ const team = {
       name: 'Marina Santana',
       position: 'Head of Admissions, Sales, and Marketing',
       img: '/team/marina.jpg',
-      summary: "Her adaptability and enthusiasm for the technology sector drive her to constantly seek new knowledge, as well as to share what she has learned with others who want to make a similar leap in their careers.",
+      summary: 'Her adaptability and enthusiasm for the technology sector drive her to constantly seek new knowledge, as well as to share what she has learned with others who want to make a similar leap in their careers.',
       info: [
-        "After studying Physiotherapy and working in this field, she decided to explore another area such as education, completing a Master's in Teaching. However, she wanted to shift her professional career and joined the Full Stack Web Development Bootcamp, where she not only learned to program but also developed other skills.",
-        "Today, she applies this knowledge and skills in her work within the Reboot Academy team, being responsible for admissions, sales, and marketing. Her adaptability and enthusiasm for the technology sector drive her to constantly seek new knowledge, as well as to share what she has learned with others who want to make a similar leap in their careers."
+        'After studying Physiotherapy and working in this field, she decided to explore another area such as education, completing a master in teaching. However, she wanted to shift her professional career and joined the Full Stack Web Development Bootcamp, where she not only learned to program but also developed other skills.',
+        'Today, she applies this knowledge and skills in her work within the Reboot Academy team, being responsible for admissions, sales, and marketing. Her adaptability and enthusiasm for the technology sector drive her to constantly seek new knowledge, as well as to share what she has learned with others who want to make a similar leap in their careers.'
       ],
       imgList: [
         {
@@ -1017,10 +1017,10 @@ const team = {
       name: 'Pedro Adasat',
       position: 'Developer',
       img: '/team/pedro.jpg',
-      summary: "He stands out for his teamwork skills, effective communication, and ability to enhance the performance of each team member. He is a firm advocate of continuous education and constant learning, always seeking to improve his skills and knowledge in the technological field.",
+      summary: 'He stands out for his teamwork skills, effective communication, and ability to enhance the performance of each team member. He is a firm advocate of continuous education and constant learning, always seeking to improve his skills and knowledge in the technological field.',
       info: [
-        "Graduated in History with a Master's in Social and Cultural Anthropology, Pedro reoriented his professional career towards web development after a Bootcamp at Reboot Academy. He has worked in both frontend and backend, although his passion leans more towards design and user experience. He has participated in various projects, demonstrating a great ability to work under pressure and meet objectives efficiently.",
-        "He stands out for his teamwork skills, effective communication, and ability to enhance the performance of each team member. He is a firm advocate of continuous education and constant learning, always seeking to improve his skills and knowledge in the technological field."
+        'Graduated in History with a master in Social and Cultural Anthropology, Pedro reoriented his professional career towards web development after a Bootcamp at Reboot Academy. He has worked in both frontend and backend, although his passion leans more towards design and user experience. He has participated in various projects, demonstrating a great ability to work under pressure and meet objectives efficiently.',
+        'He stands out for his teamwork skills, effective communication, and ability to enhance the performance of each team member. He is a firm advocate of continuous education and constant learning, always seeking to improve his skills and knowledge in the technological field.'
       ],
       imgList: [
         {
@@ -1038,11 +1038,11 @@ const team = {
       name: 'Raúl Villarraso',
       position: 'Developer',
       img: '/team/raul.jpg',
-      summary: "Combining his desire to help and his dedication to continuous learning, he creates the formula of a person devoted to his profession and interested in teaching others.",
+      summary: 'Combining his desire to help and his dedication to continuous learning, he creates the formula of a person devoted to his profession and interested in teaching others.',
       info: [
-        "After years of working with stage equipment, he shifted his career by learning web application programming.",
-        "Starting his learning journey self-taught, he completed his training in a bootcamp where he solidified his knowledge as a full-stack developer, mastering technologies such as Node, Sequelize, React, Vue, MongoDB, etc.",
-        "Combining his desire to help and his dedication to continuous learning, he creates the formula of a person devoted to his profession and interested in teaching others."
+        'After years of working with stage equipment, he shifted his career by learning web application programming.',
+        'Starting his learning journey self-taught, he completed his training in a bootcamp where he solidified his knowledge as a full-stack developer, mastering technologies such as Node, Sequelize, React, Vue, MongoDB, etc.',
+        'Combining his desire to help and his dedication to continuous learning, he creates the formula of a person devoted to his profession and interested in teaching others.'
       ],
       imgList: [
         {
@@ -1068,10 +1068,10 @@ const team = {
     //   name: 'Theshia Ramírez',
     //   position: 'Diseñadora UX/UI',
     //   img: '/team/theshia.jpg',
-    //   "summary": "Graphic designer specialized in interactivity and full-stack programmer, with a focus on creativity and continuous learning, strengthening skills in graphic design and web development.",
-    //   "info": [
-    //     "Graphic designer specialized in interactivity and full-stack programmer, with a focus on creativity and continuous learning, strengthening skills in graphic design and web development.",
-    //     "Passionate about programming and art, she always seeks to explore new technologies and design methodologies, adapting to the latest industry trends with a proactive and self-taught approach."
+    //   summary: 'Graphic designer specialized in interactivity and full-stack programmer, with a focus on creativity and continuous learning, strengthening skills in graphic design and web development.',
+    //   info: [
+    //     'Graphic designer specialized in interactivity and full-stack programmer, with a focus on creativity and continuous learning, strengthening skills in graphic design and web development.',
+    //     'Passionate about programming and art, she always seeks to explore new technologies and design methodologies, adapting to the latest industry trends with a proactive and self-taught approach.'
     //   ],
     //   imgList: [
     //     {
