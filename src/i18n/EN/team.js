@@ -775,7 +775,7 @@ const team = {
       img: '/team/adriansalvador.jpg',
       summary: 'His passion for programming led him to become certified in web development and seek advanced training at Reboot Academy, where he significantly improved his skills.',
       info: [
-        'His passion for programming led him to become certified in web development and seek advanced training at Reboot Academy, where he significantly improved his skills.",
+        'His passion for programming led him to become certified in web development and seek advanced training at Reboot Academy, where he significantly improved his skills.',
         'He is proficient in technologies such as Node.js, Vue.js, MongoDB, SQL, JavaScript, and PHP. His professional approach is based on adaptability and continuous self-learning. He has worked on various web application development projects, always seeking to contribute innovative and high-quality solutions.'
       ],
       imgList: [
