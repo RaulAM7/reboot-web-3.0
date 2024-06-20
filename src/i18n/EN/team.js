@@ -817,7 +817,7 @@ const team = {
       img: '/team/alberto.jpg',
       summary: 'He is passionate about facing challenges and finding innovative solutions, always focused on creating robust and scalable applications. His goal is to continue growing as a developer, tackling new challenges and contributing to the success of innovative projects.',
       info: [
-        'After participating in one of Reboot Academy's bootcamps, he joined the team developing both frontend and backend.',
+        'After participating in one of the bootcamps in Reboot Academy, he joined the team developing both frontend and backend.',
         'He is passionate about facing challenges and finding innovative solutions, always focused on creating robust and scalable applications. He enjoys collaborating with multidisciplinary teams to ensure that each project meets its objectives and exceeds expectations.',
         'His goal is to continue growing as a developer, tackling new challenges and contributing to the success of innovative projects.'
       ],
