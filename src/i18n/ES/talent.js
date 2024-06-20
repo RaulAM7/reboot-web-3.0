@@ -1,9 +1,10 @@
 const talent = {
   heading: {
-    titleBlue: 'Reboot Talent',
-    titleWhite: 'Refuerza tu empresa con el mejor talento tecnológico',
+    titleBlue: 'Talent',
+    titleWhite: 'Haz que tu proyecto crezca',
     desc: [
-      'Si tienes un proyecto pero no tienes equipo, te proporcionamos los recursos humanos y técnicos que necesitas.'
+      '¿Tienes un proyecto que quieres realizar pero no encuentras talento tecnológico?',
+      ' Reboot Talent te proporciona el equipo que necesitas. Tú gestionas el proyecto, nosotros ponemos el resto.'
     ],
     imgSrc: '/partners_1.jpg'
   },
