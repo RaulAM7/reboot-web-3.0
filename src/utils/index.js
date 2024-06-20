@@ -40,8 +40,8 @@ export function checkPage (current) {
     } else if (edtechOptions.some(o => current?.slice(1).includes(o))) {
       localStorage.option = 'edtech'
       return 'edtech'
-    } else if (current === '/') {
-      return 'learn'
+    } else {
+      return localStorage.option || 'learn'
     }
   } else {
     return 'learn'

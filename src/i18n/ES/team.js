@@ -111,7 +111,7 @@ const team = {
     },
     {
       name: 'Álvaro García',
-      position: 'Profesor Senior de Tech / Desarrollador',
+      position: 'CTO / Profesor Senior de Tech / Desarrollador',
       clases: 'Desarrollo web',
       img: '/team/alvaro.jpeg',
       summary: 'Ingeniero Técnico en Informática de Sistemas. Consultor en diferentes agencias boutique participando en proyectos de desarrollo con tecnologías LAMP, MERN y MEVN. Experiencia como asesor tecnológico freelance de multiples empresas.',
