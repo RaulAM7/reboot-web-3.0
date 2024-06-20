@@ -271,10 +271,10 @@ const team = {
       name: 'Rut Sananes',
       position: 'Hiring Manager',
       img: '/team/rut.jpg',
-      summary: 'Con más de 8 años en el sector del marketing y las ventas, Rut es encargada de las campañas de publicidad en redes sociales, producción de eventos internos y externos, y todo lo relacionado a la empleabilidad en Reboot Academy (Reboot Talent). Ella es la encargada del contacto con las empresas de cara a insertar a los/as estudiantes en puestos laborales adecuados al perfil demandado, tras terminar el bootcamp.',
+      summary: 'Graduada en Administración y Dirección de Empresas y con varios másters relacionados al Marketing y Eventos, Rut tiene más de 10 años de experiencia en el sector y forma parte del equipo de Reboot Academy desde sus inicios.',
       info: [
-        'Con más de 8 años en el sector del marketing y las ventas, Rut es encargada de las campañas de publicidad en redes sociales, producción de eventos internos y externos, y todo lo relacionado a la empleabilidad en Reboot Academy (Reboot Talent). Ella es la encargada del contacto con las empresas de cara a insertar a los/as estudiantes en puestos laborales adecuados al perfil demandado, tras terminar el bootcamp',
-        'Técnico Superior de Social Media and C.M, Administración y Dirección de Empresas y Posgrado de Marketing for Events, Hospitality and Tourism. Creatividad, organización, rapidez, dotes comerciales.'
+        'Graduada en Administración y Dirección de Empresas y con varios másters relacionados al Marketing y Eventos, Rut tiene más de 10 años de experiencia en el sector y forma parte del equipo de Reboot Academy desde sus inicios.',
+        'Rut es encargada de las campañas de publicidad, gestión y análisis de la base de datos, email marketing, apoyo en la producción de eventos y responsable de un área de empleabilidad de Reboot Talent.'
       ],
       imgList: [
         {
@@ -584,9 +584,11 @@ const team = {
       position: 'Responsable RRHH y Administración',
       img: '/team/nisa.jpg',
       info: [
-        'Posee una amplia experiencia en la implementación y supervisión de políticas y procedimientos de recursos humanos: selección y reclutamiento de personal, relaciones laborales, capacitación y desarrollo, entre otros.',
-        'Asimismo, tiene conocimientos especializados en el área contable y financiera(impuestos, auditorías, contabilidad de costos, etcétera).Gracias a su perfil profesional, puede coordinar ambas áreas para garantizar una gestión integral y eficiente de los recursos de la empresa. ',
-        'Comunicación efectiva, habilidad para trabajar con números y sistemas financieros y muy buena organización. '
+        'Profesional apasionada y resolutiva con experiencia en la implementación y supervisión de políticas y procedimientos de RR.HH. Persona autodidacta, siempre abierta a aprender y formarse para mejorar habilidades y conocimientos.',
+        'Gran capacidad comunicativa y resiliente, lo que permite enfrentar desafíos con una actitud positiva y encontrar soluciones efectivas a los problemas. Tengo un talento natural para la gestión administrativa y la resolución de problemas, asegurando que los procesos fluyan de manera eficiente y ordenada.',
+        'Su experiencia en la gestión de relaciones laborales le ha enseñado la importancia de crear un entorno laboral armonioso y productivo. Cree firmemente en la igualdad en el entorno laboral y trabajo activamente para promoverla en todas mis interacciones y decisiones.',
+        'Además, tiene conocimientos sólidos en facturación y contabilidad, lo que le permite manejar aspectos financieros con precisión y eficacia. Disfruta del trabajo en equipo y valora la colaboración como una herramienta esencial para alcanzar los objetivos comunes.',
+        'Su enfoque integral y su capacidad para coordinar áreas diversas le permiten contribuir de manera significativa al éxito y bienestar de Reboot, creando un ambiente donde tanto el equipo como los recursos se gestionan con excelencia.'
       ],
       imgList: [
         {
