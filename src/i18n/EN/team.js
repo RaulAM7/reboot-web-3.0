@@ -213,7 +213,7 @@ const team = {
     {
       name: 'Yeray Peñate',
       position: 'Tech Teacher / Developer',
-      img: '/team/yeray.jpg',
+      img: '/team/yeray2.jpg',
       summary:
         'With over 20 years of experience managing networks and computer systems, he decided to reorient his professional career and focus on the area of web programming with technologies such as React, Vue, Node, Mongo, SQL, JavaScript, PHP, among others.',
       info: [
