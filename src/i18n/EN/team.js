@@ -309,7 +309,7 @@ const team = {
         'summer-codecamp': true
       }
     },
-    /*{
+    /* {
       name: 'Ale Cabrera',
       position: 'Business Teacher',
       img: '/team/ale.png',
@@ -552,7 +552,7 @@ const team = {
       courses: {
         'full-stack': true
       }
-    },*/
+    }, */
     {
       name: 'Fermín Monzón',
       position: 'Co-founder and Business Teacher',
@@ -597,7 +597,7 @@ const team = {
       img: '/team/nisa.jpg',
       info: [
         'A passionate and proactive professional with experience in the implementation and supervision of HR policies and procedures. A self-taught individual, always open to learning and training to improve skills and knowledge.',
-        "Excellent communication skills and resilience, which allow facing challenges with a positive attitude and finding effective solutions to problems. Possesses a natural talent for administrative management and problem-solving, ensuring processes run efficiently and orderly.",
+        'Excellent communication skills and resilience, which allow facing challenges with a positive attitude and finding effective solutions to problems. Possesses a natural talent for administrative management and problem-solving, ensuring processes run efficiently and orderly.',
         'Her experience in labor relations management has taught her the importance of creating a harmonious and productive work environment. She firmly believes in equality in the workplace and actively works to promote it in all her interactions and decisions.',
         'Additionally, she has solid knowledge in billing and accounting, which enables her to handle financial aspects with precision and efficiency. Enjoys teamwork and values collaboration as an essential tool to achieve common goals.',
         'Her comprehensive approach and ability to coordinate diverse areas allow her to contribute significantly to the success and well-being of Reboot, creating an environment where both the team and resources are managed with excellence.'
@@ -619,7 +619,7 @@ const team = {
       tags: ['marketing & admissions'],
       linkedinUrl: 'https://www.linkedin.com/in/nisa-santana-socorro-1365101b0/'
     },
-    /*{
+    /* {
       name: 'Bentagai Umpiérrez',
       position: 'UX/UI Design Teacher',
       img: '/team/bentagai.png',
@@ -704,7 +704,7 @@ const team = {
       courses: {
         'full-stack': true
       }
-    }*/
+    } */
     {
       name: 'Aarón González',
       position: 'Developer',
@@ -896,7 +896,7 @@ const team = {
         'full-stack': true
       }
     },
-{
+    {
       name: 'Diana Tabraue',
       position: 'Developer',
       img: '/team/diana.jpg',
@@ -1063,7 +1063,7 @@ const team = {
       courses: {
         'full-stack': true
       }
-    },
+    }
     // {
     //   name: 'Theshia Ramírez',
     //   position: 'Diseñadora UX/UI',
