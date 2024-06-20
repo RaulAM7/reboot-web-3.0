@@ -965,7 +965,7 @@ const team = {
       courses: {
         'full-stack': true
       }
-    },
+    }
     // {
     //   name: 'Theshia Ramírez',
     //   position: 'Diseñadora UX/UI',
