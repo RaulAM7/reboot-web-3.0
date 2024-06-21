@@ -274,7 +274,7 @@ const team = {
     {
       name: 'Rut Sananes',
       position: 'Hiring Manager',
-      img: '/team/rut.jpg',
+      img: '/team/rut2.jpg',
       summary:
         'Graduated in Business Administration and Management with several master degrees related to Marketing and Events, Rut has over 10 years of experience in the sector and has been part of the Reboot Academy team since its inception.',
       info: [
@@ -287,20 +287,24 @@ const team = {
           name: 'reboot'
         },
         {
-          logo: '/team/logos/rut-curcuma.jpg',
-          name: 'curcuma'
+          logo: '/team/logos/rut-taocatering.jpeg',
+          name: 'tao catering'
         },
         {
-          logo: '/team/logos/rut-universitybirmingham.jpg',
-          name: 'university college birmingham'
+          logo: '/team/logos/rut-animayo.jpeg',
+          name: 'animayo'
         },
         {
-          logo: '/team/logos/rut-laspalmas.jpg',
-          name: 'las palmas'
+          logo: '/team/logos/rut-silk.jpeg',
+          name: 'silk'
         },
         {
-          logo: '/team/logos/rut-brotheradschool.jpg',
-          name: 'brother ad school'
+          logo: '/team/logos/rut-isc.jpeg',
+          name: 'isc'
+        },
+        {
+          logo: '/team/logos/rut-aytolaspalmas.jpeg',
+          name: 'ayuntamiento las palmas'
         }
       ],
       tags: ['marketing & admissions'],
@@ -1066,7 +1070,7 @@ const team = {
     },
     {
       name: 'Theshia Ramírez',
-      position: 'Diseñadora UX/UI',
+      position: 'UX/UI Designer',
       img: '/team/theshia.png',
       summary: 'Graphic designer specialized in interactivity and full-stack programmer, with a focus on creativity and continuous learning, strengthening skills in graphic design and web development.',
       info: [
