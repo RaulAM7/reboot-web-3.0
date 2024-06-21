@@ -7,7 +7,7 @@ import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { v4 as id } from 'uuid'
 
-export default function PageSubHeader ({ title, text, button, photos, list }) {
+export default function PageSubHeader ({ title, text, button, photos, list, summary }) {
   const [photoIdx, setPhotoIdx] = useState(0)
   const [loaded, setLoaded] = useState(false)
 
@@ -33,8 +33,8 @@ export default function PageSubHeader ({ title, text, button, photos, list }) {
   }
 
   return (
-    <div className="bg-white w-full relative">
-        <div className="wrapper flex flex-col lg:flex-row lg:h-[600px]">
+    <div className="bg-white w-full relative h-fit">
+        <div className="wrapper flex flex-col lg:flex-row h-fit">
 
           {/* TEXT LEFT */}
           <div className="py-6 pl-0 pr-4
@@ -65,7 +65,12 @@ export default function PageSubHeader ({ title, text, button, photos, list }) {
                     ></p>
                   </div>
                 ))}
-              </div>
+            </div>
+            <p
+              key={id()}
+              className="my-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify mr-6"
+              dangerouslySetInnerHTML={{ __html: summary }}
+            />
               {button &&
                 <Link href={button.url}>
                   <Button text={button.text}></Button>
@@ -76,22 +81,6 @@ export default function PageSubHeader ({ title, text, button, photos, list }) {
 
           {/* IMAGE RIGHT */}
           {photos.map((photo, idx) => (
-            // <div
-            //   key={id()}
-            //   className={
-            //     `w-[100%] max-lg:h-[250px] lg:flex-1 lg:-mr-8 ${
-            //       photoIdx === idx
-            //       ? 'block'
-            //       : 'hidden'
-            //     }`
-            //   }
-            //   style={{
-            //     backgroundImage: `url(/${photo})`,
-            //     backgroundSize: 'cover',
-            //     backgroundPosition: 'center'
-            //   }}>
-            // </div>
-
             <div
               key={id()}
               className={`image-container ${loaded ? 'loaded' : ''}
@@ -112,6 +101,6 @@ export default function PageSubHeader ({ title, text, button, photos, list }) {
             </div>
           ))}
         </div>
-      </div>
+    </div>
   )
 }
