@@ -985,7 +985,7 @@ const team = {
           name: 'reboot'
         }
       ],
-      tags: ['tech','design'],
+      tags: ['tech', 'design'],
       linkedinUrl: 'https://www.linkedin.com/in/theshia-rl/',
       courses: {
         'full-stack': true
