@@ -969,28 +969,28 @@ const team = {
       courses: {
         'full-stack': true
       }
+    },
+    {
+      name: 'Theshia Ramírez',
+      position: 'Diseñadora UX/UI',
+      img: '/team/theshia.png',
+      summary: 'Diseñadora gráfica especializada en interactividad y programadora full-stack, con enfoque en creatividad y aprendizaje continuo, fortaleciendo habilidades en diseño gráfico y desarrollo web.',
+      info: [
+        'Diseñadora gráfica especializada en interactividad y programadora full-stack, con enfoque en creatividad y aprendizaje continuo, fortaleciendo habilidades en diseño gráfico y desarrollo web.',
+        'Apasionada por la programación y el arte, siempre busca explorar nuevas tecnologías y metodologías de diseño, adaptándose a las últimas tendencias del sector con enfoque proactivo y autodidacta.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech','design'],
+      linkedinUrl: 'https://www.linkedin.com/in/theshia-rl/',
+      courses: {
+        'full-stack': true
+      }
     }
-    // {
-    //   name: 'Theshia Ramírez',
-    //   position: 'Diseñadora UX/UI',
-    //   img: '/team/theshia.jpg',
-    //   summary: 'Diseñadora gráfica especializada en interactividad y programadora full-stack, con enfoque en creatividad y aprendizaje continuo, fortaleciendo habilidades en diseño gráfico y desarrollo web.',
-    //   info: [
-    //     'Diseñadora gráfica especializada en interactividad y programadora full-stack, con enfoque en creatividad y aprendizaje continuo, fortaleciendo habilidades en diseño gráfico y desarrollo web.',
-    //     'Apasionada por la programación y el arte, siempre busca explorar nuevas tecnologías y metodologías de diseño, adaptándose a las últimas tendencias del sector con enfoque proactivo y autodidacta.'
-    //   ],
-    //   imgList: [
-    //     {
-    //       logo: '/team/logos/all-reboot.png',
-    //       name: 'reboot'
-    //     }
-    //   ],
-    //   tags: ['tech','design'],
-    //   linkedinUrl: 'https://www.linkedin.com/in/theshia-rl/',
-    //   courses: {
-    //     'full-stack': true
-    //   }
-    // },
     // {
     //   name: 'Bentagai Umpiérrez',
     //   position: 'Profesor de Diseño UX/UI',
