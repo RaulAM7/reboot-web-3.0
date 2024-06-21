@@ -37,7 +37,6 @@ export const I18NESP = {
       { name: 'Contacto', href: '/contacto', current: false }
     ]
   },
-
   landing: {
     welcome: 'Bienvenidos a',
     title: 'Echa un vistazo a lo que podemos ofrecerte!',
@@ -114,28 +113,28 @@ export const I18NESP = {
     },
     whyReboot: [
       {
-        title: 'Tecnología, diseño y negocio',
-        text: 'Conviértete en un/a profesional multidisciplinar preparado/a para entrar al mundo laboral con nuestro curriculum holístico.'
+        title: 'Formación 360º',
+        text: 'Te formamos como un profesional multidisciplinario con un programa completo  potenciando tus soft skills para complementar tus habilidades técnicas.'
       },
       {
-        title: 'Sin conocimientos previos',
-        text: 'Realizarás un pre-curso que te ayudará a asentar conceptos básicos para luego entrar con fuerza al bootcamp.'
+        title: 'Sin Conocimientos Previos',
+        text: 'Inicia tu formación desde cero. Te enviaremos un curso previo diseñado para consolidar los conceptos básicos, preparándote para empezar con confianza el curso.'
       },
       {
-        title: '93% Empleabilidad',
-        text: 'El 93% del alumnado ha conseguido empleo. Realizamos un acompañamiento de cada estudiante hasta que consigue empleo.'
+        title: 'Alta Empleabilidad',
+        text: 'El 93% de nuestros estudiantes han logrado empleo tras salir del bootcamp, gracias a nuestro programa de acompañamiento a la empleabilidad.'
       },
       {
-        title: 'Financiación y Becas',
-        text: 'Ofrecemos Becas mensuales y becas especiales para la mujer, y opciones de financiación. Para que la economía no sea un problema para alcanzar tus sueños.'
+        title: 'Subvenciones y Becas',
+        text: 'Queremos asegurarnos de que la economía no sea una barrera para alcanzar tus metas. Ofrecemos subvenciones y becas especiales en cada edición.'
       },
       {
         title: 'Comunidad Reboot',
-        text: 'Formarás parte de una comunidad activa que se apoya, generan sinergias laborales y asisten a masterclass de expertas/os para seguir formándose!'
+        text: 'Únete a una comunidad activa donde podrás generar sinergias, enterarte de nuevas formaciones y acceder a nuestra red de contactos.'
       },
       {
         title: 'Portfolio de Proyectos',
-        text: 'Crearás tu portfolio de proyectos, que acompañará a tu CV como el mejor escaparate profesional de cara a conseguir empleo.'
+        text: 'Desarrolla un portafolio de proyectos que complementará tu CV, sirviendo como la mejor carta de presentación para conseguir empleo.'
       }
     ]
   },

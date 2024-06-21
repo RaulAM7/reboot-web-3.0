@@ -265,7 +265,12 @@ const misc = {
   profesion: 'Experiencia Profesional en',
   jump: '¡DA EL GRAN SALTO!',
   full: 'Descargue programa completo de ',
-  why: '¿Por qué Reboot?',
+  why: '¿Por qué estudiar en Reboot Academy?',
+  range: 'Alcance de Reboot Academy',
+  rangeText: [
+    'Reboot Academy ha logrado un <strong>impacto significativo en el sector educativo en Canarias</strong>, ofreciendo formación al día con herramientas y habilidades prácticas para acceder al mercado laboral.',
+    'Con una valiosa red de contactos y la <strong>colaboración con el Servicio Canario de Empleo</strong>, la mayoría de nuestros alumnos consiguen empleo tras su formación, evidenciando un cambio notable tras su paso por nuestra academia.'
+  ],
   advantage: 'Ventajas',
   consult: 'Consultoría',
   contract: 'Contratación',

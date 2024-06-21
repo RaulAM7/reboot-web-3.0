@@ -12,13 +12,19 @@ export default function PageHiringPartners ({ heading, intro, logos, text, butto
     <>
       <Heading text={heading} />
       <div className="wrapper mb-6">
-        <p className='mt-6 font-light text-xl'>{ intro }</p>
-
         <AnimatedCarousel items={ logos } />
+        <p
+          className='mt-6 font-light text-xl'
+          dangerouslySetInnerHTML={{ __html: intro }}
+        ></p>
 
         <div className='last:mb-6'>
           {text.map(p =>
-            <p key={id()} className='first:my-3 last:mb-6 font-light text-xl'>{p}</p>
+            <p
+              key={id()}
+              className='first:my-3 last:mb-6 font-light text-xl'
+              dangerouslySetInnerHTML={{ __html: p }}
+            ></p>
           )}
         </div>
 
