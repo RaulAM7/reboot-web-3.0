@@ -16,14 +16,17 @@ export default function PageHeader ({ title, text, button1, button2, image1, ima
       <main>
         <div className="wrapper relative">
           {/* TEXT LEFT */}
-          <div className=' w-[90%] sm:w-96 md:w-[36rem] text-white py-16 md:py-10'>
-            <h1 className='text-6xl md:text-7xl font-extrabold leading-[65px]'>{title}</h1>
+          <div className='w-[90%] sm:w-96 md:w-[36rem] text-white py-16 md:py-10'>
+            <h1
+              className='text-6xl md:text-7xl font-extrabold leading-[65px]'
+              dangerouslySetInnerHTML={{ __html: title }}
+            ></h1>
             {text && text.map(p =>
               <h2
                 key={id()}
-                className='text-base md:text-xl mt-6 md:mr-14 font-normal text-justify'>
-                {p}
-              </h2>
+                className='text-base md:text-xl mt-6 md:mr-14 font-normal text-justify'
+                dangerouslySetInnerHTML={{ __html: p }}
+              ></h2>
             )}
 
             <div className='flex mt-6 space-between gap-5'>
@@ -47,15 +50,6 @@ export default function PageHeader ({ title, text, button1, button2, image1, ima
           </div>
         </div>
       </main>
-
-      {/* REBOOT.ACADEMY GIGANTE */}
-      <div className='
-        absolute block font-black z-50 noselect
-        left-[50%] -translate-x-1/2
-        text-[150px] md:text-[300px] lg:text-[380px]
-        top-[590px] md:top-[450px] lg:top-[410px] pointer-events-none'>
-        <span className='text-primary font-nueu-machina'>Reboot</span><span className='text-secondary font-nueu-machina'>.academy</span>
-      </div>
     </div>
   )
 }

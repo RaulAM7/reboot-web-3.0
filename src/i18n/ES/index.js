@@ -40,55 +40,55 @@ export const I18NESP = {
 
   landing: {
     welcome: 'Bienvenidos a',
-    title: 'Echa un vistazo a lo que podemos ofrecerte!',
-    academy: {
-      title: 'Reboot Academy',
-      titleImg: '/landing_images/academy_title.svg',
-      description: `Fórmate en las profesiones más demandadas del mundo y consigue tu primer empleo como Desarrollador/a Web Full-Stack,
-         Desarrollador de e-commerce o Experto en inteligencia artificial con el método Bootcamp de formación acelerada,
-         intensiva y práctica, sin necesidad de conocimientos previos.`,
-      subTitle: '¡Aprovecha el momento y reinicia tu carrera!',
-      moreInfo: ['Reserva tu plaza', 'Saber más'],
-      redirectButtons: ['talent', 'edTech'],
-      imgSrc: '/landing_images/landing_academy.svg'
-    },
-    talent: {
-      title: 'Reboot Talent',
-      titleImg: '/landing_images/reboot_talent_title.svg',
-      description: `Encuentra a los profesionales que necesitas añadir
-       a tu equipo para que tu empresa continúe creciendo
-      o cuenta con un equipo externo formado capaz de dar forma
-       y poner en marcha ese proyecto que quieres desarrollar.`,
-      subTitle: '¡Haz que tu proyecto despegue con fuerza!',
-      moreInfo: ['Inscribe tu proyecto', 'Saber más'],
-      redirectButtons: ['academy', 'edTech'],
-      imgSrc: '/landing_images/landing_talent.svg'
-    },
-    edTech: {
-      title: 'Reboot EdTech',
-      titleImg: '/landing_images/edTech_title.svg',
-      description: `Una herramienta con la que poder generar contenidos actualizados
-       para la enseñanza en diferentes formatos facilitando el aprendizaje.
-      Con la que además, podrás hacer seguimiento de todos tus alumnos y sobre todo,
-       ganar tiempo para ejercer la docencia con mayor calidad y trato humano.`,
-      subTitle: '¡Empieza ya mejorar tus contenidos!',
-      moreInfo: ['Saber más'],
-      redirectButtons: ['academy', 'talent'],
-      imgSrc: '/landing_images/edTech_landing.svg'
-    }
+    title: 'Echa un vistazo a lo que podemos ofrecerte!'
+    // academy: {
+    //   title: 'Reboot Academy',
+    //   titleImg: '/landing_images/academy_title.svg',
+    //   description: `Fórmate en las profesiones más demandadas del mundo y consigue tu primer empleo como Desarrollador/a Web Full-Stack,
+    //      Desarrollador de e-commerce o Experto en inteligencia artificial con el método Bootcamp de formación acelerada,
+    //      intensiva y práctica, sin necesidad de conocimientos previos.`,
+    //   subTitle: '¡Aprovecha el momento y reinicia tu carrera!',
+    //   moreInfo: ['Reserva tu plaza', 'Saber más'],
+    //   redirectButtons: ['talent', 'edTech'],
+    //   imgSrc: '/landing_images/landing_academy.svg'
+    // },
+    // talent: {
+    //   title: 'Reboot Talent',
+    //   titleImg: '/landing_images/reboot_talent_title.svg',
+    //   description: `Encuentra a los profesionales que necesitas añadir
+    //    a tu equipo para que tu empresa continúe creciendo
+    //   o cuenta con un equipo externo formado capaz de dar forma
+    //    y poner en marcha ese proyecto que quieres desarrollar.`,
+    //   subTitle: '¡Haz que tu proyecto despegue con fuerza!',
+    //   moreInfo: ['Inscribe tu proyecto', 'Saber más'],
+    //   redirectButtons: ['academy', 'edTech'],
+    //   imgSrc: '/landing_images/landing_talent.svg'
+    // },
+    // edTech: {
+    //   title: 'Reboot EdTech',
+    //   titleImg: '/landing_images/edTech_title.svg',
+    //   description: `Una herramienta con la que poder generar contenidos actualizados
+    //    para la enseñanza en diferentes formatos facilitando el aprendizaje.
+    //   Con la que además, podrás hacer seguimiento de todos tus alumnos y sobre todo,
+    //    ganar tiempo para ejercer la docencia con mayor calidad y trato humano.`,
+    //   subTitle: '¡Empieza ya mejorar tus contenidos!',
+    //   moreInfo: ['Saber más'],
+    //   redirectButtons: ['academy', 'talent'],
+    //   imgSrc: '/landing_images/edTech_landing.svg'
+    // }
   },
 
   home: {
     faq_key: 'pageHome',
     header: {
-      title: 'Impulsa tu carrera',
+      title: '<span style="color:#36E0D6;">Reprográmate</span> para el Éxito',
       text: [
-        'Aprende las tecnologías de la programación y conviértete en un perfil tecnológico de alta demanda.',
-        'Brindamos un entorno de formación en constante evolución. Nuestro currículum ha sido diseñado por ingeniería inversa, a partir de las habilidades, conocimientos y actitudes que el mercado laboral actual le pide a un/a profesional. Con nuestra metodología innovadora, nuestros estudiantes salen 100% preparados/as para insertarse en el mundo laboral.'
+        '<strong>Da un giro a tu carrera y conviértete en un profesional altamente demandado en el ámbito tecnológico</strong>',
+        'En Reboot Academy, proporcionamos un entorno de formación en constante evolución y al día con las tecnologías más demandadas. <strong>Nuestra metodología</strong>, diseñada mediante ingeniería inversa, <strong>se basa en las habilidades y conocimientos exigidos a los profesionales del sector</strong>, preparando a nuestros estudiantes para enfrentarse al mercado laboral actual.'
       ],
       button1: {
-        text: 'Solicita tu plaza',
-        url: '/applyForm'
+        text: 'Más información',
+        url: '/cursos'
       },
       // button2: 'Pide cita',
       image1: '/reboot1.jpeg',
@@ -96,7 +96,10 @@ export const I18NESP = {
     },
     subheader: {
       title: 'Descubre tu potencial',
-      text: 'Reboot Academy te brinda la oportunidad de impulsar tu carrera en el mundo tecnológico. Con profesionales experimentados/as y un enfoque práctico, te convertirás en un experto/a. ¡No esperes más, atrévete a dar el salto y transforma tu futuro!',
+      text: [
+        'Tienes la oportunidad de catapultar tu carrera en el sector tecnológico. <strong>Con un enfoque 100% práctico, puedes convertirte en un especialista del área que decidas estudiar</strong>.',
+        '¿Cuál te interesa?'
+      ],
       button: {
         text: 'Explorar Bootcamps',
         url: '/cursos'

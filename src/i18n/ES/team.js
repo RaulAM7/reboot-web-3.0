@@ -270,7 +270,7 @@ const team = {
     {
       name: 'Rut Sananes',
       position: 'Hiring Manager',
-      img: '/team/rut.jpg',
+      img: '/team/rut2.png',
       summary: 'Graduada en Administración y Dirección de Empresas y con varios másters relacionados al Marketing y Eventos, Rut tiene más de 10 años de experiencia en el sector y forma parte del equipo de Reboot Academy desde sus inicios.',
       info: [
         'Graduada en Administración y Dirección de Empresas y con varios másters relacionados al Marketing y Eventos, Rut tiene más de 10 años de experiencia en el sector y forma parte del equipo de Reboot Academy desde sus inicios.',
@@ -282,20 +282,24 @@ const team = {
           name: 'reboot'
         },
         {
-          logo: '/team/logos/rut-curcuma.jpg',
-          name: 'curcuma'
+          logo: '/team/logos/rut-taocatering.jpeg',
+          name: 'tao catering'
         },
         {
-          logo: '/team/logos/rut-universitybirmingham.jpg',
-          name: 'university college birmingham'
+          logo: '/team/logos/rut-animayo.jpeg',
+          name: 'animayo'
         },
         {
-          logo: '/team/logos/rut-laspalmas.jpg',
-          name: 'las palmas'
+          logo: '/team/logos/rut-silk.jpeg',
+          name: 'silk'
         },
         {
-          logo: '/team/logos/rut-brotheradschool.jpg',
-          name: 'brother ad school'
+          logo: '/team/logos/rut-isc.jpeg',
+          name: 'isc'
+        },
+        {
+          logo: '/team/logos/rut-aytolaspalmas.jpeg',
+          name: 'ayuntamiento las palmas'
         }
       ],
       tags: ['marketing & admissions'],
