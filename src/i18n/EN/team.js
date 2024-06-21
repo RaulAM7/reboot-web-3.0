@@ -148,7 +148,7 @@ const team = {
       name: 'Juan Antonio León',
       position: 'Tech Teacher / Developer',
       classes: 'Web Development',
-      img: '/team/juanantonio.jpg',
+      img: '/team/juanantonio2.jpg',
       summary:
         'After working in the electrical sector, he decided to take on a new challenge and redirect his career towards the world of programming. He is now a Full Stack developer, knowledgeable in technologies such as Node, MongoDB, MySQL, Vue, React, etc.',
       info: [
