@@ -28,7 +28,7 @@ export default function PageHiringPartners ({ heading, intro, logos, text, butto
           )}
         </div>
 
-        <Link href='/reboot-partners' >
+        <Link href='/contacto' >
           <Button text={button} />
         </Link>
       </div>

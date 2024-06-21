@@ -69,7 +69,10 @@ export default function TopHeader ({
               <p className={`${small ? 'text-2xl md:text-4xl' : 'text-6xl md:text-7xl'} leading-tight`}>{titleWhite}</p>
             </h1>
 
-            <h2 className='text-base md:text-xl mt-6 tracking-wide'>{desc}</h2>
+            <h2
+              className='text-base md:text-xl mt-6 tracking-wide'
+              dangerouslySetInnerHTML={{ __html: desc }}
+            ></h2>
 
             { buttonText &&
               <div className='flex mt-6 space-between'>

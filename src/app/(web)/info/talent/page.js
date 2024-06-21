@@ -32,15 +32,15 @@ export default function LandingTalent() {
       <div className='wrapper'>
         <div className='flex flex-col justify-start items-start py-8 gap-y-4'>
           <div className='flex flex-col md:flex-row md:justify-between md:w-full'>
-          <Image
+            <Image
               className='block ml-[-8px]'
-            src={landing.titleImg}
-            height='70'
-            alt='Reboot Academy Logo'
-            width='550'
+              src={landing.titleImg}
+              height='70'
+              alt='Reboot Academy Logo'
+              width='550'
             />
             <SelectLanguage />
-            </div>
+          </div>
           <p className="text-white text-2xl font-normal leading-30 text-left">
             {landing.description}
           </p>

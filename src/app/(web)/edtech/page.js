@@ -2,7 +2,7 @@
 
 // import { useState } from 'react'
 import TopHeader from '@/components/TopHeader'
-// import PageSubHeader from '@/sections/page_subheader.js'
+import EdTechSubHeader from '@/sections/edtech_subheader.js'
 import useLanguage from '@/hooks/useLanguage'
 
 export default function Edtech () {
@@ -14,9 +14,10 @@ export default function Edtech () {
     <>
       <TopHeader
         {...edtech.heading}
+        small
         // setVisible={setVisible}
       />
-      {/* <PageSubHeader {...edtech.subheader} /> */}
+      <EdTechSubHeader {...edtech.subheader} />
     </>
   )
 }
