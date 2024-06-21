@@ -21,7 +21,7 @@ const edtech = {
     summary: 'Our platform allows teachers to spend more time teaching. The AI will not only optimize your work, but also uses <strong>advanced algorithms to identify areas for improvement, personalize content, and provide study recommendations</strong> for each student.',
     button: {
       text: 'I want to know more',
-      url: '/contact'
+      url: '/contacto'
     },
     photos: ['edtech_sub.jpeg']
   },
@@ -33,7 +33,7 @@ const edtech = {
     ],
     button: {
       text: 'Become part of our network of collaborators',
-      url: '/contact'
+      url: '/contacto'
     }
   }
 }
