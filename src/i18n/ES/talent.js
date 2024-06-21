@@ -1,18 +1,17 @@
 const talent = {
   heading: {
-    titleBlue: 'Talent',
-    titleWhite: 'Haz que tu proyecto crezca',
+    titleBlue: 'Reboot Talent',
+    titleWhite: 'Refuerza tu empresa con el mayor talento tecnológico',
     desc: [
-      '¿Tienes un proyecto que quieres realizar pero no encuentras talento tecnológico?',
-      ' Reboot Talent te proporciona el equipo que necesitas. Tú gestionas el proyecto, nosotros ponemos el resto.'
+      'Si tienes un proyecto pero no tienes equipo, te proporcionamos los recursos humanos y técnicos que necesitas'
     ],
     imgSrc: '/partners_1.jpg'
   },
   subheader: {
-    title: 'Tenemos el <span style="color:#36E0D6;">talento</span> que tu empresa necesita',
+    title: 'Te conectamos a <span style="color:#36E0D6;">personas cualificadas</span> con garantía',
     text: [
-      'Proporcionamos <strong>programadores/as capacitados/as</strong>, altamente comprometidos/as y motivados/as, para empresas que desean desarrollar y diversificar sus equipos de trabajo. En <strong>Reboot Talent</strong> generamos talentos procedentes de nuestra escuela, donde ofrecemos un entorno de formación en constante evolución',
-      'Nuestro <strong>currículum</strong> se diseña por <strong>ingeniería inversa</strong>, es decir, partimos de las habilidades, conocimientos y actitudes que el mercado laboral actual le pide a un profesional del Desarrollo Web Full-Stack & Mobile. Con nuestra metodología innovadora, cada estudiante sale preparada/o para insertarse en el mundo laboral. Todas/os destacan por su actitud excepcional, lo que les permite avanzar rápidamente de posiciones junior a senior al comenzar su vida laboral'
+      'Reboot Talent pone a tu disposición los recursos técnicos necesarios para desarrolladar los proyectos de tu empresa con nuestro equipo de profesionales especialidad en Full-Stack & App Mobile, e-commerce, Data Science, UX/UI, Marketing, que se convierten en tu mejor recurso.',
+      '<strong>Cada programador contratado a través de Reboot Talent tiene el apoyo de un equipo experimentado que le brinda soporte</strong> y a su vez garantiza a tu empresa la mejor experiencia. <strong>Si la elección no fuera exitosa tenemos soluciones alternativas</strong>: probar con otro perfil o elegir nuestro servicio de consultoría.'
     ],
     button: {
       text: 'Cuéntanos tus necesidades',
@@ -33,90 +32,101 @@ const talent = {
     list: [
       {
         title: 'Equipo Multidisciplinar',
-        text: 'Especializado en desarrollo web y Mobile'
-      },
-      {
-        title: 'Soporte y Mentoría',
-        text: 'Te damos apoyo en cualquiera de tus necesidades'
+        text: 'Contamos con personas con habilidades que se ajustan a tus necesidades'
       },
       {
         title: 'Formación continua',
-        text: 'Formamos al equipo según tus necesidades'
+        text: 'Si carecen de algún conocimiento proporcionamos formación para que las adquieran'
+      },
+      {
+        title: 'Soporte y mentoría',
+        text: 'Brindamos apoyo a la persona contratada para garantizar su crecimiento profesional y por tanto, tu éxito'
       },
       {
         title: 'OnPremise o Remoto',
-        text: 'Si lo necesitas, ponemos el espacio y el equipamiento'
+        text: 'Proporcionamos espacio y equipamiento al equipo contratado si tu empresa no puede'
       },
       {
         title: 'Periodo de prueba',
-        text: 'Si en dos semanas no estás contento, buscamos otro perfil'
+        text: 'Comenzamos con 2 semanas de prueba para asegurar que el candidato sea el adecuado para tí, sino buscamos otro perfil'
       },
       {
         title: 'Facilidad de pago',
-        text: 'Mes a mes contra factura. Nosotros gestionamos el resto'
+        text: 'Nosotros gestionamos la contratación. Facturamos mensualmente, sin complicaciones'
       }
     ]
   },
   team: {
-    title: 'Nuestra <span style="color:#36E0D6;">experiencia</span> a tu disposición',
+    title: 'Nuestra <span style="color:#36E0D6;">experiencia</span>, tus resultados',
     text: [
-      'Contratar a personas recién graduadas de un bootcamp de programación web puede ser una excelente estrategia para empresas que buscan enriquecer sus equipos con talento nuevo y altamente motivado. Aunque estas personas quizás no cuenten con una extensa experiencia laboral en su currículum, su actitud excepcional y su capacidad de aprendizaje rápido pueden ser activos significativos para cualquier organización.',
-      'Nuestros/as estudiantes han demostrado que están dispuestos a invertir tiempo y esfuerzo en adquirir nuevas habilidades y conocimientos en el ámbito tecnológico. A lo largo del curso, desarrollan un portafolio que incluye 3 proyectos prácticos en colaboración con otros/as estudiantes, lo que promueve el trabajo en equipo. Al concluir el bootcamp, dominan tecnologías como HTML, CSS, JavaScript, MySQL, PHP, Node, Express, React JS y React Native, entre otras.'
+      '<strong>En Reboot cultivamos talento tecnológico</strong> a través de nuestra escuela Reboot Academy. Los estudiantes se sumergen en una experiencia de aprendizaje intensiva diseñada para prepararlos para los desafíos del mercado laboral. Al finalizar, dominan tecnologías como HTML, CSS, JavaScript, MySQL, PHP, Node, Express, React JS y React Native.',
+      'Contratar a recién graduados puede ser una estrategia eficaz para <strong>empresas que buscan talento nuevo y motivado</strong>. Aunque no tengan amplia experiencia laboral, <strong>su actitud y capacidad de aprendizaje rápido son valiosos activos</strong>.'
     ],
+    subTitle: 'Contrata a recién graduados de nuestros <span style="color:#36E0D6;">bootcamps</span>',
     list: [
       {
         logo: 'server-stack',
-        title: 'Desarrollo Web Full-Stack',
-        text: 'Nuestros desarrolladores y desarrolladoras tienen la capacitación para manejar todos los aspectos de tu proyecto, cubriendo tanto el front-end como el back-end. ¡Contáctanos y lleva tu sitio web al próximo nivel!'
+        title: 'Desarrollo Web Full-Stack'
+        // text: 'Nuestros desarrolladores y desarrolladoras tienen la capacitación para manejar todos los aspectos de tu proyecto, cubriendo tanto el front-end como el back-end. ¡Contáctanos y lleva tu sitio web al próximo nivel!'
       },
       {
         logo: 'mobile',
-        title: 'Desarrollo de Aplicaciones Móviles',
-        text: 'Nuestro equipo, compuesto por desarrolladoras y desarrolladores especializados, tiene la habilidad de transformar tu visión en aplicaciones móviles de alta calidad. ¡Estamos aquí para ayudarte a hacer realidad tu visión!'
+        title: 'Desarrollo de Aplicaciones Móviles'
+        // text: 'Nuestro equipo, compuesto por desarrolladoras y desarrolladores especializados, tiene la habilidad de transformar tu visión en aplicaciones móviles de alta calidad. ¡Estamos aquí para ayudarte a hacer realidad tu visión!'
       },
       {
         logo: 'swatch',
-        title: 'Diseño UX/UI',
-        text: '¿Quieres diseñar experiencias digitales extraordinarias? Nuestros expertos y expertas en UX/UI trabajan para asegurar que tu producto no solo sea intuitivo, sino también visualmente atractivo. ¡Transformamos tu idea en una experiencia de usuario memorable y envolvente!'
+        title: 'Diseño UX/UI'
+        // text: '¿Quieres diseñar experiencias digitales extraordinarias? Nuestros expertos y expertas en UX/UI trabajan para asegurar que tu producto no solo sea intuitivo, sino también visualmente atractivo. ¡Transformamos tu idea en una experiencia de usuario memorable y envolvente!'
+      },
+      {
+        logo: 'data-science',
+        title: 'Inteligencia Artifical y Data Science'
+      },
+      {
+        logo: 'ecommerce',
+        title: 'Ecommerce'
       }
     ]
   },
   hiring: {
-    title: '¿Cómo <span style="color:#36E0D6;">contratar</span> talento?',
+    title: '¿Cómo <span style="color:#36E0D6;">contratar</span>?',
     list: [
       {
-        title: 'Realiza tu solicitud a través de nuestra web o envíanos un email a talent@reboot.academy.'
+        title: 'Envía tu solicitud a través de nuestra web o por email a talent@reboot.academy'
       },
       {
-        title: 'Agendaremos una llamada para conocer cuáles son tus objetivos, necesidades, tecnologías utilizadas y cultura en tu equipo.'
+        title: 'Programaremos una llamada para conocer las necesidades de tu proyecto'
       },
       {
-        title: 'Organizaremos un Hiring Day donde tendrás la oportunidad de conocer a candidatos/as que se ajustan a las necesidades y exigencias de tu empresa.'
+        title: 'Organizaremos un encuentro para que conozcas los perfiles de varios candidatos'
       },
       {
-        title: 'Gestión administrativa para el contrato desde Reboot Academy.'
+        title: 'El equipo de Reboot Talent gestionará la administración del contrato'
       },
       {
-        title: 'Periodo de prueba de 2 semanas para asegurarnos que el programador o la programadora seleccionado/a es el/la adecuado/a.'
+        title: 'Periodo de prueba de 2 semanas para asegurar que la persona es la adecuada'
       },
       {
-        title: 'Si el el programador o la programadora no se ajusta al proyecto, te proporcionaremos otro perfil manteniendo el mismo contrato.'
+        title: 'Si el programador no se ajusta al proyecto, te proporcionamos otro perfil sin cambiar el contrato'
       }
-    ]
+    ],
+    button: 'Tengo interés en contratar'
   },
   consulting: {
-    title: '¿Quieres desarrollar un proyecto pero no tienes equipo de desarrollo?',
+    title: 'Reboot Talent <span style="color:#36E0D6;">Consulting</span>',
     text: [
-      '<strong>Reboot Talent Consulting es tu solución.</strong> Nos transformamos en una extensión de tu equipo. Somos un grupo de profesionales multidisciplinarios con capacidad para hacer realidad tu proyecto y ayudarte a maximizar el valor de tu empresa.',
-      'En Reboot Talent Consulting contamos con un equipo de profesionales altamente cualificados para hacer tu proyecto realidad. Te ofrecemos:'
+      '<strong>Somos tu consultora aliada: nos convertimos en una extensión de tu equipo y te proponemos soluciones completas llave en mano para tu proyecto</strong>',
+      '¿Qué proyecto tienes en mente? ¿Quieres subcontratar un departamento de desarrollo con <strong>profesionales senior</strong> que te lo hagan en un periodo de tiempo definido?',
+      '<strong>Te ofrecemos ser tu departamento de desarrollo</strong>, ajustarnos a tus necesidades y mantenerte informado en cada etapa del proceso. Nos encargamos de todo, desde la planificación hasta la ejecución, garantizando:'
     ],
     list: [
-      'Experiencia y conocimientos de tecnologías emergentes.',
+      'Experiencia y conocimientos de <strong>tecnologías emergentes</strong>.',
       'Enfoque personalizado según las necesidades de tu proyecto.',
-      'Calidad del trabajo, ofreciendo productos de alto nivel. ',
-      'Precios competitivos con paquete de servicios a medida. ',
-      'Comunicación clara y constante para que sepas en qué etapa del proceso está tu proyecto.'
-    ]
+      'Precios competitivos con <strong>paquetes de servicios a medida</strong>',
+      'Comunicación clara y constante, somos parte de tu empresa.'
+    ],
+    button: 'Me interesa para mi proyecto!'
   },
   testimonials: {
     title: '¿Qué dicen nuestros <span style="color:#36E0D6;">clientes</span>?',

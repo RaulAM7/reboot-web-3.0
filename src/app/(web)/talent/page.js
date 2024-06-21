@@ -17,7 +17,7 @@ export default function ContactForm () {
   const { logos } = I18N.hiringPartners
   return (
     <>
-      <TopHeader {...I18N.talent.heading} />
+      <TopHeader {...I18N.talent.heading} small />
       <TalentSubheader />
       <TalentAdvantages />
       <TalentTeam />

@@ -13,7 +13,8 @@ export default function TopHeader ({
   setVisible,
   imgSrc,
   imgSrcArr,
-  courseMode
+  courseMode,
+  small
 }) {
   const [loaded, setLoaded] = useState(false)
   const router = useRouter()
@@ -65,7 +66,7 @@ export default function TopHeader ({
           <div className='w-96 min-w-[400px] text-white grow mb-16'>
             <h1 className='text-6xl md:text-7xl font-extrabold leading-[65px]'>
               <span className='text-primary block mb-2'>{titleBlue}</span>
-              {titleWhite}
+              <p className={`${small ? 'text-2xl md:text-4xl' : 'text-6xl md:text-7xl'} leading-tight`}>{titleWhite}</p>
             </h1>
 
             <h2 className='text-base md:text-xl mt-6 tracking-wide'>{desc}</h2>

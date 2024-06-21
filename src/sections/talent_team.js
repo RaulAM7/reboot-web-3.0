@@ -8,7 +8,7 @@ import TalentCard from '@/components/TalentCard'
 
 export default function TalentTeam () {
   const { I18N } = useLanguage()
-  const { title, text, list } = I18N.talent.team
+  const { title, text, list, subTitle } = I18N.talent.team
 
   return (
     <>
@@ -28,7 +28,10 @@ export default function TalentTeam () {
               ></p>
             ))}
         </div>
-        <h2 className='my-12'></h2>
+        <h2
+          className='text-4xl md:text-5xl font-extrabold tracking-tight text-gray-900 my-6'
+          dangerouslySetInnerHTML={{ __html: subTitle }}
+        ></h2>
         <div className='grid grid-cols-1 lg:grid-cols-3 gap-x-4 gap-y-4 mb-12'>
           {list.map((l) => (
             <TalentCard

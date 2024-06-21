@@ -8,7 +8,7 @@ import HiringButton from '@/components/HiringButton'
 
 export default function TalentAdvantages () {
   const { I18N } = useLanguage()
-  const { title, list } = I18N.talent.hiring
+  const { title, list, button } = I18N.talent.hiring
 
   return (
     <>
@@ -21,7 +21,7 @@ export default function TalentAdvantages () {
         <h2 className='my-12'></h2>
         <CardList cards={list} />
         <div className='mb-10 flex justify-center'>
-          <HiringButton text={I18N.misc.moreinfo} />
+          <HiringButton text={ button } />
         </div>
       </div>
     </>
