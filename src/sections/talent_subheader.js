@@ -15,7 +15,7 @@ export default function TalentSubheader () {
         <div className="wrapper flex flex-col lg:flex-row lg:h-[800px]">
 
           {/* TEXT LEFT */}
-          <div className="py-6 pl-0 pr-4 z-50
+          <div className="py-6 pl-0 pr-4
           md:max-lg:mt-10
           lg:py-6 lg:flex-1  ">
             <div className="max-w-2xl lg:mx-0">
