@@ -274,7 +274,7 @@ const team = {
     {
       name: 'Rut Sananes',
       position: 'Hiring Manager',
-      img: '/team/rut2.jpg',
+      img: '/team/rut2.png',
       summary:
         'Graduated in Business Administration and Management with several master degrees related to Marketing and Events, Rut has over 10 years of experience in the sector and has been part of the Reboot Academy team since its inception.',
       info: [
