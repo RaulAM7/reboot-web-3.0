@@ -977,8 +977,8 @@ const team = {
       img: '/team/guayasen.jpeg',
       summary: 'His passion and dedication have allowed him to acquire solid skills in design and usability. His main focus is understanding user needs and translating them into functional and visually appealing interfaces.',
       info: [
-       'After making a complete career change, he joined the Reboot Academy team as a designer. His passion and dedication have allowed him to acquire solid skills in design and usability. His main focus is understanding user needs and translating them into functional and visually appealing interfaces.',
-       'Specialized in tools like Figma, he has experience in user research, wireframing, and prototyping. His goal is always to improve the end-user experience, ensuring that each project is attractive, effective, and innovative.'
+        'After making a complete career change, he joined the Reboot Academy team as a designer. His passion and dedication have allowed him to acquire solid skills in design and usability. His main focus is understanding user needs and translating them into functional and visually appealing interfaces.',
+        'Specialized in tools like Figma, he has experience in user research, wireframing, and prototyping. His goal is always to improve the end-user experience, ensuring that each project is attractive, effective, and innovative.'
       ],
       imgList: [
         {
@@ -986,7 +986,7 @@ const team = {
           name: 'reboot'
         }
       ],
-      tags: ['tech','design'],
+      tags: ['tech', 'design'],
       linkedinUrl: 'https://www.linkedin.com/in/guayas%C3%A9n-ojeda-d%C3%A9niz-a60560235/',
       courses: {
         'full-stack': true
