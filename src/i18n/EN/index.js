@@ -79,56 +79,62 @@ export const I18NENG = {
   home: {
     faq_key: 'pageHome',
     header: {
-      title: 'Boost your career',
+      title: '<span style="color:#36E0D6;">Reprogram Yourself</span> for Success',
       text: [
-        'Learn programming technologies and become a high-demand tech profile.',
-        'We provide a constantly evolving training environment. Our curriculum has been reverse-engineered from the skills, knowledge, and attitudes that the current job market demands from a professional. With our innovative methodology, our students are 100% prepared to enter the job market.'
+        '<strong>Turn your career around and become a highly sought-after professional in the tech field</strong>',
+        'At Reboot Academy, we provide a constantly evolving training environment up-to-date with the most in-demand technologies. <strong>Our methodology</strong>, designed through reverse engineering, <strong>is based on the skills and knowledge required by industry professionals</strong>, preparing our students to face the current job market.'
       ],
       button1: {
-        text: 'Apply for your spot',
-        url: '/applyForm'
+        text: 'More Information',
+        url: '/courses'
       },
+      // button2: 'Schedule an appointment',
       image1: '/reboot1.jpeg',
       image2: '/reboot2.jpeg'
     },
     subheader: {
-      title: 'Discover your potential',
-      text: 'Reboot Academy gives you the opportunity to boost your career in the tech world. With experienced professionals and a practical approach, you will become an expert. Don\'t wait any longer, dare to take the leap and transform your future!',
+      title: 'Discover Your Potential',
+      text: [
+        'You have the opportunity to catapult your career in the tech sector. <strong>With a 100% practical approach, you can become a specialist in the area you choose to study</strong>.',
+        'Which one interests you?'
+      ],
       button: {
         text: 'Explore Bootcamps',
-        url: '/cursos'
+        url: '/courses'
       },
-      photos: ['equipo.png']
+      photos: [
+        'team.png'
+      ]
     },
     bootcamps: {
       title: 'Our Bootcamps',
-      masInfo: 'More info',
+      masInfo: 'More Info',
       ediciones: 'Editions'
     },
     whyReboot: [
       {
-        title: 'Technology, design and business',
-        text: 'Become a multidisciplinary professional prepared to enter the job market with our holistic curriculum.'
+        title: '360º Training',
+        text: 'We train you as a multidisciplinary professional with a comprehensive program, enhancing your soft skills to complement your technical abilities.'
       },
       {
-        title: 'No prior knowledge',
-        text: 'You will complete a pre-course that will help you consolidate basic concepts before you dive into the bootcamp.'
+        title: 'No Prior Knowledge Required',
+        text: 'Start your training from scratch. We will send you a pre-course designed to consolidate the basic concepts, preparing you to start the course with confidence.'
       },
       {
-        title: '93% Employability',
-        text: '93% of our students have found a job. We provide support for each student until they secure employment.'
+        title: 'High Employability',
+        text: '93% of our students have secured employment after completing the bootcamp, thanks to our employability support program.'
       },
       {
-        title: 'Financing and Scholarships',
-        text: 'We offer monthly scholarships and special scholarships for women, and financing options. So that finances are not a barrier to achieving your dreams.'
+        title: 'Grants and Scholarships',
+        text: 'We want to ensure that finances are not a barrier to achieving your goals. We offer special grants and scholarships in each edition.'
       },
       {
         title: 'Reboot Community',
-        text: 'You will be part of an active community that supports each other, generates labor synergies, and attends masterclasses from experts to continue training!'
+        text: 'Join an active community where you can generate synergies, learn about new training opportunities, and access our network of contacts.'
       },
       {
         title: 'Project Portfolio',
-        text: 'You will create your project portfolio, which will accompany your CV as the best professional showcase when seeking employment.'
+        text: 'Develop a project portfolio that will complement your CV, serving as the best cover letter to get a job.'
       }
     ]
   },

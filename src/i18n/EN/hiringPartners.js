@@ -1,9 +1,8 @@
 const hiringPartners = {
   heading: 'Hiring Partners',
-  intro:
-    'We work in collaboration with our Hiring Partners to tailor our curriculum to their needs and provide our students the skills and knowledge necessary to succeed in their careers. Additionally, we offer support and guidance for professional growth.',
+  intro: 'We collaborate with our Hiring Partners to adjust our curriculum to their current needs and the most in-demand market requirements, <strong>providing our students with all the knowledge and guidance for their professional development</strong>.',
   text: [
-    "Our network of Hiring Partners is a sign of our commitment to our students' success. We focus on connect them with the best employers in the technology field and help them achieve their professional goals."
+    'Our network of contacts reflects our commitment to the success of our students. <strong>We connect talent with employers in the tech sector</strong>, helping both parties achieve their professional goals.'
   ],
   button: 'Join our network',
   logos: [

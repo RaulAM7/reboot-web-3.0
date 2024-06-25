@@ -654,27 +654,27 @@ const team = {
         'full-stack': true
       }
     },
-    // {
-    //   name: 'Adrián González',
-    //   position: 'Desarrollador',
-    //   img: '/team/adriangonzalez.jpg',
-    //   summary: 'Desarrollador web apasionado con una sólida formación en tecnologías Full Stack como Node.js, Vue y MongoDB. Desde pequeño, la tecnología ha sido algo más que un hobby, convirtiéndose en su profesión gracias al bootcamp especializado de Reboot Academy.',
-    //   info: [
-    //     'Desarrollador web apasionado con una sólida formación en tecnologías Full Stack como Node.js, Vue y MongoDB. Desde pequeño, la tecnología ha sido algo más que un hobby, convirtiéndose en su profesión gracias al bootcamp especializado de Reboot Academy.',
-    //     'Su dedicación y capacidad de adaptación le han permitido consolidarse como desarrollador web full stack, siempre en constante aprendizaje y listo para enfrentar nuevos desafíos.'
-    //   ],
-    //   imgList: [
-    //     {
-    //       logo: '/team/logos/all-reboot.png',
-    //       name: 'reboot'
-    //     }
-    //   ],
-    //   tags: ['tech'],
-    //   linkedinUrl: 'https://www.linkedin.com/in/adrglez/',
-    //   courses: {
-    //     'full-stack': true
-    //   }
-    // }
+    {
+      name: 'Adrián González',
+      position: 'Desarrollador',
+      img: '/team/adriangonzalez.jpeg',
+      summary: 'Desarrollador web apasionado con una sólida formación en tecnologías Full Stack como Node.js, Vue y MongoDB. Desde pequeño, la tecnología ha sido algo más que un hobby, convirtiéndose en su profesión gracias al bootcamp especializado de Reboot Academy.',
+      info: [
+        'Desarrollador web apasionado con una sólida formación en tecnologías Full Stack como Node.js, Vue y MongoDB. Desde pequeño, la tecnología ha sido algo más que un hobby, convirtiéndose en su profesión gracias al bootcamp especializado de Reboot Academy.',
+        'Su dedicación y capacidad de adaptación le han permitido consolidarse como desarrollador web full stack, siempre en constante aprendizaje y listo para enfrentar nuevos desafíos.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/adrglez/',
+      courses: {
+        'full-stack': true
+      }
+    },
     {
       name: 'Adrián Salvador',
       position: 'Desarrollador',
@@ -696,27 +696,27 @@ const team = {
         'full-stack': true
       }
     },
-    // {
-    //   name: 'Adrián Suárez',
-    //   position: 'Desarrollador',
-    //   img: '/team/adriansuarez.jpg',
-    //   summary: 'Como ingeniero naval de formación, siempre ha tenido un gran interés en la programación, una disciplina que exploró durante su carrera universitaria. Decidió dar un giro y enfocarse en el desarrollo de aplicaciones web, integrando así sus conocimientos técnicos con su pasión por la tecnología.',
-    //   info: [
-    //     'Como ingeniero naval de formación, siempre ha tenido un gran interés en la programación, una disciplina que exploró durante su carrera universitaria. Decidió dar un giro y enfocarse en el desarrollo de aplicaciones web, integrando así sus conocimientos técnicos con su pasión por la tecnología.',
-    //     'Siempre ha estado ligado a la docencia, acumulando una valiosa experiencia en este campo. Esta combinación de habilidades pedagógicas y técnicas lo convierte en una persona apasionada por su profesión y con un profundo interés en enseñar y ayudar a otros a alcanzar sus metas.'
-    //   ],
-    //   imgList: [
-    //     {
-    //       logo: '/team/logos/all-reboot.png',
-    //       name: 'reboot'
-    //     }
-    //   ],
-    //   tags: ['tech'],
-    //   linkedinUrl: 'https://www.linkedin.com/in/adrian-su%C3%A1rez-monz%C3%B3n',
-    //   courses: {
-    //     'full-stack': true
-    //   }
-    // }
+    {
+      name: 'Adrián Suárez',
+      position: 'Desarrollador',
+      img: '/team/adriansuarez.jpeg',
+      summary: 'Como ingeniero naval de formación, siempre ha tenido un gran interés en la programación, una disciplina que exploró durante su carrera universitaria. Decidió dar un giro y enfocarse en el desarrollo de aplicaciones web, integrando así sus conocimientos técnicos con su pasión por la tecnología.',
+      info: [
+        'Como ingeniero naval de formación, siempre ha tenido un gran interés en la programación, una disciplina que exploró durante su carrera universitaria. Decidió dar un giro y enfocarse en el desarrollo de aplicaciones web, integrando así sus conocimientos técnicos con su pasión por la tecnología.',
+        'Siempre ha estado ligado a la docencia, acumulando una valiosa experiencia en este campo. Esta combinación de habilidades pedagógicas y técnicas lo convierte en una persona apasionada por su profesión y con un profundo interés en enseñar y ayudar a otros a alcanzar sus metas.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/adrian-su%C3%A1rez-monz%C3%B3n',
+      courses: {
+        'full-stack': true
+      }
+    },
     {
       name: 'Alberto Rodríguez',
       position: 'Desarrollador',
@@ -877,27 +877,27 @@ const team = {
         'full-stack': true
       }
     },
-    // {
-    //   name: 'Guayasén Ojeda',
-    //   position: 'Diseñador UX/UI',
-    //   img: '/team/guayasen.jpg',
-    //   summary: 'Su pasión y dedicación le han permitido adquirir habilidades sólidas en diseño y usabilidad. Su enfoque principal es entender las necesidades del usuario y traducirlas en interfaces funcionales y visualmente atractivas.',
-    //   info: [
-    //     'Tras darle un giro completo a su carrera profesional, acabó entrando en el equipo de Reboot Academy como diseñador. Su pasión y dedicación le han permitido adquirir habilidades sólidas en diseño y usabilidad. Su enfoque principal es entender las necesidades del usuario y traducirlas en interfaces funcionales y visualmente atractivas.',
-    //     'Especializado en herramientas como Figma, tiene experiencia en investigación de usuarios, wireframing y prototipado. Su objetivo es siempre mejorar la experiencia del usuario final, asegurando que cada proyecto sea atractivo, eficaz e innovador.'
-    //   ],
-    //   imgList: [
-    //     {
-    //       logo: '/team/logos/all-reboot.png',
-    //       name: 'reboot'
-    //     }
-    //   ],
-    //   tags: ['tech','design'],
-    //   linkedinUrl: 'https://www.linkedin.com/in/guayas%C3%A9n-ojeda-d%C3%A9niz-a60560235/',
-    //   courses: {
-    //     'full-stack': true
-    //   }
-    // }
+    {
+      name: 'Guayasén Ojeda',
+      position: 'Diseñador UX/UI',
+      img: '/team/guayasen.jpeg',
+      summary: 'Su pasión y dedicación le han permitido adquirir habilidades sólidas en diseño y usabilidad. Su enfoque principal es entender las necesidades del usuario y traducirlas en interfaces funcionales y visualmente atractivas.',
+      info: [
+        'Tras darle un giro completo a su carrera profesional, acabó entrando en el equipo de Reboot Academy como diseñador. Su pasión y dedicación le han permitido adquirir habilidades sólidas en diseño y usabilidad. Su enfoque principal es entender las necesidades del usuario y traducirlas en interfaces funcionales y visualmente atractivas.',
+        'Especializado en herramientas como Figma, tiene experiencia en investigación de usuarios, wireframing y prototipado. Su objetivo es siempre mejorar la experiencia del usuario final, asegurando que cada proyecto sea atractivo, eficaz e innovador.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech', 'design'],
+      linkedinUrl: 'https://www.linkedin.com/in/guayas%C3%A9n-ojeda-d%C3%A9niz-a60560235/',
+      courses: {
+        'full-stack': true
+      }
+    },
     {
       name: 'Marina Santana',
       position: 'Jefa de Admisiones, Ventas y Marketing',
@@ -969,28 +969,28 @@ const team = {
       courses: {
         'full-stack': true
       }
+    },
+    {
+      name: 'Theshia Ramírez',
+      position: 'Diseñadora UX/UI',
+      img: '/team/theshia.png',
+      summary: 'Diseñadora gráfica especializada en interactividad y programadora full-stack, con enfoque en creatividad y aprendizaje continuo, fortaleciendo habilidades en diseño gráfico y desarrollo web.',
+      info: [
+        'Diseñadora gráfica especializada en interactividad y programadora full-stack, con enfoque en creatividad y aprendizaje continuo, fortaleciendo habilidades en diseño gráfico y desarrollo web.',
+        'Apasionada por la programación y el arte, siempre busca explorar nuevas tecnologías y metodologías de diseño, adaptándose a las últimas tendencias del sector con enfoque proactivo y autodidacta.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech', 'design'],
+      linkedinUrl: 'https://www.linkedin.com/in/theshia-rl/',
+      courses: {
+        'full-stack': true
+      }
     }
-    // {
-    //   name: 'Theshia Ramírez',
-    //   position: 'Diseñadora UX/UI',
-    //   img: '/team/theshia.jpg',
-    //   summary: 'Diseñadora gráfica especializada en interactividad y programadora full-stack, con enfoque en creatividad y aprendizaje continuo, fortaleciendo habilidades en diseño gráfico y desarrollo web.',
-    //   info: [
-    //     'Diseñadora gráfica especializada en interactividad y programadora full-stack, con enfoque en creatividad y aprendizaje continuo, fortaleciendo habilidades en diseño gráfico y desarrollo web.',
-    //     'Apasionada por la programación y el arte, siempre busca explorar nuevas tecnologías y metodologías de diseño, adaptándose a las últimas tendencias del sector con enfoque proactivo y autodidacta.'
-    //   ],
-    //   imgList: [
-    //     {
-    //       logo: '/team/logos/all-reboot.png',
-    //       name: 'reboot'
-    //     }
-    //   ],
-    //   tags: ['tech','design'],
-    //   linkedinUrl: 'https://www.linkedin.com/in/theshia-rl/',
-    //   courses: {
-    //     'full-stack': true
-    //   }
-    // },
     // {
     //   name: 'Bentagai Umpiérrez',
     //   position: 'Profesor de Diseño UX/UI',
