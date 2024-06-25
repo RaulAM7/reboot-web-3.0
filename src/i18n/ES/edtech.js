@@ -4,8 +4,8 @@ const edtech = {
     titleWhite: 'Revolucionando la educación con IA',
     desc:
       'En el dinámico mundo de la educación, la evolución es esencial. Tras años perfeccionando el contenido de nuestros bootcamps, <strong>hemos identificado una necesidad crítica</strong>: integrar tecnología avanzada para optimizar el proceso educativo.',
-    imgSrc: '/edtech3.jpg'
-    // buttonText: 'Quiero saber más'
+    imgSrc: '/edtech3.jpg',
+    buttonText: 'Quiero saber más'
   },
   subheader: {
     title: 'En pocas palabras: ¿Qué ofrece <span style="color:#36E0D6;">Reboot Ed-Tech</span>?',
