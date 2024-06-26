@@ -24,9 +24,10 @@ const asesorDigital = {
     url: 'https://www.acelerapyme.gob.es/kit-consulting'
   },
   services: {
-    title: 'Soluciones digitales',
+    title: 'Servicios',
     includes: 'Incluye',
-    more: '+ Información',
+    moreInfo: '+ Información',
+    textButton: 'Solicitar Información',
     segmentHeader: 'Segmentos',
     segmentTitle: '¿<span style="color:#36E0D6;">Quién</span> puede beneficiarse?',
     segmentText: [
@@ -53,28 +54,15 @@ const asesorDigital = {
     ],
     services: [
       {
-        title: 'Sitio Web y presencia digital',
-        category: 'Sitio Web y Presencia básica en Internet',
-        price: 'Hasta 2000 €',
-        segments: [
-          {
-            title: 'Segmento I | 10 < 50 empleados',
-            price: 'Límite de financiación hasta 2.000€'
-          },
-          {
-            title: 'Segmento II | 3 < 10 empleados',
-            price: 'Límite de financiación hasta 2.000€'
-          },
-          {
-            title: 'Segmento III | 0 < 3 empleados',
-            price: 'Límite de financiación hasta 2.000€'
-          }
-        ],
-        duration: 'Durante un plazo de 12 meses desde el comienzo de la implantación.',
+        title: 'Servicio de Asesoramiento "360" en Tranformación Digital',
+        typeTitle: 'Tipología de asesoramiento',
+        type: 'Básico',
+        priceTitle: 'Precio',
+        price: '6000 €',
+        duration: 'Durante un plazo de 3 meses desde la validación del acuerdo.',
         description:
-          'Expande la presencia de tu empresa en Internet a través de una web a tu medida.',
-        including:
-          'Dominio, Hosting, Diseño de la página web, Web responsive, Accesibilidad, Posicionamiento básico en internet (SEO), Autogestionable, Multidioma',
+          'Identifica las áreas de mejora y optimización en los procesos empresariales actuales de tu pyme. En lugar de un proceso empresarial, este servicio de asesoramiento puede orientarse a la optimización de alguno de los procesos de producción o fabricación.',
+        activitiesTitle: 'Actividades',
         more: [
           {
             heading: 'Dominio',

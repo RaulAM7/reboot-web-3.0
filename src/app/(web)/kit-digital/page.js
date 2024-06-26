@@ -17,8 +17,8 @@ export default function KitDigital() {
       <KitDigitalLogos url={info.services.logos.logoImg} />
       <KitDigitalSubHeader {...info.introduction} />
       <KitDigitalSegments {...info.services} />
-      <KitDigitalServices />
-      <KitDigitalLogos />
+      <KitDigitalServices {...info.services} />
+      <KitDigitalLogos url={info.services.logos.logoImg} />
       <KitDigitalFAQ />
     </>
   )
