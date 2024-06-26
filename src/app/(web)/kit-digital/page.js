@@ -1,8 +1,6 @@
 /* eslint-disable space-before-function-paren */
 'use client'
 
-// import { I18N } from '@/i18n'
-
 import TopHeader from '@/components/TopHeader'
 import KitDigitalSubHeader from '@/sections/kit_digital_subheader'
 import KitDigitalServices from '@/sections/kit_digital_services'
@@ -12,13 +10,13 @@ import KitDigitalSegments from '@/sections/kit_digital_segments'
 import useLanguage from '@/hooks/useLanguage'
 export default function KitDigital() {
   const { I18N } = useLanguage()
-
+  const info = I18N.kitDigital
   return (
     <>
-      <TopHeader {...I18N.kitDigital.heading} />
-      <KitDigitalLogos />
-      <KitDigitalSubHeader />
-      <KitDigitalSegments />
+      <TopHeader {...info.heading} />
+      <KitDigitalLogos url={info.services.logos.logoImg} />
+      <KitDigitalSubHeader {...info.introduction} />
+      <KitDigitalSegments {...info.services} />
       <KitDigitalServices />
       <KitDigitalLogos />
       <KitDigitalFAQ />

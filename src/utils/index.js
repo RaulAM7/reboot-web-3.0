@@ -27,7 +27,7 @@ export function shuffle () {
 
 export function checkPage (current) {
   const learnOptions = ['learn', 'cursos']
-  const talentOptions = ['talent', 'kit-digital']
+  const talentOptions = ['talent', 'kit-digital', 'asesor-digital']
   const edtechOptions = ['edtech']
 
   if (typeof window !== 'undefined') {

@@ -10,6 +10,7 @@ const kitDigital = {
     ]
   },
   introduction: {
+    title: '¿Qué es el Kit Digital?',
     titleBlue: 'Digitaliza',
     titleWhite: 'tu empresa',
     imgSrc: '/kit_digital_subheader.png',
@@ -20,12 +21,14 @@ const kitDigital = {
       'El programa está dotado con un presupuesto de 3.067 millones de euros, financiado por la Unión Europea a través de los fondos <b>NextGenerationEU</b>, en el marco del Plan de Recuperación, Transformación y Resiliencia, la agenda España Digital 2025 y el Plan de Digitalización de Pymes 2021-2025, y tiene el objetivo de digitalizar a pymes y autónomos de todos los sectores productivos en todo el territorio nacional durante los próximos tres años.'
     ],
     bases: true,
-    textButton: 'Consultar Bases'
+    textButton: 'Consultar Bases',
+    url: 'https://www.acelerapyme.gob.es/kit-digital'
   },
   services: {
     title: 'Soluciones digitales',
     includes: 'Incluye',
     more: '+ Información',
+    segmentHeader: 'Segmentos',
     segmentTitle: '¿<span style="color:#36E0D6;">Quién</span> puede beneficiarse?',
     segmentText: ['Si cumples con las condiciones establecidas en las bases de la convocatoria de la ayuda del Kit Digital, podrás disponer de un bono digital que te permitirá acceder a las soluciones de digitalización.', 'Las soluciones digitales que proporciona el Kit Digital están orientadas a las necesidades de las pequeñas empresas, microempresas y trabajadores autónomos (pertenecientes al Segmento III), que pertenezcan a cualquier sector o tipología de negocio.', 'El importe máximo dependerá del tamaño de tu empresa.'],
     information: 'Solicitar información',

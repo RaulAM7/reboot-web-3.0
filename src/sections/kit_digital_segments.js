@@ -1,18 +1,13 @@
 'use client'
 
 import { v4 as id } from 'uuid'
-// import { I18N } from '@/i18n'
-import useLanguage from '@/hooks/useLanguage'
 import Heading from '@/components/Heading.js'
 import TalentCard from '@/components/TalentCard'
 
-export default function KitDigitalSegments () {
-  const { I18N } = useLanguage()
-  const { segments, segmentTitle, segmentText } = I18N.kitDigital.services
-
+export default function KitDigitalSegments ({ segments, segmentHeader, segmentTitle, segmentText }) {
   return (
     <>
-      <Heading text="Segmentos" className="my-12" />
+      <Heading text={segmentHeader} className="my-12" />
       <div className="wrapper">
         <h1
           className="text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6"

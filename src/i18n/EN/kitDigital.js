@@ -10,6 +10,7 @@ const kitDigital = {
     ]
   },
   introduction: {
+    title: 'What is the Digital Kit?',
     titleBlue: 'Digitalize',
     titleWhite: 'your business',
     imgSrc: '/kit_digital_subheader.png',
@@ -20,12 +21,14 @@ const kitDigital = {
       'The program is endowed with a budget of 3.067 billion euros, financed by the European Union through the <b>NextGenerationEU</b> funds, within the framework of the Recovery, Transformation and Resilience Plan, the Spain Digital 2025 agenda, and the Digitalization Plan for SMEs 2021-2025, and aims to digitalize SMEs and the self-employed across all productive sectors nationwide over the next three years.'
     ],
     bases: true,
-    textButton: 'Check Bases'
+    textButton: 'Check Bases',
+    url: 'https://www.acelerapyme.gob.es/kit-digital'
   },
   services: {
     title: 'Digital solutions',
     includes: 'Includes',
     more: '+ Information',
+    segmentHeader: 'Segments',
     segmentTitle: '<span style="color:#36E0D6;">Who</span> can benefit?',
     segmentText: [
       'If you meet the conditions set out in the call for aid from the Digital Kit, you will be able to have a digital voucher that allows you to access digitalization solutions.',

@@ -1,19 +1,13 @@
 import { v4 as id } from 'uuid'
-// import HorizontalCard from '@/components/HorizontalCard'
 
-// import { I18N } from '@/i18n'
-import useLanguage from '@/hooks/useLanguage'
 import Button from '@/components/Button'
 import Heading from '@/components/Heading'
 
-export default function KitDigitalSubHeader () {
-  const { I18N } = useLanguage()
-  const { text, imgSrc, titleBlue, titleWhite } = I18N.kitDigital.introduction
-
+export default function KitDigitalSubHeader ({ title, text, imgSrc, titleBlue, titleWhite, textButton, url }) {
   return (
     <>
       <div className="bg-white w-full">
-        <Heading text={'¿Qué es el Kit Digital?'} />
+        <Heading text={title} />
 
         <div className="wrapper flex flex-col lg:flex-row lg:h-[900px]">
           {/* TEXT LEFT */}
@@ -38,7 +32,7 @@ export default function KitDigitalSubHeader () {
               </div>
               <div className="mt-8">
                 <div className="mt-4 sm:mt-0">
-                  <Button text={I18N.misc.consultBase} secondary={true} handleClick={() => { window.open('https://www.acelerapyme.gob.es/kit-digital', '_blank') }}/>
+                  <Button text={textButton} secondary={true} handleClick={() => { window.open(url, '_blank') }}/>
                 </div>
               </div>
             </div>

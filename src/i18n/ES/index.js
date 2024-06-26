@@ -6,6 +6,7 @@ import faqs from './faqs'
 import hiringPartners from './hiringPartners'
 import talent from './talent'
 import kitDigital from './kitDigital'
+import asesorDigital from './asesorDigital'
 import edtech from './edtech'
 import misc from './misc'
 
@@ -18,6 +19,7 @@ export const I18NESP = {
   hiringPartners,
   talent,
   kitDigital,
+  asesorDigital,
   edtech,
   misc,
 
@@ -27,7 +29,8 @@ export const I18NESP = {
     ],
     talent: [
       { name: 'Talent', href: '/talent', current: false },
-      { name: 'Kit Digital', href: '/kit-digital', current: false }
+      { name: 'Kit Digital', href: '/kit-digital', current: false },
+      { name: 'Asesor Digital', href: '/asesor-digital', current: false }
     ],
     edtech: [
       { name: 'Edtech', href: '/edtech', current: false }
