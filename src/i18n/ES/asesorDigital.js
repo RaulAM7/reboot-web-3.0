@@ -14,7 +14,7 @@ const asesorDigital = {
     titleWhite: 'personalizado',
     imgSrc: '/kit_digital_subheader.png',
     text: [
-      'Reboot Academy puede ayudarte a modernizar tu empresa gracias al programa <strong>KIT CONSULTING</strong>.',
+      'Como <strong>asesor digital</strong>, Reboot Academy puede ayudarte a modernizar tu empresa gracias al programa <strong>KIT CONSULTING</strong>.',
       'Se trata de un <strong>Bono de Asesoramiento Digital</strong> dotado de una cuantía que deberás emplear en la contratación de los <strong>servicios de asesoramiento</strong>.',
       'El Kit Consulting es una iniciativa del Gobierno de España gestionada por <b><a href="https://www.red.es/es" style="text-decoration: underline" target="_blank">Red.es</a></b> que tiene como objetivo ayudar a las pequeñas y medianas empresas a dar el salto a la transformación digital.',
       'El programa está dotado con un presupuesto de 300 millones de euros,  financiado por el Plan de Recuperación, Transformación y Resiliencia de España a través de los fondos "Next Generation EU". El objetivo de este programa es que las pymes de <strong>entre 10 y 250 empleados</strong> den un paso más en el camino de su digitalización a través de servicios de asesoramiento.'
@@ -29,22 +29,25 @@ const asesorDigital = {
     more: '+ Información',
     segmentHeader: 'Segmentos',
     segmentTitle: '¿<span style="color:#36E0D6;">Quién</span> puede beneficiarse?',
-    segmentText: ['Si cumples con las condiciones establecidas en las bases de la convocatoria de la ayuda del Kit Consulting, podrás disponer de un bono de asesoramiento digital.', 'Las soluciones digitales que proporciona el Kit Digital están orientadas a las necesidades de las pequeñas empresas, microempresas y trabajadores autónomos (pertenecientes al Segmento III), que pertenezcan a cualquier sector o tipología de negocio.', 'El importe máximo dependerá del tamaño de tu empresa.'],
+    segmentText: [
+      'Si cumples con las condiciones establecidas en las bases de la convocatoria de la ayuda del Kit Consulting, podrás disponer de un bono de asesoramiento digital.',
+      'El importe máximo dependerá del tamaño de tu empresa:'
+    ],
     information: 'Solicitar información',
     segments: [
       {
-        title: 'Segmento I | 10 < 50 empleados',
-        price: '12.000€',
+        title: 'Segmento A | 10 < 50 empleados',
+        price: 'Financiación hasta 12.000€',
         logo: 'server-stack'
       },
       {
-        title: 'Segmento II | 50 < 100 empleados',
-        price: '18.000€',
+        title: 'Segmento B | 50 < 100 empleados',
+        price: 'Financiación hasta 18.000€',
         logo: 'globe-alt'
       },
       {
-        title: 'Segmento III | 100 < 200 empleados',
-        price: '24.000€',
+        title: 'Segmento C | 100 < 200 empleados',
+        price: 'Financiación hasta 24.000€',
         logo: 'rocket-launch'
       }
     ],
