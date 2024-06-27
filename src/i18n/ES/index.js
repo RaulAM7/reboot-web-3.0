@@ -28,9 +28,9 @@ export const I18NESP = {
       { name: 'Bootcamps', href: '/cursos', current: true }
     ],
     talent: [
-      { name: 'Talent', href: '/talent', current: false },
-      { name: 'Kit Digital', href: '/kit-digital', current: false },
-      { name: 'Asesor Digital', href: '/asesor-digital', current: false }
+      { name: 'Talent', href: '/talent', current: false }
+      // { name: 'Kit Digital', href: '/kit-digital', current: false },
+      // { name: 'Kit Consulting', href: '/asesor-digital', current: false }
     ],
     edtech: [
       { name: 'Edtech', href: '/edtech', current: false }
