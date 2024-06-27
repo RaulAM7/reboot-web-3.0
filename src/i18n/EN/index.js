@@ -28,9 +28,9 @@ export const I18NENG = {
       { name: 'Bootcamps', href: '/cursos', current: true }
     ],
     talent: [
-      { name: 'Talent', href: '/talent', current: false },
-      { name: 'Digital Kit', href: '/kit-digital', current: false },
-      { name: 'Digital Advisor', href: '/asesor-digital', current: false }
+      { name: 'Talent', href: '/talent', current: false }
+      // { name: 'Digital Kit', href: '/kit-digital', current: false },
+      // { name: 'Consulting Kit', href: '/asesor-digital', current: false }
     ],
     edtech: [
       { name: 'Edtech', href: '/edtech', current: false }
