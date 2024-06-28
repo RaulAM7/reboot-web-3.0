@@ -1,38 +1,37 @@
 const bootcamp = {
-  title: 'Próximamente 2024',
+  title: 'Desarrollo web full-stack',
   editions: [
-    { title: 2024 }
-    // {
-    //   title: '',
-    //   start: ' ',
-    //   end: '',
-    //   activeKey: ,
-    //   stageKey: ,
-    //   stageSyllabus: ,
-    // },
+    {
+      title: 'Septiembre 2024',
+      start: '16 Septiembre 2024',
+      end: '18 Diciembre 2024',
+      activeKey: 69,
+      stageKey: 370,
+      stageSyllabus: 371
+    }
   ],
   imgSrc: '/page_header1.jpeg',
-  url: 'soon', // la redirección está hecha realmente a '/contacto' en el botón 'Más Info'
+  url: 'wise', // la redirección está hecha realmente a '/contacto' en el botón 'Más Info'
   faq_key: 'pageBootcamps',
-  mode: 'Online / Presencial / Híbrido',
-  duration: 'duración a concretar',
-  // hours: 'L a J - 18h a 21h',
+  mode: 'Full-time / Presencial',
+  duration: '480 horas',
+  hours: 'L a J 9h00 a 17h00 - V de 9h00 a 13h00',
   description: 'Este 2024 viene cargado de bootcamps que te enseñarán a programar desde 0 con las tecnologías más demandadas del sector. Aunque aún estamos ultimando los detalles de nuestros bootcamps para el 2024, queremos que seas el/la primero/a en enterarte. Mantente informado/a sobre las últimas novedades y asegúrate de no perderte esta emocionante oportunidad.',
   gratis: true,
-  skills: ['Tecnología', 'Desempleados', 'Empleados']
-  /* info: {
+  skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'ExpressJS', 'React'],
+  info: {
     detalles: {
       items: [
         {
-          text: 'Streaming (Clases en directo)',
+          text: 'Presencial',
           icon: 'map-pin'
         },
         {
-          text: '6 meses',
+          text: '3 meses',
           icon: 'calendar'
         },
         {
-          text: 'Lunes a jueves: 18:00-21:00 (GMT)',
+          text: 'Lunes a jueves: 9:00-17:00 / Viernes: 9:00 - 13:00 (GMT)',
           icon: 'clock'
         },
         {
@@ -44,15 +43,15 @@ const bootcamp = {
           icon: 'power-icon'
         },
         {
-          text: 'Tech 70% + Diseño 20% + Negocio 10%',
-          icon: 'academic-cap'
-        },
-        {
-          text: 'Portfolio: 3 proyectos',
+          text: 'Desarrollo web',
           icon: 'computer-desktop'
         },
         {
-          text: '6.800€',
+          text: 'Plazas limitadas',
+          icon: 'information-circle'
+        },
+        {
+          text: 'Gratuito. 100% Financiado',
           icon: 'currency-euro'
         }
       ]
@@ -146,12 +145,11 @@ const bootcamp = {
             'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica. Estos son algunos de los puestos de trabajo que han conseguido estudiantes del Bootcamp:',
             `
                   <ul>
-                    <li>Desarrollador/a Web (FrontEnd, BackEnd, Full-Stack)</li>
-                    <li>Ingeniero/a de Software </li>
-                    <li>Desarrollador/a de Apps Móviles</li>
+                    <li>Desarrolladora Web (FrontEnd, BackEnd, Full-Stack)</li>
+                    <li>Ingeniera de Software </li>
+                    <li>Desarrolladora de Apps Móviles</li>
                     <li>Analista de Software</li>
                     <li>Quality Assurance</li>
-                    <li>Diseñador/a UX / UI</li>
                   </ul>`]
         }
       ]
@@ -183,21 +181,8 @@ const bootcamp = {
           text: 'Prepárate para iniciar un crecimiento profesional y personal que no tiene fin. Bienvenido a una experiencia transformadora. ¡Comenzamos!'
         }
       ]
-    },
-    financiacion: {
-      photo: '/course-financiacion.png',
-      isa: {
-        title: 'ISA BCAS',
-        subtitle: 'Estudia ahora y paga después',
-        text: 'Accede a la formación del Bootcamp con Reboot Academy y no pagues nada hasta que encuentres trabajo. Bcas asume el coste total del Bootcamp, únicamente tendrás que abonar el importe de la reserva. Hasta que no trabajes no pagarás nada.'
-      },
-      becas: {
-        title: 'Becas',
-        text: 'Nuestras becas son limitadas, nuestro equipo de admisiones valorará tu candidatura.',
-        discount: 'Women in Tech: -2000€ | Oferta especial Agosto: -2600€ | Septiembre: -1000€'
-      }
     }
-  } */
+  }
 }
 
 export default bootcamp

@@ -108,6 +108,34 @@ const team = {
       }
     },
     {
+      name: 'Nisa Santana',
+      position: 'HR and Administration Manager',
+      img: '/team/nisa2.jpg',
+      info: [
+        'A passionate and proactive professional with experience in the implementation and supervision of HR policies and procedures. A self-taught individual, always open to learning and training to improve skills and knowledge.',
+        'Excellent communication skills and resilience, which allow facing challenges with a positive attitude and finding effective solutions to problems. Possesses a natural talent for administrative management and problem-solving, ensuring processes run efficiently and orderly.',
+        'Her experience in labor relations management has taught her the importance of creating a harmonious and productive work environment. She firmly believes in equality in the workplace and actively works to promote it in all her interactions and decisions.',
+        'Additionally, she has solid knowledge in billing and accounting, which enables her to handle financial aspects with precision and efficiency. Enjoys teamwork and values collaboration as an essential tool to achieve common goals.',
+        'Her comprehensive approach and ability to coordinate diverse areas allow her to contribute significantly to the success and well-being of Reboot, creating an environment where both the team and resources are managed with excellence.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        },
+        {
+          logo: '/team/logos/nisa-concilium.jpg',
+          name: 'concilium'
+        },
+        {
+          logo: '/team/logos/nisa-hecansa.png',
+          name: 'hecansa'
+        }
+      ],
+      tags: ['marketing & admissions'],
+      linkedinUrl: 'https://www.linkedin.com/in/nisa-santana-socorro-1365101b0/'
+    },
+    {
       name: 'Álvaro García',
       position: 'CTO / Senior Tech Teacher / Developer',
       classes: 'Web Development',
@@ -240,37 +268,386 @@ const team = {
         'bootcamp-ecommerce': true
       }
     },
-    // {
-    //   name: 'Maica Amador',
-    //   position: 'Marketing Manager',
-    //   img: '/team/maica.jpg',
-    //   summary:
-    //     'Designer and digital marketer with experience in the education, fashion, and research sectors. As a designer, she has carried out various rebranding, branding, web design (Wordpress), corporate design, and social media content projects. She has also managed to increase the net profit of the campaigns in which she has participated by creating and developing advertising and marketing strategies.',
-    //   info: [
-    //     'Designer and digital marketer with experience in the education, fashion, and research sectors. As a designer, she has carried out various projects involving rebranding, branding, web design (Wordpress), corporate design, and social media content. Additionally, she has succeeded in increasing the net profit of the campaigns she has been involved in by creating and developing advertising and marketing strategies.',
-    //     'Awarded for her collaboration on the Open Innovation 2017 project organized by the Technological Institute of the Canary Islands and the University of Las Palmas de Gran Canaria. Her final degree project was selected in the fourth edition of Boxlab.',
-    //     'Fashion Design, Postgraduate in Urban Commerce Management, Specialist in Digital Transformation, Master in Marketing & International Commerce, and PhD candidate in Video Game & Fashion Marketing.'
-    //   ],
-    //   imgList: [
-    //     {
-    //       logo: '/team/logos/all-reboot.png',
-    //       name: 'reboot'
-    //     },
-    //     {
-    //       logo: '/team/logos/maica-ceperic.jpg',
-    //       name: 'ceperic'
-    //     },
-    //     {
-    //       logo: '/team/logos/maica-ulpgc.jpg',
-    //       name: 'ulpgc'
-    //     }
-    //   ],
-    //   tags: ['marketing & admissions'],
-    //   linkedinUrl: 'https://www.linkedin.com/in/maica-a-57a041186/',
-    //   courses: {
-    //     'summer-codecamp': true
-    //   }
-    // },
+    {
+      name: 'Marina Santana',
+      position: 'Head of Admissions, Sales, and Marketing',
+      img: '/team/marina.jpg',
+      summary: 'Her adaptability and enthusiasm for the technology sector drive her to constantly seek new knowledge, as well as to share what she has learned with others who want to make a similar leap in their careers.',
+      info: [
+        'After studying Physiotherapy and working in this field, she decided to explore another area such as education, completing a master in teaching. However, she wanted to shift her professional career and joined the Full Stack Web Development Bootcamp, where she not only learned to program but also developed other skills.',
+        'Today, she applies this knowledge and skills in her work within the Reboot Academy team, being responsible for admissions, sales, and marketing. Her adaptability and enthusiasm for the technology sector drive her to constantly seek new knowledge, as well as to share what she has learned with others who want to make a similar leap in their careers.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['marketing & admissions'],
+      linkedinUrl: 'https://www.linkedin.com/in/marina-santana-socorro/',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Adrián Suárez',
+      position: 'Developer',
+      img: '/team/adriansuarez.jpg',
+      summary: 'As a trained naval engineer, he has always had a strong interest in programming, a discipline he explored during his university career. He decided to pivot and focus on web application development, thus integrating his technical knowledge with his passion for technology.',
+      info: [
+        'As a trained naval engineer, he has always had a strong interest in programming, a discipline he explored during his university career. He decided to pivot and focus on web application development, thus integrating his technical knowledge with his passion for technology.',
+        'He has always been connected to teaching, accumulating valuable experience in this field. This combination of pedagogical and technical skills makes him passionate about his profession and deeply interested in teaching and helping others achieve their goals.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/adrian-su%C3%A1rez-monz%C3%B3n',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Alfredo López',
+      position: 'Head of UX/UI Design Team',
+      img: '/team/alfredo.jpg',
+      summary: 'UX/UI designer with experience in both digital product design and graphic design in general. He currently coordinates the UX/UI design team at Reboot Academy where he also plans and designs digital products.',
+      info: [
+        'UX/UI designer with experience in both digital product design and graphic design in general. He currently coordinates the UX/UI design team at Reboot Academy where he also plans and designs digital products.',
+        'He combines his knowledge in design and communication to create digital experiences centered on the needs and expectations of the user, as interactions with people will determine the success or failure of any technological development proposal.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech', 'design'],
+      linkedinUrl: 'https://www.linkedin.com/in/alfredolc/',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Diana Tabraue',
+      position: 'Developer',
+      img: '/team/diana.jpg',
+      summary: 'Enthusiastic Full Stack Developer, she made a radical change in her career, after spending more than a decade dedicated to tourism, to focus on the technology sector, which provides so many challenges today. She not only excels in designing innovative and adaptive web solutions but also drives the future success of students through active tutoring and the guidance and supervision of their projects.',
+      info: [
+        'Enthusiastic Full Stack Developer, she made a radical change in her career, after spending more than a decade dedicated to tourism, to focus on the technology sector, which provides so many challenges today. She not only excels in designing innovative and adaptive web solutions but also drives the future success of students through active tutoring and the guidance and supervision of their projects.',
+        'Her persistent spirit and adaptability demonstrate that with passion and dedication, change is not only possible but also extraordinarily rewarding.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/dianatabraue/',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Pedro Adasat',
+      position: 'Developer',
+      img: '/team/pedro.jpg',
+      summary: 'He stands out for his teamwork skills, effective communication, and ability to enhance the performance of each team member. He is a firm advocate of continuous education and constant learning, always seeking to improve his skills and knowledge in the technological field.',
+      info: [
+        'Graduated in History with a master in Social and Cultural Anthropology, Pedro reoriented his professional career towards web development after a Bootcamp at Reboot Academy. He has worked in both frontend and backend, although his passion leans more towards design and user experience. He has participated in various projects, demonstrating a great ability to work under pressure and meet objectives efficiently.',
+        'He stands out for his teamwork skills, effective communication, and ability to enhance the performance of each team member. He is a firm advocate of continuous education and constant learning, always seeking to improve his skills and knowledge in the technological field.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/pedro-bonilla-bolanos/',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Alma Cruz',
+      position: 'Developer',
+      img: '/team/alma.jpg',
+      summary: 'After closely following programming for years, she decided to take the step to formalize her knowledge. Passionate about technology and with an insatiable thirst for knowledge, she wants to help provide others with the same opportunity she had.',
+      info: [
+        'After closely following programming for years, she decided to take the step to formalize her knowledge. Passionate about technology and with an insatiable thirst for knowledge, she wants to help provide others with the same opportunity she had.',
+        'The combination of her emotional and logical sides, along with her passion for programming and teaching, has allowed her to carve out a place in the team.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/almacrh/',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Adrián González',
+      position: 'Developer',
+      img: '/team/adriangonzalez.jpg',
+      summary: 'Passionate web developer with a solid background in Full Stack technologies such as Node.js, Vue, and MongoDB. Since childhood, technology has been more than just a hobby, becoming his profession thanks to the specialized bootcamp at Reboot Academy.',
+      info: [
+        'Passionate web developer with a solid background in Full Stack technologies such as Node.js, Vue, and MongoDB. Since childhood, technology has been more than just a hobby, becoming his profession thanks to the specialized bootcamp at Reboot Academy.',
+        'His dedication and adaptability have allowed him to establish himself as a full stack web developer, always in constant learning and ready to face new challenges.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/adrglez/',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Aarón González',
+      position: 'Developer',
+      img: '/team/aaron.jpg',
+      summary: 'His enthusiasm for programming and commitment to education enable him to contribute both to project development and to supporting the training of new talents in the world of web development.',
+      info: [
+        'He was introduced to the fundamentals of programming during his stay in England, but once he arrived in Spain, he continued his training at Reboot Academy. His performance quickly earned him a spot as a member of the team.',
+        'He has demonstrated a rapid capacity for learning and adaptation, expanding his skills in new technologies such as Vue.js, Tailwind CSS, and MongoDB. His enthusiasm for programming and commitment to education enable him to contribute both to project development and to supporting the training of new talents in the world of web development.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/aaron-gonzalez-azcanio/',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Abel López',
+      position: 'Developer',
+      img: '/team/abel.jpg',
+      summary: 'Passionate about facing challenges and finding innovative solutions. With experience in maintaining IT systems and software consulting, he now aspires to become a senior developer and manage projects and teams.',
+      info: [
+        'Passionate about facing challenges and finding innovative solutions. With experience in maintaining IT systems and software consulting, he has improved the efficiency and quality of processes in various companies.',
+        'With training in Computer Systems Operation, Multi-Platform Application Development, and a Full-Stack BootCamp, his aspiration is to become a senior developer and manage projects and teams.',
+        'Curious and demanding, he always seeks to improve and learn. He values team collaboration and believes that a good environment is crucial for success.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/abellopezperez/',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Adrián Salvador',
+      position: 'Developer',
+      img: '/team/adriansalvador.jpg',
+      summary: 'His passion for programming led him to become certified in web development and seek advanced training at Reboot Academy, where he significantly improved his skills.',
+      info: [
+        'His passion for programming led him to become certified in web development and seek advanced training at Reboot Academy, where he significantly improved his skills.',
+        'He is proficient in technologies such as Node.js, Vue.js, MongoDB, SQL, JavaScript, and PHP. His professional approach is based on adaptability and continuous self-learning. He has worked on various web application development projects, always seeking to contribute innovative and high-quality solutions.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'www.linkedin.com/in/adrian-angulo-dieppa',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Álvaro Estévez',
+      position: 'Developer',
+      img: '/team/alvaroestevez.jpg',
+      summary: 'He is now a Full Stack developer with knowledge in technologies such as Node.js, React.js, Vue.js, MongoDB, Tailwind, among others. His adaptability and fascination with this sector drive him not only to constantly seek new knowledge but also to share what he has learned with others who want to take the same leap he did.',
+      info: [
+        'After completing his studies as a Senior Technician in Networked Computer Systems Administration, Álvaro decided to take on a new challenge and reorient his career towards development.',
+        'He is now a Full Stack developer with knowledge in technologies such as Node.js, React.js, Vue.js, MongoDB, Tailwind, among others. His adaptability and fascination with this sector drive him not only to constantly seek new knowledge but also to share what he has learned with others who want to take the same leap he did.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/%C3%A1lvaro-est%C3%A9vez-mu%C3%B1oz-99484b215/',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Guayasén Ojeda',
+      position: 'UX/UI Designer',
+      img: '/team/guayasen.jpg',
+      summary: 'His passion and dedication have allowed him to acquire solid skills in design and usability. His main focus is understanding user needs and translating them into functional and visually appealing interfaces.',
+      info: [
+        'After making a complete career change, he joined the Reboot Academy team as a designer. His passion and dedication have allowed him to acquire solid skills in design and usability. His main focus is understanding user needs and translating them into functional and visually appealing interfaces.',
+        'Specialized in tools like Figma, he has experience in user research, wireframing, and prototyping. His goal is always to improve the end-user experience, ensuring that each project is attractive, effective, and innovative.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech', 'design'],
+      linkedinUrl: 'https://www.linkedin.com/in/guayas%C3%A9n-ojeda-d%C3%A9niz-a60560235/',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Raúl Villarraso',
+      position: 'Developer',
+      img: '/team/raul.jpg',
+      summary: 'Combining his desire to help and his dedication to continuous learning, he creates the formula of a person devoted to his profession and interested in teaching others.',
+      info: [
+        'After years of working with stage equipment, he shifted his career by learning web application programming.',
+        'Starting his learning journey self-taught, he completed his training in a bootcamp where he solidified his knowledge as a full-stack developer, mastering technologies such as Node, Sequelize, React, Vue, MongoDB, etc.',
+        'Combining his desire to help and his dedication to continuous learning, he creates the formula of a person devoted to his profession and interested in teaching others.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        },
+        {
+          logo: '/team/logos/raul-lidl.png',
+          name: 'lidl'
+        },
+        {
+          logo: '/team/logos/raul-pennywise.jpeg',
+          name: 'pennywise'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/ra%C3%BAl-villarraso-morales-0348251bb/',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Theshia Ramírez',
+      position: 'UX/UI Designer',
+      img: '/team/theshia.jpg',
+      summary: 'Graphic designer specialized in interactivity and full-stack programmer, with a focus on creativity and continuous learning, strengthening skills in graphic design and web development.',
+      info: [
+        'Graphic designer specialized in interactivity and full-stack programmer, with a focus on creativity and continuous learning, strengthening skills in graphic design and web development.',
+        'Passionate about programming and art, she always seeks to explore new technologies and design methodologies, adapting to the latest industry trends with a proactive and self-taught approach.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech', 'design'],
+      linkedinUrl: 'https://www.linkedin.com/in/theshia-rl/',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Alberto Rodríguez',
+      position: 'Developer',
+      img: '/team/alberto.jpg',
+      summary: 'He is passionate about facing challenges and finding innovative solutions, always focused on creating robust and scalable applications. His goal is to continue growing as a developer, tackling new challenges and contributing to the success of innovative projects.',
+      info: [
+        'After participating in one of the bootcamps in Reboot Academy, he joined the team developing both frontend and backend.',
+        'He is passionate about facing challenges and finding innovative solutions, always focused on creating robust and scalable applications. He enjoys collaborating with multidisciplinary teams to ensure that each project meets its objectives and exceeds expectations.',
+        'His goal is to continue growing as a developer, tackling new challenges and contributing to the success of innovative projects.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/albertorg0087',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Fernando Castro',
+      position: 'Developer',
+      img: '/team/fernandocastro.jpg',
+      summary: 'With a focus on continuous learning and adaptability, Fernando is dedicated to integrating his knowledge with his emerging competencies in web development. His analytical perspective and commitment to professional development drive him to explore new opportunities and contribute innovatively at the intersection of technology and geography.',
+      info: [
+        'Fernando is a physical geographer, currently a Ph.D. candidate in Physical Geography and a junior web developer trained in the Full-Stack bootcamp at Reboot Academy. He has acquired initial programming skills using technologies such as JavaScript, React, Node.js, and Vue among others.',
+        'With a focus on continuous learning and adaptability, Fernando is dedicated to integrating his knowledge with his emerging competencies in web development. His analytical perspective and commitment to professional development drive him to explore new opportunities and contribute innovatively at the intersection of technology and geography.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        },
+        {
+          logo: '/team/logos/fernando-zumain.jpg',
+          name: 'zumain'
+        },
+        {
+          logo: '/team/logos/fernando-ulpgc.jpg',
+          name: 'ulpgc'
+        },
+        {
+          logo: '/team/logos/fernando-iocag.png',
+          name: 'iocag'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/fernandocastro21/',
+      courses: {
+        'full-stack': true
+      }
+    },
+    {
+      name: 'Fernando Sosa',
+      position: 'Developer',
+      img: '/team/fernandososa.jpg',
+      summary: 'With experiences in electricity and electronics and several degrees in this sector, he wanted to change direction and face a challenge. He joined Reboot Academy to develop himself in the programming sector.',
+      info: [
+        'With experiences in electricity and electronics and several degrees in this sector, he wanted to change direction and face a challenge. He joined Reboot Academy to develop himself in the programming sector.',
+        'Full-stack web developer with a special passion for technology and a strong desire to continue developing and improving education in general.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/fernando-sosa-hern%C3%A1ndez/',
+      courses: {
+        'full-stack': true
+      }
+    },
     {
       name: 'Rut Sananes',
       position: 'Hiring Manager',
@@ -313,6 +690,44 @@ const team = {
         'summer-codecamp': true
       }
     },
+    {
+      name: 'Fermín Monzón',
+      position: 'Co-founder and Business Teacher',
+      img: '/team/fermin.png',
+      summary:
+        'Industrial engineer specialized in Marketing and Management, he complemented his training with Lean Startup and Machine Learning skills at MIT. During his 13 years at the Domingo Alonso Group, he led various digital innovation projects.',
+      info: [
+        "As an industrial engineer specialized in Marketing and Management, he complemented his education with Lean Startup and Machine Learning skills in bootcamps conducted by the Massachusetts Institute of Technology. During his 13 years at the Domingo Alonso Group, he led various areas until his responsibility in the new “Digital Transformation Office”, where he led innovative 'digital' projects: Digital Showrooms, E-commerce platforms, Smart Mobility... using agile design and development methodologies."
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        },
+        {
+          logo: '/team/logos/fermin-domingoalonso.png',
+          name: 'domingoalonso'
+        },
+        {
+          logo: '/team/logos/fermin-mit.png',
+          name: 'mit'
+        },
+        {
+          logo: '/team/logos/fermin-alisio.png',
+          name: 'alisio'
+        },
+        {
+          logo: '/team/logos/fermin-evm.jpg',
+          name: 'evm'
+        },
+        {
+          logo: '/team/logos/fermin-idda.jpg',
+          name: 'idda'
+        }
+      ],
+      tags: ['instructor', 'founder'],
+      linkedinUrl: 'https://www.linkedin.com/in/ferminmonzon/'
+    }
     /* {
       name: 'Ale Cabrera',
       position: 'Business Teacher',
@@ -557,72 +972,6 @@ const team = {
         'full-stack': true
       }
     }, */
-    {
-      name: 'Fermín Monzón',
-      position: 'Co-founder and Business Teacher',
-      img: '/team/fermin.png',
-      summary:
-        'Industrial engineer specialized in Marketing and Management, he complemented his training with Lean Startup and Machine Learning skills at MIT. During his 13 years at the Domingo Alonso Group, he led various digital innovation projects.',
-      info: [
-        "As an industrial engineer specialized in Marketing and Management, he complemented his education with Lean Startup and Machine Learning skills in bootcamps conducted by the Massachusetts Institute of Technology. During his 13 years at the Domingo Alonso Group, he led various areas until his responsibility in the new “Digital Transformation Office”, where he led innovative 'digital' projects: Digital Showrooms, E-commerce platforms, Smart Mobility... using agile design and development methodologies."
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        },
-        {
-          logo: '/team/logos/fermin-domingoalonso.png',
-          name: 'domingoalonso'
-        },
-        {
-          logo: '/team/logos/fermin-mit.png',
-          name: 'mit'
-        },
-        {
-          logo: '/team/logos/fermin-alisio.png',
-          name: 'alisio'
-        },
-        {
-          logo: '/team/logos/fermin-evm.jpg',
-          name: 'evm'
-        },
-        {
-          logo: '/team/logos/fermin-idda.jpg',
-          name: 'idda'
-        }
-      ],
-      tags: ['instructor', 'founder'],
-      linkedinUrl: 'https://www.linkedin.com/in/ferminmonzon/'
-    },
-    {
-      name: 'Nisa Santana',
-      position: 'HR and Administration Manager',
-      img: '/team/nisa.jpg',
-      info: [
-        'A passionate and proactive professional with experience in the implementation and supervision of HR policies and procedures. A self-taught individual, always open to learning and training to improve skills and knowledge.',
-        'Excellent communication skills and resilience, which allow facing challenges with a positive attitude and finding effective solutions to problems. Possesses a natural talent for administrative management and problem-solving, ensuring processes run efficiently and orderly.',
-        'Her experience in labor relations management has taught her the importance of creating a harmonious and productive work environment. She firmly believes in equality in the workplace and actively works to promote it in all her interactions and decisions.',
-        'Additionally, she has solid knowledge in billing and accounting, which enables her to handle financial aspects with precision and efficiency. Enjoys teamwork and values collaboration as an essential tool to achieve common goals.',
-        'Her comprehensive approach and ability to coordinate diverse areas allow her to contribute significantly to the success and well-being of Reboot, creating an environment where both the team and resources are managed with excellence.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        },
-        {
-          logo: '/team/logos/nisa-concilium.jpg',
-          name: 'concilium'
-        },
-        {
-          logo: '/team/logos/nisa-hecansa.png',
-          name: 'hecansa'
-        }
-      ],
-      tags: ['marketing & admissions'],
-      linkedinUrl: 'https://www.linkedin.com/in/nisa-santana-socorro-1365101b0/'
-    },
     /* {
       name: 'Bentagai Umpiérrez',
       position: 'UX/UI Design Teacher',
@@ -709,386 +1058,6 @@ const team = {
         'full-stack': true
       }
     } */
-    {
-      name: 'Aarón González',
-      position: 'Developer',
-      img: '/team/aaron.jpg',
-      summary: 'His enthusiasm for programming and commitment to education enable him to contribute both to project development and to supporting the training of new talents in the world of web development.',
-      info: [
-        'He was introduced to the fundamentals of programming during his stay in England, but once he arrived in Spain, he continued his training at Reboot Academy. His performance quickly earned him a spot as a member of the team.',
-        'He has demonstrated a rapid capacity for learning and adaptation, expanding his skills in new technologies such as Vue.js, Tailwind CSS, and MongoDB. His enthusiasm for programming and commitment to education enable him to contribute both to project development and to supporting the training of new talents in the world of web development.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/aaron-gonzalez-azcanio/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Abel López',
-      position: 'Developer',
-      img: '/team/abel.jpg',
-      summary: 'Passionate about facing challenges and finding innovative solutions. With experience in maintaining IT systems and software consulting, he now aspires to become a senior developer and manage projects and teams.',
-      info: [
-        'Passionate about facing challenges and finding innovative solutions. With experience in maintaining IT systems and software consulting, he has improved the efficiency and quality of processes in various companies.',
-        'With training in Computer Systems Operation, Multi-Platform Application Development, and a Full-Stack BootCamp, his aspiration is to become a senior developer and manage projects and teams.',
-        'Curious and demanding, he always seeks to improve and learn. He values team collaboration and believes that a good environment is crucial for success.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/abellopezperez/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Adrián González',
-      position: 'Developer',
-      img: '/team/adriangonzalez.jpeg',
-      summary: 'Passionate web developer with a solid background in Full Stack technologies such as Node.js, Vue, and MongoDB. Since childhood, technology has been more than just a hobby, becoming his profession thanks to the specialized bootcamp at Reboot Academy.',
-      info: [
-        'Passionate web developer with a solid background in Full Stack technologies such as Node.js, Vue, and MongoDB. Since childhood, technology has been more than just a hobby, becoming his profession thanks to the specialized bootcamp at Reboot Academy.',
-        'His dedication and adaptability have allowed him to establish himself as a full stack web developer, always in constant learning and ready to face new challenges.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/adrglez/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Adrián Salvador',
-      position: 'Developer',
-      img: '/team/adriansalvador.jpg',
-      summary: 'His passion for programming led him to become certified in web development and seek advanced training at Reboot Academy, where he significantly improved his skills.',
-      info: [
-        'His passion for programming led him to become certified in web development and seek advanced training at Reboot Academy, where he significantly improved his skills.',
-        'He is proficient in technologies such as Node.js, Vue.js, MongoDB, SQL, JavaScript, and PHP. His professional approach is based on adaptability and continuous self-learning. He has worked on various web application development projects, always seeking to contribute innovative and high-quality solutions.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'www.linkedin.com/in/adrian-angulo-dieppa',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Adrián Suárez',
-      position: 'Developer',
-      img: '/team/adriansuarez.jpeg',
-      summary: 'As a trained naval engineer, he has always had a strong interest in programming, a discipline he explored during his university career. He decided to pivot and focus on web application development, thus integrating his technical knowledge with his passion for technology.',
-      info: [
-        'As a trained naval engineer, he has always had a strong interest in programming, a discipline he explored during his university career. He decided to pivot and focus on web application development, thus integrating his technical knowledge with his passion for technology.',
-        'He has always been connected to teaching, accumulating valuable experience in this field. This combination of pedagogical and technical skills makes him passionate about his profession and deeply interested in teaching and helping others achieve their goals.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/adrian-su%C3%A1rez-monz%C3%B3n',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Alberto Rodríguez',
-      position: 'Developer',
-      img: '/team/alberto.jpg',
-      summary: 'He is passionate about facing challenges and finding innovative solutions, always focused on creating robust and scalable applications. His goal is to continue growing as a developer, tackling new challenges and contributing to the success of innovative projects.',
-      info: [
-        'After participating in one of the bootcamps in Reboot Academy, he joined the team developing both frontend and backend.',
-        'He is passionate about facing challenges and finding innovative solutions, always focused on creating robust and scalable applications. He enjoys collaborating with multidisciplinary teams to ensure that each project meets its objectives and exceeds expectations.',
-        'His goal is to continue growing as a developer, tackling new challenges and contributing to the success of innovative projects.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/albertorg0087',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Alfredo López',
-      position: 'Head of UX/UI Design Team',
-      img: '/team/alfredo.jpg',
-      summary: 'UX/UI designer with experience in both digital product design and graphic design in general. He currently coordinates the UX/UI design team at Reboot Academy where he also plans and designs digital products.',
-      info: [
-        'UX/UI designer with experience in both digital product design and graphic design in general. He currently coordinates the UX/UI design team at Reboot Academy where he also plans and designs digital products.',
-        'He combines his knowledge in design and communication to create digital experiences centered on the needs and expectations of the user, as interactions with people will determine the success or failure of any technological development proposal.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech', 'design'],
-      linkedinUrl: 'https://www.linkedin.com/in/alfredolc/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Alma Cruz',
-      position: 'Developer',
-      img: '/team/alma.jpg',
-      summary: 'After closely following programming for years, she decided to take the step to formalize her knowledge. Passionate about technology and with an insatiable thirst for knowledge, she wants to help provide others with the same opportunity she had.',
-      info: [
-        'After closely following programming for years, she decided to take the step to formalize her knowledge. Passionate about technology and with an insatiable thirst for knowledge, she wants to help provide others with the same opportunity she had.',
-        'The combination of her emotional and logical sides, along with her passion for programming and teaching, has allowed her to carve out a place in the team.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/almacrh/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Álvaro Estévez',
-      position: 'Developer',
-      img: '/team/alvaroestevez.jpg',
-      summary: 'He is now a Full Stack developer with knowledge in technologies such as Node.js, React.js, Vue.js, MongoDB, Tailwind, among others. His adaptability and fascination with this sector drive him not only to constantly seek new knowledge but also to share what he has learned with others who want to take the same leap he did.',
-      info: [
-        'After completing his studies as a Senior Technician in Networked Computer Systems Administration, Álvaro decided to take on a new challenge and reorient his career towards development.',
-        'He is now a Full Stack developer with knowledge in technologies such as Node.js, React.js, Vue.js, MongoDB, Tailwind, among others. His adaptability and fascination with this sector drive him not only to constantly seek new knowledge but also to share what he has learned with others who want to take the same leap he did.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/%C3%A1lvaro-est%C3%A9vez-mu%C3%B1oz-99484b215/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Diana Tabraue',
-      position: 'Developer',
-      img: '/team/diana.jpg',
-      summary: 'Enthusiastic Full Stack Developer, she made a radical change in her career, after spending more than a decade dedicated to tourism, to focus on the technology sector, which provides so many challenges today. She not only excels in designing innovative and adaptive web solutions but also drives the future success of students through active tutoring and the guidance and supervision of their projects.',
-      info: [
-        'Enthusiastic Full Stack Developer, she made a radical change in her career, after spending more than a decade dedicated to tourism, to focus on the technology sector, which provides so many challenges today. She not only excels in designing innovative and adaptive web solutions but also drives the future success of students through active tutoring and the guidance and supervision of their projects.',
-        'Her persistent spirit and adaptability demonstrate that with passion and dedication, change is not only possible but also extraordinarily rewarding.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/dianatabraue/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Fernando Castro',
-      position: 'Developer',
-      img: '/team/fernandocastro.jpg',
-      summary: 'With a focus on continuous learning and adaptability, Fernando is dedicated to integrating his knowledge with his emerging competencies in web development. His analytical perspective and commitment to professional development drive him to explore new opportunities and contribute innovatively at the intersection of technology and geography.',
-      info: [
-        'Fernando is a physical geographer, currently a Ph.D. candidate in Physical Geography and a junior web developer trained in the Full-Stack bootcamp at Reboot Academy. He has acquired initial programming skills using technologies such as JavaScript, React, Node.js, and Vue among others.',
-        'With a focus on continuous learning and adaptability, Fernando is dedicated to integrating his knowledge with his emerging competencies in web development. His analytical perspective and commitment to professional development drive him to explore new opportunities and contribute innovatively at the intersection of technology and geography.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        },
-        {
-          logo: '/team/logos/fernando-zumain.jpg',
-          name: 'zumain'
-        },
-        {
-          logo: '/team/logos/fernando-ulpgc.jpg',
-          name: 'ulpgc'
-        },
-        {
-          logo: '/team/logos/fernando-iocag.png',
-          name: 'iocag'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/fernandocastro21/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Fernando Sosa',
-      position: 'Developer',
-      img: '/team/fernandososa.jpg',
-      summary: 'With experiences in electricity and electronics and several degrees in this sector, he wanted to change direction and face a challenge. He joined Reboot Academy to develop himself in the programming sector.',
-      info: [
-        'With experiences in electricity and electronics and several degrees in this sector, he wanted to change direction and face a challenge. He joined Reboot Academy to develop himself in the programming sector.',
-        'Full-stack web developer with a special passion for technology and a strong desire to continue developing and improving education in general.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/fernando-sosa-hern%C3%A1ndez/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Guayasén Ojeda',
-      position: 'UX/UI Designer',
-      img: '/team/guayasen.jpeg',
-      summary: 'His passion and dedication have allowed him to acquire solid skills in design and usability. His main focus is understanding user needs and translating them into functional and visually appealing interfaces.',
-      info: [
-        'After making a complete career change, he joined the Reboot Academy team as a designer. His passion and dedication have allowed him to acquire solid skills in design and usability. His main focus is understanding user needs and translating them into functional and visually appealing interfaces.',
-        'Specialized in tools like Figma, he has experience in user research, wireframing, and prototyping. His goal is always to improve the end-user experience, ensuring that each project is attractive, effective, and innovative.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech', 'design'],
-      linkedinUrl: 'https://www.linkedin.com/in/guayas%C3%A9n-ojeda-d%C3%A9niz-a60560235/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Marina Santana',
-      position: 'Head of Admissions, Sales, and Marketing',
-      img: '/team/marina.jpg',
-      summary: 'Her adaptability and enthusiasm for the technology sector drive her to constantly seek new knowledge, as well as to share what she has learned with others who want to make a similar leap in their careers.',
-      info: [
-        'After studying Physiotherapy and working in this field, she decided to explore another area such as education, completing a master in teaching. However, she wanted to shift her professional career and joined the Full Stack Web Development Bootcamp, where she not only learned to program but also developed other skills.',
-        'Today, she applies this knowledge and skills in her work within the Reboot Academy team, being responsible for admissions, sales, and marketing. Her adaptability and enthusiasm for the technology sector drive her to constantly seek new knowledge, as well as to share what she has learned with others who want to make a similar leap in their careers.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['marketing & admissions'],
-      linkedinUrl: 'https://www.linkedin.com/in/marina-santana-socorro/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Pedro Adasat',
-      position: 'Developer',
-      img: '/team/pedro.jpg',
-      summary: 'He stands out for his teamwork skills, effective communication, and ability to enhance the performance of each team member. He is a firm advocate of continuous education and constant learning, always seeking to improve his skills and knowledge in the technological field.',
-      info: [
-        'Graduated in History with a master in Social and Cultural Anthropology, Pedro reoriented his professional career towards web development after a Bootcamp at Reboot Academy. He has worked in both frontend and backend, although his passion leans more towards design and user experience. He has participated in various projects, demonstrating a great ability to work under pressure and meet objectives efficiently.',
-        'He stands out for his teamwork skills, effective communication, and ability to enhance the performance of each team member. He is a firm advocate of continuous education and constant learning, always seeking to improve his skills and knowledge in the technological field.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/pedro-bonilla-bolanos/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Raúl Villarraso',
-      position: 'Developer',
-      img: '/team/raul.jpg',
-      summary: 'Combining his desire to help and his dedication to continuous learning, he creates the formula of a person devoted to his profession and interested in teaching others.',
-      info: [
-        'After years of working with stage equipment, he shifted his career by learning web application programming.',
-        'Starting his learning journey self-taught, he completed his training in a bootcamp where he solidified his knowledge as a full-stack developer, mastering technologies such as Node, Sequelize, React, Vue, MongoDB, etc.',
-        'Combining his desire to help and his dedication to continuous learning, he creates the formula of a person devoted to his profession and interested in teaching others.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        },
-        {
-          logo: '/team/logos/raul-lidl.png',
-          name: 'lidl'
-        },
-        {
-          logo: '/team/logos/raul-pennywise.jpeg',
-          name: 'pennywise'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/ra%C3%BAl-villarraso-morales-0348251bb/',
-      courses: {
-        'full-stack': true
-      }
-    },
-    {
-      name: 'Theshia Ramírez',
-      position: 'UX/UI Designer',
-      img: '/team/theshia.png',
-      summary: 'Graphic designer specialized in interactivity and full-stack programmer, with a focus on creativity and continuous learning, strengthening skills in graphic design and web development.',
-      info: [
-        'Graphic designer specialized in interactivity and full-stack programmer, with a focus on creativity and continuous learning, strengthening skills in graphic design and web development.',
-        'Passionate about programming and art, she always seeks to explore new technologies and design methodologies, adapting to the latest industry trends with a proactive and self-taught approach.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech', 'design'],
-      linkedinUrl: 'https://www.linkedin.com/in/theshia-rl/',
-      courses: {
-        'full-stack': true
-      }
-    }
   ]
 }
 export default team
