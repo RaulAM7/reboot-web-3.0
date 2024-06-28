@@ -3,7 +3,12 @@ const team = {
     titleBlue: 'Team',
     titleWhite: 'Reboot',
     desc: 'At Reboot Academy, we have a team of highly trained professionals who are committed to providing the best learning experience to our students. They share the passion for helping each Rebooter achieve their goals, inside and outside the classroom, to reach their full potential in the world of technology.',
-    imgSrcArr: ['reboot3.jpeg', 'reboot4.jpeg', 'reboot5.jpeg']
+    imgSrcArr: [
+      'reboot8.jpg',
+      'reboot9.jpg',
+      'reboot6.jpg',
+      'reboot10.jpg'
+    ]
   },
   members: [
     {

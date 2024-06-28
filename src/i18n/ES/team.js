@@ -4,9 +4,10 @@ const team = {
     titleWhite: 'Reboot',
     desc: 'En Reboot Academy, contamos con un equipo de profesionales altamente capacitados/as que están comprometidos/as en brindar la mejor experiencia de aprendizaje a nuestros/as estudiantes. Comparten la pasión de ayudar a cada Rebooter a conseguir sus metas, dentro y fuera del aula, para alcanzar su máximo potencial en el mundo de la tecnología.',
     imgSrcArr: [
-      'reboot3.jpeg',
-      'reboot4.jpeg',
-      'reboot5.jpeg'
+      'reboot8.jpg',
+      'reboot9.jpg',
+      'reboot6.jpg',
+      'reboot10.jpg'
     ]
   },
   members: [

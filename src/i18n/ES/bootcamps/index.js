@@ -5,10 +5,10 @@
 // import bootcampSummer from './bootcamp_summer'
 import bootcampIA from './bootcamp_ia'
 import bootcampEcommerce from './botcamp_ecommerce'
-import bootcampWise from './bootcamp_wise'
+// import bootcampWise from './bootcamp_wise'
 
 const bootcamps = [
-  bootcampWise,
+  // bootcampWise,
   bootcampIA,
   bootcampEcommerce
   // bootcampSCE,
