@@ -131,9 +131,9 @@ const bootcamp = {
     },
     requisitos: {
       text: [
-        'Esta edición de bootcamp es exclusiva para mujeres desempleadas. Los colectivos preferentes son los siguientes:',
-        `
-          <ul>
+        `Esta edición de bootcamp es exclusiva para <strong>mujeres desempleadas</strong>.<br/>
+        Los colectivos preferentes son los siguientes:`,
+        `<ul>
             <li>Menores de 25 años</li>
             <li>Mayores de 50 años</li>
             <li>Personas con baja cualificación profesional</li>
@@ -142,7 +142,7 @@ const bootcamp = {
             <li>Personas en situación de ERTE</li>
             <li>Pertenecientes a hogares monoparentales</li>
             <li>Víctimvas de violencia de género</li>
-          </ul>`
+        </ul>`
       ]
     },
     admision: {

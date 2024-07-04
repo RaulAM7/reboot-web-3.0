@@ -131,7 +131,7 @@ const bootcamp = {
     },
     requisitos: {
       text: [
-        'This edition of the bootcamp is exclusive to unemployed women. The prioritized groups are as follows:',
+        'This edition of the bootcamp is exclusive to <strong>unemployed women</strong>.<br/> The prioritized groups are as follows:',
         `
     <ul>
       <li>Youth under 25 years old</li>
