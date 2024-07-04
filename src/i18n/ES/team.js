@@ -389,7 +389,7 @@ const team = {
       tags: ['tech'],
       linkedinUrl: 'https://www.linkedin.com/in/almacrh/',
       courses: {
-        'full-stack': true
+        'bootcamp-wise': true
       }
     },
     {
@@ -643,7 +643,7 @@ const team = {
       tags: ['tech'],
       linkedinUrl: 'https://www.linkedin.com/in/fernando-sosa-hern%C3%A1ndez/',
       courses: {
-        'full-stack': true
+        'bootcamp-wise': true
       }
     },
     {

@@ -103,7 +103,8 @@ const faqs = [
     includedIn: [
       'full-stack',
       'full-stack-desempleados',
-      'full-stack-ocupados'
+      'full-stack-ocupados',
+      'wise'
     ],
     category: 'Admisiones'
   },
@@ -115,7 +116,8 @@ const faqs = [
     includedIn: [
       'full-stack',
       'full-stack-desempleados',
-      'full-stack-ocupados'
+      'full-stack-ocupados',
+      'wise'
     ],
     category: 'Admisiones'
   },
@@ -127,7 +129,8 @@ const faqs = [
     includedIn: [
       'full-stack',
       'full-stack-desempleados',
-      'full-stack-ocupados'
+      'full-stack-ocupados',
+      'wise'
       // 'digital-product-design'
     ],
     category: 'Admisiones'
@@ -204,6 +207,7 @@ const faqs = [
       // 'full-stack',
       // 'full-stack-mobile',
       // 'summer-codecamp'
+      'wise'
     ],
     category: 'Sobre los bootcamps'
   },
@@ -541,6 +545,16 @@ const faqs = [
       'kit-digital'
     ],
     category: 'Kit Digital'
+  },
+  {
+    title: '¿A quién va dirigida esta formación?',
+    text: [
+      'Esta edición es exclusivamente para mujeres en situación de desempleo.'
+    ],
+    includedIn: [
+      'wise'
+    ],
+    category: 'Sobre los bootcamps'
   }
 ]
 

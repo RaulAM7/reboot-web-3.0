@@ -76,6 +76,13 @@ export default function TopHeader ({
 
             { buttonText &&
               <div className='flex mt-6 space-between'>
+                { /* SHOW WISEC LOGO IF WE ARE IN WISE BOOTCAMP */ }
+                { imgSrc?.includes('wise') &&
+                <img
+                  src="/logos/WISE_FULL_WHITE.svg"
+                  alt="WISEC Logo"
+                  className='w-auto h-20'
+                /> }
                 <Button
                   handleClick={checkFunction}
                   text={buttonText}

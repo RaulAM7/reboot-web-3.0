@@ -1,5 +1,5 @@
 const bootcamp = {
-  title: 'Desarrollo web full-stack',
+  title: 'Desarrollo web full-stack Desempleadas',
   editions: [
     {
       title: 'Septiembre 2024',
@@ -10,15 +10,20 @@ const bootcamp = {
       stageSyllabus: 371
     }
   ],
-  imgSrc: '/page_header1.jpeg',
-  url: 'wise', // la redirección está hecha realmente a '/contacto' en el botón 'Más Info'
+  imgSrc: '/wiseImg.jpg',
+  url: 'wise', // la redirección está hecha realmente a '/contacto' en el botón 'Más Info',
+  logos: [
+    '/ministerioeducacion.png',
+    '/planrecuperacion.png',
+    '/financiadoEU.png'
+  ],
   faq_key: 'pageBootcamps',
   mode: 'Full-time / Presencial',
   duration: '480 horas',
   hours: 'L a J 9h00 a 17h00 - V de 9h00 a 13h00',
-  description: 'Este 2024 viene cargado de bootcamps que te enseñarán a programar desde 0 con las tecnologías más demandadas del sector. Aunque aún estamos ultimando los detalles de nuestros bootcamps para el 2024, queremos que seas el/la primero/a en enterarte. Mantente informado/a sobre las últimas novedades y asegúrate de no perderte esta emocionante oportunidad.',
+  description: 'Formación dirigida a mujeres entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual formación. Exclusivo para mujeres desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
   gratis: true,
-  skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'ExpressJS', 'React'],
+  skills: ['HTML', 'CSS', 'Javascript', 'NodeJS', 'MySQL', 'ExpressJS', 'React'],
   info: {
     detalles: {
       items: [
@@ -35,8 +40,8 @@ const bootcamp = {
           icon: 'clock'
         },
         {
-          text: 'Grupos reducidos',
-          icon: 'chat-bubble-left-right'
+          text: 'Solo mujeres desempleadas',
+          icon: 'users'
         },
         {
           text: 'Método Bootcamp',
@@ -70,7 +75,7 @@ const bootcamp = {
           {
             title: 'Backend',
             content: [
-              'Este módulo te enseñará cómo crear tus propios servidores web con NPM, SQL y Express. Integra tu aplicación con bases de datos SQL (MySQL y Sequelize). Aprende los fundamentos del diseño de APIs. Añade autenticación para tus usuarios con email/password o sus redes sociales.',
+              'Este módulo te enseñará cómo crear tus propios servidores web con NodeJS, SQL y Express. Integra tu aplicación con bases de datos SQL (MySQL y Sequelize). Aprende los fundamentos del diseño de APIs. Añade autenticación para tus usuarios con email/password o sus redes sociales.',
               '<strong>Proyecto Estudiantil:</strong> ¿Qué sería una aplicación web sin su base de datos? Como segunda prueba desarrollaras una base de datos como las que te pueden pedir las empresas hoy en dia, haciendo el manejo de varias tablas y múltiples documentos.'
             ]
           },
@@ -82,39 +87,9 @@ const bootcamp = {
             ]
           }
         ]
-      },
-      diseño: {
-        text: 'Nuestro módulo de diseño integra dos increíbles disciplinas que te ayudarán a destacar como ingeniero web. La primera es Diseño de Experiencias de Usuario (UX), que te enseñará a diseñar con empatía hacia tus usuarios para identificar la mejor solución de cualquier problema relacionado con el diseño de productos/servicios. La segunda disciplina es Diseño de Interfaces (UI), que enseña todas las herramientas y procesos para crear preciosas y usables interfaces que tus usuarios amarán.',
-        bloques: [
-          {
-            title: 'Design Thinking & User Experience',
-            content: ['El primer bloque se centra en aprender UX para crear productos/servicios que tus usuarios amarán y hacen el mundo un poco mejor. Incluye técnicas de investigación de usuario, análisis de tareas, diseño de servicios, patrones de diseño, heurísticas de diseño y un taller completo de Design Thinking.']
-          },
-          {
-            title: 'User Interface Design',
-            content: ['Empezando por el análisis de la arquitectura de la información, transformarás tu investigación en un diseño usable, bien pensado y responsivo que testear con usuarios reales para asegurarse que cumple todos tus objetivos. Incluye: Flujos de usuario, Layouts, Grids, Figma, Mapas de Sitio y técnicas de testeo de usuarios.']
-          },
-          {
-            title: 'Interaction Design',
-            content: ['Domina el arte de la creación de Guías de Estilo para dirigir tus diseños basados en componentes. Aprende teoría del color, tipografía, iconografía e ilustración. Crea aplicaciones para iOS usando las Guías de Interfaces Humanas de Apple, y aplicaciones Android siguiendo la especificación de Material Design de Google. Haz brillar tus diseños con preciosas micro y macro interacciones y animaciones. Realiza tests de usabilidad y aplica Data-driven UX para mejorar tus diseños. Aprende cómo comunicarte asertivamente con desarrolladores y clientes. Vende tus diseños.']
-          }
-        ]
-      },
-      negocio: {
-        text: 'El módulo de negocio te dotará de las habilidades necesarias para entender, diseñar y mejorar modelos de negocio en cualquier organización en la que trabajes. Aprende qué te hace único y cómo sobresalir entregando productos con bajo coste y altos beneficios. Innova diseñando Productos Mínimos Viables (MVP). Aprende a hacer crecer tu negocio con estrategias de Marketing Online.',
-        bloques: [
-          {
-            title: 'Marketing Digital',
-            content: ['Es módulo del curso se centra en cómo construir embudos de ventas efectivos mediante marketing digital. Aprenderás cómo la optimización en motores de búsqueda (SEO), campañas de marketing (SEM) y A/B testing te ayudarán a darle visibilidad de tus proyectos. Aprenderás el poder de analíticas y cómo trabajar con indicadores clave (KPI) para lanzar y afinar campañas que aumenten tus ingresos']
-          },
-          {
-            title: 'Impulsa tu Potencial',
-            content: ['En este bloque aprenderán habilidades de comunicación y ventas esenciales que les permitirán expresarse y persuadir con eficacia. Exploraremos la gestión de su carrera y el trabajo remoto, proporcionándoles herramientas para el éxito en sus trayectorias profesionales. Aprenderán a establecer y alcanzar metas ambiciosas con OKR y a construir una marca personal única que les distinguirá en el mercado laboral. ¡Estamos ansiosos por verlos crecer y triunfar en esta etapa!']
-          }
-        ]
       }
     },
-    docentes: 'full-stack',
+    docentes: 'bootcamp-wise',
     salidas: {
       items: [
         {
@@ -152,6 +127,22 @@ const bootcamp = {
                     <li>Quality Assurance</li>
                   </ul>`]
         }
+      ]
+    },
+    requisitos: {
+      text: [
+        'Esta edición de bootcamp es exclusiva para mujeres desempleadas. Los colectivos preferentes son los siguientes:',
+        `
+          <ul>
+            <li>Menores de 25 años</li>
+            <li>Mayores de 50 años</li>
+            <li>Personas con baja cualificación profesional</li>
+            <li>Personas con discapacidad</li>
+            <li>Paradas de larga duración</li>
+            <li>Personas en situación de ERTE</li>
+            <li>Pertenecientes a hogares monoparentales</li>
+            <li>Víctimvas de violencia de género</li>
+          </ul>`
       ]
     },
     admision: {
