@@ -14,7 +14,6 @@ export default function KitConsultingServiceCard ({
   moreInfo,
   textButton
 }) {
-  console.log(textButton, more)
   return (
     <div className="p-8 w-full flex flex-col items-stretch justify-between lg:w-1/2 lg:even:border-l bootcampCard border-b hover:text-white">
       <h2 className="text-black text-3xl md:text-5xl font-extrabold">
@@ -36,8 +35,8 @@ export default function KitConsultingServiceCard ({
         {/* Here, reusing the HiringButton for the Digital Kit */}
         <HiringButton
           text={textButton}
-          isDigitalKit={true}
           secondary={true}
+          consulting
         />
       </div>
     </div>

@@ -18,7 +18,7 @@ import useLanguage from '@/hooks/useLanguage'
 
 /* import { I18N } from '@/i18n' */
 
-export default function HiringButton ({ text, light, black, secondary, className, narrow, isDigitalKit = false }) {
+export default function HiringButton ({ text, light, black, secondary, className, narrow, isDigitalKit = false, consulting }) {
   // Styling stuff
   if (light) {
     className += ' bg-white'
@@ -138,6 +138,16 @@ export default function HiringButton ({ text, light, black, secondary, className
             description
           }))
         router.push('/consultoria/thanks')
+      } else if (consulting) {
+        console.log('zapier para kit consulting')
+        console.log(services,
+          name,
+          lastName,
+          email,
+          company,
+          `${prefix} ${phone}`,
+          description)
+        router.push('/asesor-digital/thanks')
       } else {
         // Here HiringButton for talent
         await axios.post(
@@ -182,7 +192,8 @@ export default function HiringButton ({ text, light, black, secondary, className
             <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto z-20 overflow-y-scroll max-h-[95%]'>
               <div className='border-b border-gray-900/10 pb-12 flex-column mb-10'>
                 <div className='flex justify-around'>
-                  {isDigitalKit &&
+                  {
+                    isDigitalKit &&
                     [...I18N.kitDigital.services.services].map((s) => (
                       <CheckboxInput
                         key={id()}
@@ -191,7 +202,20 @@ export default function HiringButton ({ text, light, black, secondary, className
                         value={services.includes(s.title)}
                         handleChange={(e) => handleKitServices(e, s.title)}
                       />
-                    ))}
+                    ))
+                  }
+                  {
+                    consulting &&
+                    [...I18N.asesorDigital.services.services].map((s) => (
+                      <CheckboxInput
+                        key={id()}
+                        id={s.id}
+                        label={s.title}
+                        value={services.includes(s.title)}
+                        handleChange={(e) => handleKitServices(e, s.title)}
+                      />
+                    ))
+                  }
                 </div>
                 {
                   <TextInput
