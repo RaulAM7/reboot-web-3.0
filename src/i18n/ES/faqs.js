@@ -116,8 +116,7 @@ const faqs = [
     includedIn: [
       'full-stack',
       'full-stack-desempleados',
-      'full-stack-ocupados',
-      'wise'
+      'full-stack-ocupados'
     ],
     category: 'Admisiones'
   },
@@ -129,8 +128,7 @@ const faqs = [
     includedIn: [
       'full-stack',
       'full-stack-desempleados',
-      'full-stack-ocupados',
-      'wise'
+      'full-stack-ocupados'
       // 'digital-product-design'
     ],
     category: 'Admisiones'

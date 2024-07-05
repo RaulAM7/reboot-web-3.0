@@ -102,7 +102,7 @@ const faqs = [
       'While a degree in computer science or experience in programming is really useful, it is not necessary for our programs. Applicants without previous experience have often spent considerable time learning on their own, realized they love it, and are ready to take their learning to the next level with mentoring and guidance.',
       'Whether you have programming experience or not, prepare to work very hard during our bootcamps, you will grow personally and professionally.'
     ],
-    includedIn: ['full-stack', 'full-stack-unemployed', 'full-stack-employed'],
+    includedIn: ['full-stack', 'full-stack-unemployed', 'full-stack-employed', 'wise'],
     category: 'Admissions'
   },
   {
@@ -193,7 +193,8 @@ const faqs = [
     includedIn: [
       // 'full-stack',
       // 'full-stack-mobile',
-      // 'summer-codecamp'
+      // 'summer-codecamp',
+      'wise'
     ],
     category: 'About bootcamps'
   },
@@ -509,6 +510,16 @@ const faqs = [
     ],
     includedIn: ['kit-digital'],
     category: 'Kit Digital'
+  },
+  {
+    title: '¿Who is this course for?',
+    text: [
+      'This edition is exlusively for unemployed women.'
+    ],
+    includedIn: [
+      'wise'
+    ],
+    category: 'About bootcamps'
   }
 ]
 
