@@ -150,7 +150,7 @@ const bootcamp = {
         ]
       }
     },
-    docentes: 'bootcamp-ia',
+    // docentes: 'bootcamp-ia',
     salidas: {
       items: [
         {

@@ -147,7 +147,7 @@ const bootcamp = {
         ]
       }
     },
-    teachers: 'bootcamp-ia',
+    // teachers: 'bootcamp-ia',
     careers: {
       items: [
         {

@@ -164,7 +164,7 @@ const bootcamp = {
         ]
       }
     },
-    docentes: 'bootcamp-ecommerce',
+    // docentes: 'bootcamp-ecommerce',
     salidas: {
       items: [
         {

@@ -25,7 +25,7 @@ const bootcamp = {
   gratis: true,
   skills: ['HTML', 'CSS', 'Javascript', 'NodeJS', 'MySQL', 'ExpressJS', 'React'],
   info: {
-    detalles: {
+    details: {
       items: [
         {
           text: 'In-person',
@@ -61,7 +61,7 @@ const bootcamp = {
         }
       ]
     },
-    contenidos: {
+    contents: {
       tech: {
         text: 'You will master professional web page design from scratch, using the same tools that the best development teams in the world use. You will learn how to work with databases, add secure authentication, process payments, create galleries, maps, connect your application with APIs, and much more.',
         bloques: [
@@ -89,8 +89,8 @@ const bootcamp = {
         ]
       }
     },
-    docentes: 'bootcamp-wise',
-    salidas: {
+    // docentes: 'bootcamp-wise',
+    careers: {
       items: [
         {
           icon: 'code-bracket',
@@ -129,7 +129,7 @@ const bootcamp = {
         }
       ]
     },
-    requisitos: {
+    requirements: {
       text: [
         'This edition of the bootcamp is exclusive to <strong>unemployed women</strong>.<br/> The prioritized groups are as follows:',
         `
@@ -145,7 +145,7 @@ const bootcamp = {
     </ul>`
       ]
     },
-    admision: {
+    admission: {
       items: [
         {
           title: 'Apply',

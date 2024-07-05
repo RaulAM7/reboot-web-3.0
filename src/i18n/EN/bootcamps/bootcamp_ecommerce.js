@@ -165,7 +165,7 @@ const bootcamp = {
         ]
       }
     },
-    teachers: 'bootcamp-ecommerce',
+    // teachers: 'bootcamp-ecommerce',
     careers: {
       items: [
         {

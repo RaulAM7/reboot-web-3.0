@@ -89,7 +89,7 @@ const bootcamp = {
         ]
       }
     },
-    docentes: 'bootcamp-wise',
+    // docentes: 'bootcamp-wise',
     salidas: {
       items: [
         {
