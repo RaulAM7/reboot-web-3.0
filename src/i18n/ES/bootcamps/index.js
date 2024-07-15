@@ -3,8 +3,8 @@
 // import bootcampFS from './bootcamp_fs'
 // import bootcampUX from './bootcamp_ux'
 // import bootcampSummer from './bootcamp_summer'
-import bootcampIA from './bootcamp_ia'
-import bootcampEcommerce from './botcamp_ecommerce'
+// import bootcampIA from './bootcamp_ia'
+// import bootcampEcommerce from './botcamp_ecommerce'
 import bootcampWise from './bootcamp_wise'
 
 const bootcamps = [
