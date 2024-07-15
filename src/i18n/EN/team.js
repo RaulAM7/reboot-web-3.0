@@ -48,7 +48,7 @@ const team = {
           name: 'menarini'
         }
       ],
-      tags: ['management', 'founder', 'marketing & admissions'],
+      tags: ['management', 'founder', 'marketing & admissions', 'HR & Administration'],
       linkedinUrl: 'https://www.linkedin.com/in/romina-ojeda-brito/',
       courses: {
         'summer-codecamp': true
@@ -114,7 +114,7 @@ const team = {
     },
     {
       name: 'Nisa Santana',
-      position: 'HR and Administration Manager',
+      position: 'HR, Administration and Billing Manager',
       img: '/team/nisa2.jpg',
       info: [
         'A passionate and proactive professional with experience in the implementation and supervision of HR policies and procedures. A self-taught individual, always open to learning and training to improve skills and knowledge.',
@@ -137,7 +137,7 @@ const team = {
           name: 'hecansa'
         }
       ],
-      tags: ['marketing & admissions'],
+      tags: ['HR & Administration'],
       linkedinUrl: 'https://www.linkedin.com/in/nisa-santana-socorro-1365101b0/'
     },
     {
