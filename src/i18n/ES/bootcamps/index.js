@@ -8,9 +8,9 @@ import bootcampEcommerce from './botcamp_ecommerce'
 import bootcampWise from './bootcamp_wise'
 
 const bootcamps = [
-  bootcampWise,
-  bootcampIA,
-  bootcampEcommerce
+  bootcampWise
+  // bootcampIA,
+  // bootcampEcommerce
   // bootcampSCE,
   // bootcampCluster
   // bootcampFS,
