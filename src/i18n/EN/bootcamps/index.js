@@ -4,8 +4,8 @@
 // import bootcamp2024 from './bootcamp_2024'
 // import bootcampUX from './bootcamp_ux'
 // import bootcampSummer from './bootcamp_summer'
-import bootcampIA from './bootcamp_ia'
-import bootcampEcommerce from './bootcamp_ecommerce'
+// import bootcampIA from './bootcamp_ia'
+// import bootcampEcommerce from './bootcamp_ecommerce'
 import bootcampWise from './bootcamp_wise'
 
 const bootcamps = [
