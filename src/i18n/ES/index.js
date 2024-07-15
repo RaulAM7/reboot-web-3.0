@@ -106,7 +106,7 @@ export const I18NESP = {
         url: '/cursos'
       },
       photos: [
-        'equipo.png'
+        '/retiro/retiro2.jpeg'
       ]
     },
     bootcamps: {

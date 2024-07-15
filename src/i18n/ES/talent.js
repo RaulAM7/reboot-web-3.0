@@ -5,7 +5,7 @@ const talent = {
     desc: [
       'Si tienes un proyecto pero no tienes equipo, te proporcionamos los recursos humanos y técnicos que necesitas'
     ],
-    imgSrc: '/partners_1.jpg'
+    imgSrc: '/reboot6.jpg'
   },
   subheader: {
     title: 'Te conectamos a <span style="color:#36E0D6;">personas cualificadas</span> con garantía',
