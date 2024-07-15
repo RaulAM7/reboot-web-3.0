@@ -47,7 +47,7 @@ const team = {
           name: 'menarini'
         }
       ],
-      tags: ['management', 'founder', 'marketing & admissions'],
+      tags: ['management', 'founder', 'marketing & admissions', 'HR & Administration'],
       linkedinUrl: 'https://www.linkedin.com/in/romina-ojeda-brito/',
       courses: {
         'summer-codecamp': true
@@ -112,7 +112,7 @@ const team = {
     },
     {
       name: 'Nisa Santana',
-      position: 'Responsable RRHH y Administración',
+      position: 'Responsable RRHH, Administración y Facturación',
       img: '/team/nisa2.jpg',
       info: [
         'Profesional apasionada y resolutiva con experiencia en la implementación y supervisión de políticas y procedimientos de RR.HH. Persona autodidacta, siempre abierta a aprender y formarse para mejorar habilidades y conocimientos.',
@@ -135,7 +135,7 @@ const team = {
           name: 'hecansa'
         }
       ],
-      tags: ['marketing & admissions'],
+      tags: ['HR & Administration'],
       linkedinUrl: 'https://www.linkedin.com/in/nisa-santana-socorro-1365101b0/'
     },
     {
