@@ -15,7 +15,8 @@ const bootcamp = {
   logos: [
     '/ministerioeducacion.png',
     '/planrecuperacion.png',
-    '/financiadoEU.png'
+    '/financiadoEU.png',
+    '/inetel_logo.png'
   ],
   faq_key: 'pageBootcamps',
   mode: 'Full-time / Presencial',
