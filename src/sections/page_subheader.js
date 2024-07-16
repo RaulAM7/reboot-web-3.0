@@ -23,9 +23,12 @@ export default function PageSubHeader ({ title, text, button, photos }) {
   }, [photos])
 
   const setPosition = (src) => {
+    console.log(src)
     switch (src) {
       case 'edtech_sub.jpeg':
         return 'object-right'
+      case 'retiro/retiro2.jpeg':
+        return 'object-top'
       default:
         return ''
     }

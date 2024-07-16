@@ -7,7 +7,7 @@ const team = {
       'team.jpg',
       'reboot8.jpg',
       'reboot9.jpg',
-      '/retiro/retiro1.jpeg'
+      'retiro/retiro1.jpeg'
     ]
   },
   members: [

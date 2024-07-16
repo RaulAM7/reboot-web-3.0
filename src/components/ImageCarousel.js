@@ -47,7 +47,7 @@ export default function ImageCarousel ({ images }) {
     <>
       <div
         className={`
-          relative h-[240px] md:h-[340px] lg:h-[400px] 
+          relative h-[240px] md:h-[340px] lg:h-[500px] 
           image-container ${loaded ? 'loaded' : ''}
         `}
         // style={{
@@ -60,7 +60,10 @@ export default function ImageCarousel ({ images }) {
           src={`/${images[index]}`}
           alt={images[index]}
           quality={50}
-          className={'object-cover z-[0]'}
+          className={`
+            ${images[index].includes('retiro') ? 'object-contain' : 'object-cover'}
+             z-[0]
+          `}
           fill
           onLoadingComplete={() => setLoaded(true)}
         />
