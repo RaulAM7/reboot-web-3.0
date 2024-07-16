@@ -41,7 +41,7 @@ export default function TopHeader ({
   }
 
   return (
-    <div className={`${fixedHeight()} bg-black opacity-[0.99]` }>
+    <div className={`${fixedHeight()} bg-black opacity-[0.99] select-none` }>
 
       <NavBar />
 

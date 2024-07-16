@@ -120,6 +120,7 @@ export default function ContactForm () {
           <FormHeader
             title={I18N.misc.buttons.hi}
             desc={I18N.misc.applyForm.contact}
+            whatsapp
           />
           <form className='flex-column m-auto max-w-2xl wrapper'>
             <div className='border-b border-gray-900/10 pb-12 flex-column mb-10'>
