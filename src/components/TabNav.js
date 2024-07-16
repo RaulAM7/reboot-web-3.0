@@ -6,7 +6,7 @@ export default function TabNav ({ tabs }) {
   const { currentTab, setCurrentTab } = useContext(CourseContext)
 
   return (
-    <div className='flex justify-stretch'>
+    <div className='flex justify-stretch select-none'>
       {tabs && tabs.map((tabName, idx) => (
         <div
           key={id()}
