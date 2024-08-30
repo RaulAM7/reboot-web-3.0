@@ -663,11 +663,11 @@ const team = {
       ],
       tags: ['tech'],
       linkedinUrl: 'https://www.linkedin.com/in/airammarting/',
-       courses: {
+      courses: {
         'bootcamp-ecommerce': true
       }
     },
-     {
+    {
       name: 'Javier Gámez',
       position: 'Desarrollador',
       img: '/team/javi2.jpeg',
@@ -684,7 +684,7 @@ const team = {
       ],
       tags: ['tech'],
       linkedinUrl: 'https://www.linkedin.com/in/javigamez/',
-       courses: {
+      courses: {
         'full-stack': true
       }
     },
