@@ -275,7 +275,7 @@ const team = {
     },
     {
       name: 'Marina Santana',
-      position: 'Head of Admissions, Sales, and Marketing',
+      position: 'Admissions, Sales, and Marketing Director',
       img: '/team/marina.jpg',
       summary: 'Her adaptability and enthusiasm for the technology sector drive her to constantly seek new knowledge, as well as to share what she has learned with others who want to make a similar leap in their careers.',
       info: [
@@ -317,7 +317,7 @@ const team = {
     },
     {
       name: 'Alfredo López',
-      position: 'Head of UX/UI Design Team',
+      position: 'UX/UI Design Team Director',
       img: '/team/alfredo.jpg',
       summary: 'UX/UI designer with experience in both digital product design and graphic design in general. He currently coordinates the UX/UI design team at Reboot Academy where he also plans and designs digital products.',
       info: [
