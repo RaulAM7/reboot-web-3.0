@@ -268,7 +268,7 @@ const team = {
     },
     {
       name: 'Marina Santana',
-      position: 'Jefa de Admisiones, Ventas y Marketing',
+      position: 'Directora de Admisiones, Ventas y Marketing',
       img: '/team/marina.jpg',
       summary: 'Su capacidad de adaptación y entusiasmo  por el sector tecnológico la llevan a estar en constante búsqueda de nuevos conocimientos, además de transmitir lo que ha aprendido a otros que desean dar un salto similar en sus carreras.',
       info: [
@@ -310,7 +310,7 @@ const team = {
     },
     {
       name: 'Alfredo López',
-      position: 'Jefe de equipo de Diseño UX/UI',
+      position: 'Director de equipo de Diseño UX/UI',
       img: '/team/alfredo.jpg',
       summary: 'Diseñador UX/UI con experiencia tanto en diseño de productos digitales como en diseño gráfico en general. Actualmente coordina el equipo de diseño UX/UI de Reboot Academy donde también planifica y diseña productos digitales.',
       info: [
