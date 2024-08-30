@@ -654,6 +654,48 @@ const team = {
       }
     },
     {
+      name: 'Airam Martín',
+      position: 'Developer',
+      img: '/team/airam.jpeg',
+      summary: 'After an extensive career in the Tourism and Hospitality sector, he decided to shift his career towards web development. Since then, he has worked as a web developer at Reboot Academy, specializing in Magento and collaborating with companies like Dinosol.',
+      info: [
+        'After an extensive career in the Tourism and Hospitality sector, he decided to shift his career towards web development. Since then, he has worked as a web developer at Reboot Academy, specializing in Magento and collaborating with companies like Dinosol.',
+        'Passionate about technology, he constantly strives to improve his skills and learn new tools, continually evolving to keep growing in the field of web development.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/airammarting/',
+       courses: {
+        'bootcamp-ecommerce': true
+      }
+    },
+     {
+      name: 'Javier Gámez',
+      position: 'Developer',
+      img: '/team/javi2.jpeg',
+      summary: 'With experience in high-impact projects in London in engineering, transport, urban planning, and conservation, he has oriented his career towards web development. He has collaborated with companies like Ikea UK, International Paper, and Alan Baxter.',
+      info: [
+        'With experience in high-impact projects in London in engineering, transport, urban planning, and conservation, he has oriented his career towards web development. He has collaborated with companies like Ikea UK, International Paper, and Alan Baxter, always seeking improvement in a dynamic technological environment.',
+        'At Reboot Academy, he has developed web solutions for Dinosol and continues with new projects. His passion for technology motivates him to keep learning and facing new challenges.'
+      ],
+      imgList: [
+        {
+          logo: '/team/logos/all-reboot.png',
+          name: 'reboot'
+        }
+      ],
+      tags: ['tech'],
+      linkedinUrl: 'https://www.linkedin.com/in/javigamez/',
+       courses: {
+        'full-stack': true
+      }
+    },
+    {
       name: 'Rut Sananes',
       position: 'Hiring Manager',
       img: '/team/rut2.png',
