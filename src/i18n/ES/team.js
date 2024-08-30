@@ -175,7 +175,7 @@ const team = {
     },
     {
       name: 'Juan Antonio León',
-      position: 'Profesor De Tech / Desarrollador',
+      position: 'Profesor de Tech / Desarrollador',
       clases: 'Desarrollo web',
       img: '/team/juanantonio2.jpg',
       summary: 'Después de trabajar en el sector eléctrico decidió afrontar un nuevo reto y reorientar su carrera hacia el mundo de la programación. Ahora es desarrollador Full Stack, con conocimientos de tecnologías como Node, MongoDB, MySQL, Vue, React, etc.',
@@ -210,7 +210,7 @@ const team = {
     },
     {
       name: 'Iratze Eizaguirre',
-      position: 'Profesora De Tech / Desarrolladora',
+      position: 'Profesora de Tech / Desarrolladora',
       img: '/team/iratze2.jpg',
       summary: 'Habiendo dedicado prácticamente toda su vida a la enseñanza, siempre tuvo muy clara la importancia del aprendizaje continuo y la capacidad de adaptación en un mundo tan cambiante. Considera fundamental el desarrollo del espíritu crítico y el autoaprendizaje.',
       info: [
@@ -239,7 +239,7 @@ const team = {
     },
     {
       name: 'Yeray Peñate',
-      position: 'Profesor De Tech / Desarrollador',
+      position: 'Profesor de Tech / Desarrollador',
       img: '/team/yeray2.jpg',
       summary: 'Con más de 20 años de experiencia administrando redes y sistemas informáticos decide reorientar su carrera profesional y centrarse en el área de la programación web con tecnologías como React, Vue, Node, Mongo, SQL, JavaScript, PHP, entre otras.',
       info: [
@@ -289,7 +289,7 @@ const team = {
     },
     {
       name: 'Adrián Suárez',
-      position: 'Desarrollador',
+      position: 'Profesor de Tech / Desarrollador',
       img: '/team/adriansuarez.jpg',
       summary: 'Como ingeniero naval de formación, siempre ha tenido un gran interés en la programación, una disciplina que exploró durante su carrera universitaria. Decidió dar un giro y enfocarse en el desarrollo de aplicaciones web, integrando así sus conocimientos técnicos con su pasión por la tecnología.',
       info: [
