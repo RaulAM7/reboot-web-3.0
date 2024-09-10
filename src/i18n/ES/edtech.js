@@ -4,7 +4,7 @@ const edtech = {
     titleWhite: 'Revolucionando la educación con IA',
     desc:
       'En el dinámico mundo de la educación, la evolución es esencial. Tras años perfeccionando el contenido de nuestros bootcamps, <strong>hemos identificado una necesidad crítica</strong>: integrar tecnología avanzada para optimizar el proceso educativo.',
-    imgSrc: '/edtech3.jpg',
+    imgSrc: '/elder/fer2.jpg',
     buttonText: 'Quiero saber más'
   },
   subheader: {
@@ -23,7 +23,7 @@ const edtech = {
       text: 'Quiero saber más',
       url: '/contacto'
     },
-    photos: ['edtech_sub.jpeg']
+    photos: ['elder/romi2.jpg']
   },
   try: {
     title: 'Probar esta herramienta',

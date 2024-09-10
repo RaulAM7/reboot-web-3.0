@@ -61,7 +61,11 @@ export default function ImageCarousel ({ images }) {
           alt={images[index]}
           quality={50}
           className={`
-            ${images[index].includes('retiro') ? 'object-contain' : 'object-cover'}
+            ${images[index].includes('retiro')
+              ? 'object-contain'
+            : images[index].includes('elder')
+              ? 'object-cover'
+              : 'object-cover'}
              z-[0]
           `}
           fill

@@ -106,7 +106,7 @@ export const I18NENG = {
         url: '/courses'
       },
       photos: [
-        '/retiro/retiro2.jpeg'
+        'elder/audience.jpg'
       ]
     },
     bootcamps: {

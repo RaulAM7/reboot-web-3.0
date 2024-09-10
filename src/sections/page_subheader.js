@@ -27,8 +27,8 @@ export default function PageSubHeader ({ title, text, button, photos }) {
     switch (src) {
       case 'edtech_sub.jpeg':
         return 'object-right'
-      case 'retiro/retiro2.jpeg':
-        return 'object-top'
+      case 'elder/audience.jpg':
+        return 'object-left'
       default:
         return ''
     }

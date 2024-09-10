@@ -6,7 +6,7 @@ const talent = {
       'Do you have a project you want to carry out but can\'t find technological talent? ',
       'Reboot Talent provides you with the team you need. You manage the project, we provide the rest.'
     ],
-    imgSrc: '/reboot6.jpg'
+    imgSrc: '/reboot8.jpg'
   },
   subheader: {
     title: 'We have the <span style="color:#36E0D6;">talent</span> your company needs',
@@ -18,7 +18,7 @@ const talent = {
       text: 'Tell us your needs',
       url: ''
     },
-    imgSrc: '/partners_2.jpg',
+    imgSrc: 'elder/nisa.jpg',
     form: {
       title: 'Contact Us',
       services: [

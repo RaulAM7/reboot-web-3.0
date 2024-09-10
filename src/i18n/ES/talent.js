@@ -5,7 +5,7 @@ const talent = {
     desc: [
       'Si tienes un proyecto pero no tienes equipo, te proporcionamos los recursos humanos y técnicos que necesitas'
     ],
-    imgSrc: '/reboot6.jpg'
+    imgSrc: '/reboot8.jpg'
   },
   subheader: {
     title: 'Te conectamos a <span style="color:#36E0D6;">personas cualificadas</span> con garantía',
@@ -17,7 +17,7 @@ const talent = {
       text: 'Cuéntanos tus necesidades',
       url: ''
     },
-    imgSrc: '/partners_2.jpg',
+    imgSrc: 'elder/nisa.jpg',
     form: {
       title: 'Contacta con Nosotros',
       services: [

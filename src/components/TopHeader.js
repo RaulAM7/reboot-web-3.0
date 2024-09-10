@@ -18,7 +18,6 @@ export default function TopHeader ({
 }) {
   const [loaded, setLoaded] = useState(false)
   const router = useRouter()
-
   // Main div and gradient have same height
   const fixedHeight = () => {
     return courseMode
@@ -29,6 +28,8 @@ export default function TopHeader ({
   const topPosition = () => {
     switch (imgSrc) {
       case '/AI-Developer.jpg':
+        return 'object-top'
+      case '/elder/fer2.jpg':
         return 'object-top'
       default:
         return ''
