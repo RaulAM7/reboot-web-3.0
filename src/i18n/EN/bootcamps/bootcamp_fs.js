@@ -11,10 +11,11 @@ const bootcamp = {
     // },
     {
       title: 'Coming Soon',
-      start: '2024',
+      start: 'To be determined',
       end: 'To be determined',
-      activeKey: 49,
-      stageKey: 370,
+      activeKey: 72,
+      stageKey: 671,
+      eventStageKey: 672,
       stageSyllabus: 371
     }
   ],

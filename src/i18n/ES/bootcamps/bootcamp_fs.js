@@ -11,10 +11,11 @@ const bootcamp = {
     // },
     {
       title: 'Próximamente',
-      start: '2024',
+      start: 'A concretar',
       end: 'A concretar',
-      activeKey: 49,
-      stageKey: 370,
+      activeKey: 72,
+      stageKey: 671,
+      eventStageKey: 672,
       stageSyllabus: 371
     }
   ],
@@ -122,7 +123,7 @@ const bootcamp = {
         ]
       }
     },
-    docentes: 'full-stack',
+    // docentes: 'full-stack',
     salidas: {
       items: [
         {

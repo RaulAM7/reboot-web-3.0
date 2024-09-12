@@ -2,11 +2,12 @@ const bootcamp = {
   title: 'Artificial Intelligence',
   editions: [
     {
-      title: 'July 2024',
-      start: 'July 22 2024',
-      end: 'January 29 2025',
-      activeKey: 67,
-      stageKey: 622,
+      title: 'Coming Soon',
+      start: 'To be determined',
+      end: 'To be determined',
+      activeKey: 70,
+      stageKey: 666,
+      eventStageKey: 665,
       stageSyllabus: 622
     }
   ],
@@ -16,7 +17,7 @@ const bootcamp = {
   duration: '760 hours',
   hours: 'M to F 9:00 AM to 5:00 PM',
   description: 'Training aimed at individuals enthusiastic about technology and interested in changing their professional sector or complementing their current job or education. Exclusive to unemployed individuals registered with the Canary Islands Employment Service. Passing a technical test to assess logical thinking ability, English level B1 or higher, prior education, and a positive attitude will be valued.',
-  gratis: true,
+  // gratis: true,
   skills: ['Excel', 'Python', 'Data Analysis', 'Tensorflow', 'Jupyter', 'AWS Sagemaker', 'Keras'],
   info: {
     details: {

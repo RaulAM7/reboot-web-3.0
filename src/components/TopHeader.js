@@ -31,6 +31,8 @@ export default function TopHeader ({
         return 'object-top'
       case '/elder/fer2.jpg':
         return 'object-top'
+      case '/elder/team2.jpg':
+        return 'object-bottom'
       default:
         return ''
     }

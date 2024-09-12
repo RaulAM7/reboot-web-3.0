@@ -52,7 +52,8 @@ const misc = {
     genero: {
       label: 'Género',
       gen1: 'Hombre',
-      gen2: 'Mujer'
+      gen2: 'Mujer',
+      gen3: 'Otro'
     },
     empleo: '¿Estás desempleado?',
     how: {
@@ -60,15 +61,17 @@ const misc = {
       options: {
         1: 'Selecciona una opción',
         2: 'Redes sociales',
-        3: 'Youtube o Google',
-        4: 'Radio, prensa o TV',
-        5: 'Familia o amigo/as'
+        3: 'A través de un Evento',
+        4: 'Youtube o Google',
+        5: 'Radio, prensa o TV',
+        6: 'Familia o amigo/as'
       }
     },
     know: {
       label:
-        '¿Por qué te gustaría estudiar en Reboot Academy? Si tienes cualquier duda, manda un WhatsApp a +34 722 77 75 05',
+        '¿Por qué te gustaría estudiar en Reboot Academy?',
       placeholder: 'Cuéntanos un poco!',
+      questions: ' Si tienes cualquier duda, manda un WhatsApp a +34 722 77 75 05',
       consent:
         'Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.',
       advertise:

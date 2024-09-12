@@ -52,7 +52,8 @@ const misc = {
     genero: {
       label: 'Gender',
       gen1: 'Male',
-      gen2: 'Female'
+      gen2: 'Female',
+      gen3: 'Other'
     },
     empleo: 'Are you unemployed?',
     how: {
@@ -60,14 +61,16 @@ const misc = {
       options: {
         1: 'Select an option',
         2: 'Social media',
-        3: 'YouTube or Google',
-        4: 'Radio, press, or TV',
-        5: 'Family or friends'
+        3: 'Trough an Event',
+        4: 'YouTube or Google',
+        5: 'Radio, press, or TV',
+        6: 'Family or friends'
       }
     },
     know: {
       label:
-        'Why would you like to study at Reboot Academy? If you have any questions, send a WhatsApp message to +34 722 77 75 05',
+        'Why would you like to study at Reboot Academy?',
+      questions: 'If you have any questions, send a WhatsApp message to +34 722 77 75 05',
       placeholder: 'Tell us a bit!',
       consent:
         "I consent to the use of my data for the purposes indicated in the privacy policy 'YOUR SECURE DATA' available on the website www.reboot.academy.",

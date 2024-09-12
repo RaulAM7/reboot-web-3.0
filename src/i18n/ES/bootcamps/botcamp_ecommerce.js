@@ -2,11 +2,12 @@ const bootcamp = {
   title: 'E-commerce',
   editions: [
     {
-      title: 'Julio 2024',
-      start: '22 Julio 2024',
-      end: '27 Enero 2025',
-      activeKey: 68,
-      stageKey: 633,
+      title: 'Próximamente',
+      start: 'A concretar',
+      end: 'A concretar',
+      activeKey: 71,
+      stageKey: 668,
+      eventStageKey: 669,
       stageSyllabus: 633
     }
   ],
@@ -16,7 +17,7 @@ const bootcamp = {
   duration: '760 horas',
   hours: 'L a V 9h00 a 17h00',
   description: 'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
-  gratis: true,
+  // gratis: true,
   skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'Magento', 'Wordpress', 'Prestashop'],
   info: {
     detalles: {

@@ -2,11 +2,12 @@ const bootcamp = {
   title: 'Inteligencia Artificial',
   editions: [
     {
-      title: 'Julio 2024',
-      start: '22 Julio 2024',
-      end: '29 Enero 2025',
-      activeKey: 67,
-      stageKey: 622,
+      title: 'Próximamente',
+      start: 'A concretar',
+      end: 'A concretar',
+      activeKey: 70,
+      stageKey: 666,
+      eventStageKey: 665,
       stageSyllabus: 622
     }
   ],
@@ -16,7 +17,7 @@ const bootcamp = {
   duration: '760 horas',
   hours: 'L a V 9h00 a 17h00',
   description: 'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
-  gratis: true,
+  // gratis: true,
   skills: ['Excel', 'Python', 'Analisis de datos', 'Tensorflow', 'Jupyter', 'AWS Sagemaker', 'Keras'],
   info: {
     detalles: {

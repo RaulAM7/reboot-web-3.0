@@ -33,7 +33,7 @@ export default function CourseUpcoming ({ title, course }) {
                 <div className='flex justify-between mt-2'>
                   <p className='text-xl md:text-3xl'>
                     <span className='font-semibold'>{I18N.misc.dates}: </span>
-                    { `${e.start} - ${e.end}` }
+                    { e.start !== e.end ? `${e.start} - ${e.end}` : `${e.start}`}
                   </p>
                   <p className='text-secondary text-xl md:text-3xl font-semibold'>
                     {`${course?.mode}`}
