@@ -92,8 +92,8 @@ export const I18NESP = {
         url: '/cursos'
       },
       // button2: 'Pide cita',
-      image1: '/reboot1.jpeg',
-      image2: '/reboot2.jpeg'
+      image1: '/retiro/retiro4.jpg',
+      image2: '/elder/students.jpg'
     },
     subheader: {
       title: 'Descubre tu potencial',

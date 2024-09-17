@@ -41,10 +41,11 @@ export default function PageHeader ({ title, text, button1, button2, image1, ima
 
           {/* IMAGES RIGHT */}
           <div className='hidden min-[1177px]:block'>
-            <ImgAsBackground src={image1}
-              classNamesDiv="absolute right-10 top-10 h-[350px] w-[350px]"
-              classNamesImg={'object-left'} />
             <ImgAsBackground src={image2}
+              classNamesDiv="absolute right-10 top-10 h-[350px] w-[350px]"
+              classNamesImg={'object-left'}
+             />
+            <ImgAsBackground src={image1}
               classNamesDiv="absolute right-[250px] top-[300px] h-[300px] w-[350px]"
             />
           </div>

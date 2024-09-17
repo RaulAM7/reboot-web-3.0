@@ -92,8 +92,8 @@ export const I18NENG = {
         url: '/courses'
       },
       // button2: 'Schedule an appointment',
-      image1: '/reboot1.jpeg',
-      image2: '/reboot2.jpeg'
+      image1: '/retiro/retiro4.jpg',
+      image2: '/elder/students.jpg'
     },
     subheader: {
       title: 'Discover Your Potential',

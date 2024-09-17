@@ -19,7 +19,7 @@ const bootcamp = {
       stageSyllabus: 371
     }
   ],
-  imgSrc: '/page_header1.jpeg',
+  imgSrc: '/students/fs.png',
   url: 'full-stack',
   faq_key: 'pageBootcamps',
   mode: 'Part-time / Streaming',

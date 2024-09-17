@@ -51,14 +51,14 @@ export default function TopHeader ({
       <div className={`gradient absolute w-screen -z-10 top-0 ${fixedHeight()}`}></div>
 
       {courseMode &&
-        <div className='absolute right-0 z-50
+        <div className={`absolute right-0 z-50
                 top-[673px] sm:top-[573px] md:top-[773px] lg:top-[500px]
                 w-[100%] lg:w-[60vw]
                 flex items-center
                 font-black  bg-black text-secondary
                 h-16 md:h-20 lg:h-20
                 pl-2 lg:pl-6 pr-6
-                text-2xl lg:text-4xl'>
+                text-2xl lg:text-4xl`}>
           {courseMode}
         </div>
       }
@@ -96,7 +96,7 @@ export default function TopHeader ({
 
           {/* SINGLE IMAGE */}
           {imgSrc &&
-            <div className='w-[100%] max-lg:h-[250px]'>
+            <div className={`w-[100%] ${imgSrc === '/students/ecommerce.jpg' ? 'h-[400px]' : 'max-lg:h-[250px]'}`}>
               <div
                 className={`w-[100%] h-[100%] max-lg:h-[250px] lg:max-h-[440px] lg:flex-1
                 image-container ${loaded ? 'loaded' : ''} relative`}
