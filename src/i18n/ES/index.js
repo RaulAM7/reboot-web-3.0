@@ -149,7 +149,7 @@ export const I18NESP = {
       titleWhite: 'Formación acelerada',
       desc: 'Fórmate en las profesiones más demandadas del mundo y consigue tu primer empleo con el método Bootcamp de formación acelerada, intensiva y práctica, sin necesidad de conocimientos previos.',
       // buttonText: 'Escoge tu bootcamp',
-      imgSrcArr: ['page_header1.jpeg', 'page_header2.jpeg']
+      imgSrcArr: ['prev_partners_2.jpg', 'prev_partners_1.jpg']
     },
     advantages: {
       title: 'Ventajas',

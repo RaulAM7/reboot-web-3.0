@@ -148,7 +148,7 @@ export const I18NENG = {
       titleBlue: 'Bootcamps',
       titleWhite: 'Accelerated training',
       desc: 'Train in the world\'s most demanded professions and get your first job with the Bootcamp method of accelerated, intensive and practical training, no prior knowledge needed.',
-      imgSrcArr: ['page_header1.jpeg', 'page_header2.jpeg']
+      imgSrcArr: ['prev_partners_2.jpg', 'prev_partners_1.jpg']
     },
     advantages: {
       title: 'Advantages',
