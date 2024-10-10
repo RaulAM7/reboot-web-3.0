@@ -268,7 +268,7 @@ const team = {
         'bootcamp-ia': true
       }
     },
-    {
+    /*{
       name: 'Marina Santana',
       position: 'Directora de Admisiones, Ventas y Marketing',
       img: '/team/marina.jpg',
@@ -288,7 +288,7 @@ const team = {
       courses: {
         'full-stack': true
       }
-    },
+    },*/
     {
       name: 'Adrián Suárez',
       position: 'Profesor de Tech / Desarrollador',
@@ -572,7 +572,7 @@ const team = {
         'full-stack': true
       }
     },
-    {
+    /*{
       name: 'Alberto Rodríguez',
       position: 'Desarrollador',
       img: '/team/alberto.jpg',
@@ -593,7 +593,7 @@ const team = {
       courses: {
         'full-stack': true
       }
-    },
+    },*/
     {
       name: 'Fernando Castro',
       position: 'Desarrollador',
