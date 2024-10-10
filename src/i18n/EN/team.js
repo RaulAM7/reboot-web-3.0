@@ -275,7 +275,7 @@ const team = {
         'bootcamp-ecommerce': true
       }
     },
-    /*{
+    /* {
       name: 'Marina Santana',
       position: 'Admissions, Sales, and Marketing Director',
       img: '/team/marina.jpg',
@@ -295,7 +295,7 @@ const team = {
       courses: {
         'full-stack': true
       }
-    },*/
+    }, */
     {
       name: 'Adrián Suárez',
       position: 'Developer',
@@ -579,7 +579,7 @@ const team = {
         'full-stack': true
       }
     },
-    /*{
+    /* {
       name: 'Alberto Rodríguez',
       position: 'Developer',
       img: '/team/alberto.jpg',
@@ -600,7 +600,7 @@ const team = {
       courses: {
         'full-stack': true
       }
-    },*/
+    }, */
     {
       name: 'Fernando Castro',
       position: 'Developer',
