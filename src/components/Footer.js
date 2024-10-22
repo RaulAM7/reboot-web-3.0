@@ -263,7 +263,7 @@ export default function Footer () {
           </a>
 
           <a href='https://proexca.es/en/' target='_blank'>
-            <img src='/logo-proexca.png' alt='Proexca' className={logosCss} />
+            <img src='/logo_proexca.png' alt='Proexca' className={logosCss} />
           </a>
 
           <a href='https://cabildo.grancanaria.com/' target='_blank'>
@@ -275,7 +275,38 @@ export default function Footer () {
           </a>
 
           <a href='https://www.spegc.org/en/' target='_blank'>
-            <img src='/logo_spegc.png' alt='SPEGC' className={logosCss} />
+            <img
+              src='/logo_spegc.png'
+              alt='SPEGC'
+              className={logosCss} />
+          </a>
+
+          <a href='https://european-union.europa.eu/live-work-study/funding-grants-subsidies_en' target='_blank'>
+            <img
+              src='/logo_fondos_europeos.png'
+              alt='Fondos Europeos'
+              className={logosCss} />
+          </a>
+
+          <a href='https://gobiernodecanarias.org/principal/' target='_blank'>
+            <img
+              src='/logo_gobierno_de_canarias.png'
+              alt='Gobierno de Canarias'
+              className={logosCss} />
+          </a>
+
+          <a href='https://www.lamoncloa.gob.es/lang/en/Paginas/index.aspx' target='_blank'>
+            <img
+              src='/logo_gobierno_de_españa.png'
+              alt='Gobierno de España'
+              className={logosCss} />
+          </a>
+
+          <a href='https://european-union.europa.eu/index_en' target='_blank'>
+            <img
+              src='/logo_union_europea.png'
+              alt='Union Europea'
+              className={logosCss} />
           </a>
         </div>
       </div>
