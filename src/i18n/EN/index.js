@@ -8,6 +8,7 @@ import talent from './talent'
 import kitDigital from './kitDigital'
 import asesorDigital from './asesorDigital'
 import edtech from './edtech'
+import investigo from './investigo'
 import misc from './misc'
 
 export const I18NENG = {
@@ -21,6 +22,7 @@ export const I18NENG = {
   kitDigital,
   asesorDigital,
   edtech,
+  investigo,
   misc,
 
   navigation: {
@@ -37,6 +39,7 @@ export const I18NENG = {
     ],
     common: [
       { name: 'Team', href: '/equipo', current: false },
+      { name: 'Investigo', href: '/investigo', current: false },
       { name: 'Contact', href: '/contacto', current: false }
     ]
   },
