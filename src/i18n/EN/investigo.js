@@ -12,10 +12,9 @@ const investigo = {
     titleWhite: 'Program',
     imgSrc: '/reboot8.jpg',
     text: [
-      'The Investigo Program is aimed at covering the costs of hiring young researchers in public research organizations, public universities, technology centers, and other public and private entities participating in a research project.',
-      'This project is funded by the Recovery, Transformation and Resilience Plan - Next Generation EU for the year 2023.',
-      'Thanks to this funding, Reboot Academy was able to hire <strong>eight junior profiles</strong> to work on the project Incorporation of exponential technologies to improve training and IT development with Large Language Models (LLM)',
-      '<ul><li><strong>Project start date:</strong> 12/11/2023</li><li><strong>Project status:</strong> In progress</li></ul>'
+      '<strong>11/12/2023</strong >',
+      'Reboot Academy has onboarded 8 junior profiles through the Investigo Program, who will join the team to work on the project <em>Integration of Exponential Technologies to Enhance Training and IT Development through Large Language Models (LLMs).</em>.',
+      'This initiative has been made possible thanks to funding from the Recovery, Transformation, and Resilience Plan - Next Generation EU for the 2023 fiscal year.'
     ],
     bases: true,
     textButton: 'More Information',
