@@ -1,10 +1,19 @@
 const bootcamp = {
   title: 'Inteligencia Artificial',
   editions: [
+    // {
+    //   title: 'Próximamente',
+    //   start: 'A concretar',
+    //   end: 'A concretar',
+    //   activeKey: 70,
+    //   stageKey: 666,
+    //   eventStageKey: 665,
+    //   stageSyllabus: 622
+    // }
     {
-      title: 'Próximamente',
-      start: 'A concretar',
-      end: 'A concretar',
+      title: 'Febrero 2025',
+      start: '17 Febrero 2025',
+      end: '28 Julio 2025',
       activeKey: 70,
       stageKey: 666,
       eventStageKey: 665,

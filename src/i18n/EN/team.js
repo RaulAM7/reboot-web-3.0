@@ -380,27 +380,27 @@ const team = {
         'full-stack': true
       }
     },
-    {
-      name: 'Alma Cruz',
-      position: 'Developer',
-      img: '/team/alma.jpg',
-      summary: 'After closely following programming for years, she decided to take the step to formalize her knowledge. Passionate about technology and with an insatiable thirst for knowledge, she wants to help provide others with the same opportunity she had.',
-      info: [
-        'After closely following programming for years, she decided to take the step to formalize her knowledge. Passionate about technology and with an insatiable thirst for knowledge, she wants to help provide others with the same opportunity she had.',
-        'The combination of her emotional and logical sides, along with her passion for programming and teaching, has allowed her to carve out a place in the team.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/almacrh/',
-      courses: {
-        'bootcamp-wise': true
-      }
-    },
+    // {
+    //   name: 'Alma Cruz',
+    //   position: 'Developer',
+    //   img: '/team/alma.jpg',
+    //   summary: 'After closely following programming for years, she decided to take the step to formalize her knowledge. Passionate about technology and with an insatiable thirst for knowledge, she wants to help provide others with the same opportunity she had.',
+    //   info: [
+    //     'After closely following programming for years, she decided to take the step to formalize her knowledge. Passionate about technology and with an insatiable thirst for knowledge, she wants to help provide others with the same opportunity she had.',
+    //     'The combination of her emotional and logical sides, along with her passion for programming and teaching, has allowed her to carve out a place in the team.'
+    //   ],
+    //   imgList: [
+    //     {
+    //       logo: '/team/logos/all-reboot.png',
+    //       name: 'reboot'
+    //     }
+    //   ],
+    //   tags: ['tech'],
+    //   linkedinUrl: 'https://www.linkedin.com/in/almacrh/',
+    //   courses: {
+    //     'bootcamp-wise': true
+    //   }
+    // },
     {
       name: 'Adrián González',
       position: 'Developer',
@@ -486,27 +486,27 @@ const team = {
         'full-stack': true
       }
     },
-    {
-      name: 'Álvaro Estévez',
-      position: 'Developer',
-      img: '/team/alvaroestevez.jpg',
-      summary: 'He is now a Full Stack developer with knowledge in technologies such as Node.js, React.js, Vue.js, MongoDB, Tailwind, among others. His adaptability and fascination with this sector drive him not only to constantly seek new knowledge but also to share what he has learned with others who want to take the same leap he did.',
-      info: [
-        'After completing his studies as a Senior Technician in Networked Computer Systems Administration, Álvaro decided to take on a new challenge and reorient his career towards development.',
-        'He is now a Full Stack developer with knowledge in technologies such as Node.js, React.js, Vue.js, MongoDB, Tailwind, among others. His adaptability and fascination with this sector drive him not only to constantly seek new knowledge but also to share what he has learned with others who want to take the same leap he did.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/%C3%A1lvaro-est%C3%A9vez-mu%C3%B1oz-99484b215/',
-      courses: {
-        'full-stack': true
-      }
-    },
+    // {
+    //   name: 'Álvaro Estévez',
+    //   position: 'Developer',
+    //   img: '/team/alvaroestevez.jpg',
+    //   summary: 'He is now a Full Stack developer with knowledge in technologies such as Node.js, React.js, Vue.js, MongoDB, Tailwind, among others. His adaptability and fascination with this sector drive him not only to constantly seek new knowledge but also to share what he has learned with others who want to take the same leap he did.',
+    //   info: [
+    //     'After completing his studies as a Senior Technician in Networked Computer Systems Administration, Álvaro decided to take on a new challenge and reorient his career towards development.',
+    //     'He is now a Full Stack developer with knowledge in technologies such as Node.js, React.js, Vue.js, MongoDB, Tailwind, among others. His adaptability and fascination with this sector drive him not only to constantly seek new knowledge but also to share what he has learned with others who want to take the same leap he did.'
+    //   ],
+    //   imgList: [
+    //     {
+    //       logo: '/team/logos/all-reboot.png',
+    //       name: 'reboot'
+    //     }
+    //   ],
+    //   tags: ['tech'],
+    //   linkedinUrl: 'https://www.linkedin.com/in/%C3%A1lvaro-est%C3%A9vez-mu%C3%B1oz-99484b215/',
+    //   courses: {
+    //     'full-stack': true
+    //   }
+    // },
     {
       name: 'Guayasén Ojeda',
       position: 'UX/UI Designer',
@@ -528,36 +528,36 @@ const team = {
         'full-stack': true
       }
     },
-    {
-      name: 'Raúl Villarraso',
-      position: 'Developer',
-      img: '/team/raul.jpg',
-      summary: 'Combining his desire to help and his dedication to continuous learning, he creates the formula of a person devoted to his profession and interested in teaching others.',
-      info: [
-        'After years of working with stage equipment, he shifted his career by learning web application programming.',
-        'Starting his learning journey self-taught, he completed his training in a bootcamp where he solidified his knowledge as a full-stack developer, mastering technologies such as Node, Sequelize, React, Vue, MongoDB, etc.',
-        'Combining his desire to help and his dedication to continuous learning, he creates the formula of a person devoted to his profession and interested in teaching others.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        },
-        {
-          logo: '/team/logos/raul-lidl.png',
-          name: 'lidl'
-        },
-        {
-          logo: '/team/logos/raul-pennywise.jpeg',
-          name: 'pennywise'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/ra%C3%BAl-villarraso-morales-0348251bb/',
-      courses: {
-        'full-stack': true
-      }
-    },
+    // {
+    //   name: 'Raúl Villarraso',
+    //   position: 'Developer',
+    //   img: '/team/raul.jpg',
+    //   summary: 'Combining his desire to help and his dedication to continuous learning, he creates the formula of a person devoted to his profession and interested in teaching others.',
+    //   info: [
+    //     'After years of working with stage equipment, he shifted his career by learning web application programming.',
+    //     'Starting his learning journey self-taught, he completed his training in a bootcamp where he solidified his knowledge as a full-stack developer, mastering technologies such as Node, Sequelize, React, Vue, MongoDB, etc.',
+    //     'Combining his desire to help and his dedication to continuous learning, he creates the formula of a person devoted to his profession and interested in teaching others.'
+    //   ],
+    //   imgList: [
+    //     {
+    //       logo: '/team/logos/all-reboot.png',
+    //       name: 'reboot'
+    //     },
+    //     {
+    //       logo: '/team/logos/raul-lidl.png',
+    //       name: 'lidl'
+    //     },
+    //     {
+    //       logo: '/team/logos/raul-pennywise.jpeg',
+    //       name: 'pennywise'
+    //     }
+    //   ],
+    //   tags: ['tech'],
+    //   linkedinUrl: 'https://www.linkedin.com/in/ra%C3%BAl-villarraso-morales-0348251bb/',
+    //   courses: {
+    //     'full-stack': true
+    //   }
+    // },
     {
       name: 'Theshia Ramírez',
       position: 'UX/UI Designer',
