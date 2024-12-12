@@ -12,10 +12,9 @@ const investigo = {
     titleWhite: 'Investigo',
     imgSrc: '/reboot8.jpg',
     text: [
-      'El Programa Investigo está destinado a cubrir los gastos de contratar a personas jóvenes investigadoras en organismos públicos de investigación, universidades públicas, centros tecnológicos y otras entidades públicas y privadas que participen en un proyecto de investigación.',
-      'Este proyecto está financiado por el Plan de Recuperación, Transformación y Resiliencia - Next Generation EU para el ejercicio 2023.',
-      'Gracias a dicha financiación, Reboot Academy pudo contratar <strong>ocho perfiles junior</strong> para trabajar en el proyecto de Incorporación de tecnologías exponenciales para mejorar la formación y el desarrollo informático con Modelos Lingüísticos Masivos (MLM)',
-      '<ul><li><strong> Fecha de inicio del proyecto:</strong > 11/12/2023</li><li><strong>Estado del proyecto:</strong> En curso</li></ul>'
+      '<strong>11/12/2023</strong >',
+      'Reboot Academy ha incorporado a 8 perfiles junior a través del Programa Investigo, quienes se integrarán al equipo para trabajar en el proyecto de <em>Incorporación de Tecnologías Exponenciales para Mejorar la Formación y el Desarrollo Informático mediante Modelos Lingüísticos Masivos (MLM)</em>.',
+      'Esta financiación ha sido posible gracias al Plan de Recuperación, Transformación y Resiliencia - Next Generation EU para el ejercicio 2023.'
     ],
     bases: true,
     textButton: 'Más Información',
