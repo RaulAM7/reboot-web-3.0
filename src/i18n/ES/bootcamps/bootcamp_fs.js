@@ -58,11 +58,11 @@ const bootcamp = {
         {
           text: 'Portfolio: 3 proyectos',
           icon: 'computer-desktop'
-        },
-        {
+        }
+        /*{
           text: 'Bootcamp de pago',
           icon: 'currency-euro'
-        }
+        }*/
       ]
     },
     contenidos: {
