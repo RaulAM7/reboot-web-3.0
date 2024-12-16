@@ -73,7 +73,7 @@ const bootcamp = {
           icon: 'computer-desktop'
         },
         {
-          text: '€6,800',
+          text: 'Paid bootcamp',
           icon: 'currency-euro'
         }
       ]
