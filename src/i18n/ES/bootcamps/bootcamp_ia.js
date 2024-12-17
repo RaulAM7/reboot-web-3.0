@@ -1,5 +1,5 @@
 const bootcamp = {
-  title: "Inteligencia Artificial y Análisis de Datos",
+  title: 'Inteligencia Artificial y Análisis de Datos',
   editions: [
     // {
     //   title: 'Próximamente',
@@ -11,113 +11,113 @@ const bootcamp = {
     //   stageSyllabus: 622
     // }
     {
-      title: "Febrero 2025",
-      start: "17 Febrero 2025",
-      end: "28 Julio 2025",
+      title: 'Febrero 2025',
+      start: '17 Febrero 2025',
+      end: '28 Julio 2025',
       activeKey: 70,
       stageKey: 666,
       eventStageKey: 665,
       stageSyllabus: 622,
     },
   ],
-  imgSrc: "/students/ai.jpg",
-  url: "ia",
-  mode: "Full-time / Presencial",
-  duration: "760 horas",
-  hours: "L a V 9h00 a 17h00",
+  imgSrc: '/students/ai.jpg',
+  url: 'ia',
+  mode: 'Full-time / Presencial',
+  duration: '760 horas',
+  hours: 'L a V 9h00 a 17h00',
   description:
-    "Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.",
+    'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
   // gratis: true,
   skills: [
-    "Excel",
-    "Python",
-    "Analisis de datos",
-    "Tensorflow",
-    "Jupyter",
-    "AWS Sagemaker",
-    "Keras",
+    'Excel',
+    'Python',
+    'Analisis de datos',
+    'Tensorflow',
+    'Jupyter',
+    'AWS Sagemaker',
+    'Keras',
   ],
   info: {
     detalles: {
       items: [
         {
-          text: "Presencial",
-          icon: "map-pin",
+          text: 'Presencial',
+          icon: 'map-pin',
         },
         {
-          text: "6 meses",
-          icon: "calendar",
+          text: '6 meses',
+          icon: 'calendar',
         },
         {
-          text: "Lunes a viernes: 9:00-17:00 (GMT)",
-          icon: "clock",
+          text: 'Lunes a viernes: 9:00-17:00 (GMT)',
+          icon: 'clock',
         },
         {
-          text: "Grupos reducidos",
-          icon: "chat-bubble-left-right",
+          text: 'Grupos reducidos',
+          icon: 'chat-bubble-left-right',
         },
         {
-          text: "Método Bootcamp",
-          icon: "power-icon",
+          text: 'Método Bootcamp',
+          icon: 'power-icon',
         },
         {
-          text: "Desarrollo IA",
-          icon: "computer-desktop",
+          text: 'Desarrollo IA',
+          icon: 'computer-desktop',
         },
         {
-          text: "Plazas limitadas",
-          icon: "information-circle",
+          text: 'Plazas limitadas',
+          icon: 'information-circle',
         },
         {
-          text: "Gratuito. 100% Financiado",
-          icon: "currency-euro",
+          text: 'Gratuito. 100% Financiado',
+          icon: 'currency-euro',
         },
       ],
     },
     contenidos: {
       excel: {
-        text: "Este bloque está diseñado para proporcionar una formación integral en el análisis de datos, combinando herramientas esenciales como Excel, bases de datos SQL y Google Looker Studio para preparar a los estudiantes en el manejo de datos en entornos profesionales. Se adquirirán las bases fundamentales para dominar Excel, desde habilidades básicas como el manejo de fórmulas, formato de celdas y referencias, hasta técnicas avanzadas como análisis de datos, conexión con bases de datos, creación de gráficos y tablas dinámicas, así como la importación y exportación de archivos CSV.Asimismo, se explorarán los conceptos clave para organizar y visualizar datos utilizando SQL, manteniendo la precisión e integridad de los mismos, y gestionándolos eficazmente. Finalmente, se integrará Google Looker Studio como una herramienta para la creación de dashboards interactivos, permitiendo transformar datos en visualizaciones dinámicas y comprensibles, mejorando la toma de decisiones basada en datos. Se desarrollarán habilidades prácticas para enfrentar desafíos reales y mejorar la eficiencia en la gestión y presentación de datos.",
+        text: 'Este bloque está diseñado para proporcionar una formación integral en el análisis de datos, combinando herramientas esenciales como Excel, bases de datos SQL y Google Looker Studio para preparar a los estudiantes en el manejo de datos en entornos profesionales. Se adquirirán las bases fundamentales para dominar Excel, desde habilidades básicas como el manejo de fórmulas, formato de celdas y referencias, hasta técnicas avanzadas como análisis de datos, conexión con bases de datos, creación de gráficos y tablas dinámicas, así como la importación y exportación de archivos CSV.Asimismo, se explorarán los conceptos clave para organizar y visualizar datos utilizando SQL, manteniendo la precisión e integridad de los mismos, y gestionándolos eficazmente. Finalmente, se integrará Google Looker Studio como una herramienta para la creación de dashboards interactivos, permitiendo transformar datos en visualizaciones dinámicas y comprensibles, mejorando la toma de decisiones basada en datos. Se desarrollarán habilidades prácticas para enfrentar desafíos reales y mejorar la eficiencia en la gestión y presentación de datos.',
         bloques: [
           {
-            title: "Excel básico",
+            title: 'Excel básico',
             content: [
-              "Aprenderemos a manejar la interfaz de Excel, gestionar libros y hojas de cálculo, introducir y editar datos, utilizar fórmulas y funciones básicas, dar formato a celdas, manejar referencias relativas y absolutas, y configurar la impresión y gestión de páginas. Este bloque proporcionará las habilidades fundamentales necesarias para utilizar Excel de manera eficiente en el entorno laboral.",
+              'Aprenderemos a manejar la interfaz de Excel, gestionar libros y hojas de cálculo, introducir y editar datos, utilizar fórmulas y funciones básicas, dar formato a celdas, manejar referencias relativas y absolutas, y configurar la impresión y gestión de páginas. Este bloque proporcionará las habilidades fundamentales necesarias para utilizar Excel de manera eficiente en el entorno laboral.',
             ],
           },
           {
-            title: "Excel para Análisis de Datos",
+            title: 'Excel para Análisis de Datos',
             content: [
-              "En este bloque nos enfocaremos en el uso de funciones avanzadas y fórmulas complejas, el análisis de datos con funciones estadísticas, la creación y personalización de gráficos, el uso de tablas dinámicas para análisis de datos, la conexión y manejo de bases de datos externas, la importación y exportación de archivos CSV, y la automatización de tareas con macros básicas. Este bloque está diseñado para equiparte con técnicas avanzadas necesarias para el análisis de datos en el entorno profesional.",
+              'En este bloque nos enfocaremos en el uso de funciones avanzadas y fórmulas complejas, el análisis de datos con funciones estadísticas, la creación y personalización de gráficos, el uso de tablas dinámicas para análisis de datos, la conexión y manejo de bases de datos externas, la importación y exportación de archivos CSV, y la automatización de tareas con macros básicas. Este bloque está diseñado para equiparte con técnicas avanzadas necesarias para el análisis de datos en el entorno profesional.',
             ],
           },
         ],
       },
-      "Bases de Datos": {
+      'Bases de Datos': {
         text: `Comenzaremos explorando conceptos fundamentales para organizar y visualizar datos de manera clara, utilizando SQL como herramienta principal. Progresaremos aprendiendo a mantener la precisión y la integridad de los datos, empleando SQL para actualizar y gestionar información de manera efectiva.
                        Profundizaremos en técnicas avanzadas para manejar operaciones complejas y realizar ajustes precisos en las estructuras de datos. Desarrollando habilidades para administrar y mantener bases de datos complejas, preparadas para enfrentar desafíos reales en entornos profesionales y mejorar la eficiencia en la gestión de datos.`,
         bloques: [
           {
-            title: "Teoría de Bases de Datos",
+            title: 'Teoría de Bases de Datos',
             content: [
-              "Comenzaremos explorando conceptos fundamentales para organizar y visualizar datos de manera clara. Aprenderemos sobre los diferentes modelos de bases de datos, esquemas y el diseño de bases de datos, proporcionando una base sólida para comprender cómo estructurar y organizar la información de manera eficiente.",
+              'Comenzaremos explorando conceptos fundamentales para organizar y visualizar datos de manera clara. Aprenderemos sobre los diferentes modelos de bases de datos, esquemas y el diseño de bases de datos, proporcionando una base sólida para comprender cómo estructurar y organizar la información de manera eficiente.',
             ],
           },
           {
-            title: "SQL",
+            title: 'SQL',
             content: [
-              "Utilizaremos SQL como herramienta principal para gestionar bases de datos. Aprenderemos a realizar consultas básicas, insertar, actualizar y eliminar datos, así como a mantener la precisión y la integridad de los datos. Este bloque nos permitirá gestionar la información de manera efectiva y precisa.",
+              'Utilizaremos SQL como herramienta principal para gestionar bases de datos. Aprenderemos a realizar consultas básicas, insertar, actualizar y eliminar datos, así como a mantener la precisión y la integridad de los datos. Este bloque nos permitirá gestionar la información de manera efectiva y precisa.',
             ],
           },
           {
-            title: "SQL avanzado",
+            title: 'SQL avanzado',
             content: [
-              "En este bloque profundizaremos en técnicas avanzadas para manejar operaciones complejas y realizar ajustes precisos en las estructuras de datos. Aprenderemos sobre joins avanzados, subconsultas, funciones de agregación y optimización de consultas, desarrollando habilidades necesarias para administrar y mantener bases de datos complejas en entornos profesionales.",
+              'En este bloque profundizaremos en técnicas avanzadas para manejar operaciones complejas y realizar ajustes precisos en las estructuras de datos. Aprenderemos sobre joins avanzados, subconsultas, funciones de agregación y optimización de consultas, desarrollando habilidades necesarias para administrar y mantener bases de datos complejas en entornos profesionales.',
             ],
           },
           {
-            title: "Proyecto Estudiantil",
+            title: 'Proyecto Estudiantil',
             content: [
-              "Por último aplicaremos todo lo aprendido en un proyecto práctico desarrollando un proyecto realista que implique la creación, gestión y optimización de una base de datos, preparándonos para enfrentar desafíos reales y mejorar la eficiencia en la gestión de datos en el entorno profesional.",
+              'Por último aplicaremos todo lo aprendido en un proyecto práctico desarrollando un proyecto realista que implique la creación, gestión y optimización de una base de datos, preparándonos para enfrentar desafíos reales y mejorar la eficiencia en la gestión de datos en el entorno profesional.',
             ],
           },
         ],
@@ -127,27 +127,27 @@ const bootcamp = {
                        A medida que progresemos, nos centraremos en optimizar tu enfoque hacia la resolución de problemas y la organización de soluciones de una manera más estructurada y eficiente. Realizando implementaciones más sofisticadas y escalables. Este enfoque te permitirá manejar estructuras de datos complejas y optimizar la limpieza y mantenibilidad del código, al mismo tiempo que nos familiarizamos con estrategias efectivas para la gestión de recursos y datos.`,
         bloques: [
           {
-            title: "Python básico",
+            title: 'Python básico',
             content: [
-              "Nos centraremos en los principios fundamentales de la programación en Python. Aprenderemos sobre variables, tipos de datos, estructuras de control, funciones y manejo de errores, proporcionando una base sólida para el desarrollo en Python.",
+              'Nos centraremos en los principios fundamentales de la programación en Python. Aprenderemos sobre variables, tipos de datos, estructuras de control, funciones y manejo de errores, proporcionando una base sólida para el desarrollo en Python.',
             ],
           },
           {
-            title: "Python Avanzado",
+            title: 'Python Avanzado',
             content: [
-              "Una vez vistos los conceptos básicos, exploraremos conceptos más avanzados como programación orientada a objetos, manejo de excepciones, y estructuras de datos avanzadas. Este bloque está diseñado para optimizar tu enfoque hacia la resolución de problemas y la organización de soluciones de manera más estructurada y eficiente.",
+              'Una vez vistos los conceptos básicos, exploraremos conceptos más avanzados como programación orientada a objetos, manejo de excepciones, y estructuras de datos avanzadas. Este bloque está diseñado para optimizar tu enfoque hacia la resolución de problemas y la organización de soluciones de manera más estructurada y eficiente.',
             ],
           },
           {
-            title: "Python para Análisis de Datos",
+            title: 'Python para Análisis de Datos',
             content: [
-              "Nos centraremos en el uso de Python para la manipulación y análisis de datos. Aprenderemos a utilizar bibliotecas como Pandas, NumPy y Matplotlib para manejar estructuras de datos complejas, realizar análisis estadísticos, y crear visualizaciones informativas mediante Seaborn y HuggingFace.",
+              'Nos centraremos en el uso de Python para la manipulación y análisis de datos. Aprenderemos a utilizar bibliotecas como Pandas, NumPy y Matplotlib para manejar estructuras de datos complejas, realizar análisis estadísticos, y crear visualizaciones informativas mediante Seaborn y HuggingFace.',
             ],
           },
           {
-            title: "Proyecto Estudiantil",
+            title: 'Proyecto Estudiantil',
             content: [
-              "Desarrollaremos un proyecto realista que implique el análisis de datos, optimizando la limpieza y mantenibilidad del código, y gestionando recursos y datos de manera efectiva. Este enfoque nos preparará para enfrentar desafíos reales en el entorno profesional.",
+              'Desarrollaremos un proyecto realista que implique el análisis de datos, optimizando la limpieza y mantenibilidad del código, y gestionando recursos y datos de manera efectiva. Este enfoque nos preparará para enfrentar desafíos reales en el entorno profesional.',
             ],
           },
         ],
@@ -166,33 +166,33 @@ const bootcamp = {
         artificial.`,
         bloques: [
           {
-            title: "Python para Machine Learning",
+            title: 'Python para Machine Learning',
             content: [
-              "En este bloque aprenderemos los conceptos básicos de machine learning, incluyendo tipos de aprendizaje y técnicas de procesamiento de datos como escalado y normalización. Utilizaremos SciPy para construir y evaluar modelos de aprendizaje supervisado y no supervisado, abordando regresión, clasificación, clustering y reducción de dimensionalidad. También veremos la validación de modelos y el ajuste de hiperparámetros.",
+              'En este bloque aprenderemos los conceptos básicos de machine learning, incluyendo tipos de aprendizaje y técnicas de procesamiento de datos como escalado y normalización. Utilizaremos SciPy para construir y evaluar modelos de aprendizaje supervisado y no supervisado, abordando regresión, clasificación, clustering y reducción de dimensionalidad. También veremos la validación de modelos y el ajuste de hiperparámetros.',
             ],
           },
           {
-            title: "Auto Machine Learning",
+            title: 'Auto Machine Learning',
             content: [
-              "Con los concepto básicos de Machine Learning ya asentados, aprenderemos a automatizar el desarrollo y la optimización de modelos de aprendizaje automático. Exploraremos herramientas y técnicas que permiten la selección automática de características, la búsqueda de hiperparámetros y la evaluación de modelos, facilitando el proceso de creación de modelos predictivos efectivos sin intervención manual constante.",
+              'Con los concepto básicos de Machine Learning ya asentados, aprenderemos a automatizar el desarrollo y la optimización de modelos de aprendizaje automático. Exploraremos herramientas y técnicas que permiten la selección automática de características, la búsqueda de hiperparámetros y la evaluación de modelos, facilitando el proceso de creación de modelos predictivos efectivos sin intervención manual constante.',
             ],
           },
           {
-            title: "Introducción a las Redes Neuronales y Aprendizaje profundo",
+            title: 'Introducción a las Redes Neuronales y Aprendizaje profundo',
             content: [
-              "Nos adentraremos en los fundamentos de las redes neuronales y las técnicas de aprendizaje profundo. Aprenderemos a construir, entrenar y evaluar redes neuronales utilizando bibliotecas populares como TensorFlow y Keras. Este bloque nos permitirá abordar problemas complejos y desarrollar modelos avanzados de IA.",
+              'Nos adentraremos en los fundamentos de las redes neuronales y las técnicas de aprendizaje profundo. Aprenderemos a construir, entrenar y evaluar redes neuronales utilizando bibliotecas populares como TensorFlow y Keras. Este bloque nos permitirá abordar problemas complejos y desarrollar modelos avanzados de IA.',
             ],
           },
           {
-            title: "Python para Modelos de Lenguaje Grande (LLMs)",
+            title: 'Python para Modelos de Lenguaje Grande (LLMs)',
             content: [
-              "Por último, nos adentraremos en los modelos de lenguaje avanzados y su implementación en Python. Exploraremos técnicas y herramientas para manejar grandes volúmenes de datos textuales, desarrollar y entrenar modelos de lenguaje, y aplicar estos modelos en tareas como el procesamiento del lenguaje natural y la generación de texto.",
+              'Por último, nos adentraremos en los modelos de lenguaje avanzados y su implementación en Python. Exploraremos técnicas y herramientas para manejar grandes volúmenes de datos textuales, desarrollar y entrenar modelos de lenguaje, y aplicar estos modelos en tareas como el procesamiento del lenguaje natural y la generación de texto.',
             ],
           },
           {
-            title: "Proyecto Estudiantil",
+            title: 'Proyecto Estudiantil',
             content: [
-              "Desarrollaremos un proyecto realista que implique el análisis de datos, la implementación de modelos de machine learning y deep learning, y la utilización de técnicas avanzadas de IA. Este proyecto nos preparará para enfrentar desafíos reales en entornos profesionales y nos equipará con un conocimiento práctico profundo sobre la implementación efectiva de la inteligencia artificial.",
+              'Desarrollaremos un proyecto realista que implique el análisis de datos, la implementación de modelos de machine learning y deep learning, y la utilización de técnicas avanzadas de IA. Este proyecto nos preparará para enfrentar desafíos reales en entornos profesionales y nos equipará con un conocimiento práctico profundo sobre la implementación efectiva de la inteligencia artificial.',
             ],
           },
         ],
@@ -202,26 +202,26 @@ const bootcamp = {
     salidas: {
       items: [
         {
-          icon: "code-bracket",
-          header: "La profesión más demandada",
+          icon: 'code-bracket',
+          header: 'La profesión más demandada',
           text: [
-            "Formarse en inteligencia artificial brinda una sólida base para ingresar a un mercado laboral en constante expansión. La creciente demanda de profesionales en IA es evidente en una amplia gama de sectores, desde la salud hasta el comercio electrónico. Esta tecnología se ha convertido en un componente fundamental para empresas que buscan mejorar la eficiencia, la toma de decisiones y la experiencia del usuario. La versatilidad de la inteligencia artificial permite a los expertos en este campo explorar diversas oportunidades laborales y aplicar sus conocimientos en entornos globales, independientemente de su ubicación física.",
+            'Formarse en inteligencia artificial brinda una sólida base para ingresar a un mercado laboral en constante expansión. La creciente demanda de profesionales en IA es evidente en una amplia gama de sectores, desde la salud hasta el comercio electrónico. Esta tecnología se ha convertido en un componente fundamental para empresas que buscan mejorar la eficiencia, la toma de decisiones y la experiencia del usuario. La versatilidad de la inteligencia artificial permite a los expertos en este campo explorar diversas oportunidades laborales y aplicar sus conocimientos en entornos globales, independientemente de su ubicación física.',
           ],
         },
         {
-          icon: "chat-bubble-left-right",
-          header: "Compromiso de contratación",
+          icon: 'chat-bubble-left-right',
+          header: 'Compromiso de contratación',
           text: [
-            "Durante el Bootcamp valoraremos tu desempeño y el avance que has tenido en la formación, y seleccionaremos a algunas personas para que se unan al equipo de Reboot Academy SL.",
-            "Sin embargo, todo el alumnado tendrá acceso a nuestra bolsa de empleo y seguimiento de Hiring post-bootcamp para ayudarte a conseguir tu primer empleo como Programador/a.",
+            'Durante el Bootcamp valoraremos tu desempeño y el avance que has tenido en la formación, y seleccionaremos a algunas personas para que se unan al equipo de Reboot Academy SL.',
+            'Sin embargo, todo el alumnado tendrá acceso a nuestra bolsa de empleo y seguimiento de Hiring post-bootcamp para ayudarte a conseguir tu primer empleo como Programador/a.',
           ],
         },
         {
-          icon: "arrow-top-right-on-square",
-          header: "¿Qué podré hacer al terminar?",
+          icon: 'arrow-top-right-on-square',
+          header: '¿Qué podré hacer al terminar?',
           text: [
-            "Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica.",
-            "Estos son algunos de los puestos de trabajo a los que puedes optar después del Bootcamp:",
+            'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica.',
+            'Estos son algunos de los puestos de trabajo a los que puedes optar después del Bootcamp:',
             `
             <ul>
               <li>Desarrollador/a de Software</li>
@@ -239,7 +239,7 @@ const bootcamp = {
     },
     requisitos: {
       text: [
-        "Los requisitos para poder acceder a este Bootcamp son estar en posesión o tener al menos uno de estos títulos:",
+        'Los requisitos para poder acceder a este Bootcamp son estar en posesión o tener al menos uno de estos títulos:',
         `
           <ul>
             <li>Título de Técnico Superior (FP Grado Superior) o equivalente</li>
@@ -254,28 +254,28 @@ const bootcamp = {
     admision: {
       items: [
         {
-          title: "Aplica",
-          text: "Inscríbete a través de nuestra web. Nuestro equipo de admisiones te llamará para conocerte y valorar contigo tu candidatura.",
+          title: 'Aplica',
+          text: 'Inscríbete a través de nuestra web. Nuestro equipo de admisiones te llamará para conocerte y valorar contigo tu candidatura.',
         },
         {
-          title: "Entrevista personal",
-          text: "Nuestro equipo de admisiones te hará una llamada para entender tus necesidades, objetivos profesionales y juntos/as determinarán si nuestro programa es lo que necesitas para pasar al siguiente nivel.",
+          title: 'Entrevista personal',
+          text: 'Nuestro equipo de admisiones te hará una llamada para entender tus necesidades, objetivos profesionales y juntos/as determinarán si nuestro programa es lo que necesitas para pasar al siguiente nivel.',
         },
         {
-          title: "Entrevista técnica",
-          text: "Sin necesidad de conocimientos previos, te enfrentarás a una divertida prueba técnica donde evaluaremos tus habilidades lógicas y tu sensación al terminarla. ¡Para programar hay que disfrutar programando!",
+          title: 'Entrevista técnica',
+          text: 'Sin necesidad de conocimientos previos, te enfrentarás a una divertida prueba técnica donde evaluaremos tus habilidades lógicas y tu sensación al terminarla. ¡Para programar hay que disfrutar programando!',
         },
         {
-          title: "Aceptación",
-          text: "Si tus entrevistas son exitosas y tu ilusión cada vez es mayor, te daremos la bienvenida oficial a la familia Reboot.",
+          title: 'Aceptación',
+          text: 'Si tus entrevistas son exitosas y tu ilusión cada vez es mayor, te daremos la bienvenida oficial a la familia Reboot.',
         },
         {
-          title: "Prework",
-          text: "Te daremos acceso a un curso básico para que vayas preparándote a tu ritmo o refrescando conceptos antes de comenzar el bootcamp, así nos aseguraremos de que cada estudiante comienza con los mismos conocimientos.",
+          title: 'Prework',
+          text: 'Te daremos acceso a un curso básico para que vayas preparándote a tu ritmo o refrescando conceptos antes de comenzar el bootcamp, así nos aseguraremos de que cada estudiante comienza con los mismos conocimientos.',
         },
         {
-          title: "¡Empezamos!",
-          text: "Prepárate para iniciar un crecimiento profesional y personal que no tiene fin. Bienvenido a una experiencia transformadora. ¡Comenzamos!",
+          title: '¡Empezamos!',
+          text: 'Prepárate para iniciar un crecimiento profesional y personal que no tiene fin. Bienvenido a una experiencia transformadora. ¡Comenzamos!',
         },
       ],
     },
