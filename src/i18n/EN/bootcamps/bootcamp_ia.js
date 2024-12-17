@@ -264,8 +264,8 @@ const bootcamp = {
           text: 'We will give you access to a basic course so you can prepare at your own pace or refresh concepts before starting the bootcamp, ensuring that every student begins with the same knowledge.'
         },
         {
-          title: `Let's Start!`,
-          text: `Get ready to embark on a professional and personal growth journey with no end. Welcome to a transformative experience. Let's begin!`
+          title: 'Let\'s Start!',
+          text: 'Get ready to embark on a professional and personal growth journey with no end. Welcome to a transformative experience. Let\'s begin!'
         }
       ]
     }

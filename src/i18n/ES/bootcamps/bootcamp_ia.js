@@ -82,7 +82,7 @@ const bootcamp = {
             title: 'Excel básico',
             content: [
               'Aprenderemos a manejar la interfaz de Excel, gestionar libros y hojas de cálculo, introducir y editar datos, utilizar fórmulas y funciones básicas, dar formato a celdas, manejar referencias relativas y absolutas, y configurar la impresión y gestión de páginas. Este bloque proporcionará las habilidades fundamentales necesarias para utilizar Excel de manera eficiente en el entorno laboral.'
-            ],
+            ]
           },
           {
             title: 'Excel para Análisis de Datos',
@@ -100,19 +100,19 @@ const bootcamp = {
             title: 'Teoría de Bases de Datos',
             content: [
               'Comenzaremos explorando conceptos fundamentales para organizar y visualizar datos de manera clara. Aprenderemos sobre los diferentes modelos de bases de datos, esquemas y el diseño de bases de datos, proporcionando una base sólida para comprender cómo estructurar y organizar la información de manera eficiente.'
-            ],
+            ]
           },
           {
             title: 'SQL',
             content: [
               'Utilizaremos SQL como herramienta principal para gestionar bases de datos. Aprenderemos a realizar consultas básicas, insertar, actualizar y eliminar datos, así como a mantener la precisión y la integridad de los datos. Este bloque nos permitirá gestionar la información de manera efectiva y precisa.'
-            ],
+            ]
           },
           {
             title: 'SQL avanzado',
             content: [
               'En este bloque profundizaremos en técnicas avanzadas para manejar operaciones complejas y realizar ajustes precisos en las estructuras de datos. Aprenderemos sobre joins avanzados, subconsultas, funciones de agregación y optimización de consultas, desarrollando habilidades necesarias para administrar y mantener bases de datos complejas en entornos profesionales.'
-            ],
+            ]
           },
           {
             title: 'Proyecto Estudiantil',
@@ -169,25 +169,25 @@ const bootcamp = {
             title: 'Python para Machine Learning',
             content: [
               'En este bloque aprenderemos los conceptos básicos de machine learning, incluyendo tipos de aprendizaje y técnicas de procesamiento de datos como escalado y normalización. Utilizaremos SciPy para construir y evaluar modelos de aprendizaje supervisado y no supervisado, abordando regresión, clasificación, clustering y reducción de dimensionalidad. También veremos la validación de modelos y el ajuste de hiperparámetros.'
-            ],
+            ]
           },
           {
             title: 'Auto Machine Learning',
             content: [
               'Con los concepto básicos de Machine Learning ya asentados, aprenderemos a automatizar el desarrollo y la optimización de modelos de aprendizaje automático. Exploraremos herramientas y técnicas que permiten la selección automática de características, la búsqueda de hiperparámetros y la evaluación de modelos, facilitando el proceso de creación de modelos predictivos efectivos sin intervención manual constante.'
-            ],
+            ]
           },
           {
             title: 'Introducción a las Redes Neuronales y Aprendizaje profundo',
             content: [
               'Nos adentraremos en los fundamentos de las redes neuronales y las técnicas de aprendizaje profundo. Aprenderemos a construir, entrenar y evaluar redes neuronales utilizando bibliotecas populares como TensorFlow y Keras. Este bloque nos permitirá abordar problemas complejos y desarrollar modelos avanzados de IA.'
-            ],
+            ]
           },
           {
             title: 'Python para Modelos de Lenguaje Grande (LLMs)',
             content: [
               'Por último, nos adentraremos en los modelos de lenguaje avanzados y su implementación en Python. Exploraremos técnicas y herramientas para manejar grandes volúmenes de datos textuales, desarrollar y entrenar modelos de lenguaje, y aplicar estos modelos en tareas como el procesamiento del lenguaje natural y la generación de texto.'
-            ],
+            ]
           },
           {
             title: 'Proyecto Estudiantil',
