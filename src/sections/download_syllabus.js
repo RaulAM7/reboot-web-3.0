@@ -23,6 +23,7 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
   const [email, setEmail] = useState('')
   const [prefix, setPrefix] = useState('+34')
   const [phone, setPhone] = useState('')
+  const [postalCode, setPostalCode] = useState('')
   const [know, setKnow] = useState('')
   const [consent, setConsent] = useState(false)
   const [advertise, setAdvertise] = useState(true)
@@ -49,6 +50,7 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
         surname: lastName,
         email,
         phone: `${prefix} ${phone}`,
+        postalCode: postalCode,
         meetReboot: know,
         sendInfo: advertise
       }))
@@ -143,6 +145,16 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
             }}
             handlePhoneChange={(e) => {
               setPhone(e.target.value)
+            }}
+          />
+
+          <TextInput
+            label={I18N.misc.applyForm.postalCode}
+            value={postalCode}
+            name='postal-code'
+            placeholder='35XXX'
+            handleChange={(e) => {
+              setPostalCode(e.target.value)
             }}
           />
 
