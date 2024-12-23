@@ -326,16 +326,16 @@ export default function ApplyForm () {
               </div>
             )}
             {gender.length > 0 && (
-              <TextInput
-                label={I18N.misc.applyForm.postalCode}
-                value={postalCode}
-                name="postal-code"
-                placeholder="35XXX"
-                handleChange={(e) => {
-                  setPostalCode(e.target.value)
-                }}
-              />
               <div className="mt-6 space-y-6">
+                <TextInput
+                  label={I18N.misc.applyForm.postalCode}
+                  value={postalCode}
+                  name="postal-code"
+                  placeholder="35XXX"
+                  handleChange={(e) => {
+                    setPostalCode(e.target.value)
+                  }}
+                />
                 <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
                   {I18N.misc.applyForm.inputEstudios.label}
                 </label>
