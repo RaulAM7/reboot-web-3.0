@@ -36,6 +36,7 @@ export default function ApplyForm () {
   const [email, setEmail] = useState('')
   const [prefix, setPrefix] = useState('+34')
   const [phone, setPhone] = useState('')
+  const [postalCode, setPostalCode] = useState('')
   const [gender, setGender] = useState([])
   const [knowledge, setKnowledge] = useState([])
   const [english, setEnglish] = useState([])
@@ -167,6 +168,7 @@ export default function ApplyForm () {
           knowledge,
           english,
           gender,
+          postalCode,
           employeeStatus,
           phone: `${prefix} ${phone}`,
           meetRebootknow: know,
@@ -324,6 +326,15 @@ export default function ApplyForm () {
               </div>
             )}
             {gender.length > 0 && (
+              <TextInput
+                label={I18N.misc.applyForm.postalCode}
+                value={postalCode}
+                name="postal-code"
+                placeholder="35XXX"
+                handleChange={(e) => {
+                  setPostalCode(e.target.value)
+                }}
+              />
               <div className="mt-6 space-y-6">
                 <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
                   {I18N.misc.applyForm.inputEstudios.label}
