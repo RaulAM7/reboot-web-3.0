@@ -61,10 +61,11 @@ const misc = {
       options: {
         1: 'Selecciona una opción',
         2: 'Redes sociales',
-        3: 'A través de un Evento',
-        4: 'Youtube o Google',
-        5: 'Radio, prensa o TV',
-        6: 'Familia o amigo/as'
+        3: 'A través del Servicio Canario de Empleo',
+        4: 'A través de un Evento',
+        5: 'Youtube o Google',
+        6: 'Radio, prensa o TV',
+        7: 'Familia o amigo/as'
       }
     },
     know: {
