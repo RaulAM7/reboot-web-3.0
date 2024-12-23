@@ -436,7 +436,7 @@ const team = {
         'full-stack': true
       }
     },
-    {
+    /* {
       name: 'Abel López',
       position: 'Desarrollador',
       img: '/team/abel.jpg',
@@ -457,7 +457,7 @@ const team = {
       courses: {
         'full-stack': true
       }
-    },
+    }, */
     {
       name: 'Adrián Salvador',
       position: 'Desarrollador',
