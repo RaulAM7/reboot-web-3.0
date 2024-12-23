@@ -48,6 +48,7 @@ const misc = {
       fp: 'Formación Profesional (FP)',
       otros: 'Otros'
     },
+    postalCode: 'Código Postal',
     inputEdad: 'Edad',
     genero: {
       label: 'Género',
