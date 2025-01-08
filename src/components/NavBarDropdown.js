@@ -11,7 +11,7 @@ export default function NavBarDropdown ({ item, current, list }) {
   const [dropdown, setDropdown] = useState(false)
 
   return (
-    <div className="relative">
+    <div className='relative'>
       <Link
         href={item?.href}
         className={classNames(
@@ -24,29 +24,36 @@ export default function NavBarDropdown ({ item, current, list }) {
         onMouseEnter={() => setDropdown(true)}
         onMouseLeave={() => setDropdown(false)}
       >
-        { item?.name }
+        {item?.name}
       </Link>
 
       <Transition
         show={dropdown}
         as={Fragment}
-        enter="transition ease-out duration-100"
-        enterFrom="transform opacity-0 scale-95"
-        enterTo="transform opacity-100 scale-100"
-        leave="transition ease-in duration-75"
-        leaveFrom="transform opacity-100 scale-100"
-        leaveTo="transform opacity-0 scale-95"
+        enter='transition ease-out duration-100'
+        enterFrom='transform opacity-0 scale-95'
+        enterTo='transform opacity-100 scale-100'
+        leave='transition ease-in duration-75'
+        leaveFrom='transform opacity-100 scale-100'
+        leaveTo='transform opacity-0 scale-95'
       >
-        <div className="absolute left-0 z-10 mt-2 w-80 origin-top-left  bg-black/90 text-white"
+        <div
+          className='absolute left-0 z-10 mt-2 w-80 origin-top-left  bg-black/90 text-white'
           onMouseEnter={() => setDropdown(true)}
           onMouseLeave={() => setDropdown(false)}
         >
-          <div className="relative grid">
-            {list && list.map(i => (
-              <Link key={id()} href={`/cursos/${i.url}`} className='hover:bg-primary/60 p-4'>
-                { i.title }
-              </Link>
-            ))}
+          <div className='relative grid'>
+            {list &&
+              list.map((i) => (
+                <Link
+                  key={id()}
+                  href={`/cursos/${i.url}`}
+                  prefetch={true}
+                  className='hover:bg-primary/60 p-4'
+                >
+                  {i.title}
+                </Link>
+              ))}
           </div>
         </div>
       </Transition>
