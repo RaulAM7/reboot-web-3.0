@@ -115,6 +115,7 @@ const talent = {
   },
   consulting: {
     title: 'Reboot Talent <span style="color:#36E0D6;">Consulting</span>',
+    button: 'Me interesa para mi proyecto!',
     text: [
       '<strong>Somos tu consultora aliada: nos convertimos en una extensión de tu equipo y te proponemos soluciones completas llave en mano para tu proyecto</strong>',
       '¿Qué proyecto tienes en mente? ¿Quieres subcontratar un departamento de desarrollo con <strong>profesionales senior</strong> que te lo hagan en un periodo de tiempo definido?',
@@ -125,8 +126,7 @@ const talent = {
       'Enfoque personalizado según las necesidades de tu proyecto.',
       'Precios competitivos con <strong>paquetes de servicios a medida</strong>',
       'Comunicación clara y constante, somos parte de tu empresa.'
-    ],
-    button: 'Me interesa para mi proyecto!'
+    ]
   },
   testimonials: {
     title: '¿Qué dicen nuestros <span style="color:#36E0D6;">clientes</span>?',

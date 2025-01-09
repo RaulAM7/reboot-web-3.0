@@ -10,6 +10,7 @@ import asesorDigital from './asesorDigital'
 import edtech from './edtech'
 import investigo from './investigo'
 import misc from './misc'
+import focusMention from './focusMention'
 
 export const I18NENG = {
   bootcamps,
@@ -24,6 +25,7 @@ export const I18NENG = {
   edtech,
   investigo,
   misc,
+  focusMention,
 
   navigation: {
     learn: [

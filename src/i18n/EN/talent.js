@@ -102,7 +102,8 @@ const talent = {
       {
         title: 'If the programmer does not fit the project, we will provide another profile maintaining the same contract.'
       }
-    ]
+    ],
+    button: "I'm interested in hiring"
   },
   consulting: {
     title: 'Do you want to develop a project but don\'t have a development team?',
@@ -116,7 +117,8 @@ const talent = {
       'Quality of work, offering high-level products.',
       'Competitive prices with a customized service package.',
       'Clear and constant communication so you know at what stage your project is.'
-    ]
+    ],
+    button: "I'm interested in my project"
   },
   testimonials: {
     title: 'What do our <span style="color:#36E0D6;">clients</span> say?',
