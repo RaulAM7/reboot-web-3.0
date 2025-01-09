@@ -1,3 +1,4 @@
+/* eslint-disable */
 const faqs = [
   {
     title: 'Do I receive a certificate upon completing my studies?',
@@ -63,7 +64,9 @@ const faqs = [
     includedIn: [
       'full-stack',
       'full-stack-unemployed',
-      'full-stack-employed'
+      'full-stack-employed',
+      'e-commerce',
+      'ia'
       // 'digital-product-design'
     ],
     category: 'About bootcamps'
@@ -102,7 +105,14 @@ const faqs = [
       'While a degree in computer science or experience in programming is really useful, it is not necessary for our programs. Applicants without previous experience have often spent considerable time learning on their own, realized they love it, and are ready to take their learning to the next level with mentoring and guidance.',
       'Whether you have programming experience or not, prepare to work very hard during our bootcamps, you will grow personally and professionally.'
     ],
-    includedIn: ['full-stack', 'full-stack-unemployed', 'full-stack-employed', 'wise'],
+    includedIn: [
+      'full-stack',
+      'full-stack-unemployed',
+      'full-stack-employed',
+      'wise',
+      'e-commerce',
+      'ia'
+    ],
     category: 'Admissions'
   },
   {
@@ -110,7 +120,13 @@ const faqs = [
     text: [
       'Yes. You need to bring your own laptop to class. After all, you will be a developer, so we want all the tools and projects you have created to accompany you after the bootcamp. We support machines based on Mac, Windows, and Linux, but we recommend at least 6 GB of memory. You will need headphones to access video content within our learning platform. We provide everything you will need: comfortable chairs, individual work areas, external monitors, supports, and, of course, coffee and fruit throughout the program.'
     ],
-    includedIn: ['full-stack', 'full-stack-unemployed', 'full-stack-employed'],
+    includedIn: [
+      'full-stack',
+      'full-stack-unemployed',
+      'full-stack-employed',
+      'ia',
+      'e-commerce'
+    ],
     category: 'Admissions'
   },
   {
@@ -121,7 +137,9 @@ const faqs = [
     includedIn: [
       'full-stack',
       'full-stack-unemployed',
-      'full-stack-employed'
+      'full-stack-employed',
+      'ia',
+      'e-commerce'
       // 'digital-product-design'
     ],
     category: 'Admissions'
@@ -168,7 +186,13 @@ const faqs = [
     text: [
       'This will vary depending on the program. But as we have a project-based curriculum, we guarantee that you will start programming from the first day! Throughout the programming bootcamp, you will develop more than 15 technical practices and 4 real projects.'
     ],
-    includedIn: ['full-stack', 'full-stack-unemployed', 'full-stack-employed'],
+    includedIn: [
+      'full-stack',
+      'full-stack-unemployed',
+      'full-stack-employed',
+      'ia',
+      'e-commerce'
+    ],
     category: 'About bootcamps'
   },
   {
@@ -513,12 +537,8 @@ const faqs = [
   },
   {
     title: '¿Who is this course for?',
-    text: [
-      'This edition is exlusively for unemployed women.'
-    ],
-    includedIn: [
-      'wise'
-    ],
+    text: ['This edition is exlusively for unemployed women.'],
+    includedIn: ['wise'],
     category: 'About bootcamps'
   }
 ]

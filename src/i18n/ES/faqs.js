@@ -1,3 +1,4 @@
+/* eslint-disable */
 const faqs = [
   {
     title: '¿Recibo un certificado al finalizar mis estudios?',
@@ -29,7 +30,8 @@ const faqs = [
     category: 'Sobre los bootcamps'
   },
   {
-    title: '¿En qué se diferencian los powercamps de los cursos que encuentro en el mercado?',
+    title:
+      '¿En qué se diferencian los powercamps de los cursos que encuentro en el mercado?',
     text: [
       'A diferencia de los cursos convencionales, los powercamps estan basados en la metodología Bootcamp. Un novedoso metodo educativo americano que permite a los/as estudiantes aprender de forma acelerada e intensiva, de forma totalmente práctica y utilizando metodologías ágiles. Los powercamps, al igual que los bootcamps, tienen un curriculum diseñado por ingeniería inversa, es decir, se crea a partir de las habilidades necesarias para trabajar en el mundo real y está constantemente actualizado al mercado.',
       'Todos nuestros instructores tienen una extensa experiencia internacional en los contenidos que enseñamos en Reboot Academy. Comparten la pasión de ayudar a cada estudiante a conseguir sus metas, dentro y fuera del aula. Ya solo con nuestro equipo interno el valor añadido del curso es enorme. Además, para cada tipología de curso contamos con ponentes invitados que imparten masterclasses, lo cual genera un contenido aún más completo, con ejemplo de casos reales y muy útiles para cada materia. Además, en Reboot Academy no solo impartimos los horarios de clase con docentes conectados en directo, sino también horarios para tutorías personalizadas para que el estudiente saque el mayor partido al curso.'
@@ -62,7 +64,9 @@ const faqs = [
     includedIn: [
       'full-stack',
       'full-stack-desempleados',
-      'full-stack-ocupados'
+      'full-stack-ocupados',
+      'e-commerce',
+      'ia'
       // 'digital-product-design'
     ],
     category: 'Sobre los bootcamps'
@@ -104,7 +108,9 @@ const faqs = [
       'full-stack',
       'full-stack-desempleados',
       'full-stack-ocupados',
-      'wise'
+      'wise',
+      'ia',
+      'e-commerce'
     ],
     category: 'Admisiones'
   },
@@ -116,7 +122,9 @@ const faqs = [
     includedIn: [
       'full-stack',
       'full-stack-desempleados',
-      'full-stack-ocupados'
+      'full-stack-ocupados',
+      'ia',
+      'e-commerce'
     ],
     category: 'Admisiones'
   },
@@ -128,7 +136,9 @@ const faqs = [
     includedIn: [
       'full-stack',
       'full-stack-desempleados',
-      'full-stack-ocupados'
+      'full-stack-ocupados',
+      'ia',
+      'e-commerce'
       // 'digital-product-design'
     ],
     category: 'Admisiones'
@@ -178,7 +188,9 @@ const faqs = [
     includedIn: [
       'full-stack',
       'full-stack-desempleados',
-      'full-stack-ocupados'
+      'full-stack-ocupados',
+      'ia',
+      'e-commerce'
     ],
     category: 'Sobre los bootcamps'
   },
@@ -428,9 +440,7 @@ const faqs = [
       'Se asumirá que los/as estudiantes tienen conocimientos básicos de SEO y SEM, así como experiencia básica con las herramientas Google Analytics, Google Ads, Facebook Ads, Search Console y alguna otra específica (Semrush, Ahrefs, Sistrix, Screaming frog, etc).',
       'Además, se necesita experiencia previa en desarrollo de campañas de Marketing Digital.'
     ],
-    includedIn: [
-      'digital-product-design'
-    ],
+    includedIn: ['digital-product-design'],
     category: 'Bootcamp Digital Product Desing'
   },
   {
@@ -439,9 +449,7 @@ const faqs = [
       'Se utilizará el navegador Chrome y otro con base Chromium para la instalación de extensiones.',
       'Se trabajará sobre herramientas en la nube sin necesidad de tener software de terceros instalados en el equipo.'
     ],
-    includedIn: [
-      'digital-product-design'
-    ],
+    includedIn: ['digital-product-design'],
     category: 'Bootcamp Digital Product Desing'
   },
   {
@@ -449,9 +457,7 @@ const faqs = [
     text: [
       'El powercamp tendrá un modelo híbrido. El objetivo será que aprendan y para ello lo mejor es practicar y aplicar los conceptos, partiendo inicialmente de una parte teórica que permita conocer las bases fundamentales.'
     ],
-    includedIn: [
-      'digital-product-design'
-    ],
+    includedIn: ['digital-product-design'],
     category: 'Bootcamp Digital Product Desing'
   },
   {
@@ -459,9 +465,7 @@ const faqs = [
     text: [
       'El/la estudiante podrá trabajar sobre un proyecto propio si así lo desea, pero el curso se centrará en trabajar sobre diferentes casos prácticos y escenarios para tener una visión más global.'
     ],
-    includedIn: [
-      'digital-product-design'
-    ],
+    includedIn: ['digital-product-design'],
     category: 'Bootcamp Digital Product Desing'
   },
   {
@@ -469,9 +473,7 @@ const faqs = [
     text: [
       'Kit Digital es una iniciativa del Gobierno de España gestionada por Red.es que tiene como objetivo promover la digitalización de pequeñas empresas, microempresas y autónomos, con ayudas para la adopción de soluciones digitales que aumenten su competitividad y contribuir a modernizar el tejido productivo español. El programa está dotado con un presupuesto de 3.067 millones de euros, financiado por la Unión Europea a través de los fondos NextGenerationEU, en el marco del Plan de Recuperación, Transformación y Resiliencia, la agenda España Digital 2025 y el Plan de Digitalización de Pymes 2021 - 2025, y tiene el objetivo de digitalizar a pymes y autónomos de todos los sectores productivos en todo el territorio nacional durante los próximos tres años.'
     ],
-    includedIn: [
-      'kit-digital'
-    ],
+    includedIn: ['kit-digital'],
     category: 'Kit Digital'
   },
   {
@@ -479,9 +481,7 @@ const faqs = [
     text: [
       'La ayuda Kit Digital va dirigida a pequeñas empresas, microempresas y trabajadores autónomos de cualquier sector que quieran o necesiten unirse al cambio digital para mejorar y agilizar las tareas diarias de su empresa.'
     ],
-    includedIn: [
-      'kit-digital'
-    ],
+    includedIn: ['kit-digital'],
     category: 'Kit Digital'
   },
   {
@@ -489,9 +489,7 @@ const faqs = [
     text: [
       'Sí, una vez concedida la ayuda del Kit Digital, la empresa beneficiaria tiene 6 meses para gastarla en hasta 5 servicios de 1 año de duración. La idea del programa es financiar varias soluciones digitales, siempre que no superen el importe máximo de la ayuda.'
     ],
-    includedIn: [
-      'kit-digital'
-    ],
+    includedIn: ['kit-digital'],
     category: 'Kit Digital'
   },
   {
@@ -499,9 +497,7 @@ const faqs = [
     text: [
       'Si, cada bono tiene una fecha de caducidad. Si eres empresa beneficiaria del Kit Digital, tienes 6 meses para canjearlo desde el momento en que se te concede..'
     ],
-    includedIn: [
-      'kit-digital'
-    ],
+    includedIn: ['kit-digital'],
     category: 'Kit Digital'
   },
   {
@@ -509,9 +505,7 @@ const faqs = [
     text: [
       'No, pero se pueden seleccionar diversas soluciones digitales de categorías diferentes. Además, un Agente Digitalizador puede formar parte de diferentes categorías de soluciones según los servicios que ofrezca. En cambio, sí que puede solicitar el bono digital para varias soluciones de digitalización de diferentes categorías, por ejemplo: renovar la página web, poner en marcha una tienda online, implantar un CRM y contratar copias de seguridad en la nube (4 categorías distintas) siempre teniendo en cuenta que el importe máximo del bono digital es de 12.000 €.'
     ],
-    includedIn: [
-      'kit-digital'
-    ],
+    includedIn: ['kit-digital'],
     category: 'Kit Digital'
   },
   {
@@ -519,19 +513,16 @@ const faqs = [
     text: [
       'Puedes canjear tu bono digital para adquirir un nuevo servicio digital que no tenías previamente o para mejorar un servicio digital ya implementado, siempre y cuando suponga una «mejora funcional», vinculada a «que la solución sustituida no cumpliera con alguno de los requisitos mínimos exigidos», según indica la convocatoria.'
     ],
-    includedIn: [
-      'kit-digital'
-    ],
+    includedIn: ['kit-digital'],
     category: 'Kit Digital'
   },
   {
-    title: 'Si tengo más de una empresa, ¿puedo solicitar un bono para cada una de ellas?',
+    title:
+      'Si tengo más de una empresa, ¿puedo solicitar un bono para cada una de ellas?',
     text: [
       'Si eres autónomo, solo puedes presentar un único bono. Pero, si tienes varias empresas, puedes solicitar un bono para cada una de ellas.'
     ],
-    includedIn: [
-      'kit-digital'
-    ],
+    includedIn: ['kit-digital'],
     category: 'Kit Digital'
   },
   {
@@ -539,9 +530,7 @@ const faqs = [
     text: [
       'Esta es una de las preguntas frecuentes sobre el Kit Digital que más escuchamos. No, no es posible ser empresa beneficiaria y agente digitalizador.'
     ],
-    includedIn: [
-      'kit-digital'
-    ],
+    includedIn: ['kit-digital'],
     category: 'Kit Digital'
   },
   {
@@ -549,9 +538,7 @@ const faqs = [
     text: [
       'Esta edición es exclusivamente para mujeres en situación de desempleo.'
     ],
-    includedIn: [
-      'wise'
-    ],
+    includedIn: ['wise'],
     category: 'Sobre los bootcamps'
   }
 ]
