@@ -12,7 +12,7 @@ export default function KitDigitalSubHeader (
       <div className="bg-white w-full">
         <Heading text={title} />
 
-        <div className="wrapper flex flex-col lg:flex-row lg:h-[900px]">
+        <div className="wrapper flex flex-col lg:flex-row lg:h-[900px] overflow-y-auto">
           {/* TEXT LEFT */}
           <div
             className="py-6 pl-0 pr-4 z-50
