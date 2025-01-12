@@ -18,8 +18,8 @@ const investigo = {
       `El proyecto se desarrolló en cuatro fases principales:<br>
       Investigación y análisis de requisitos:Estudio de Modelos de Lenguaje Masivos (MLM) en educación, diseñando un plan detallado para su implementación.<br>
       Desarrollo de la plataforma: Se creó una plataforma de aprendizaje en línea adaptativa y moderna, integrada con el MLM.<br>
-      Entrenamiento del modelo: El MLM fue entrenado y ajustado, optimizando su rendimiento mediante pruebas continuas.<br>
-      Implementación y pruebas: La plataforma y el modelo configurado fueron desplegados en producción, resolviendo cualquier problema antes del lanzamiento.<br>
+      Entrenamiento del modelo: Entrenamiento del MLM y optimización su rendimiento mediante pruebas continuas.<br>
+      Implementación y pruebas: Despliegue de la plataforma y el modelo en producción.<br>
       Se contribuyó al desarrollo profesional de los perfiles junior ejecutando metodologías SCRUM, fomentando habilidades técnicas, trabajo en equipo y adaptabilidad a proyectos complejos.`,
       '<strong>11/12/2024</strong >',
       'Finaliza el periodo para el desarrollo del proyecto, habiendo alcancanzado resultados satisfactorios tanto en el proyecto como en la evolución laboral de los perfiles junior contratados.',
