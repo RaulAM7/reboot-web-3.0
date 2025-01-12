@@ -287,7 +287,7 @@ const misc = {
   financed: 'Curso Financiado',
   ourBootcamps: 'Nuestros Bootcamps',
   consultBase: 'Consulta las Bases',
-  soon: 'Próximamente 2024',
+  soon: 'Próximamente 2025',
   section: {
     details: 'detalles',
     content: 'contenidos',

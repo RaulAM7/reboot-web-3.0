@@ -1,7 +1,7 @@
 const bootcamp = {
-  title: 'Coming Soon 2024',
+  title: 'Coming Soon 2025',
   editions: [
-    { title: 2024 }
+    { title: 2025 }
     // {
     //   title: '',
     //   start: ' ',
@@ -18,7 +18,7 @@ const bootcamp = {
   duration: 'duration to be determined',
   // hours: 'L a J - 18h a 21h',
   description:
-    "This 2024 comes loaded with bootcamps that will teach you to program from scratch with the most demanded technologies in the sector. Although we are still finalizing the details of our bootcamps for 2024, we want you to be the first to find out. Stay informed about the latest news and make sure you don't miss this exciting opportunity.",
+    "This 2025 comes loaded with bootcamps that will teach you to program from scratch with the most demanded technologies in the sector. Although we are still finalizing the details of our bootcamps for 2025, we want you to be the first to find out. Stay informed about the latest news and make sure you don't miss this exciting opportunity.",
   gratis: true,
   skills: ['Technology', 'Unemployed', 'Employed']
   /* info: {
