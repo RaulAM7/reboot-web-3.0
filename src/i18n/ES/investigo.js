@@ -22,7 +22,7 @@ const investigo = {
       Implementación y pruebas: La plataforma y el modelo configurado fueron desplegados en producción, resolviendo cualquier problema antes del lanzamiento.<br>
       Este enfoque no solo permitió alcanzar los objetivos del proyecto, sino también contribuyó al desarrollo profesional de los perfiles junior, ejecutando metodologías SCRUM, fomentando habilidades técnicas, trabajo en equipo y adaptabilidad a proyectos complejos.`,
       '<strong>11/12/2024</strong >',
-      'Finaliza el periodo para el desarrollo del proyecto, habiendo alcancanzado resultados satisfactorios tanto en el proyecto como en la evolución laboral de los perfiles junior contratados.'
+      'Finaliza el periodo para el desarrollo del proyecto, habiendo alcancanzado resultados satisfactorios tanto en el proyecto como en la evolución laboral de los perfiles junior contratados.',
       'Esta financiación ha sido posible gracias al Plan de Recuperación, Transformación y Resiliencia - Next Generation EU para el ejercicio 2023.',
     ],
     bases: true,
