@@ -23,7 +23,7 @@ const investigo = {
     Professional development of the junior profiles was supported by applying SCRUM methodologies, fostering technical skills, teamwork, and adaptability to complex projects.`,
     '<strong>12/11/2024</strong>',
     'The project development period ends, having achieved satisfactory results.',
-      'This initiative has been made possible thanks to funding from the Recovery, Transformation, and Resilience Plan - Next Generation EU for the 2023 fiscal year.'
+    'This initiative has been made possible thanks to funding from the Recovery, Transformation, and Resilience Plan - Next Generation EU for the 2023 fiscal year.'
     ],
     bases: true,
     textButton: 'More Information',
