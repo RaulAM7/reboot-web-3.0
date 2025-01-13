@@ -56,7 +56,7 @@ export default function CardList ({ cards }) {
       {/* View for MD and LG  */}
       <div className='hidden max-lg:mx-6 md:grid grid-cols-3 gap-x-4 gap-y-4 mb-12 '>
         { cards.map((card, idx) => (
-          <div key={id()} className='bg-black text-white p-6 hover:bg-gray-800'>
+          <div key={id()} className='bg-black text-white p-6'>
             <span className='block text-secondary font-black text-3xl mb-3'>{idx + 1}</span>
             <span className='font-semibold lg:text-xl'>{card.title}</span>
             {card.text && <p className='mt-3 grow text-md'>{card.text}</p>}

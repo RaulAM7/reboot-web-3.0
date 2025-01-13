@@ -20,8 +20,8 @@ export default function Footer () {
 
   const page = checkPage(current)
 
-  const navigation = I18N.navigation[page] || []
-  const common = I18N.navigation.common
+  // const navigation = I18N.navigation[page] || []
+  // const common = I18N.navigation.common
 
   const handleClick = () => {
     setDisplayConsent(true)
@@ -30,7 +30,7 @@ export default function Footer () {
   return (
     <footer className='bg-[#000] text-white'>
       {/* LOGO, NEWSLETTER */}
-      <div className='wrapper border-b border-gray-600'>
+      <div className='wrapper  '>
         <div className='flex justify-center items-center py-8 flex-col md:flex-row'>
           <Image
             className='block h-8 w-auto'
@@ -41,10 +41,10 @@ export default function Footer () {
           />
         </div>
       </div>
-
       {/* NAVBAR, SOCIAL ICONS */}
-      <div className='wrapper flex flex-col md:flex-row content-stretch justify-between md:items-center  border-b border-gray-600 min-md:h-24 max-md:px-4'>
+      <div className='wrapper flex flex-col md:flex-row content-stretch justify-between md:items-center min-md:h-24 max-md:px-4'>
         {/* NAVBAR */}
+        {/*
         <div className='uppercase grow flex flex-col md:flex-row gap-y-2 max-md:my-4'>
           {navigation.map((item) => (
             <a
@@ -66,11 +66,11 @@ export default function Footer () {
               {item.name}
             </a>
           ))}
-        </div>
+        </div> */}
 
         {/* SOCIAL ICONS */}
-        <div className='flex flex-row max-md:border-t border-gray-600'>
-          <div className='md:border-x border-gray-600 social_icon'>
+        <div className='w-full flex flex-row justify-center bg-white'>
+          <div className='social_icon'>
             <a
               href={I18N.footer.social.instagram.url}
               target='_blank'
@@ -85,7 +85,7 @@ export default function Footer () {
             </a>
           </div>
 
-          <div className='md:border-x  border-gray-600 social_icon'>
+          <div className='social_icon'>
             <a href={I18N.footer.social.whatsapp.url} target='_blank'>
               <Image
                 src='/social_whatsapp.svg'
@@ -96,7 +96,7 @@ export default function Footer () {
             </a>
           </div>
 
-          <div className='md:border-x  border-gray-600 social_icon'>
+          <div className='social_icon'>
             <a href={I18N.footer.social.tiktok.url} target='_blank'>
               <Image
                 src='/social_tiktok.svg'
@@ -107,7 +107,7 @@ export default function Footer () {
             </a>
           </div>
 
-          <div className='md:border-l  border-gray-600 social_icon'>
+          <div className='social_icon'>
             <a href={I18N.footer.social.linkedin.url} target='_blank'>
               <Image
                 src='/social_linkedin.svg'
@@ -123,7 +123,7 @@ export default function Footer () {
       {/* SiteMap, FAQ, COPYRIGHT */}
       <div className='wrapper flex flex-col md:flex-row content-stretch justify-between items-stretch'>
         {/* SITEMAP */}
-        <div className='border-b md:border-r  border-gray-600 grow'>
+        <div className='grow'>
           <div className='py-6 max-md:ml-4'>
             <div className='font-bold text-lg pb-2'>
               {I18N.footer.sitemap.title}
@@ -141,7 +141,7 @@ export default function Footer () {
         </div>
 
         {/* FAQ */}
-        <div className='border-b md:border-r  border-gray-600 grow'>
+        <div className='grow'>
           <div className='py-6 md:px-10 max-md:ml-4'>
             <div className='font-bold pb-4 text-lg '>
               {I18N.footer.faq.title}
@@ -164,7 +164,7 @@ export default function Footer () {
         </div>
 
         {/* COPYRIGHT */}
-        <div className='md:border-b  border-gray-600 grow'>
+        <div className='grow'>
           <div className='py-6 md:px-10 max-md:ml-4'>
             <div className='font-bold pb-4'>
               &copy; {I18N.footer.copyright.title}
@@ -302,14 +302,14 @@ export default function Footer () {
             <img
               src='/logo_fondos_europeos.png'
               alt='Fondos Europeos'
-              className={logosCss} />
+              className='h-[40px]' />
           </a>
 
           <a href='https://proexca.es/en/' target='_blank'>
             <img
               src='/logo_proexca.png'
               alt='Proexca'
-              className={logosCss} />
+              className='h-[50px]' />
           </a>
 
           <a href='https://gobiernodecanarias.org/principal/' target='_blank'>

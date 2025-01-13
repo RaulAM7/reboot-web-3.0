@@ -6,7 +6,7 @@ export default function Button ({ className, text, light, black, secondary, narr
   } else if (secondary) {
     className += ' bg-secondary text-white'
   } else {
-    className += ' bg-primary'
+    className += ' bg-primary border-2 border-primary hover:bg-transparent hover:border-2 hover:border-primary hover:text-primary'
   }
 
   if (narrow) className += ' h-10 px-4'
@@ -15,7 +15,7 @@ export default function Button ({ className, text, light, black, secondary, narr
   return (
     <button
       type="button"
-      className={`${className} text-center text-lg md:text-xl font-bold shadow-sm text-black`}
+      className={`${className} text-center text-lg md:text-xl font-bold shadow-sm rounded-md text-black `}
       disabled={disabled}
       onClick={handleClick}
     >

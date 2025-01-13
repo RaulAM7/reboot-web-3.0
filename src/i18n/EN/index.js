@@ -40,7 +40,7 @@ export const I18NENG = {
       { name: 'Edtech', href: '/edtech', current: false }
     ],
     common: [
-      { name: 'Team', href: '/equipo', current: false },
+      // { name: 'Team', href: '/equipo', current: false },
       { name: 'Investigo', href: '/investigo', current: false },
       { name: 'Contact', href: '/contacto', current: false }
     ]

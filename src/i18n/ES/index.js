@@ -40,7 +40,7 @@ export const I18NESP = {
       { name: 'Edtech', href: '/edtech', current: false }
     ],
     common: [
-      { name: 'Equipo', href: '/equipo', current: false },
+      // { name: 'Equipo', href: '/equipo', current: false },
       { name: 'Investigo', href: '/investigo', current: false },
       { name: 'Contacto', href: '/contacto', current: false }
     ]

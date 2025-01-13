@@ -18,7 +18,7 @@ export default function PageBootcamps ({ title, masInfo, ediciones }) {
           <React.Fragment key={id()}>
             {/* TABLET & DESKTOP */}
             <div key={id()}
-              className={`max-sm:hidden hover-block py-6 pr-2
+              className={`max-sm:hidden py-6 pr-2
               ${array.length - 1 === index ? '' : 'border-b'}  `}
             >
               <div className='md:pr-6'>
