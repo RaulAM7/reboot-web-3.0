@@ -12,13 +12,15 @@ import Button from '@/components/Button.js'
 import NavBarDropdown from './NavBarDropdown'
 import HiringButton from './HiringButton'
 
-import { classNames, checkPage, checkLogo } from '@/utils/'
+import { classNames, checkLogo } from '@/utils/'
 import { I18NESP } from '@/i18n/ES'
 import { I18NENG } from '@/i18n/EN'
 import ToggleLanguage from './ToggleLanguage'
+import useLanguage from '@/hooks/useLanguage'
 
 export default function NavBar ({ hidden, dark, fn, btnText }) {
   const [language, setLanguage] = useState(null)
+  const { setLanguage: setI18NLanguage } = useLanguage()
 
   useEffect(() => {
     const lang = localStorage.getItem('lang') || 'Español'
@@ -27,14 +29,11 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
 
   const I18N = language === 'Español' ? I18NESP : I18NENG
   const current = usePathname()
-
-  const page = checkPage(current)
-
-  const navigation = I18N.navigation[page] || []
-  const common = I18N.navigation.common
+  const optionsNav = I18N.navigation
 
   const handleClick = (lang) => {
     setLanguage(lang)
+    setI18NLanguage(lang)
     localStorage.setItem('lang', lang)
     // window.location.reload()
   }
@@ -65,8 +64,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                         )
                       : (
                       <Bars3Icon className='block h-6 w-6' aria-hidden='true' />
-                        )
-                    }
+                        )}
                   </Disclosure.Button>
                 </div>
 
@@ -75,7 +73,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                   <Link href='/'>
                     <Image
                       className='block h-6 md:h-8 lg:w-auto'
-                      src={checkLogo(page)}
+                      src={checkLogo(current.split('/')[1])}
                       height='50'
                       width='200'
                       priority
@@ -87,16 +85,14 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
 
               <div className='flex items-center'>
                 <div className='hidden md:flex ml-6  items-center space-x-4 mr-6'>
-                  {page === 'learn' && (
-                    <NavBarDropdown
-                      item={I18N.navigation[page][0]}
-                      current={current}
-                      list={I18N.bootcamps.filter(
-                        (item) => item.title !== `${I18N.misc.soon}`
-                      )}
-                    />
-                  )}
-                  {navigation.map(
+                  <NavBarDropdown
+                    item={I18N.navigation[0]}
+                    current={current}
+                    list={I18N.bootcamps.filter(
+                      (item) => item.title !== `${I18N.misc.soon}`
+                    )}
+                  />
+                  {optionsNav.map(
                     (item) =>
                       item.name !== 'Bootcamps' && (
                         <Link
@@ -116,7 +112,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                         </Link>
                       )
                   )}
-                  {common.map((item) => (
+                  {/*  {common.map((item) => (
                     <Link
                       key={id()}
                       href={item.href}
@@ -130,7 +126,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                     >
                       {item.name}
                     </Link>
-                  ))}
+                  ))} */}
                   {/* <SelectLanguage /> */}
                   <ToggleLanguage
                     handleButton={handleClick}
@@ -139,22 +135,15 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                 </div>
 
                 <div className='flex-shrink-0'>
-                  {page === 'learn'
+                  {current === '/talent'
                     ? (
-                      <Link href='/applyForm'>
-                      <Button narrow text={I18N.misc.buttons.register} />
-                      </Link>
+                    <HiringButton text={I18N.misc.buttons.talent} narrow />
                       )
-                    : page === 'talent'
-                      ? (
-                        <HiringButton text={I18N.misc.buttons.talent} narrow />
-                        )
-                      : (
-                    <Link href='/contacto'>
-                      <Button narrow text={I18N.edtech.heading.buttonText} />
+                    : (
+                    <Link href='/applyForm'>
+                      <Button narrow text={I18N.misc.buttons.register} />
                     </Link>
-                        )
-                  }
+                      )}
                 </div>
               </div>
             </div>
@@ -177,7 +166,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
               </button>
             </div> */}
             <div className='space-y-1 px-2 pb-3 pt-2 bg-black sm:px-3'>
-              {navigation.map((item) => (
+              {optionsNav.map((item) => (
                 <Link
                   href={item.href}
                   key={id()}
@@ -192,7 +181,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                   {item.name}
                 </Link>
               ))}
-              {common.map((item) => (
+              {/* {common.map((item) => (
                 <Link
                   href={item.href}
                   key={id()}
@@ -206,7 +195,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                 >
                   {item.name}
                 </Link>
-              ))}
+              ))} */}
             </div>
           </Disclosure.Panel>
         </>

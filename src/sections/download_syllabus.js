@@ -50,7 +50,7 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
         surname: lastName,
         email,
         phone: `${prefix} ${phone}`,
-        postalCode: postalCode,
+        postalCode,
         meetReboot: know,
         sendInfo: advertise
       }))

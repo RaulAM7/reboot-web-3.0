@@ -1,3 +1,4 @@
+/* eslint-disable */
 import testimonials from './testimonials'
 import bootcamps from './bootcamps'
 import legal from './legal'
@@ -27,24 +28,17 @@ export const I18NENG = {
   misc,
   focusMention,
 
-  navigation: {
-    learn: [
-      { name: 'Bootcamps', href: '/cursos', current: true }
-    ],
-    talent: [
-      { name: 'Talent', href: '/talent', current: false }
-      // { name: 'Digital Kit', href: '/kit-digital', current: false },
-      // { name: 'Consulting Kit', href: '/asesor-digital', current: false }
-    ],
-    edtech: [
-      { name: 'Edtech', href: '/edtech', current: false }
-    ],
-    common: [
-      // { name: 'Team', href: '/equipo', current: false },
-      { name: 'Investigo', href: '/investigo', current: false },
-      { name: 'Contact', href: '/contacto', current: false }
-    ]
-  },
+  navigation: [
+    {name: 'Bootcamps', href: '/cursos', current: true},
+    {name: 'Talent', href: '/talent', current: false},
+    // { name: 'Digital Kit', href: '/kit-digital', current: false },
+    // { name: 'Consulting Kit', href: '/asesor-digital', current: false }
+
+    // edtech: [{name: 'Edtech', href: '/edtech', current: false}],
+    {name: 'Investigo', href: '/investigo', current: false},
+    {name: 'Contact', href: '/contacto', current: false}
+    // { name: 'Team', href: '/equipo', current: false },
+  ],
 
   landing: {
     welcome: 'Welcome to',
@@ -87,7 +81,8 @@ export const I18NENG = {
   home: {
     faq_key: 'pageHome',
     header: {
-      title: '<span style="color:#36E0D6;">Reprogram Yourself</span> for Success',
+      title:
+        '<span style="color:#36E0D6;">Reprogram Yourself</span> for Success',
       text: [
         '<strong>Turn your career around and become a highly sought-after professional in the tech field</strong>',
         'At Reboot Academy, we provide a constantly evolving training environment up-to-date with the most in-demand technologies. <strong>Our methodology</strong>, designed through reverse engineering, <strong>is based on the skills and knowledge required by industry professionals</strong>, preparing our students to face the current job market.'
@@ -110,9 +105,7 @@ export const I18NENG = {
         text: 'Explore Bootcamps',
         url: '/courses'
       },
-      photos: [
-        'elder/audience.jpg'
-      ]
+      photos: ['elder/audience.jpg']
     },
     bootcamps: {
       title: 'Our Bootcamps',
@@ -152,20 +145,20 @@ export const I18NENG = {
     heading: {
       titleBlue: 'Bootcamps',
       titleWhite: 'Accelerated training',
-      desc: 'Train in the world\'s most demanded professions and get your first job with the Bootcamp method of accelerated, intensive and practical training, no prior knowledge needed.',
+      desc: "Train in the world's most demanded professions and get your first job with the Bootcamp method of accelerated, intensive and practical training, no prior knowledge needed.",
       imgSrcArr: ['prev_partners_2.jpg', 'prev_partners_1.jpg']
     },
     advantages: {
       title: 'Advantages',
       advantages: [
-        { icon: 'computer-desktop', text: '100% Practical' },
-        { icon: 'book-open', text: 'No prior knowledge' },
-        { icon: 'arrow-path', text: 'Content updated to the market' },
-        { icon: 'globe-alt', text: 'Preparation + Hiring Network' },
-        { icon: 'user-plus', text: 'Professional teaching team' },
-        { icon: 'code-bracket', text: 'Project-based teaching' },
-        { icon: 'chat-bubble-left-right', text: 'Accelerated training' },
-        { icon: 'power-icon', text: 'Reboot Experience' }
+        {icon: 'computer-desktop', text: '100% Practical'},
+        {icon: 'book-open', text: 'No prior knowledge'},
+        {icon: 'arrow-path', text: 'Content updated to the market'},
+        {icon: 'globe-alt', text: 'Preparation + Hiring Network'},
+        {icon: 'user-plus', text: 'Professional teaching team'},
+        {icon: 'code-bracket', text: 'Project-based teaching'},
+        {icon: 'chat-bubble-left-right', text: 'Accelerated training'},
+        {icon: 'power-icon', text: 'Reboot Experience'}
       ]
     },
     companies: {

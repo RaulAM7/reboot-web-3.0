@@ -16,7 +16,7 @@ export default function LandingAcademy({ selected, fn, lang, setLang }) {
     if (selected === 'academy') {
       return buttonIndex === 0 ? '/applyForm' : '/learn'
     } else if (selected === 'edTech') {
-      return '/learn'
+      return '/'
     } else {
       return '/talent'
     }

@@ -1,3 +1,4 @@
+/* eslint-disable */
 import testimonials from './testimonials'
 import bootcamps from './bootcamps'
 import legal from './legal'
@@ -27,24 +28,17 @@ export const I18NESP = {
   misc,
   focusMention,
 
-  navigation: {
-    learn: [
-      { name: 'Bootcamps', href: '/cursos', current: true }
-    ],
-    talent: [
-      { name: 'Talent', href: '/talent', current: false }
-      // { name: 'Kit Digital', href: '/kit-digital', current: false },
-      // { name: 'Kit Consulting', href: '/asesor-digital', current: false }
-    ],
-    edtech: [
-      { name: 'Edtech', href: '/edtech', current: false }
-    ],
-    common: [
-      // { name: 'Equipo', href: '/equipo', current: false },
-      { name: 'Investigo', href: '/investigo', current: false },
-      { name: 'Contacto', href: '/contacto', current: false }
-    ]
-  },
+  navigation: [
+    {name: 'Bootcamps', href: '/cursos', current: true},
+    {name: 'Talent', href: '/talent', current: false},
+    // { name: 'Digital Kit', href: '/kit-digital', current: false },
+    // { name: 'Consulting Kit', href: '/asesor-digital', current: false }
+
+    // edtech: [{name: 'Edtech', href: '/edtech', current: false}],
+    {name: 'Investigo', href: '/investigo', current: false},
+    {name: 'Contacto', href: '/contacto', current: false}
+    // { name: 'Team', href: '/equipo', current: false },
+  ],
   landing: {
     welcome: 'Bienvenidos a',
     title: 'Echa un vistazo a lo que podemos ofrecerte!',
@@ -110,9 +104,7 @@ export const I18NESP = {
         text: 'Explorar Bootcamps',
         url: '/cursos'
       },
-      photos: [
-        'elder/audience.jpg'
-      ]
+      photos: ['elder/audience.jpg']
     },
     bootcamps: {
       title: 'Nuestros Bootcamps',
@@ -159,14 +151,14 @@ export const I18NESP = {
     advantages: {
       title: 'Ventajas',
       advantages: [
-        { icon: 'computer-desktop', text: '100% Práctica' },
-        { icon: 'book-open', text: 'Sin conocimientos previos' },
-        { icon: 'arrow-path', text: 'Contenido actualizado al mercado' },
-        { icon: 'globe-alt', text: 'Preparación + Red de contratación' },
-        { icon: 'user-plus', text: 'Equipo docente profesional' },
-        { icon: 'code-bracket', text: 'Enseñanza por proyectos' },
-        { icon: 'chat-bubble-left-right', text: 'Formación acelerada' },
-        { icon: 'power-icon', text: 'Experiencia Reboot' }
+        {icon: 'computer-desktop', text: '100% Práctica'},
+        {icon: 'book-open', text: 'Sin conocimientos previos'},
+        {icon: 'arrow-path', text: 'Contenido actualizado al mercado'},
+        {icon: 'globe-alt', text: 'Preparación + Red de contratación'},
+        {icon: 'user-plus', text: 'Equipo docente profesional'},
+        {icon: 'code-bracket', text: 'Enseñanza por proyectos'},
+        {icon: 'chat-bubble-left-right', text: 'Formación acelerada'},
+        {icon: 'power-icon', text: 'Experiencia Reboot'}
       ]
     },
     companies: {

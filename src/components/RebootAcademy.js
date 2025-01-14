@@ -1,6 +1,6 @@
 const RebootAcademy = ({ fn }) => {
   const handleClick = () => {
-    fn('learn')
+    fn('')
   }
 
   return (

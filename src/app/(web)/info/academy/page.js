@@ -47,7 +47,7 @@ export default function LandingAcademy() {
           </h3>
           <div className='flex gap-4 w-full mt-4'>
             <>
-              <Link href='/learn'>
+              <Link href='/'>
                 <Button text={landing?.moreInfo[0]} className='text-white' />
               </Link>
               {

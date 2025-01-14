@@ -41,20 +41,18 @@ export function checkPage (current) {
       localStorage.option = 'edtech'
       return 'edtech'
     } else {
-      return localStorage.option || 'learn'
+      return localStorage.option || '/'
     }
   } else {
-    return 'learn'
+    return '/'
   }
 }
 
 export const checkLogo = (page) => {
   switch (page) {
-    case 'learn':
-      return '/landing_images/academy_title.svg'
     case 'talent':
       return '/landing_images/reboot_talent_title.svg'
-    case 'edtech':
-      return '/landing_images/edTech_title.svg'
+    default:
+      return '/landing_images/academy_title.svg'
   }
 }
