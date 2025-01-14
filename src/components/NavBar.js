@@ -17,7 +17,7 @@ import { I18NESP } from '@/i18n/ES'
 import { I18NENG } from '@/i18n/EN'
 import ToggleLanguage from './ToggleLanguage'
 
-export default function NavBar({ hidden, dark, fn, btnText }) {
+export default function NavBar ({ hidden, dark, fn, btnText }) {
   const [language, setLanguage] = useState(null)
 
   useEffect(() => {
@@ -36,7 +36,7 @@ export default function NavBar({ hidden, dark, fn, btnText }) {
   const handleClick = (lang) => {
     setLanguage(lang)
     localStorage.setItem('lang', lang)
-    window.location.reload()
+    // window.location.reload()
   }
 
   const checkLang = (l) => {
@@ -48,7 +48,7 @@ export default function NavBar({ hidden, dark, fn, btnText }) {
       as='nav'
       className={`bg-transparent none ${hidden ? 'hidden' : ''}`}
     >
-      {({open}) => (
+      {({ open }) => (
         <>
           <div className={dark ? 'bg-black max-width-full' : 'wrapper'}>
             <div
@@ -59,11 +59,14 @@ export default function NavBar({ hidden, dark, fn, btnText }) {
                 <div className='-ml-2 mr-2 flex items-center md:hidden'>
                   <Disclosure.Button className='inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white'>
                     <span className='sr-only'>Open main menu</span>
-                    {open ? (
+                    {open
+                      ? (
                       <XMarkIcon className='block h-6 w-6' aria-hidden='true' />
-                    ) : (
+                        )
+                      : (
                       <Bars3Icon className='block h-6 w-6' aria-hidden='true' />
-                    )}
+                        )
+                    }
                   </Disclosure.Button>
                 </div>
 
@@ -136,17 +139,22 @@ export default function NavBar({ hidden, dark, fn, btnText }) {
                 </div>
 
                 <div className='flex-shrink-0'>
-                  {page === 'learn' ? (
-                    <Link href='/applyForm'>
+                  {page === 'learn'
+                    ? (
+                      <Link href='/applyForm'>
                       <Button narrow text={I18N.misc.buttons.register} />
-                    </Link>
-                  ) : page === 'talent' ? (
-                    <HiringButton text={I18N.misc.buttons.talent} narrow />
-                  ) : (
+                      </Link>
+                      )
+                    : page === 'talent'
+                      ? (
+                        <HiringButton text={I18N.misc.buttons.talent} narrow />
+                        )
+                      : (
                     <Link href='/contacto'>
                       <Button narrow text={I18N.edtech.heading.buttonText} />
                     </Link>
-                  )}
+                        )
+                  }
                 </div>
               </div>
             </div>
