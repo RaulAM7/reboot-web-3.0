@@ -42,7 +42,7 @@ export default function PageTestimonials ({ testimonials }) {
         {filteredTestimonials.map((testimonial) => (
           <div
             key={id()}
-            className='hidden hover-block md:flex border-b md:py-5 lg:py-6 gap-2.5'
+            className='hidden md:flex border-b md:py-5 lg:py-6 gap-2.5'
           >
             <div className='md:basis-2/12 lg:basis-1/12 flex justify-center items-center pl-4'>
               <div

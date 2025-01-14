@@ -3,7 +3,7 @@ export default function MentionJustificationFocus () {
   const { I18N } = useLanguage()
 
   return (
-    <div className=' bg-primary 2xl:px-32 py-8 mt-12'>
+    <div className=' bg-primary 2xl:px-32 py-8 mt-12 pb-12'>
       <div className='wrapper'>
         <div className='flex flex-col xl:flex-row items-center gap-6 xl:gap-16 text-base md:text-xl font-normal leading-7 text-black text-justify '>
           <div className='w-full xl:w-3/4 p-2 xl:p-0'>

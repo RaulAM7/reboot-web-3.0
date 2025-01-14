@@ -30,7 +30,7 @@ export default function Footer () {
   return (
     <footer className='bg-[#000] text-white'>
       {/* LOGO, NEWSLETTER */}
-      <div className='wrapper  '>
+      <div className='wrapper '>
         <div className='flex justify-center items-center py-8 flex-col md:flex-row'>
           <Image
             className='block h-8 w-auto'
@@ -69,7 +69,7 @@ export default function Footer () {
         </div> */}
 
         {/* SOCIAL ICONS */}
-        <div className='w-full flex flex-row justify-center bg-white'>
+        <div className='w-[100%] flex flex-row justify-center '>
           <div className='social_icon'>
             <a
               href={I18N.footer.social.instagram.url}
@@ -121,7 +121,7 @@ export default function Footer () {
       </div>
 
       {/* SiteMap, FAQ, COPYRIGHT */}
-      <div className='wrapper flex flex-col md:flex-row content-stretch justify-between items-stretch'>
+      <div className='wrapper flex flex-col md:flex-row content-stretch justify-between  items-stretch'>
         {/* SITEMAP */}
         <div className='grow'>
           <div className='py-6 max-md:ml-4'>
@@ -194,7 +194,7 @@ export default function Footer () {
         </div>
       </div>
 
-      <div className='flex justify-center'>
+      <div className='flex justify-center mb-8'>
         <Button handleClick={handleClick} text={I18N.misc.cookie.manage} />
       </div>
 

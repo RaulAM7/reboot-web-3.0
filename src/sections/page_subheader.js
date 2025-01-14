@@ -44,7 +44,7 @@ export default function PageSubHeader ({ title, text, button, photos }) {
             lg:pb-56 lg:pt-36 lg:flex-1">
             <div className="max-w-2xl lg:mx-0 relative z-50">
 
-              <h1
+              <h2
                 className="mt-6 text-6xl md:text-7xl font-extrabold leading-[65px] tracking-tight text-gray-900"
                 dangerouslySetInnerHTML={{ __html: title }}
               />

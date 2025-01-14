@@ -2,7 +2,7 @@
 
 import { v4 as id } from 'uuid'
 
-import { Fragment, useState } from 'react'
+import { Fragment, useEffect, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -17,15 +17,14 @@ import { I18NESP } from '@/i18n/ES'
 import { I18NENG } from '@/i18n/EN'
 import ToggleLanguage from './ToggleLanguage'
 
-export default function NavBar ({ hidden, dark, fn, btnText }) {
-  let lang
-  if (typeof window !== 'undefined') {
-    lang = localStorage?.getItem('lang') || 'Español'
-  } else {
-    lang = 'Español'
-  }
+export default function NavBar({ hidden, dark, fn, btnText }) {
+  const [language, setLanguage] = useState(null)
 
-  const [language, setLanguage] = useState(lang)
+  useEffect(() => {
+    const lang = localStorage.getItem('lang') || 'Español'
+    setLanguage(lang) // Establecer el idioma después de que el componente se monte
+  }, [])
+
   const I18N = language === 'Español' ? I18NESP : I18NENG
   const current = usePathname()
 
@@ -49,7 +48,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
       as='nav'
       className={`bg-transparent none ${hidden ? 'hidden' : ''}`}
     >
-      {({ open }) => (
+      {({open}) => (
         <>
           <div className={dark ? 'bg-black max-width-full' : 'wrapper'}>
             <div
@@ -60,10 +59,11 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                 <div className='-ml-2 mr-2 flex items-center md:hidden'>
                   <Disclosure.Button className='inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white'>
                     <span className='sr-only'>Open main menu</span>
-                    {open
-                      ? <XMarkIcon className='block h-6 w-6' aria-hidden='true' />
-                      : <Bars3Icon className='block h-6 w-6' aria-hidden='true' />
-                    }
+                    {open ? (
+                      <XMarkIcon className='block h-6 w-6' aria-hidden='true' />
+                    ) : (
+                      <Bars3Icon className='block h-6 w-6' aria-hidden='true' />
+                    )}
                   </Disclosure.Button>
                 </div>
 
@@ -84,8 +84,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
 
               <div className='flex items-center'>
                 <div className='hidden md:flex ml-6  items-center space-x-4 mr-6'>
-                  {
-                    page === 'learn' &&
+                  {page === 'learn' && (
                     <NavBarDropdown
                       item={I18N.navigation[page][0]}
                       current={current}
@@ -93,7 +92,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                         (item) => item.title !== `${I18N.misc.soon}`
                       )}
                     />
-                  }
+                  )}
                   {navigation.map(
                     (item) =>
                       item.name !== 'Bootcamps' && (
@@ -114,40 +113,40 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                         </Link>
                       )
                   )}
-                  {common.map(
-                    (item) =>
-                      <Link
-                        key={id()}
-                        href={item.href}
-                        className={classNames(
-                          item.href === current
-                            ? 'text-primary font-bold border-b-[1px] border-primary'
-                            : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white',
-                          'px-3 py-2 text-lg md:text-xl font-medium'
-                        )}
-                        aria-current={
-                          item.href === current ? 'page' : undefined
-                        }
-                      >
-                        {item.name}
-                      </Link>
-                  )}
+                  {common.map((item) => (
+                    <Link
+                      key={id()}
+                      href={item.href}
+                      className={classNames(
+                        item.href === current
+                          ? 'text-primary font-bold border-b-[1px] border-primary'
+                          : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white',
+                        'px-3 py-2 text-lg md:text-xl font-medium'
+                      )}
+                      aria-current={item.href === current ? 'page' : undefined}
+                    >
+                      {item.name}
+                    </Link>
+                  ))}
                   {/* <SelectLanguage /> */}
-                  <ToggleLanguage handleButton={handleClick} checkStyle={checkLang}/>
+                  <ToggleLanguage
+                    handleButton={handleClick}
+                    checkStyle={checkLang}
+                  />
                 </div>
 
                 <div className='flex-shrink-0'>
-                  {
-                    page === 'learn'
-                      ? <Link href='/applyForm'>
-                          <Button narrow text={I18N.misc.buttons.register} />
-                        </Link>
-                      : page === 'talent'
-                        ? <HiringButton text={I18N.misc.buttons.talent} narrow />
-                        : <Link href='/contacto'>
-                            <Button narrow text={I18N.edtech.heading.buttonText} />
-                          </Link>
-                  }
+                  {page === 'learn' ? (
+                    <Link href='/applyForm'>
+                      <Button narrow text={I18N.misc.buttons.register} />
+                    </Link>
+                  ) : page === 'talent' ? (
+                    <HiringButton text={I18N.misc.buttons.talent} narrow />
+                  ) : (
+                    <Link href='/contacto'>
+                      <Button narrow text={I18N.edtech.heading.buttonText} />
+                    </Link>
+                  )}
                 </div>
               </div>
             </div>
