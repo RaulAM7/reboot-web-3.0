@@ -5,7 +5,7 @@ const asesorDigital = {
     imgSrc: '/kit_digital_logo.jpg',
     kitDigitalImageSVG: '/CONBANDERA_KITDIGITAL.svg',
     desc: [
-      'Start your journey towards digitalization with the Digital Kit 2024, supported by the "Next Generation EU" funds.',
+      'Start your journey towards digitalization with the Digital Kit 2025, supported by the "Next Generation EU" funds.',
       'Discover how you can get up to €12,000 in aid for SMEs and self-employed, equipping yourself with all the necessary tools to digitally transform your business.'
     ]
   },

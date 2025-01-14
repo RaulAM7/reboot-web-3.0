@@ -117,7 +117,7 @@ const faqs = [
   {
     title: '¿Necesito un portátil? ¿Qué material tengo que llevar a clase?',
     text: [
-      'Sí. Necesitas traer tu propio ordenador portátil a la clase. Después de todo, serás un desarrollador/a, por lo que queremos que todas las herramientas y proyectos que hayas creado te acompañen después del bootcamp. Admitimos máquinas basadas en Mac, Windows y Linux, pero recomendamos al menos 6 GB de memoria. Necesitarás auriculares para acceder al contenido de video dentro de nuestra plataforma de aprendizaje. Nosotros proporcionamos todo lo que necesitarás: sillas cómodas, áreas de trabajo individuales y monitores externos, soportes y, por supuesto, café y fruta durante todo el programa.'
+      'Sí. Necesitas traer tu propio ordenador portátil a la clase. Después de todo, serás un desarrollador/a, por lo que queremos que todas las herramientas y proyectos que hayas creado te acompañen después del bootcamp. Admitimos máquinas basadas en Mac, Windows y Linux, pero recomendamos al menos 6 GB de memoria. Necesitarás auriculares para acceder al contenido de video dentro de nuestra plataforma de aprendizaje. Nosotros proporcionamos todo lo que necesitarás: sillas cómodas, áreas de trabajo individuales y monitores externos.'
     ],
     includedIn: [
       'full-stack',

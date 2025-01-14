@@ -669,27 +669,27 @@ const team = {
         'bootcamp-ecommerce': true
       }
     },
-    {
-      name: 'Javier Gámez',
-      position: 'Desarrollador',
-      img: '/team/javi2.jpeg',
-      summary: 'Con experiencia en proyectos de alto impacto en Londres en ingeniería, transporte, urbanismo y conservación, ha orientado su carrera hacia el desarrollo web. Ha colaborado con empresas como Ikea UK, International Paper, y Alan Baxter.',
-      info: [
-        'Con experiencia en proyectos de alto impacto en Londres en ingeniería, transporte, urbanismo y conservación, he orientado mi carrera hacia el desarrollo web. Ha colaborado con empresas como Ikea UK, International Paper, y Alan Baxter, siempre buscando mejorar en un entorno tecnológico dinámico.',
-        'En Reboot Academy, ha desarrollado soluciones web para Dinosol y continúa con nuevos proyectos. Su pasión por la tecnología le motiva a seguir aprendiendo y enfrentando nuevos desafíos.'
-      ],
-      imgList: [
-        {
-          logo: '/team/logos/all-reboot.png',
-          name: 'reboot'
-        }
-      ],
-      tags: ['tech'],
-      linkedinUrl: 'https://www.linkedin.com/in/javigamez/',
-      courses: {
-        'full-stack': true
-      }
-    },
+    // {
+    //   name: 'Javier Gámez',
+    //   position: 'Desarrollador',
+    //   img: '/team/javi2.jpeg',
+    //   summary: 'Con experiencia en proyectos de alto impacto en Londres en ingeniería, transporte, urbanismo y conservación, ha orientado su carrera hacia el desarrollo web. Ha colaborado con empresas como Ikea UK, International Paper, y Alan Baxter.',
+    //   info: [
+    //     'Con experiencia en proyectos de alto impacto en Londres en ingeniería, transporte, urbanismo y conservación, he orientado mi carrera hacia el desarrollo web. Ha colaborado con empresas como Ikea UK, International Paper, y Alan Baxter, siempre buscando mejorar en un entorno tecnológico dinámico.',
+    //     'En Reboot Academy, ha desarrollado soluciones web para Dinosol y continúa con nuevos proyectos. Su pasión por la tecnología le motiva a seguir aprendiendo y enfrentando nuevos desafíos.'
+    //   ],
+    //   imgList: [
+    //     {
+    //       logo: '/team/logos/all-reboot.png',
+    //       name: 'reboot'
+    //     }
+    //   ],
+    //   tags: ['tech'],
+    //   linkedinUrl: 'https://www.linkedin.com/in/javigamez/',
+    //   courses: {
+    //     'full-stack': true
+    //   }
+    // },
     {
       name: 'Rut Sananes',
       position: 'Hiring Manager',

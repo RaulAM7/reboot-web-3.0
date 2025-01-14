@@ -118,7 +118,7 @@ const faqs = [
   {
     title: 'Do I need a laptop? What material do I have to bring to class?',
     text: [
-      'Yes. You need to bring your own laptop to class. After all, you will be a developer, so we want all the tools and projects you have created to accompany you after the bootcamp. We support machines based on Mac, Windows, and Linux, but we recommend at least 6 GB of memory. You will need headphones to access video content within our learning platform. We provide everything you will need: comfortable chairs, individual work areas, external monitors, supports, and, of course, coffee and fruit throughout the program.'
+      'Yes. You need to bring your own laptop to class. After all, you will be a developer, so we want all the tools and projects you have created to accompany you after the bootcamp. We support machines based on Mac, Windows, and Linux, but we recommend at least 6 GB of memory. You will need headphones to access video content within our learning platform. We provide everything you will need: comfortable chairs, individual work areas and external monitors.'
     ],
     includedIn: [
       'full-stack',

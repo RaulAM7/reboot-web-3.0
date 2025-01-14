@@ -279,7 +279,7 @@ const misc = {
   financed: 'Financed Course',
   ourBootcamps: 'Our Bootcamps',
   consultBase: 'Consult the Bases',
-  soon: 'Coming Soon 2024',
+  soon: 'Coming Soon 2025',
   section: {
     details: 'details',
     content: 'contents',

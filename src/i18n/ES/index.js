@@ -218,7 +218,7 @@ export const I18NESP = {
       contact_title: 'Contacto'
     },
     copyright: {
-      title: '2024 Reboot Academy',
+      title: '2025 Reboot Academy',
       datosSeguros: 'Tus datos seguros',
       terms: 'Términos y Condiciones',
       privacy: 'Politica de Privacidad'

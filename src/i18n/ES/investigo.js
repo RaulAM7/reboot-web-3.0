@@ -14,6 +14,15 @@ const investigo = {
     text: [
       '<strong>11/12/2023</strong >',
       'Reboot Academy ha incorporado a 8 perfiles junior a través del Programa Investigo, quienes se integrarán al equipo para trabajar en el proyecto de <em>Incorporación de Tecnologías Exponenciales para Mejorar la Formación y el Desarrollo Informático mediante Modelos Lingüísticos Masivos (MLM)</em>.',
+      '<strong>Desarrollo del proyecto</strong >',
+      `El proyecto se desarrolló en cuatro fases principales:<br>
+      Investigación y análisis de requisitos: Estudio de Modelos de Lenguaje Masivos (MLM) en educación, diseñando un plan para su implementación.<br>
+      Desarrollo de la plataforma: Se creó una plataforma de aprendizaje en línea adaptativa y moderna, integrada con el MLM.<br>
+      Entrenamiento del modelo: Entrenamiento del MLM y optimización su rendimiento mediante pruebas continuas.<br>
+      Implementación y pruebas: Despliegue de la plataforma y el modelo en producción.<br>
+      Se contribuyó al desarrollo profesional de los perfiles junior ejecutando metodologías SCRUM, fomentando habilidades técnicas, trabajo en equipo y adaptabilidad a proyectos complejos.`,
+      '<strong>11/12/2024</strong >',
+      'Finaliza el periodo para el desarrollo del proyecto, habiendo alcancanzado resultados satisfactorios.',
       'Esta financiación ha sido posible gracias al Plan de Recuperación, Transformación y Resiliencia - Next Generation EU para el ejercicio 2023.'
     ],
     bases: true,
