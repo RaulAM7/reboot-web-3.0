@@ -34,12 +34,13 @@ import { useState, useEffect } from 'react'
 
 import { I18NENG } from '@/i18n/EN'
 import { I18NESP } from '@/i18n/ES'
+import i18n from 'i18next'
 
 const useLanguage = () => {
-  const [currentLang, setCurrentLang] = useState('Español')
+  const [currentLang, setCurrentLang] = useState(localStorage.getItem('lang') || 'es')
 
   useEffect(() => {
-    const lang = localStorage.getItem('lang') || 'Español'
+    const lang = localStorage.getItem('lang') || 'es'
     setCurrentLang(lang)
   }, [currentLang])
 
@@ -48,11 +49,11 @@ const useLanguage = () => {
     if (typeof window !== 'undefined') {
       setCurrentLang(newLang)
       localStorage.setItem('lang', newLang)
-      window.location.reload()
+      // window.location.reload()
     }
   }
 
-  const I18N = currentLang === 'Español' ? I18NESP : I18NENG
+  const I18N = currentLang === 'es' ? I18NESP : I18NENG
 
   if (typeof window === 'undefined') {
     return { I18N }

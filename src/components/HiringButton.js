@@ -178,7 +178,7 @@ export default function HiringButton ({ text, light, black, secondary, className
     <>
       <button
         type='button'
-        className={`${className} text-center text-lg md:text-xl font-bold shadow-sm text-black`}
+        className={`${className} text-center text-lg md:text-xl font-bold shadow-sm text-black min-w-[115px]`}
         onClick={() => setShowModal(!showModal)}
       >
         {text}

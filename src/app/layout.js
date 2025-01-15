@@ -1,5 +1,6 @@
+
 import './globals.scss'
-import { Analytics } from '@vercel/analytics/react'
+import {Analytics} from '@vercel/analytics/react'
 import GoogleTagManager from '@/components/GoogleTagManager'
 
 export const metadata = {
@@ -7,9 +8,9 @@ export const metadata = {
   description: 'Reboot Academy Website'
 }
 
-export default function RootLayout ({ children }) {
+export default function RootLayout({children}) {
   return (
-    <html lang="es">
+    <html lang='es'>
       <body>
         {children}
         <Analytics />

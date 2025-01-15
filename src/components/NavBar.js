@@ -13,33 +13,28 @@ import NavBarDropdown from './NavBarDropdown'
 import HiringButton from './HiringButton'
 
 import { classNames, checkLogo } from '@/utils/'
-import { I18NESP } from '@/i18n/ES'
-import { I18NENG } from '@/i18n/EN'
 import ToggleLanguage from './ToggleLanguage'
 import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 export default function NavBar ({ hidden, dark, fn, btnText }) {
-  const [language, setLanguage] = useState(null)
-  const { setLanguage: setI18NLanguage } = useLanguage()
+  const { t, i18n } = useTranslation('index')
+  const { setLanguage: setI18NLanguage, currentLang } = useLanguage()
 
-  useEffect(() => {
-    const lang = localStorage.getItem('lang') || 'Español'
-    setLanguage(lang) // Establecer el idioma después de que el componente se monte
-  }, [])
-
-  const I18N = language === 'Español' ? I18NESP : I18NENG
   const current = usePathname()
-  const optionsNav = I18N.navigation
+  const optionsNav = t('navigation', { returnObjects: true })
 
+  const bootcamps = t('bootcamps', { returnObjects: true })
   const handleClick = (lang) => {
-    setLanguage(lang)
-    setI18NLanguage(lang)
+    i18n.changeLanguage(lang)
     localStorage.setItem('lang', lang)
-    // window.location.reload()
+    setI18NLanguage(lang)
   }
 
   const checkLang = (l) => {
-    return l === language ? 'bg-primary' : 'border border-primary text-primary'
+    return l === currentLang
+      ? 'bg-primary'
+      : 'border border-primary text-primary'
   }
 
   return (
@@ -47,7 +42,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
       as='nav'
       className={`bg-transparent none ${hidden ? 'hidden' : ''}`}
     >
-      {({ open }) => (
+      {({open}) => (
         <>
           <div className={dark ? 'bg-black max-width-full' : 'wrapper'}>
             <div
@@ -58,13 +53,11 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                 <div className='-ml-2 mr-2 flex items-center md:hidden'>
                   <Disclosure.Button className='inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white'>
                     <span className='sr-only'>Open main menu</span>
-                    {open
-                      ? (
+                    {open ? (
                       <XMarkIcon className='block h-6 w-6' aria-hidden='true' />
-                        )
-                      : (
+                    ) : (
                       <Bars3Icon className='block h-6 w-6' aria-hidden='true' />
-                        )}
+                    )}
                   </Disclosure.Button>
                 </div>
 
@@ -86,10 +79,10 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
               <div className='flex items-center'>
                 <div className='hidden md:flex ml-6  items-center space-x-4 mr-6'>
                   <NavBarDropdown
-                    item={I18N.navigation[0]}
+                    item={optionsNav && optionsNav[0]}
                     current={current}
-                    list={I18N.bootcamps.filter(
-                      (item) => item.title !== `${I18N.misc.soon}`
+                    list={bootcamps?.filter(
+                      (item) => item.title !== `${t('misc:soon')}`
                     )}
                   />
                   {optionsNav.map(
@@ -137,13 +130,12 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                 <div className='flex-shrink-0'>
                   {current === '/talent'
                     ? (
-                    <HiringButton text={I18N.misc.buttons.talent} narrow />
-                      )
-                    : (
+                    <HiringButton text={t('misc:buttons.talent')} narrow />
+                  ) : (
                     <Link href='/applyForm'>
-                      <Button narrow text={I18N.misc.buttons.register} />
+                      <Button narrow text={t('misc:buttons.register')} />
                     </Link>
-                      )}
+                  )}
                 </div>
               </div>
             </div>

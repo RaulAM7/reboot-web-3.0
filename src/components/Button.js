@@ -15,7 +15,7 @@ export default function Button ({ className, text, light, black, secondary, narr
   return (
     <button
       type="button"
-      className={`${className} text-center text-lg md:text-xl font-bold shadow-sm rounded-md text-black `}
+      className={`${className} text-center text-lg md:text-xl font-bold shadow-sm rounded-md text-black min-w-[115px]`}
       disabled={disabled}
       onClick={handleClick}
     >

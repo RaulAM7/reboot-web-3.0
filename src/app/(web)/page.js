@@ -11,10 +11,12 @@ import PageHiringPartners from '@/sections/page_hiring_partners.js'
 import Image from 'next/image'
 // import { I18N } from '@/i18n'
 import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 // import { I18NESP } from '@/i18n/ES'
 // import { I18NENG } from '@/i18n/EN'
 
-export default function Home () {
+export default function Home() {
+  const { t } = useTranslation('index')
   const { I18N } = useLanguage()
   const home = I18N.home
 
@@ -35,8 +37,8 @@ export default function Home () {
           .academy
         </span>
       </div>
-      <PageHeader {...home.header} />
-      <PageSubHeader {...home.subheader} />
+      <PageHeader/>
+      <PageSubHeader {...(home.subheader)} />
       <PageBootcamps {...home.bootcamps} />
       <PageWhyReboot />
       <RangeReboot />
