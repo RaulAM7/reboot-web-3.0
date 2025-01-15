@@ -3,13 +3,14 @@ const talent = {
     titleBlue: 'Talent',
     titleWhite: 'Make your project grow',
     desc: [
-      'Do you have a project you want to carry out but can\'t find technological talent? ',
+      "Do you have a project you want to carry out but can't find technological talent? ",
       'Reboot Talent provides you with the team you need. You manage the project, we provide the rest.'
     ],
     imgSrc: '/reboot8.jpg'
   },
   subheader: {
-    title: 'We have the <span style="color:#36E0D6;">talent</span> your company needs',
+    title:
+      'We have the <span style="color:#36E0D6;">talent</span> your company needs',
     text: [
       'We provide <strong>trained programmers</strong>, highly committed and motivated, for companies looking to develop and diversify their work teams. At <strong>Reboot Talent</strong> we generate talents from our school, where we offer a constantly evolving training environment',
       'Our <strong>curriculum</strong> is designed by <strong>reverse engineering</strong>, meaning we start from the skills, knowledge, and attitudes that the current job market demands from a professional in Full-Stack & Mobile Web Development. With our innovative methodology, each student is prepared to enter the job market. All stand out for their exceptional attitude, which allows them to quickly advance from junior to senior positions at the beginning of their working life.'
@@ -58,11 +59,14 @@ const talent = {
     ]
   },
   team: {
-    title: 'Our <span style="color:#36E0D6;">experience</span> at your disposal',
+    title:
+      'Our <span style="color:#36E0D6;">experience</span> at your disposal',
     text: [
       'Hiring recent bootcamp graduates in web programming can be an excellent strategy for companies looking to enrich their teams with new and highly motivated talent. Although these individuals may not have extensive work experience on their resume, their exceptional attitude and rapid learning ability can be significant assets for any organization.',
       'Our students have shown they are willing to invest time and effort in acquiring new skills and knowledge in the technology field. Throughout the course, they develop a portfolio that includes 3 practical projects in collaboration with other students, promoting teamwork. Upon completing the bootcamp, they master technologies such as HTML, CSS, JavaScript, MySQL, PHP, Node, Express, React JS, and React Native, among others.'
     ],
+    subTitle:
+      'Hire recent graduates from our <span style="color:#36E0D6;">bootcamps</span>',
     list: [
       {
         logo: 'server-stack',
@@ -85,30 +89,36 @@ const talent = {
     title: 'How to <span style="color:#36E0D6;">hire</span> talent?',
     list: [
       {
-        title: 'Submit your request through our website or send us an email at talent@reboot.academy.'
+        title:
+          'Submit your request through our website or send us an email at talent@reboot.academy.'
       },
       {
-        title: 'We will schedule a call to understand your objectives, needs, technologies used, and culture in your team.'
+        title:
+          'We will schedule a call to understand your objectives, needs, technologies used, and culture in your team.'
       },
       {
-        title: 'We will organize a Hiring Day where you will have the opportunity to meet candidates who fit the needs and demands of your company.'
+        title:
+          'We will organize a Hiring Day where you will have the opportunity to meet candidates who fit the needs and demands of your company.'
       },
       {
         title: 'Administrative management for the contract from Reboot Academy.'
       },
       {
-        title: 'Two-week trial period to make sure the selected programmer is the right one.'
+        title:
+          'Two-week trial period to make sure the selected programmer is the right one.'
       },
       {
-        title: 'If the programmer does not fit the project, we will provide another profile maintaining the same contract.'
+        title:
+          'If the programmer does not fit the project, we will provide another profile maintaining the same contract.'
       }
     ],
     button: "I'm interested in hiring"
   },
   consulting: {
-    title: 'Do you want to develop a project but don\'t have a development team?',
+    title:
+      "Do you want to develop a project but don't have a development team?",
     text: [
-      '<strong>Reboot Talent Consulting is your solution.</strong> We become an extension of your team. We are a group of multidisciplinary professionals capable of making your project a reality and helping you maximize your company\'s value.',
+      "<strong>Reboot Talent Consulting is your solution.</strong> We become an extension of your team. We are a group of multidisciplinary professionals capable of making your project a reality and helping you maximize your company's value.",
       'At Reboot Talent Consulting we have a team of highly qualified professionals to make your project a reality. We offer you:'
     ],
     list: [
@@ -127,21 +137,24 @@ const talent = {
         photo: 'testimonials/rafa.png',
         name: 'Steve Jobs',
         position: 'CEO - Apple Inc.',
-        testimony: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
+        testimony:
+          'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
         home: true
       },
       {
         photo: 'testimonials/rafa.png',
         name: 'Sundar Pichai',
         position: 'CEO - Google LLC.',
-        testimony: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
+        testimony:
+          'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
         home: true
       },
       {
         photo: 'testimonials/rafa.png',
         name: 'Bill Gates',
         position: 'CEO - Microsoft Inc.',
-        testimony: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
+        testimony:
+          'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
       }
     ]
   }

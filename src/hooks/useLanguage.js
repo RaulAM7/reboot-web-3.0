@@ -36,7 +36,7 @@ import { I18NENG } from '@/i18n/EN'
 import { I18NESP } from '@/i18n/ES'
 
 const useLanguage = () => {
-  const [currentLang, setCurrentLang] = useState(localStorage.getItem('lang') || 'es')
+  const [currentLang, setCurrentLang] = useState(null)
 
   useEffect(() => {
     const lang = localStorage.getItem('lang') || 'es'

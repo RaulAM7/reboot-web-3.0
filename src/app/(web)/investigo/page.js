@@ -2,13 +2,12 @@
 'use client'
 
 import TopHeader from '@/components/TopHeader'
-// import { I18N } from '@/i18n'
-import useLanguage from '@/hooks/useLanguage'
 import KitDigitalSubHeader from '@/sections/kit_digital_subheader'
+import { useTranslation } from 'react-i18next'
 
 export default function Investigo () {
-  const { I18N } = useLanguage()
-  const info = I18N.investigo
+  const { t } = useTranslation('index')
+  const info = t('investigo', { returnObjects: true })
 
   const logosCss = 'h-[50px]'
 

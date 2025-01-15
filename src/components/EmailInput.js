@@ -1,12 +1,12 @@
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 export default function EmailInput ({ value, placeholder, autofocus, validation, handleChange }) {
-  const { I18N } = useLanguage()
+  const { t } = useTranslation('index')
 
   return (
     <div className='sm:col-span-3'>
       <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
-        {I18N.misc.email}
+        {t('misc.email')}
       </label>
       <div className='mt-2'>
         <input
@@ -28,7 +28,7 @@ export default function EmailInput ({ value, placeholder, autofocus, validation,
                     <ExclamationCircleIcon className="h-5 w-5 text-red-500" aria-hidden="true" />
                   </div> */}
             <p className='mt-2 text-sm text-red-600' id='email-error'>
-              {I18N.misc.errorEmail}
+              {t('misc.errorEmail')}
             </p>
           </>
         )}

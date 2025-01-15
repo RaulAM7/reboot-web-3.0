@@ -9,24 +9,28 @@ export default function MentionJustificationFocus () {
           <div className='w-full xl:w-3/4 p-2 xl:p-0'>
             <h1
               className='text-6xl md:text-7xl font-extrabold  tracking-tight text-gray-900 mb-4'
-              dangerouslySetInnerHTML={{ __html: t('talent.title') }}
+              dangerouslySetInnerHTML={{ __html: t('focusMention.talent.title') }}
             ></h1>
             <p className='text-base md:text-xl font-normal leading-7 text-black '>
-              {t('talent.text')}
+              {t('focusMention.talent.text')}
             </p>
             <div className='flex gap-2'>
               <p className='font-bold'>
-                {t('focusMention:name.title')}{' '}
-                <span className='font-normal'>{t('name.text')}</span>
+                {t('focusMention.name.title')}{' '}
+                <span className='font-normal'>
+                  {t('focusMention.name.text')}
+                </span>
               </p>
             </div>
             <div className='flex gap-2'>
               <p className='font-bold'>
-                {t('goal.title')}{' '}
-                <span className='font-normal'>{t('goal.text')}</span>
+                {t('focusMention.goal.title')}{' '}
+                <span className='font-normal'>
+                  {t('focusMention.goal.text')}
+                </span>
               </p>
             </div>
-            <p>{t('funded.title')}</p>
+            <p>{t('focusMention.funded.title')}</p>
           </div>
           <img
             src='/gob-economíaLogo.png'

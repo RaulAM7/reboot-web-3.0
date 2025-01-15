@@ -1,4 +1,4 @@
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 export default function PhoneInput ({
   prefixValue,
@@ -8,12 +8,12 @@ export default function PhoneInput ({
   handlePrefixChange,
   handlePhoneChange
 }) {
-  const { I18N } = useLanguage()
+  const { t } = useTranslation('index')
 
   return (
     <div className='sm:col-span-3'>
       <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
-        {I18N.misc.phone}
+        {t('misc.phone')}
       </label>
       <div className='mt-2 rounded-md shadow-sm flex'>
         <input
@@ -46,7 +46,7 @@ export default function PhoneInput ({
                   <ExclamationCircleIcon className="h-5 w-5 text-red-500" aria-hidden="true" />
                 </div> */}
           <p className='mt-2 text-sm text-red-600' id='email-error'>
-            {I18N.misc.errorPhone}
+            {t('misc.errorPhone')}
           </p>
         </>
       )}

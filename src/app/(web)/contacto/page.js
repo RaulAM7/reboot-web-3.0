@@ -15,9 +15,11 @@ import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
 
 import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 export default function ContactForm () {
   const { I18N } = useLanguage()
+  const { t } = useTranslation('index')
   const router = useRouter()
   const ZappierUrl = 'https://hooks.zapier.com/hooks/catch/4510970/oz1cuoy/'
 
@@ -118,15 +120,15 @@ export default function ContactForm () {
       {
         <>
           <FormHeader
-            title={I18N.misc.buttons.hi}
-            desc={I18N.misc.applyForm.contact}
+            title={t('misc.buttons.hi')}
+            desc={t('misc.applyForm.contact')}
             whatsapp
           />
           <form className='flex-column m-auto max-w-2xl wrapper'>
             <div className='border-b border-gray-900/10 pb-12 flex-column mb-10'>
               {
                 <TextInput
-                  label={I18N.misc.applyForm.inputNombre}
+                  label={t('misc.applyForm.inputNombre')}
                   value={name}
                   name='first-name'
                   placeholder='Reboot'
@@ -136,7 +138,7 @@ export default function ContactForm () {
               }
               {name && (
                 <TextInput
-                  label={I18N.misc.applyForm.inputApellido}
+                  label={t('misc.applyForm.inputApellido')}
                   value={lastName}
                   name='last-name'
                   placeholder='Academy'
@@ -161,7 +163,7 @@ export default function ContactForm () {
               )}
               {!isInvalidPhone() && phone && (
                 <SelectInput
-                  label={I18N.misc.applyForm.how.heading}
+                  label={t('misc.applyForm.how.heading')}
                   value={know}
                   handleChange={handleKnow}
                   options={Object.values(I18N.misc.applyForm.how.options)}
@@ -169,9 +171,9 @@ export default function ContactForm () {
               )}
               {know && (
                 <TextAreaInput
-                  label={I18N.misc.applyForm.helpLabel}
+                  label={t('misc.applyForm.helpLabel')}
                   value={request}
-                  placeholder={I18N.misc.applyForm.helpPlace}
+                  placeholder={t('misc.applyForm.helpLabel')}
                   handleChange={handleRequest}
                 />
               )}
@@ -181,13 +183,13 @@ export default function ContactForm () {
                 <div className='mt-5 space-y-10'>
                   <div className='mt-6 space-y-6'>
                     <CheckboxInput
-                      label={I18N.misc.applyForm.know.consent}
+                      label={t('misc.applyForm.know.consent')}
                       value={consent}
                       handleChange={handleConsent}
                       autofocus={true}
                     />
                     <CheckboxInput
-                      label={I18N.misc.applyForm.know.advertise}
+                      label={t('misc.applyForm.know.advertise')}
                       value={advertise}
                       handleChange={handleAdvertise}
                     />
@@ -198,7 +200,7 @@ export default function ContactForm () {
                     disabled={!formValidated()}
                     black={!formValidated()}
                     primary={formValidated()}
-                    text={I18N.misc.buttons.contact}
+                    text={t('misc.buttons.contact')}
                     handleClick={validate}
                     className={`w-3/5 min-w-2/5 h-16 ${
                       formValidated() ? 'hover:bg-secondary' : ''
@@ -210,51 +212,51 @@ export default function ContactForm () {
           </form>
           <div className='wrapper pb-10 max-w-2xl m-auto text-[10px] text-gray-500 text-left'>
             <h2 className='mb-3 text-[16px] font-bold  mt-16'>
-              {I18N.misc.applyForm.know.basic}
+              {t('misc.applyForm.know.basic')}
             </h2>
             <p>
               <strong className='mt-2'>
-                {I18N.misc.applyForm.know.responsible}
+                {t('misc.applyForm.know.responsible')}
               </strong>{' '}
-              {I18N.misc.company.name}
+              {t('misc.company.name')}
             </p>
 
             <p>
               <strong className='mt-2'>
-                {I18N.misc.applyForm.know.direccion}
+                {t('misc.applyForm.know.direccion')}
               </strong>{' '}
-              {I18N.misc.company.address}
+              {t('misc.company.address')}
             </p>
 
             <p>
-              <strong className='mt-2'>{I18N.misc.applyForm.know.end}</strong>{' '}
-              {I18N.misc.data.d1}
+              <strong className='mt-2'>{t('misc.applyForm.know.end')}</strong>{' '}
+              {t('I18N.misc.data.d1')}
             </p>
             <p>
-              <strong className='mt-2'>{I18N.misc.applyForm.know.publi}</strong>{' '}
-              {I18N.misc.data.d2}
-            </p>
-
-            <p>
-              <strong className='mt-2'>{I18N.misc.applyForm.know.legal}</strong>{' '}
-              {I18N.misc.data.d3}
+              <strong className='mt-2'>{t('misc.applyForm.know.publi')}</strong>{' '}
+              {t('I18N.misc.data.d2')}
             </p>
 
             <p>
-              <strong className='mt-2'>{I18N.misc.applyForm.know.dest}</strong>{' '}
-              {I18N.misc.data.d4}
+              <strong className='mt-2'>{t('misc.applyForm.know.legal')}</strong>{' '}
+              {t('I18N.misc.data.d3')}
+            </p>
+
+            <p>
+              <strong className='mt-2'>{t('misc.applyForm.know.dest')}</strong>{' '}
+              {t('I18N.misc.data.d4')}
             </p>
 
             <p>
               <strong className='mt-2'>
-                {I18N.misc.applyForm.know.rights}
+                {t('misc.applyForm.know.rights')}
               </strong>{' '}
-              {I18N.misc.data.d5}
+              {t('I18N.misc.data.d5')}
             </p>
 
             <p>
-              <strong className='mt-2'>{I18N.misc.applyForm.know.info}</strong>{' '}
-              {I18N.misc.data.d6}
+              <strong className='mt-2'>{t('misc.applyForm.know.info')}</strong>{' '}
+              {t('I18N.misc.data.d6')}
             </p>
           </div>
         </>

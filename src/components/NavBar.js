@@ -131,11 +131,11 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                 <div className='flex-shrink-0'>
                   {current === '/talent'
                     ? (
-                    <HiringButton text={t('misc:buttons.talent')} narrow />
+                    <HiringButton text={t('misc.buttons.talent')} narrow />
                       )
                     : (
                     <Link href='/applyForm'>
-                      <Button narrow text={t('misc:buttons.register')} />
+                      <Button narrow text={t('misc.buttons.register')} />
                     </Link>
                       )}
                 </div>
