@@ -9,14 +9,9 @@ import RangeReboot from '@/sections/page_rangereboot'
 import PageRebootVideo from '@/sections/page_reboot_video.js'
 import PageHiringPartners from '@/sections/page_hiring_partners.js'
 import Image from 'next/image'
-// import { I18N } from '@/i18n'
 import useLanguage from '@/hooks/useLanguage'
-import { useTranslation } from 'react-i18next'
-// import { I18NESP } from '@/i18n/ES'
-// import { I18NENG } from '@/i18n/EN'
 
-export default function Home() {
-  const { t } = useTranslation('index')
+export default function Home () {
   const { I18N } = useLanguage()
   const home = I18N.home
 

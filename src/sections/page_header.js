@@ -24,14 +24,14 @@ export default function PageHeader () {
           <div className='w-[90%] sm:w-96 md:w-[36rem] text-white py-16 md:py-10'>
             <h1
               className='text-6xl md:text-7xl font-extrabold leading-[65px]'
-              dangerouslySetInnerHTML={{__html: t('home.header.title')}}
+              dangerouslySetInnerHTML={{ __html: t('home.header.title') }}
             ></h1>
             {t('home.header.text') &&
-              t('home.header.text', {returnObjects: true}).map((p) => (
+              t('home.header.text', { returnObjects: true }).map((p) => (
                 <h2
                   key={id()}
                   className='text-base md:text-xl mt-6 md:mr-14 font-normal text-justify'
-                  dangerouslySetInnerHTML={{__html: p}}
+                  dangerouslySetInnerHTML={{ __html: p }}
                 ></h2>
               ))}
 

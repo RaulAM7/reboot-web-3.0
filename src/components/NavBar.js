@@ -2,7 +2,6 @@
 
 import { v4 as id } from 'uuid'
 
-import { Fragment, useEffect, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -42,7 +41,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
       as='nav'
       className={`bg-transparent none ${hidden ? 'hidden' : ''}`}
     >
-      {({open}) => (
+      {({ open }) => (
         <>
           <div className={dark ? 'bg-black max-width-full' : 'wrapper'}>
             <div
@@ -53,11 +52,13 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                 <div className='-ml-2 mr-2 flex items-center md:hidden'>
                   <Disclosure.Button className='inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white'>
                     <span className='sr-only'>Open main menu</span>
-                    {open ? (
+                    {open
+                      ? (
                       <XMarkIcon className='block h-6 w-6' aria-hidden='true' />
-                    ) : (
+                        )
+                      : (
                       <Bars3Icon className='block h-6 w-6' aria-hidden='true' />
-                    )}
+                        )}
                   </Disclosure.Button>
                 </div>
 
@@ -131,11 +132,12 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                   {current === '/talent'
                     ? (
                     <HiringButton text={t('misc:buttons.talent')} narrow />
-                  ) : (
+                      )
+                    : (
                     <Link href='/applyForm'>
                       <Button narrow text={t('misc:buttons.register')} />
                     </Link>
-                  )}
+                      )}
                 </div>
               </div>
             </div>

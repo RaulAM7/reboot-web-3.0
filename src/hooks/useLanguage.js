@@ -34,7 +34,6 @@ import { useState, useEffect } from 'react'
 
 import { I18NENG } from '@/i18n/EN'
 import { I18NESP } from '@/i18n/ES'
-import i18n from 'i18next'
 
 const useLanguage = () => {
   const [currentLang, setCurrentLang] = useState(localStorage.getItem('lang') || 'es')
