@@ -4,11 +4,15 @@ import Button from '@/components/Button.js'
 import Image from 'next/image'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { v4 as id } from 'uuid'
 
-export default function PageSubHeader ({ title, text, button, photos }) {
+export default function PageSubHeader () {
+  const { t } = useTranslation('index')
   const [photoIdx, setPhotoIdx] = useState(0)
   const [loaded, setLoaded] = useState(false)
+
+  const photos = t('home.subheader.photos', { returnObjects: true })
 
   useEffect(() => {
     if (photos.length > 1) {
@@ -46,9 +50,9 @@ export default function PageSubHeader ({ title, text, button, photos }) {
 
               <h2
                 className="mt-6 text-6xl md:text-7xl font-extrabold leading-[65px] tracking-tight text-gray-900"
-                dangerouslySetInnerHTML={{ __html: title }}
+                dangerouslySetInnerHTML={{ __html: t('home.subheader.title') }}
               />
-              {text && text.map(p =>
+              {t('home.subheader.text') && t('home.subheader.text', { returnObjects: true }).map(p =>
                 <p
                   key={id()}
                   className="mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify mr-6"
@@ -56,9 +60,9 @@ export default function PageSubHeader ({ title, text, button, photos }) {
                 />
               )}
             <div>
-              {button &&
-                <Link href={button.url}>
-                  <Button text={button.text}></Button>
+              {t('home.subheader.button') &&
+                <Link href={t('home.subheader.button.url')}>
+                  <Button text={t('home.subheader.button.text')}></Button>
                 </Link>
               }
             </div>
@@ -66,7 +70,7 @@ export default function PageSubHeader ({ title, text, button, photos }) {
           </div>
 
           {/* IMAGE RIGHT */}
-          {photos.map((photo, idx) => (
+          {t('home.subheader.photos', { returnObjects: true })?.map((photo, idx) => (
             // <div
             //   key={id()}
             //   className={

@@ -6,12 +6,14 @@ import Heading from '@/components/Heading.js'
 import Button from '@/components/Button.js'
 import TestimonialCard from '@/sections/page_testimonials_card.js'
 import { ArrowLeftIcon, ArrowRightIcon } from '@heroicons/react/24/outline'
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
-export default function PageTestimonials ({ testimonials }) {
-  const { I18N } = useLanguage()
+export default function PageTestimonials () {
+  const { t } = useTranslation('index')
   const [index, setIndex] = useState(0)
   const [expanded, setExpanded] = useState(false)
+
+  const testimonials = t('testimonials', { returnObjects: true })
 
   const nextItem = () => setIndex((index + 1) % testimonials.length)
   const prevItem = () => setIndex((index - 1 + testimonials.length) % testimonials.length)
@@ -22,7 +24,7 @@ export default function PageTestimonials ({ testimonials }) {
 
   return (
     <>
-      <Heading text={I18N.misc.buttons.students} />
+      <Heading text={t('misc.buttons.students')} />
 
       <div className='wrapper-no-padding'>
         {/* View for Mobile -- Carousel  */}
@@ -76,7 +78,9 @@ export default function PageTestimonials ({ testimonials }) {
       <div className='hidden md:block text-center my-6'>
         <Button
           text={
-            expanded ? `${I18N.misc.buttons.less}` : `${I18N.misc.buttons.all}`
+            expanded
+              ? `${t('misc.buttons.less')}`
+              : `${t('misc.buttons.all')}`
           }
           className='mx-auto'
           handleClick={() => {

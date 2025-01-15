@@ -1,18 +1,18 @@
 'use client'
 
 // import { I18N } from '@/i18n'
-import useLanguage from '@/hooks/useLanguage'
 import CardList from '@/components/CardList'
 import Heading from '@/components/Heading.js'
+import { useTranslation } from 'react-i18next'
 
 export default function PageWhyReboot () {
-  const { I18N } = useLanguage()
+  const { t } = useTranslation('index')
   return (
     <>
-      <Heading text={I18N.misc.why} className="my-12" />
-      <div className="wrapper">
+      <Heading text={t('misc.why')} className='my-12' />
+      <div className='wrapper'>
         <h2 className='text-3xl text-center font-extrabold my-12'></h2>
-        <CardList cards={I18N.home.whyReboot} />
+        <CardList cards={t('home.whyReboot', { returnObjects: true })} />
       </div>
     </>
   )

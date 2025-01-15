@@ -70,9 +70,9 @@ const misc = {
       }
     },
     know: {
-      label:
-        'Why would you like to study at Reboot Academy?',
-      questions: 'If you have any questions, send a WhatsApp message to +34 722 77 75 05',
+      label: 'Why would you like to study at Reboot Academy?',
+      questions:
+        'If you have any questions, send a WhatsApp message to +34 722 77 75 05',
       placeholder: 'Tell us a bit!',
       consent:
         "I consent to the use of my data for the purposes indicated in the privacy policy 'YOUR SECURE DATA' available on the website www.reboot.academy.",
@@ -268,6 +268,11 @@ const misc = {
   jump: 'TAKE THE BIG LEAP!',
   full: 'Download full program of ',
   why: 'Why Reboot?',
+  range: 'Reboot Academy Scope',
+  rangeText: [
+    'Reboot Academy has achieved a <strong>significant impact on the education sector in the Canary Islands</strong>, offering up-to-date training with practical tools and skills to access the job market.',
+    'With a valuable network of contacts and the <strong>collaboration with the Canary Islands Employment Service</strong>, most of our students find employment after their training, showing a notable change after their time at our academy.'
+  ],
   advantage: 'Advantages',
   consult: 'Consulting',
   contract: 'Contracting',

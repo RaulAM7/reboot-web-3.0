@@ -9,12 +9,8 @@ import RangeReboot from '@/sections/page_rangereboot'
 import PageRebootVideo from '@/sections/page_reboot_video.js'
 import PageHiringPartners from '@/sections/page_hiring_partners.js'
 import Image from 'next/image'
-import useLanguage from '@/hooks/useLanguage'
 
 export default function Home () {
-  const { I18N } = useLanguage()
-  const home = I18N.home
-
   return (
     <>
       {/* REBOOT.ACADEMY GIGANTE */}
@@ -33,13 +29,13 @@ export default function Home () {
         </span>
       </div>
       <PageHeader/>
-      <PageSubHeader {...(home.subheader)} />
-      <PageBootcamps {...home.bootcamps} />
+      <PageSubHeader />
+      <PageBootcamps />
       <PageWhyReboot />
       <RangeReboot />
-      <PageTestimonials testimonials={I18N.testimonials} />
+      <PageTestimonials />
       <PageRebootVideo />
-      <PageHiringPartners {...I18N.hiringPartners} />
+      <PageHiringPartners />
 
       <div className='relative w-full h-80 md:h-[400px] lg:h-[500px]'>
         <Image

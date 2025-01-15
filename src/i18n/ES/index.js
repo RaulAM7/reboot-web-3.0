@@ -214,6 +214,7 @@ export const I18NESP = {
       datosSeguros: 'Tus datos seguros',
       terms: 'Términos y Condiciones',
       privacy: 'Politica de Privacidad'
-    }
+    },
+    supportedBy: 'Proyecto apoyado por'
   }
 }

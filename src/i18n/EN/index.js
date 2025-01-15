@@ -214,6 +214,7 @@ export const I18NENG = {
       datosSeguros: 'Your data safe',
       terms: 'Terms and Conditions',
       privacy: 'Privacy Policy'
-    }
+    },
+    supportedBy: 'Project Supported by'
   }
 }

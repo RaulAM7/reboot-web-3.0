@@ -9,11 +9,11 @@ import { useState } from 'react'
 import { usePathname } from 'next/navigation'
 import CookieConsent from '@/components/CookieConsent'
 import Button from './Button'
-import useLanguage from '@/hooks/useLanguage'
 import { checkPage, checkLogo } from '@/utils/'
+import { useTranslation } from 'react-i18next'
 
 export default function Footer () {
-  const { I18N } = useLanguage()
+  const { t } = useTranslation('index')
   const logosCss = 'h-[50px]'
   const [displayConsent, setDisplayConsent] = useState(false)
   const current = usePathname()
@@ -72,47 +72,47 @@ export default function Footer () {
         <div className='w-[100%] flex flex-row justify-center '>
           <div className='social_icon'>
             <a
-              href={I18N.footer.social.instagram.url}
+              href={t('footer.social.instagram.url')}
               target='_blank'
               className='flex align-middle'
             >
               <Image
                 src='/social_instagram.svg'
                 height='50'
-                alt={I18N.footer.social.instagram.text}
+                alt={t('footer.social.instagram.text')}
                 width='200'
               />
             </a>
           </div>
 
           <div className='social_icon'>
-            <a href={I18N.footer.social.whatsapp.url} target='_blank'>
+            <a href={t('footer.social.whatsapp.url')} target='_blank'>
               <Image
                 src='/social_whatsapp.svg'
                 height='50'
-                alt={I18N.footer.social.whatsapp.text}
+                alt={t('footer.social.whatsapp.text')}
                 width='200'
               />
             </a>
           </div>
 
           <div className='social_icon'>
-            <a href={I18N.footer.social.tiktok.url} target='_blank'>
+            <a href={t('footer.social.tiktok.url')} target='_blank'>
               <Image
                 src='/social_tiktok.svg'
                 height='50'
-                alt={I18N.footer.social.tiktok.text}
+                alt={t('footer.social.tiktok.text')}
                 width='200'
               />
             </a>
           </div>
 
           <div className='social_icon'>
-            <a href={I18N.footer.social.linkedin.url} target='_blank'>
+            <a href={t('footer.social.linkedin.url')} target='_blank'>
               <Image
                 src='/social_linkedin.svg'
                 height='50'
-                alt={I18N.footer.social.linkedin.text}
+                alt={t('footer.social.linkedin.text')}
                 width='200'
               />
             </a>
@@ -126,17 +126,18 @@ export default function Footer () {
         <div className='grow'>
           <div className='py-6 max-md:ml-4'>
             <div className='font-bold text-lg pb-2'>
-              {I18N.footer.sitemap.title}
+              {t('footer.sitemap.title')}
             </div>
-            {I18N.bootcamps.map((bootcamp) => (
-              <Link
-                href={'cursos/' + bootcamp.url}
-                key={id()}
-                className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'
-              >
-                {bootcamp.title}
-              </Link>
-            ))}
+            {t('bootcamps') &&
+              t('bootcamps', { returnObjects: true }).map((bootcamp) => (
+                <Link
+                  href={'cursos/' + bootcamp.url}
+                  key={id()}
+                  className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'
+                >
+                  {bootcamp.title}
+                </Link>
+              ))}
           </div>
         </div>
 
@@ -144,21 +145,21 @@ export default function Footer () {
         <div className='grow'>
           <div className='py-6 md:px-10 max-md:ml-4'>
             <div className='font-bold pb-4 text-lg '>
-              {I18N.footer.faq.title}
+              {t('footer.faq.title')}
             </div>
             <Link
               href={'/faq'}
               key={id()}
               className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'
             >
-              {I18N.footer.faq.faq_title}
+              {t('footer.faq.faq_title')}
             </Link>
             <Link
               href={'/contacto'}
               key={id()}
               className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'
             >
-              {I18N.footer.faq.contact_title}
+              {t('footer.faq.contact_title')}
             </Link>
           </div>
         </div>
@@ -167,41 +168,41 @@ export default function Footer () {
         <div className='grow'>
           <div className='py-6 md:px-10 max-md:ml-4'>
             <div className='font-bold pb-4'>
-              &copy; {I18N.footer.copyright.title}
+              &copy; {t('footer.copyright.title')}
             </div>
             <Link
               href={'/legal/cookies'}
               key={id()}
               className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'
             >
-              {I18N.misc.cookie.politica}
+              {t('misc.cookie.politica')}
             </Link>
             <Link
               href={'/legal/privacy-policy'}
               key={id()}
               className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'
             >
-              {I18N.misc.cookie.privacy}
+              {t('misc.cookie.privacy')}
             </Link>
             <Link
               href={'/legal/transparency'}
               key={id()}
               className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'
             >
-              {I18N.misc.cookie.transp}
+              {t('misc.cookie.transp')}
             </Link>
           </div>
         </div>
       </div>
 
       <div className='flex justify-center mb-8'>
-        <Button handleClick={handleClick} text={I18N.misc.cookie.manage} />
+        <Button handleClick={handleClick} text={t('misc.cookie.manage')} />
       </div>
 
       {/* COLLABORATORS */}
       <div className='bg-white'>
         <div className='pt-6 pb-3 text-center text-black font-bold'>
-          Project Supported by
+          {t('footer.supportedBy')}
         </div>
         <div className='wrapper md:w-4/5 py-6 flex items-center justify-around flex-wrap gap-6 md:gap-x-10'>
           <a href='https://www.archipelagonext.com/' target='_blank'>
@@ -271,52 +272,57 @@ export default function Footer () {
           </a>
 
           <a href='https://www.spegc.org/en/' target='_blank'>
-            <img
-              src='/logo_spegc.png'
-              alt='SPEGC'
-              className={logosCss} />
+            <img src='/logo_spegc.png' alt='SPEGC' className={logosCss} />
           </a>
 
           <a href='https://www.gobiernodecanarias.org/eica/' target='_blank'>
             <img
               src='/logo_gobierno_canarias_economia.png'
               alt='Gobierno de Canarias'
-              className={logosCss} />
+              className={logosCss}
+            />
           </a>
 
           <a href='https://european-union.europa.eu/index_en' target='_blank'>
             <img
               src='/logo_union_europea.png'
               alt='Union Europea'
-              className={logosCss} />
+              className={logosCss}
+            />
           </a>
 
-          <a href='https://www.lamoncloa.gob.es/lang/en/Paginas/index.aspx' target='_blank'>
+          <a
+            href='https://www.lamoncloa.gob.es/lang/en/Paginas/index.aspx'
+            target='_blank'
+          >
             <img
               src='/logo_gobierno_de_españa.png'
               alt='Gobierno de España'
-              className={logosCss} />
+              className={logosCss}
+            />
           </a>
 
-          <a href='https://european-union.europa.eu/live-work-study/funding-grants-subsidies_en' target='_blank'>
+          <a
+            href='https://european-union.europa.eu/live-work-study/funding-grants-subsidies_en'
+            target='_blank'
+          >
             <img
               src='/logo_fondos_europeos.png'
               alt='Fondos Europeos'
-              className='h-[40px]' />
+              className='h-[40px]'
+            />
           </a>
 
           <a href='https://proexca.es/en/' target='_blank'>
-            <img
-              src='/logo_proexca.png'
-              alt='Proexca'
-              className='h-[50px]' />
+            <img src='/logo_proexca.png' alt='Proexca' className='h-[50px]' />
           </a>
 
           <a href='https://gobiernodecanarias.org/principal/' target='_blank'>
             <img
               src='/logo_gobierno_de_canarias.png'
               alt='Gobierno de Canarias'
-              className={logosCss} />
+              className={logosCss}
+            />
           </a>
         </div>
       </div>
