@@ -27,7 +27,8 @@ const misc = {
     register: 'Inscríbete',
     students: 'Nuestros/as Estudiantes',
     choose: 'Escoge tu bootcamp',
-    talent: 'Cuéntanos'
+    talent: 'Cuéntanos',
+    go: 'Ir a'
   },
   applyForm: {
     header: 'Reinicia tu carrera',
@@ -70,10 +71,10 @@ const misc = {
       }
     },
     know: {
-      label:
-        '¿Por qué te gustaría estudiar en Reboot Academy?',
+      label: '¿Por qué te gustaría estudiar en Reboot Academy?',
       placeholder: 'Cuéntanos un poco!',
-      questions: ' Si tienes cualquier duda, manda un WhatsApp a +34 722 77 75 05',
+      questions:
+        ' Si tienes cualquier duda, manda un WhatsApp a +34 722 77 75 05',
       consent:
         'Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.',
       advertise:
@@ -242,7 +243,7 @@ const misc = {
   },
   trust: 'Confían en nosotros',
   not: {
-    title: '404 - Page Not Found',
+    title: '404 - Página no encontrada',
     error:
       'El error 404 indica que una página que buscas no puede ser encontrada.'
   },

@@ -1,19 +1,19 @@
 'use client'
 import NavBar from '@/components/NavBar'
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
+import '../../i18n.js'
 
 export default function FourOhFour () {
-  const { I18N } = useLanguage()
-
+  const { t } = useTranslation('index')
   return (
     <>
       <NavBar dark />
       <div className='min-h-[40vh] flex flex-col justify-center items-center text-center'>
-        <h1 className='font-bold text-2xl '>{I18N.misc.not.title}</h1>
-        <p>{I18N.misc.not.error}</p>
+        <h1 className='font-bold text-2xl '>{t('misc.not.title')}</h1>
+        <p>{t('misc.not.error')}</p>
         <br />
         <p>
-          Ir a <a href='https://reboot.academy'>Reboot Academy</a>
+         {t('misc.buttons.go')} <a href='https://reboot.academy/'>Reboot Academy</a>
         </p>
       </div>
     </>

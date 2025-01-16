@@ -82,30 +82,34 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                   <NavBarDropdown
                     item={optionsNav && optionsNav[0]}
                     current={current}
-                    list={bootcamps?.filter(
-                      (item) => item.title !== `${t('misc:soon')}`
-                    )}
-                  />
-                  {optionsNav.map(
-                    (item) =>
-                      item.name !== 'Bootcamps' && (
-                        <Link
-                          key={id()}
-                          href={item.href}
-                          className={classNames(
-                            item.href === current
-                              ? 'text-primary font-bold border-b-[1px] border-primary'
-                              : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white',
-                            'px-3 py-2 text-lg md:text-xl font-medium'
-                          )}
-                          aria-current={
-                            item.href === current ? 'page' : undefined
-                          }
-                        >
-                          {item.name}
-                        </Link>
+                    list={
+                      Array.isArray(bootcamps) &&
+                      bootcamps?.filter(
+                        (item) => item.title !== `${t('misc:soon')}`
                       )
-                  )}
+                    }
+                  />
+                  {Array.isArray(optionsNav) &&
+                    optionsNav.map(
+                      (item) =>
+                        item.name !== 'Bootcamps' && (
+                          <Link
+                            key={id()}
+                            href={item.href}
+                            className={classNames(
+                              item.href === current
+                                ? 'text-primary font-bold border-b-[1px] border-primary'
+                                : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white',
+                              'px-3 py-2 text-lg md:text-xl font-medium'
+                            )}
+                            aria-current={
+                              item.href === current ? 'page' : undefined
+                            }
+                          >
+                            {item.name}
+                          </Link>
+                        )
+                    )}
                   {/*  {common.map((item) => (
                     <Link
                       key={id()}
@@ -160,21 +164,22 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
               </button>
             </div> */}
             <div className='space-y-1 px-2 pb-3 pt-2 bg-black sm:px-3'>
-              {optionsNav.map((item) => (
-                <Link
-                  href={item.href}
-                  key={id()}
-                  className={classNames(
-                    item.href === current
-                      ? 'bg-gray-800 text-white'
-                      : 'text-gray-300 hover:bg-gray-700 hover:text-white',
-                    'block rounded-md px-3 py-2 text-base font-medium'
-                  )}
-                  aria-current={item.href === current ? 'page' : undefined}
-                >
-                  {item.name}
-                </Link>
-              ))}
+              {Array.isArray(optionsNav) &&
+                 optionsNav.map((item) => (
+                  <Link
+                    href={item.href}
+                    key={id()}
+                    className={classNames(
+                      item.href === current
+                        ? 'bg-gray-800 text-white'
+                        : 'text-gray-300 hover:bg-gray-700 hover:text-white',
+                      'block rounded-md px-3 py-2 text-base font-medium'
+                    )}
+                    aria-current={item.href === current ? 'page' : undefined}
+                  >
+                    {item.name}
+                  </Link>
+                 ))}
               {/* {common.map((item) => (
                 <Link
                   href={item.href}

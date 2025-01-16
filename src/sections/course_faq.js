@@ -1,13 +1,13 @@
 import Accordion from '@/components/Accordion'
 // import Button from '@/components/Button'
 import Heading from '@/components/Heading'
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 // import { I18N } from '@/i18n'
 
 export default function CourseFAQ ({ title, course }) {
-  const { I18N } = useLanguage()
-  const { faqs } = I18N
+  const { t } = useTranslation('index')
+  const faqs = t('faqs', { returnObjects: true })
   return (
     <>
       <Heading text={title} />

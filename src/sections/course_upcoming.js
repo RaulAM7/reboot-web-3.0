@@ -3,10 +3,10 @@ import { v4 as id } from 'uuid'
 import Heading from '@/components/Heading'
 import Button from '@/components/Button'
 import Link from 'next/link'
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 export default function CourseUpcoming ({ title, course }) {
-  const { I18N } = useLanguage()
+  const { t } = useTranslation('index')
 
   return (
     <>
@@ -27,12 +27,12 @@ export default function CourseUpcoming ({ title, course }) {
                       edition: e.title
                     }
                   }}>
-                    <Button text={I18N.misc.buttons.applyMinus} secondary></Button>
+                    <Button text={t('misc.buttons.applyMinus')} secondary></Button>
                   </Link>
                 </div>
                 <div className='flex justify-between mt-2'>
                   <p className='text-xl md:text-3xl'>
-                    <span className='font-semibold'>{I18N.misc.dates}: </span>
+                    <span className='font-semibold'>{t('misc.dates')}: </span>
                     { e.start !== e.end ? `${e.start} - ${e.end}` : `${e.start}`}
                   </p>
                   <p className='text-secondary text-xl md:text-3xl font-semibold'>

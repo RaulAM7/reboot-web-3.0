@@ -8,17 +8,18 @@ import CourseLogos from '@/sections/course_logos'
 import DownloadSyllabus from '@/sections/download_syllabus'
 import CourseFAQ from '@/sections/course_faq'
 import { useState } from 'react'
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 export default function Curso ({ params }) {
-  const { I18N } = useLanguage()
-  const [course] = I18N.bootcamps.filter((c) => c.url === params.course)
+  const { t } = useTranslation('index')
+  const [course] = t('bootcamps', { returnObjects: true })?.filter((c) => c.url === params.course)
+  const curso = t('curso', { returnObjects: true })
   const [downloadSyllabusVisible, setVisible] = useState(false)
   return (
     <>
       {course && (
         <TopHeader
-          {...I18N.curso.heading}
+          {...curso.heading}
           titleWhite={ course.title }
           courseMode={course.mode}
           imgSrcArr={course.imgSrcArr}
@@ -27,9 +28,9 @@ export default function Curso ({ params }) {
         />
       )}
       <CourseInfo course={course} />
-      <CourseUpcoming title={I18N.curso.upcoming.title} course={course} />
+      <CourseUpcoming title={curso.upcoming.title} course={course} />
       { course.gratis && <CourseLogos logos={course.logos} /> }
-      <CourseFAQ title={I18N.curso.faq.title} course={course.url} />
+      <CourseFAQ title={curso.faq.title} course={course.url} />
 
       {downloadSyllabusVisible &&
         <DownloadSyllabus
