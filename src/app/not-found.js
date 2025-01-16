@@ -1,5 +1,5 @@
 'use client'
-import NavBar from '@/components/NavBar'
+// import NavBar from '@/components/NavBar'
 import useLanguage from '@/hooks/useLanguage'
 
 export default function FourOhFour () {
@@ -7,7 +7,7 @@ export default function FourOhFour () {
 
   return (
     <>
-      <NavBar dark />
+      {/* <NavBar dark /> */}
       <div className='min-h-[40vh] flex flex-col justify-center items-center text-center'>
         <h1 className='font-bold text-2xl '>{I18N.misc.not.title}</h1>
         <p>{I18N.misc.not.error}</p>
