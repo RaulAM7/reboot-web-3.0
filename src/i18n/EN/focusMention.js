@@ -14,6 +14,10 @@ const focusMention = {
   funded: {
     title:
       'Funded by the Ministry of Economy, Knowledge and Employment in the call for grants to promote disruptive innovation projects in the Canary Islands, for the year 2024.'
+  },
+  result: {
+    title: 'Results: ',
+    text: 'The project concluded on December 31, 2024, achieving the goals set for achieving an artificial intelligence-assisted project management assistant that optimizes project management.'
   }
 }
 

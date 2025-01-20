@@ -30,7 +30,15 @@ export default function MentionJustificationFocus () {
                 </span>
               </p>
             </div>
-            <p>{t('focusMention.funded.title')}</p>
+            <div className='flex gap-2'>
+              <p className='font-bold'>
+                {t('focusMention.result.title')}
+                <span className='font-normal'>
+                  {t('focusMention.result.text')}
+                </span>
+              </p>
+            </div>
+            <p className='mt-3'>{t('focusMention.funded.title')}</p>
           </div>
           <img
             src='/gob-economíaLogo.png'
