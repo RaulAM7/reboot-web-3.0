@@ -1,19 +1,19 @@
 'use client'
 
-import {v4 as id} from 'uuid'
+import { v4 as id } from 'uuid'
 
 import Image from 'next/image'
 import Link from 'next/link'
 // import { I18N } from '@/i18n'
-import {useState} from 'react'
-import {usePathname} from 'next/navigation'
+import { useState } from 'react'
+import { usePathname } from 'next/navigation'
 import CookieConsent from '@/components/CookieConsent'
 import Button from './Button'
-import {checkPage, checkLogo} from '@/utils/'
-import {useTranslation} from 'react-i18next'
+import { checkPage, checkLogo } from '@/utils/'
+import { useTranslation } from 'react-i18next'
 
-export default function Footer() {
-  const {t} = useTranslation('index')
+export default function Footer () {
+  const { t } = useTranslation('index')
   const logosCss = 'h-[50px]'
   const [displayConsent, setDisplayConsent] = useState(false)
   const current = usePathname()
@@ -126,7 +126,7 @@ export default function Footer() {
               {t('footer.sitemap.title')}
             </div>
             {t('bootcamps') &&
-              t('bootcamps', {returnObjects: true}).map((bootcamp) => (
+              t('bootcamps', { returnObjects: true }).map((bootcamp) => (
                 <Link
                   href={'cursos/' + bootcamp.url}
                   key={id()}
