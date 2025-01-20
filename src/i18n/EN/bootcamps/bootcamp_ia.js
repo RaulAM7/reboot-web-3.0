@@ -49,7 +49,7 @@ const bootcamp = {
           icon: 'calendar'
         },
         {
-          text: 'Monday to Friday: 9:00 AM - 5:00 PM (GMT)',
+          text: 'Monday to Friday: 9:00 AM - 4:00 PM (GMT)',
           icon: 'clock'
         },
         {
