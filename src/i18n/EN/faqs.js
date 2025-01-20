@@ -63,10 +63,7 @@ const faqs = [
     ],
     includedIn: [
       'full-stack',
-      'full-stack-unemployed',
-      'full-stack-employed',
-      'e-commerce',
-      'ia'
+      'full-stack-employed'
       // 'digital-product-design'
     ],
     category: 'About bootcamps'
@@ -120,12 +117,19 @@ const faqs = [
     text: [
       'Yes. You need to bring your own laptop to class. After all, you will be a developer, so we want all the tools and projects you have created to accompany you after the bootcamp. We support machines based on Mac, Windows, and Linux, but we recommend at least 6 GB of memory. You will need headphones to access video content within our learning platform. We provide everything you will need: comfortable chairs, individual work areas and external monitors.'
     ],
+    includedIn: ['full-stack', 'full-stack-employed'],
+    category: 'Admissions'
+  },
+  {
+    title: 'Do I need a laptop? What material do I have to bring to class?',
+    text: [
+      'No, we provide everything you will need: laptop, comfortable chairs, individual work areas and external monitors.'
+    ],
     includedIn: [
       'full-stack',
       'full-stack-unemployed',
-      'full-stack-employed',
-      'ia',
-      'e-commerce'
+      'e-commerce',
+      'ia'
     ],
     category: 'Admissions'
   },

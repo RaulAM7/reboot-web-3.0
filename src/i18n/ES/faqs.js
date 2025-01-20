@@ -61,14 +61,7 @@ const faqs = [
     text: [
       'Necesitas tener tu propio ordenador. Después de los cursos queremos que todas las herramientas y proyectos que hayas creado te acompañen para siempre. Puedes trabajar con sistemas operativos de Mac, Windows y Linux, siempre que tengan  al menos 6 GB de memoria.'
     ],
-    includedIn: [
-      'full-stack',
-      'full-stack-desempleados',
-      'full-stack-ocupados',
-      'e-commerce',
-      'ia'
-      // 'digital-product-design'
-    ],
+    includedIn: ['full-stack', 'full-stack-ocupados'],
     category: 'Sobre los bootcamps'
   },
   {
@@ -119,14 +112,16 @@ const faqs = [
     text: [
       'Sí. Necesitas traer tu propio ordenador portátil a la clase. Después de todo, serás un desarrollador/a, por lo que queremos que todas las herramientas y proyectos que hayas creado te acompañen después del bootcamp. Admitimos máquinas basadas en Mac, Windows y Linux, pero recomendamos al menos 6 GB de memoria. Necesitarás auriculares para acceder al contenido de video dentro de nuestra plataforma de aprendizaje. Nosotros proporcionamos todo lo que necesitarás: sillas cómodas, áreas de trabajo individuales y monitores externos.'
     ],
-    includedIn: [
-      'full-stack',
-      'full-stack-desempleados',
-      'full-stack-ocupados',
-      'ia',
-      'e-commerce'
-    ],
+    includedIn: ['full-stack', 'full-stack-ocupados'],
     category: 'Admisiones'
+  },
+  {
+    title: '¿Necesito un portátil? ¿Qué material tengo que llevar a clase?',
+    text: [
+      'No, le proporcionamos todo lo que necesita: ordenador portátil, sillas cómodas, zonas de trabajo individuales y monitores externos.'
+    ],
+    includedIn: ['full-stack', 'full-stack-unemployed', 'e-commerce', 'ia'],
+    category: 'Admissions'
   },
   {
     title: '¿Aceptan estudiantes que no sean de Canarias?',
