@@ -13,7 +13,7 @@ const bootcamp = {
     {
       title: 'Februrary 2025',
       start: '17 February 2025',
-      end: '28 July 2025',
+      end: '04 August 2025',
       activeKey: 70,
       stageKey: 666,
       eventStageKey: 665,
@@ -24,7 +24,7 @@ const bootcamp = {
   url: 'ia',
   mode: 'Full-time / In-person',
   duration: '760 hours',
-  hours: 'M to F 9:00 AM to 5:00 PM',
+  hours: 'M to F 9:00 to 16:00',
   description:
     'Training aimed at individuals enthusiastic about technology and interested in changing their professional sector or complementing their current job or education. Exclusive to unemployed individuals registered with the Canary Islands Employment Service. Passing a technical test to assess logical thinking ability, English level B1 or higher, prior education, and a positive attitude will be valued.',
   // gratis: true,
@@ -49,7 +49,7 @@ const bootcamp = {
           icon: 'calendar'
         },
         {
-          text: 'Monday to Friday: 9:00 AM - 5:00 PM (GMT)',
+          text: 'Monday to Friday: 9:00 - 16:00 (GMT)',
           icon: 'clock'
         },
         {
@@ -264,8 +264,8 @@ const bootcamp = {
           text: 'We will give you access to a basic course so you can prepare at your own pace or refresh concepts before starting the bootcamp, ensuring that every student begins with the same knowledge.'
         },
         {
-          title: 'Let\'s Start!',
-          text: 'Get ready to embark on a professional and personal growth journey with no end. Welcome to a transformative experience. Let\'s begin!'
+          title: "Let's Start!",
+          text: "Get ready to embark on a professional and personal growth journey with no end. Welcome to a transformative experience. Let's begin!"
         }
       ]
     }

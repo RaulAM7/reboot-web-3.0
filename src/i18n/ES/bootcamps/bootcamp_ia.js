@@ -13,7 +13,7 @@ const bootcamp = {
     {
       title: 'Febrero 2025',
       start: '17 Febrero 2025',
-      end: '28 Julio 2025',
+      end: '04 Agosto 2025',
       activeKey: 70,
       stageKey: 666,
       eventStageKey: 665,
@@ -24,7 +24,7 @@ const bootcamp = {
   url: 'ia',
   mode: 'Full-time / Presencial',
   duration: '760 horas',
-  hours: 'L a V 9h00 a 17h00',
+  hours: 'L a V 9h00 a 16h00',
   description:
     'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
   // gratis: true,
@@ -49,7 +49,7 @@ const bootcamp = {
           icon: 'calendar'
         },
         {
-          text: 'Lunes a viernes: 9:00-17:00 (GMT)',
+          text: 'Lunes a viernes: 9:00-16:00 (GMT)',
           icon: 'clock'
         },
         {
