@@ -9,7 +9,7 @@ export default function MentionJustificationFocus () {
           <div className='w-full xl:w-3/4 p-2 xl:p-0'>
             <h1
               className='text-6xl md:text-7xl font-extrabold  tracking-tight text-gray-900 mb-4'
-              dangerouslySetInnerHTML={{__html: I18N.focusMention.talent.title}}
+              dangerouslySetInnerHTML={{ __html: I18N.focusMention.talent.title }}
             ></h1>
             <p className='text-base md:text-xl font-normal leading-7 text-black '>
               {I18N.focusMention.talent.text}
