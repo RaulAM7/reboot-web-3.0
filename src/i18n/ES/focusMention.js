@@ -13,7 +13,11 @@ const focusMention = {
   },
   funded: {
     title:
-      'Financiado por la Consejería de Economía, Conocimiento y Empleo en la convocatoria subvenciones para el impulso de proyectos de innovación disruptiva en Canarias, para el ejercicio 2024.'
+      'Este proyecto ha sido posible gracias a la financiación de la Consejería de Economía, Conocimiento y Empleo en la convocatoria subvenciones para el impulso de proyectos de innovación disruptiva en Canarias, para el ejercicio 2024.'
+  },
+  result: {
+    title: 'Resultados: ',
+    text: 'El 31 de diciembre de 2024 finalizó el período de desarrollo del proyecto, alcanzando los objetivos establecidos para lograr un asistente virtual de proyectos que emplea inteligencia artificial que optimiza la gestión de proyectos.'
   }
 }
 
