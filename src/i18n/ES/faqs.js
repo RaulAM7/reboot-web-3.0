@@ -63,9 +63,7 @@ const faqs = [
     ],
     includedIn: [
       'full-stack',
-      'full-stack-desempleados',
-      'full-stack-ocupados',
-      'e-commerce',
+      'full-stack-ocupados'
       // 'digital-product-design'
     ],
     category: 'Sobre los bootcamps'
@@ -120,9 +118,7 @@ const faqs = [
     ],
     includedIn: [
       'full-stack',
-      'full-stack-desempleados',
-      'full-stack-ocupados',
-      'e-commerce'
+      'full-stack-ocupados'
     ],
     category: 'Admisiones'
   },
@@ -132,7 +128,9 @@ const faqs = [
       'No, nosotros proporcionamos todo lo que necesitarás: portátil, sillas cómodas, áreas de trabajo individuales y monitores externos.'
     ],
     includedIn: [
-      'ia'
+      'ia',
+      'e-commerce',
+      'full-stack-desempleados'
     ],
     category: 'Admisiones'
   },
