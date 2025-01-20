@@ -63,10 +63,7 @@ const faqs = [
     ],
     includedIn: [
       'full-stack',
-      'full-stack-desempleados',
-      'full-stack-ocupados',
-      'e-commerce',
-      'ia'
+      'full-stack-ocupados'
       // 'digital-product-design'
     ],
     category: 'Sobre los bootcamps'
@@ -121,10 +118,19 @@ const faqs = [
     ],
     includedIn: [
       'full-stack',
-      'full-stack-desempleados',
-      'full-stack-ocupados',
+      'full-stack-ocupados'
+    ],
+    category: 'Admisiones'
+  },
+  {
+    title: '¿Necesito un portátil? ¿Qué material tengo que llevar a clase?',
+    text: [
+      'No, nosotros proporcionamos todo lo que necesitarás: portátil, sillas cómodas, áreas de trabajo individuales y monitores externos.'
+    ],
+    includedIn: [
       'ia',
-      'e-commerce'
+      'e-commerce',
+      'full-stack-desempleados'
     ],
     category: 'Admisiones'
   },
