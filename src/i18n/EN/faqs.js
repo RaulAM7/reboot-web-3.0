@@ -65,8 +65,7 @@ const faqs = [
       'full-stack',
       'full-stack-unemployed',
       'full-stack-employed',
-      'e-commerce',
-      'ia'
+      'e-commerce'
       // 'digital-product-design'
     ],
     category: 'About bootcamps'
@@ -124,7 +123,19 @@ const faqs = [
       'full-stack',
       'full-stack-unemployed',
       'full-stack-employed',
-      'ia',
+      'e-commerce'
+    ],
+    category: 'Admissions'
+  },
+  {
+    title: 'Do I need a laptop? What material do I have to bring to class?',
+    text: [
+      'No, we provide everything you will need: laptop, comfortable chairs, individual work areas and external monitors.'
+    ],
+    includedIn: [
+      'full-stack',
+      'full-stack-unemployed',
+      'full-stack-employed',
       'e-commerce'
     ],
     category: 'Admissions'
