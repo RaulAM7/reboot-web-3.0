@@ -12,25 +12,31 @@ const ToggleLanguage = ({ handleButton, checkStyle, extraStyles = '' }) => {
     })
   }
   return (
-    <div className={`${extraStyles} flex mb-2 ml-4 md:my-4 text-lg md:text-2xl gap-2 mx-8`}>
+    <div
+      className={`${extraStyles}  ml-4 text-lg md:text-2xl gap-2 mx-8`}
+    >
       <div
-        className={`rounded-md px-2 ${checkStyle('es')}`}
+        className={`rounded-md flex items-center justify-center px-2 ${checkStyle(
+          'es'
+        )}`}
         onClick={() => {
           handleButton('es')
           handleLang('es')
         }}
       >
-        ES
+        <p className='text-center'>ES</p>
       </div>
-      <button
-        className={`rounded-md px-2 ${checkStyle('en')}`}
+      <div
+        className={`rounded-md flex items-center justify-center px-2 ${checkStyle(
+          'en'
+        )}`}
         onClick={() => {
           handleButton('en')
           handleLang('en')
         }}
       >
-        EN
-      </button>
+        <p>EN</p>
+      </div>
     </div>
   )
 }

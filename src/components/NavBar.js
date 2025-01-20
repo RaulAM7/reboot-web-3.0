@@ -177,7 +177,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
             <ToggleLanguage
               handleButton={handleClick}
               checkStyle={checkLang}
-              extraStyles=' mb-6'
+              extraStyles='flex mb-6'
             />
             {/* <div className="self-start">
               <button
