@@ -178,7 +178,7 @@ export default function HiringButton ({ text, light, black, secondary, className
     <>
       <button
         type='button'
-        className={`${className} text-center text-lg md:text-xl font-bold shadow-sm text-black min-w-[115px]`}
+        className={`${className} text-center text-lg md:text-[24px] font-bold rounded-md shadow-sm text-black min-w-[115px]`}
         onClick={() => setShowModal(!showModal)}
       >
         {text}
@@ -192,8 +192,7 @@ export default function HiringButton ({ text, light, black, secondary, className
             <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto z-20 overflow-y-scroll max-h-[95%]'>
               <div className='border-b border-gray-900/10 pb-12 flex-column mb-10'>
                 <div className='flex justify-around'>
-                  {
-                    isDigitalKit &&
+                  {isDigitalKit &&
                     [...I18N.kitDigital.services.services].map((s) => (
                       <CheckboxInput
                         key={id()}
@@ -202,10 +201,8 @@ export default function HiringButton ({ text, light, black, secondary, className
                         value={services.includes(s.title)}
                         handleChange={(e) => handleKitServices(e, s.title)}
                       />
-                    ))
-                  }
-                  {
-                    consulting &&
+                    ))}
+                  {consulting &&
                     [...I18N.asesorDigital.services.services].map((s) => (
                       <CheckboxInput
                         key={id()}
@@ -214,8 +211,7 @@ export default function HiringButton ({ text, light, black, secondary, className
                         value={services.includes(s.title)}
                         handleChange={(e) => handleKitServices(e, s.title)}
                       />
-                    ))
-                  }
+                    ))}
                 </div>
                 {
                   <TextInput

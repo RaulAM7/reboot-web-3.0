@@ -32,20 +32,28 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
 
   const checkLang = (l) => {
     return l === currentLang
-      ? 'bg-primary'
-      : 'border border-primary text-primary'
+      ? 'bg-primary border border-transparent cursor-none'
+      : 'border border-primary text-primary cursor-pointer'
   }
 
   return (
     <Disclosure
       as='nav'
-      className={`bg-transparent none ${hidden ? 'hidden' : ''}`}
+      className={`relative top-0 bg-transparent flex items-center min-h-[110px] md:border-b-[0.4px] md:border-b-[#FFFFFF] ${
+        hidden ? 'hidden' : ''
+      }`}
     >
       {({ open }) => (
         <>
-          <div className={dark ? 'bg-black max-width-full' : 'wrapper'}>
+          <div
+            className={
+              dark ? 'bg-black max-width-full' : 'w-full px-8 lg:px-16'
+            }
+          >
             <div
-              className={`${dark ? 'wrapper' : ''} flex h-16 justify-between`}
+              className={`${
+                dark ? 'bg-black max-width-full' : 'wrapper'
+              } flex h-16 justify-between`}
             >
               <div className='flex'>
                 {/* Mobile menu button */}
@@ -54,7 +62,10 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                     <span className='sr-only'>Open main menu</span>
                     {open
                       ? (
-                      <XMarkIcon className='block h-6 w-6' aria-hidden='true' />
+                      <XMarkIcon
+                        className='block h-6 w-6 '
+                        aria-hidden='true'
+                      />
                         )
                       : (
                       <Bars3Icon className='block h-6 w-6' aria-hidden='true' />
@@ -63,10 +74,10 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                 </div>
 
                 {/* LOGO REBOOT */}
-                <div className='flex  items-center'>
+                <div className='flex items-center ml-4 md:ml-0'>
                   <Link href='/'>
                     <Image
-                      className='block h-6 md:h-8 lg:w-auto'
+                      className='block h-7 md:h-7 lg:w-auto'
                       src={checkLogo(current.split('/')[1])}
                       height='50'
                       width='200'
@@ -78,7 +89,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
               </div>
 
               <div className='flex items-center'>
-                <div className='hidden md:flex ml-6  items-center space-x-4 mr-6'>
+                <div className='hidden md:flex items-center md:space-x-4'>
                   <NavBarDropdown
                     item={optionsNav && optionsNav[0]}
                     current={current}
@@ -100,7 +111,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                               item.href === current
                                 ? 'text-primary font-bold border-b-[1px] border-primary'
                                 : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white',
-                              'px-3 py-2 text-lg md:text-xl font-medium'
+                              'px-3 py-2 text-xl md:text-2xl font-medium'
                             )}
                             aria-current={
                               item.href === current ? 'page' : undefined
@@ -126,30 +137,48 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                     </Link>
                   ))} */}
                   {/* <SelectLanguage /> */}
-                  <ToggleLanguage
-                    handleButton={handleClick}
-                    checkStyle={checkLang}
-                  />
                 </div>
+                <ToggleLanguage
+                  handleButton={handleClick}
+                  checkStyle={checkLang}
+                  extraStyles='hidden md:flex'
+                />
 
-                <div className='flex-shrink-0'>
+                <div className='flex flex-col lg:flex-row gap-2'>
                   {current === '/talent'
                     ? (
                     <HiringButton text={t('misc.buttons.talent')} narrow />
                       )
                     : (
-                    <Link href='/applyForm'>
-                      <Button narrow text={t('misc.buttons.register')} />
-                    </Link>
+                    <>
+                      <Link href='/talent'>
+                        <Button
+                          narrow
+                          text={t('misc.buttons.hiring')}
+                          className={'lg:h-[40px] w-full sm:line-clamp-1 '}
+                        />
+                      </Link>
+                      <Link href='/applyForm'>
+                        <Button
+                          narrow
+                          text={t('misc.buttons.register')}
+                          className={'h-[40px] w-full'}
+                        />
+                      </Link>
+                    </>
                       )}
                 </div>
               </div>
             </div>
           </div>
 
-          <Disclosure.Panel className='md:hidden'>
+          <Disclosure.Panel className='absolute w-full top-[110px] z-10 border-b-[0.4px] border-b-[#FFFFFF] md:hidden '>
             {/* <SelectLanguage /> */}
-            <ToggleLanguage handleButton={handleClick} checkStyle={checkLang} />
+            <ToggleLanguage
+              handleButton={handleClick}
+              checkStyle={checkLang}
+              extraStyles=' mb-6'
+            />
             {/* <div className="self-start">
               <button
                 className={`rounded px-2 mr-2 ${checkLang('Español')}`}
@@ -165,21 +194,21 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
             </div> */}
             <div className='space-y-1 px-2 pb-3 pt-2 bg-black sm:px-3'>
               {Array.isArray(optionsNav) &&
-                 optionsNav.map((item) => (
+                optionsNav.map((item) => (
                   <Link
                     href={item.href}
                     key={id()}
                     className={classNames(
                       item.href === current
                         ? 'bg-gray-800 text-white'
-                        : 'text-gray-300 hover:bg-gray-700 hover:text-white',
-                      'block rounded-md px-3 py-2 text-base font-medium'
+                        : 'text-gray-300 hover:text-primary',
+                      'block rounded-md px-3 py-2 text-xl font-medium'
                     )}
                     aria-current={item.href === current ? 'page' : undefined}
                   >
                     {item.name}
                   </Link>
-                 ))}
+                ))}
               {/* {common.map((item) => (
                 <Link
                   href={item.href}

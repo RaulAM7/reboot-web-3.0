@@ -25,6 +25,7 @@ const misc = {
     less: 'Ver menos',
     all: 'Ver Todos',
     register: 'Inscríbete',
+    hiring: 'Contrata talento',
     students: 'Nuestros/as Estudiantes',
     choose: 'Escoge tu bootcamp',
     talent: 'Cuéntanos',

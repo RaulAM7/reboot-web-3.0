@@ -30,7 +30,7 @@ export const I18NESP = {
 
   navigation: [
     {name: 'Bootcamps', href: '/cursos', current: true},
-    {name: 'Talent', href: '/talent', current: false},
+    // {name: 'Talent', href: '/talent', current: false},
     // { name: 'Digital Kit', href: '/kit-digital', current: false },
     // { name: 'Consulting Kit', href: '/asesor-digital', current: false }
 
