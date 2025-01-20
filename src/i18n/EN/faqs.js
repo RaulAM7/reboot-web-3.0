@@ -121,9 +121,7 @@ const faqs = [
     ],
     includedIn: [
       'full-stack',
-      'full-stack-unemployed',
       'full-stack-employed',
-      'e-commerce'
     ],
     category: 'Admissions'
   },
@@ -133,10 +131,9 @@ const faqs = [
       'No, we provide everything you will need: laptop, comfortable chairs, individual work areas and external monitors.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-unemployed',
-      'full-stack-employed',
-      'e-commerce'
+      'ia',
+      'e-commerce',
+      'full-stack-unemployed'
     ],
     category: 'Admissions'
   },
