@@ -63,9 +63,7 @@ const faqs = [
     ],
     includedIn: [
       'full-stack',
-      'full-stack-unemployed',
-      'full-stack-employed',
-      'e-commerce'
+      'full-stack-employed'
       // 'digital-product-design'
     ],
     category: 'About bootcamps'
@@ -121,7 +119,7 @@ const faqs = [
     ],
     includedIn: [
       'full-stack',
-      'full-stack-employed',
+      'full-stack-employed'
     ],
     category: 'Admissions'
   },
