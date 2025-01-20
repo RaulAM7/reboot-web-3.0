@@ -18,7 +18,7 @@ export default function NavBarDropdown ({ item, current, list }) {
           item?.href === current
             ? 'text-primary font-bold border-b-[1px] border-primary'
             : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white',
-          'px-3 py-2 text-lg md:text-xl font-medium'
+          'px-3 py-2 text-xl md:text-2xl font-medium'
         )}
         aria-current={current === '/cursos' ? 'page' : undefined}
         onMouseEnter={() => setDropdown(true)}
@@ -38,7 +38,7 @@ export default function NavBarDropdown ({ item, current, list }) {
         leaveTo='transform opacity-0 scale-95'
       >
         <div
-          className='absolute left-0 z-10 mt-2 w-80 origin-top-left  bg-black/90 text-white'
+          className='absolute left-0 z-10 mt-2 w-80 md:w-96 origin-top-left  bg-black/90 text-white'
           onMouseEnter={() => setDropdown(true)}
           onMouseLeave={() => setDropdown(false)}
         >
@@ -49,7 +49,7 @@ export default function NavBarDropdown ({ item, current, list }) {
                   key={id()}
                   href={`/cursos/${i.url}`}
                   prefetch={true}
-                  className='hover:bg-primary/60 p-4'
+                  className='text-xl md:text-2xl hover:text-primary p-4'
                 >
                   {i.title}
                 </Link>

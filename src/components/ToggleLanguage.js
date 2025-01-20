@@ -2,7 +2,7 @@ import React from 'react'
 import { useTranslation } from 'react-i18next'
 // import useLanguage from '@/hooks/useLanguage'
 
-const ToggleLanguage = ({ handleButton, checkStyle }) => {
+const ToggleLanguage = ({ handleButton, checkStyle, extraStyles = '' }) => {
   const { i18n } = useTranslation()
 
   const handleLang = (lang) => {
@@ -12,18 +12,31 @@ const ToggleLanguage = ({ handleButton, checkStyle }) => {
     })
   }
   return (
-    <div className="flex mb-2 ml-4 md:my-4">
-      <button
-        className={`rounded px-2 mr-2 ${checkStyle('es')}`}
-        onClick={() => { handleButton('es'); handleLang('es') }}
+    <div
+      className={`${extraStyles}  ml-4 text-lg md:text-2xl gap-2 mx-8`}
+    >
+      <div
+        className={`rounded-md flex items-center justify-center px-2 ${checkStyle(
+          'es'
+        )}`}
+        onClick={() => {
+          handleButton('es')
+          handleLang('es')
+        }}
       >
-        ES
-      </button>
-      <button
-        className={`rounded px-2 ${checkStyle('en')}`}
-        onClick={() => { handleButton('en'); handleLang('en') }}>
-        EN
-      </button>
+        <p className='text-center'>ES</p>
+      </div>
+      <div
+        className={`rounded-md flex items-center justify-center px-2 ${checkStyle(
+          'en'
+        )}`}
+        onClick={() => {
+          handleButton('en')
+          handleLang('en')
+        }}
+      >
+        <p>EN</p>
+      </div>
     </div>
   )
 }

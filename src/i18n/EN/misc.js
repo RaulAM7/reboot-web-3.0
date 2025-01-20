@@ -24,6 +24,7 @@ const misc = {
     less: 'See Less',
     all: 'See All',
     register: 'Register',
+    hiring: 'Recruit talent',
     students: 'Our Students',
     choose: 'Choose your bootcamp',
     applyMinus: 'Apply',
