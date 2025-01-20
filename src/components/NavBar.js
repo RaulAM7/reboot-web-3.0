@@ -52,7 +52,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
           >
             <div
               className={`${
-                dark ? 'bg-black max-width-full' : 'wrapper'
+                dark ? 'bg-black max-width-full' : ''
               } flex h-16 justify-between`}
             >
               <div className='flex'>
