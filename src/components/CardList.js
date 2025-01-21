@@ -46,8 +46,8 @@ export default function CardList ({ cards }) {
         className='md:hidden max-md:flex flex-row items-stretch overflow-x-auto gap-3 hideScrollBars pl-6'>
         { cards.map((card, idx) => (
           <div key={id()} className='bg-black text-white p-6 md:p-9 mb-6 min-w-[250px] noselect cursor-grab'>
-            <span className='block text-secondary font-extrabold text-3xl mb-3'>{idx + 1}</span>
-            <span className='font-semibold'>{card.title}</span>
+            <span className='block text-secondary font-extrabold text-4xl mb-3'>{idx + 1}</span>
+            <span className='font-semibold text-2xl'>{card.title}</span>
           </div>
         ))}
       </div>
