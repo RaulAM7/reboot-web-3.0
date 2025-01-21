@@ -48,18 +48,16 @@ export default function CardList ({ cards }) {
           <div key={id()} className='bg-black text-white p-6 md:p-9 mb-6 min-w-[250px] noselect cursor-grab'>
             <span className='block text-secondary font-extrabold text-3xl mb-3'>{idx + 1}</span>
             <span className='font-semibold'>{card.title}</span>
-            {card.text && <p className='mt-3 grow'>{card.text}</p> }
           </div>
         ))}
       </div>
 
       {/* View for MD and LG  */}
-      <div className='hidden max-lg:mx-6 md:grid grid-cols-3 gap-x-4 gap-y-4 mb-12 '>
+      <div className='hidden max-lg:mx-6  md:grid grid-cols-3 gap-x-4 gap-y-4 mb-12 '>
         { cards.map((card, idx) => (
-          <div key={id()} className='bg-black text-white p-6'>
-            <span className='block text-secondary font-black text-3xl mb-3'>{idx + 1}</span>
-            <span className='font-semibold lg:text-xl'>{card.title}</span>
-            {card.text && <p className='mt-3 grow text-md'>{card.text}</p>}
+          <div key={id()} className='bg-black text-white p-8 rounded-md'>
+            <span className='block text-secondary font-black text-6xl mb-3'>{idx + 1}</span>
+            <span className='font-semibold text-3xl'>{card.title}</span>
           </div>
         ))}
       </div>

@@ -113,27 +113,27 @@ export const I18NESP = {
     },
     whyReboot: [
       {
-        title: 'Formación 360º',
+        title: 'Serás parte de la revolución tecnológica',
         text: 'Te formamos como un profesional multidisciplinario con un programa completo  potenciando tus soft skills para complementar tus habilidades técnicas.'
       },
       {
-        title: 'Sin Conocimientos Previos',
+        title: 'Elige la forma que mejor se adapte a ti',
         text: 'Inicia tu formación desde cero. Te enviaremos un curso previo diseñado para consolidar los conceptos básicos, preparándote para empezar con confianza el curso.'
       },
       {
-        title: 'Alta Empleabilidad',
+        title: 'Te apoyamos en tu carrera',
         text: 'El 93% de nuestros estudiantes han logrado empleo tras salir del bootcamp, gracias a nuestro programa de acompañamiento a la empleabilidad.'
       },
       {
-        title: 'Subvenciones y Becas',
+        title: 'Aprenderás lo que realmente importa',
         text: 'Queremos asegurarnos de que la economía no sea una barrera para alcanzar tus metas. Ofrecemos subvenciones y becas especiales en cada edición.'
       },
       {
-        title: 'Comunidad Reboot',
+        title: 'No necesitas conocimientos previos',
         text: 'Únete a una comunidad activa donde podrás generar sinergias, enterarte de nuevas formaciones y acceder a nuestra red de contactos.'
       },
       {
-        title: 'Portfolio de Proyectos',
+        title: 'Profesores con experiencia internacional',
         text: 'Desarrolla un portafolio de proyectos que complementará tu CV, sirviendo como la mejor carta de presentación para conseguir empleo.'
       }
     ]

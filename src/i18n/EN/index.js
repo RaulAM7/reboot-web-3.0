@@ -114,27 +114,27 @@ export const I18NENG = {
     },
     whyReboot: [
       {
-        title: '360º Training',
+        title: 'You will be part of the technological revolution',
         text: 'We train you as a multidisciplinary professional with a comprehensive program, enhancing your soft skills to complement your technical abilities.'
       },
       {
-        title: 'No Prior Knowledge Required',
+        title: 'Choose the shape that suits you best',
         text: 'Start your training from scratch. We will send you a pre-course designed to consolidate the basic concepts, preparing you to start the course with confidence.'
       },
       {
-        title: 'High Employability',
+        title: 'We support you in your career',
         text: '93% of our students have secured employment after completing the bootcamp, thanks to our employability support program.'
       },
       {
-        title: 'Grants and Scholarships',
+        title: 'You will learn what really matters',
         text: 'We want to ensure that finances are not a barrier to achieving your goals. We offer special grants and scholarships in each edition.'
       },
       {
-        title: 'Reboot Community',
+        title: 'No prior knowledge required',
         text: 'Join an active community where you can generate synergies, learn about new training opportunities, and access our network of contacts.'
       },
       {
-        title: 'Project Portfolio',
+        title: 'Teachers with international experience',
         text: 'Develop a project portfolio that will complement your CV, serving as the best cover letter to get a job.'
       }
     ]
