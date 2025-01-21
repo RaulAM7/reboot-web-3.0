@@ -1,6 +1,8 @@
 const hiringPartners = {
   heading: 'Hiring Partners',
-  intro: 'Colaboramos con nuestros Hiring Partners para ajustar nuestro plan de estudios a sus necesidades actuales y las más demandadas en el mercado, <strong>proporcionando a nuestros estudiantes todos los conocimientos además de orientación para su desarrollo profesional</strong>.',
+  intro:
+    'Colaboramos con nuestros Hiring Partners para ajustar nuestro plan de estudios a sus necesidades actuales y las más demandadas en el mercado, <strong>proporcionando a nuestros estudiantes todos los conocimientos además de orientación para su desarrollo profesional</strong>.',
+  des: 'Reboot Academy ha creado una red de Partners con los que trabajamos para conectarles con la búsqueda de talento y para adaptar nuestro currículum a sus necesidades.',
   text: [
     'Nuestra red de contactos refleja nuestro compromiso con el éxito de nuestros alumnos. <strong>Conectamos talentos con los empleadores en el sector tecnológico</strong>, ayudando a que ambas partes alcancen sus objetivos profesionales.'
   ],
@@ -146,7 +148,7 @@ const hiringPartners = {
       logo: '/hiring-partners/theagilemonkeys.png',
       link: 'https://www.theagilemonkeys.com/'
     }
-  ]/* ,
+  ] /* ,
   partners_page: {
     heading: {
       titleBlue: 'Partners',

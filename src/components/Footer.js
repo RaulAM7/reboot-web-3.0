@@ -31,7 +31,7 @@ export default function Footer () {
     <footer className='bg-[#000] text-white'>
       {/* LOGO, NEWSLETTER */}
       <div className='w-full'>
-        <div className='flex flex-col md:flex-row  border-b-[0.5px] border-b-white justify-between items-center px-16 py-9 '>
+        <div className='flex flex-col md:flex-row  border-b-[0.5px] border-b-white justify-between items-center paddingBody py-9 '>
           <Image
             className='block h-7 w-auto'
             src={checkLogo(page)}

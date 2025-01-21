@@ -2,7 +2,6 @@
 
 import Heading from '@/components/Heading.js'
 import Button from '@/components/Button.js'
-import { v4 as id } from 'uuid'
 import Link from 'next/link'
 
 import AnimatedCarousel from '@/components/AnimatedCarousel'
@@ -14,25 +13,13 @@ export default function PageHiringPartners () {
   return (
     <>
       <Heading text={t('hiringPartners.heading')} />
-      <div className='wrapper mb-6'>
-        <AnimatedCarousel items={logos} />
+      <div className='paddingBody flex flex-col items-center mb-6'>
         <p
-          className='mt-6 font-light text-xl'
-          dangerouslySetInnerHTML={{ __html: t('hiringPartners.intro') }}
+          className='tracking-wide text-5xl mt-14'
+          dangerouslySetInnerHTML={{ __html: t('hiringPartners.des') }}
         ></p>
-
-        <div className='last:mb-6'>
-          {t('hiringPartners.text') &&
-            t('hiringPartners.text', { returnObjects: true }).map((p) => (
-              <p
-                key={id()}
-                className='first:my-3 last:mb-6 font-light text-xl'
-                dangerouslySetInnerHTML={{ __html: p }}
-              ></p>
-            ))}
-        </div>
-
-        <Link href='/contacto'>
+        <AnimatedCarousel items={logos} />
+        <Link href='/contacto' className='mb-12'>
           <Button text={t('hiringPartners.button')} />
         </Link>
       </div>

@@ -22,7 +22,9 @@ export default function PageBootcamps () {
               {/* TABLET & DESKTOP */}
               <div
                 key={id()}
-                className={'max-sm:hidden py-12 px-16 bg-creme border-b border-b-black'}
+                className={
+                  'max-sm:hidden py-12 paddingBody bg-creme border-b border-b-black'
+                }
               >
                 <div className=''>
                   <div className='flex justify-between '>

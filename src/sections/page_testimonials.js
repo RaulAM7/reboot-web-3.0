@@ -39,7 +39,7 @@ export default function PageTestimonials () {
             key={id()}
             className={`hidden md:flex md:min-h-[190px] ${
               idx === testimonials.length - 1 ? '' : 'border-b border-black'
-            } md:py-5 lg:py-6 gap-2.5 md:px-8 xl:px-16`}
+            } md:py-5 lg:py-6 gap-2.5 md:px-8 xl:paddingBody`}
           >
             <div className='md:basis-2/12 lg:basis-1/12 flex justify-center items-center pl-4 '>
               <div

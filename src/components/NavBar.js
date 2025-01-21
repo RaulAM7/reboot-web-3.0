@@ -47,7 +47,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
         <>
           <div
             className={
-              dark ? 'bg-black max-width-full' : 'w-full px-8 lg:px-16'
+              dark ? 'bg-black max-width-full' : 'w-full px-8 lg:paddingBody'
             }
           >
             <div
@@ -84,7 +84,11 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                   <Link href='/'>
                     <Image
                       className='block h-7 md:h-7 lg:w-auto'
-                      src={white ? '/logos/RB_logoBLACK.svg' : checkLogo(current.split('/')[1])}
+                      src={
+                        white
+                          ? '/logos/RB_logoBLACK.svg'
+                          : checkLogo(current.split('/')[1])
+                      }
                       height='50'
                       width='200'
                       priority

@@ -1,6 +1,8 @@
 const hiringPartners = {
   heading: 'Hiring Partners',
-  intro: 'We collaborate with our Hiring Partners to adjust our curriculum to their current needs and the most in-demand market requirements, <strong>providing our students with all the knowledge and guidance for their professional development</strong>.',
+  intro:
+    'We collaborate with our Hiring Partners to adjust our curriculum to their current needs and the most in-demand market requirements, <strong>providing our students with all the knowledge and guidance for their professional development</strong>.',
+  des: 'Reboot Academy has created a network of partners with whom we work to connect them to the search for talent and to tailor our curriculum to their needs.',
   text: [
     'Our network of contacts reflects our commitment to the success of our students. <strong>We connect talent with employers in the tech sector</strong>, helping both parties achieve their professional goals.'
   ],
