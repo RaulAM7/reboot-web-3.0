@@ -21,8 +21,8 @@ export default function TopHeader ({
   // Main div and gradient have same height
   const fixedHeight = () => {
     return courseMode
-      ? 'h-[750px] md:h-[854px] lg:h-[604px]'
-      : 'h-[850px] md:h-[1050px] lg:h-[600px]'
+      ? 'h-[750px] md:h-[854px] lg:h-[775px]'
+      : 'h-[850px] md:h-[1050px] lg:h-[775px]'
   }
 
   const topPosition = () => {

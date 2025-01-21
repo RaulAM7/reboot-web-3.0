@@ -14,7 +14,7 @@ export default function Home () {
   return (
     <>
       {/* REBOOT.ACADEMY GIGANTE */}
-      <div
+      {/* <div
         className='
         absolute block font-black z-[1000] noselect pointer-events-none
         left-[50%] -translate-x-1/2
@@ -27,7 +27,7 @@ export default function Home () {
         <span className='text-[hsla(220,98%,74%,0.7)] font-nueu-machina'>
           .academy
         </span>
-      </div>
+      </div> */}
       <PageHeader/>
       <PageSubHeader />
       <PageBootcamps />

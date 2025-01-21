@@ -1,6 +1,5 @@
 import Button from '@/components/Button.js'
 import NavBar from '@/components/NavBar.js'
-import ImgAsBackground from '@/components/ImgAsBackground.js'
 import Link from 'next/link'
 import { v4 as id } from 'uuid'
 import { useTranslation } from 'react-i18next'
@@ -9,17 +8,19 @@ export default function PageHeader () {
   const { t } = useTranslation('index')
 
   return (
-    <div className='h-[720px] md:h-[700px] lg:h-[700px] bg-black opacity-[0.99]'>
+    <div
+      className='h-[720px] md:h-[700px] lg:h-[775px] bg-black opacity-[0.99] '
+      style={{
+        backgroundImage: 'url(\'/landing_images/headerHome.png\')',
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundRepeat: 'no-repeat'
+      }}
+    >
       <NavBar />
-      <div
-        className='
-        gradient absolute w-screen -z-10 top-0
-        h-[720px] md:h-[700px]
-      '
-      ></div>
 
-      <main>
-        <div className='wrapper relative'>
+      <main className='h-[675px]'>
+        <div className='px-8 lg:px-16 flex items-center h-full'>
           {/* TEXT LEFT */}
           <div className='w-[90%] sm:w-96 md:w-[36rem] text-white py-16 md:py-10'>
             <h1
@@ -45,19 +46,6 @@ export default function PageHeader () {
                 <Button text={t('home.header.button2')} light></Button>
               )} */}
             </div>
-          </div>
-
-          {/* IMAGES RIGHT */}
-          <div className='hidden min-[1177px]:block'>
-            <ImgAsBackground
-              src={t('home.header.image2')}
-              classNamesDiv='absolute right-10 top-10 h-[350px] w-[350px]'
-              classNamesImg={'object-left'}
-            />
-            <ImgAsBackground
-              src={t('home.header.image1')}
-              classNamesDiv='absolute right-[250px] top-[300px] h-[300px] w-[350px]'
-            />
           </div>
         </div>
       </main>
