@@ -15,7 +15,6 @@ export default function Curso ({ params }) {
   const [course] = t('bootcamps', { returnObjects: true })?.filter((c) => c.url === params.course)
   const curso = t('curso', { returnObjects: true })
   const [downloadSyllabusVisible, setVisible] = useState(false)
-  console.log('desc', course.des)
 
   return (
     <>
