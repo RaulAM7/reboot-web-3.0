@@ -7,19 +7,22 @@ import { Transition } from '@headlessui/react'
 
 import { classNames } from '@/utils/'
 
-export default function NavBarDropdown ({ item, current, list }) {
+export default function NavBarDropdown ({ item, current, list, white }) {
   const [dropdown, setDropdown] = useState(false)
+  const classes = classNames(
+    'px-3 py-2 text-xl md:text-2xl font-medium',
+    item?.href === current
+      ? 'text-primary border-b-[1px] border-primary text-xl md:text-2xl'
+      : white
+        ? 'text-black hover:border-cyan-800 hover:border-b-[1px]'
+        : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white'
+  )
 
   return (
     <div className='relative'>
       <Link
         href={item?.href}
-        className={classNames(
-          item?.href === current
-            ? 'text-primary font-bold border-b-[1px] border-primary'
-            : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white',
-          'px-3 py-2 text-xl md:text-2xl font-medium'
-        )}
+        className={classes}
         aria-current={current === '/cursos' ? 'page' : undefined}
         onMouseEnter={() => setDropdown(true)}
         onMouseLeave={() => setDropdown(false)}

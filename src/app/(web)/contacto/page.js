@@ -115,8 +115,8 @@ export default function ContactForm () {
   }
 
   return (
-    <>
-      <NavBar dark />
+    <div className='w-full'>
+      <NavBar white/>
       {
         <>
           <FormHeader
@@ -261,6 +261,6 @@ export default function ContactForm () {
           </div>
         </>
       }
-    </>
+    </div>
   )
 }

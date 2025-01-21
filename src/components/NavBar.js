@@ -16,7 +16,7 @@ import ToggleLanguage from './ToggleLanguage'
 import useLanguage from '@/hooks/useLanguage'
 import { useTranslation } from 'react-i18next'
 
-export default function NavBar ({ hidden, dark, fn, btnText }) {
+export default function NavBar ({ hidden, dark, white, fn, btnText }) {
   const { t, i18n } = useTranslation('index')
   const { setLanguage: setI18NLanguage, currentLang } = useLanguage()
 
@@ -58,7 +58,13 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
               <div className='flex'>
                 {/* Mobile menu button */}
                 <div className='-ml-2 mr-2 flex items-center md:hidden'>
-                  <Disclosure.Button className='inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white'>
+                  <Disclosure.Button
+                    className={`inline-flex items-center justify-center rounded-md p-2 ${
+                      white
+                        ? 'text-black hover:bg-gray-700 hover:text-white'
+                        : 'text-gray-400 hover:bg-gray-700 hover:text-white'
+                    } focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white`}
+                  >
                     <span className='sr-only'>Open main menu</span>
                     {open
                       ? (
@@ -78,7 +84,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                   <Link href='/'>
                     <Image
                       className='block h-7 md:h-7 lg:w-auto'
-                      src={checkLogo(current.split('/')[1])}
+                      src={white ? '/logos/RB_logoBLACK.svg' : checkLogo(current.split('/')[1])}
                       height='50'
                       width='200'
                       priority
@@ -93,6 +99,7 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                   <NavBarDropdown
                     item={optionsNav && optionsNav[0]}
                     current={current}
+                    white={white}
                     list={
                       Array.isArray(bootcamps) &&
                       bootcamps?.filter(
@@ -110,7 +117,11 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                             className={classNames(
                               item.href === current
                                 ? 'text-primary font-bold border-b-[1px] border-primary'
-                                : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white',
+                                : `${
+                                    white
+                                      ? 'text-black hover:bg-gray-300'
+                                      : 'text-gray-400 hover:bg-gray-700 hover:text-white'
+                                  }`,
                               'px-3 py-2 text-xl md:text-2xl font-medium'
                             )}
                             aria-current={
@@ -151,13 +162,15 @@ export default function NavBar ({ hidden, dark, fn, btnText }) {
                       )
                     : (
                     <>
-                      <Link href='/talent'>
-                        <Button
-                          narrow
-                          text={t('misc.buttons.hiring')}
-                          className={'lg:h-[40px] w-full sm:line-clamp-1 '}
-                        />
-                      </Link>
+                      {current !== '/contacto' && (
+                        <Link href='/talent'>
+                          <Button
+                            narrow
+                            text={t('misc.buttons.hiring')}
+                            className={'lg:h-[40px] w-full sm:line-clamp-1 '}
+                          />
+                        </Link>
+                      )}
                       <Link href='/applyForm'>
                         <Button
                           narrow
