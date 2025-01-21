@@ -1,7 +1,6 @@
 'use client'
 
 import PageHeader from '@/sections/page_header.js'
-import PageSubHeader from '@/sections/page_subheader.js'
 import PageBootcamps from '@/sections/page_bootcamps.js'
 import PageTestimonials from '@/sections/page_testimonials.js'
 import PageWhyReboot from '@/sections/page_whyreboot.js'
@@ -13,23 +12,7 @@ import Image from 'next/image'
 export default function Home () {
   return (
     <>
-      {/* REBOOT.ACADEMY GIGANTE */}
-      <div
-        className='
-        absolute block font-black z-[1000] noselect pointer-events-none
-        left-[50%] -translate-x-1/2
-        text-[150px] md:text-[300px] lg:text-[380px]
-        top-[590px] md:top-[450px] lg:top-[410px] p-0'
-      >
-        <span className='text-[hsla(176,73%,55%,0.7)] font-nueu-machina'>
-          Reboot
-        </span>
-        <span className='text-[hsla(220,98%,74%,0.7)] font-nueu-machina'>
-          .academy
-        </span>
-      </div>
       <PageHeader/>
-      <PageSubHeader />
       <PageBootcamps />
       <PageWhyReboot />
       <RangeReboot />

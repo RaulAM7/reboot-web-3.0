@@ -15,17 +15,17 @@ export default function PageBootcamps () {
     <>
       <Heading text={t('home.bootcamps.title')} />
 
-      <div className='my-0 wrapper-no-padding'>
+      <div className='my-0'>
         {bootcamps &&
           bootcamps.map((bootcamp, index, array) => (
             <React.Fragment key={id()}>
               {/* TABLET & DESKTOP */}
               <div
                 key={id()}
-                className={`max-sm:hidden py-6 pr-2
-              ${array.length - 1 === index ? '' : 'border-b'}  `}
+                className={`max-sm:hidden py-12 px-16 bg-creme
+              ${array.length - 1 === index ? '' : 'border-b border-b-black'}  `}
               >
-                <div className='md:pr-6'>
+                <div className=''>
                   <div className='flex justify-between '>
                     <h3 className='text-4xl md:text-6xl font-extrabold pl-6'>
                       {bootcamp.title}
@@ -100,7 +100,7 @@ export default function PageBootcamps () {
                         <Button
                           text={t('home.bootcamps.masInfo')}
                           secondary
-                          className='px-6 mt-6'
+                          className='px-5 mt-6'
                         ></Button>
                       </Link>
                     </p>
