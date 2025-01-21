@@ -5,17 +5,22 @@ import LanguageDetector from 'i18next-browser-languagedetector'
 import { I18NENG } from './src/i18n/EN/index.js'
 import { I18NESP } from './src/i18n/ES/index.js'
 
+const isBrowser = typeof window !== 'undefined'
+
+const detectorOptions = {
+  order: ['querystring', 'localStorage', 'navigator'], // Preferencia de detección
+  caches: ['localStorage'] // Dónde almacenar el idioma detectado
+}
+
 i18n
-  .use(LanguageDetector)
   .use(initReactI18next)
+  .use(isBrowser ? LanguageDetector : null)
   .init({
     fallbackLng: 'en',
     supportedLngs: ['en', 'es'],
     preload: ['en', 'es'],
     defaultNS: 'index',
-    react: {
-      useSuspense: true
-    },
+    detection: isBrowser ? detectorOptions : undefined,
     resources: {
       en: {
         index: I18NENG
@@ -23,6 +28,9 @@ i18n
       es: {
         index: I18NESP
       }
+    },
+    react: {
+      useSuspense: false
     }
   })
 
