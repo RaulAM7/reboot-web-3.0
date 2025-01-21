@@ -30,15 +30,63 @@ export default function Footer () {
   return (
     <footer className='bg-[#000] text-white'>
       {/* LOGO, NEWSLETTER */}
-      <div className='wrapper '>
-        <div className='flex justify-center items-center py-8 flex-col md:flex-row'>
+      <div className='w-full'>
+        <div className='flex flex-col md:flex-row  border-b-[0.5px] border-b-white justify-between items-center px-16 py-9 '>
           <Image
-            className='block h-8 w-auto'
+            className='block h-7 w-auto'
             src={checkLogo(page)}
             height='50'
             alt='Reboot Academy Logo'
             width='200'
           />
+          {/* SOCIAL ICONS */}
+          <div className=' flex flex-row items-center justify-end gap-8'>
+            <div className='w-12'>
+              <a
+                href={t('footer.social.instagram.url')}
+                target='_blank'
+                className='flex align-middle'
+              >
+                <Image
+                  src='/social_instagram.svg'
+                  height='50'
+                  alt={t('footer.social.instagram.text')}
+                  width='200'
+                />
+              </a>
+            </div>
+            <div className='w-12'>
+              <a href={t('footer.social.linkedin.url')} target='_blank'>
+                <Image
+                  src='/social_linkedin.svg'
+                  height='50'
+                  alt={t('footer.social.linkedin.text')}
+                  width='200'
+                />
+              </a>
+            </div>
+            <div className='w-12'>
+              <a href={t('footer.social.whatsapp.url')} target='_blank'>
+                <Image
+                  src='/social_whatsapp.svg'
+                  height='50'
+                  alt={t('footer.social.whatsapp.text')}
+                  width='200'
+                />
+              </a>
+            </div>
+
+            <div className='w-12'>
+              <a href={t('footer.social.tiktok.url')} target='_blank'>
+                <Image
+                  src='/social_tiktok.svg'
+                  height='50'
+                  alt={t('footer.social.tiktok.text')}
+                  width='200'
+                />
+              </a>
+            </div>
+          </div>
         </div>
       </div>
       {/* NAVBAR, SOCIAL ICONS */}
@@ -67,64 +115,13 @@ export default function Footer () {
             </a>
           ))}
         </div> */}
-
-        {/* SOCIAL ICONS */}
-        <div className='w-[100%] flex flex-row justify-center '>
-          <div className='social_icon'>
-            <a
-              href={t('footer.social.instagram.url')}
-              target='_blank'
-              className='flex align-middle'
-            >
-              <Image
-                src='/social_instagram.svg'
-                height='50'
-                alt={t('footer.social.instagram.text')}
-                width='200'
-              />
-            </a>
-          </div>
-
-          <div className='social_icon'>
-            <a href={t('footer.social.whatsapp.url')} target='_blank'>
-              <Image
-                src='/social_whatsapp.svg'
-                height='50'
-                alt={t('footer.social.whatsapp.text')}
-                width='200'
-              />
-            </a>
-          </div>
-
-          <div className='social_icon'>
-            <a href={t('footer.social.tiktok.url')} target='_blank'>
-              <Image
-                src='/social_tiktok.svg'
-                height='50'
-                alt={t('footer.social.tiktok.text')}
-                width='200'
-              />
-            </a>
-          </div>
-
-          <div className='social_icon'>
-            <a href={t('footer.social.linkedin.url')} target='_blank'>
-              <Image
-                src='/social_linkedin.svg'
-                height='50'
-                alt={t('footer.social.linkedin.text')}
-                width='200'
-              />
-            </a>
-          </div>
-        </div>
       </div>
 
       {/* SiteMap, FAQ, COPYRIGHT */}
-      <div className='wrapper flex flex-col md:flex-row content-stretch justify-between  items-stretch'>
+      <div className='wrapper flex flex-col  md:flex-row content-stretch justify-between  items-stretch'>
         {/* SITEMAP */}
-        <div className='grow'>
-          <div className='py-6 max-md:ml-4'>
+        <div className='grow border-r-[0.5px] border-b-white'>
+          <div className='pt-8 max-md:ml-4'>
             <div className='font-bold text-lg pb-2'>
               {t('footer.sitemap.title')}
             </div>
@@ -133,7 +130,7 @@ export default function Footer () {
                 <Link
                   href={'cursos/' + bootcamp.url}
                   key={id()}
-                  className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'
+                  className='block mb-2 font-[300] hover:text-primary border-transparent capitalize border-2 hover:border-l-primary'
                 >
                   {bootcamp.title}
                 </Link>
@@ -142,22 +139,20 @@ export default function Footer () {
         </div>
 
         {/* FAQ */}
-        <div className='grow'>
-          <div className='py-6 md:px-10 max-md:ml-4'>
-            <div className='font-bold pb-4 text-lg '>
-              {t('footer.faq.title')}
-            </div>
+        <div className='grow border-r-[0.5px] border-b-white'>
+          <div className='pt-8 md:px-10 max-md:ml-4'>
+            <div className='font-bold text-lg '>{t('footer.faq.title')}</div>
             <Link
               href={'/faq'}
               key={id()}
-              className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'
+              className='block font-[300] my-2 hover:text-primary border-transparent capitalize border-2  hover:border-l-primary'
             >
               {t('footer.faq.faq_title')}
             </Link>
             <Link
               href={'/contacto'}
               key={id()}
-              className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'
+              className='block font-[300] hover:text-primary border-transparent capitalize border-2  hover:border-l-primary'
             >
               {t('footer.faq.contact_title')}
             </Link>
@@ -166,31 +161,31 @@ export default function Footer () {
 
         {/* COPYRIGHT */}
         <div className='grow'>
-          <div className='py-6 md:px-10 max-md:ml-4'>
-            <div className='font-bold pb-4'>
-              &copy; {t('footer.copyright.title')}
-            </div>
+          <div className='pt-8 md:px-10 max-md:ml-4'>
             <Link
               href={'/legal/cookies'}
               key={id()}
-              className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'
+              className='block font-[300] hover:text-primary border-transparent capitalize border-2 hover:border-l-primary'
             >
               {t('misc.cookie.politica')}
             </Link>
             <Link
               href={'/legal/privacy-policy'}
               key={id()}
-              className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'
+              className='block font-[300] my-2 hover:text-primary border-transparent capitalize border-2 hover:border-l-primary'
             >
               {t('misc.cookie.privacy')}
             </Link>
             <Link
               href={'/legal/transparency'}
               key={id()}
-              className='block font-[300] py-2  hover:text-primary border-transparent capitalize border-2 pl-3 hover:border-l-primary'
+              className='block font-[300] my-2 hover:text-primary border-transparent capitalize border-2 hover:border-l-primary'
             >
               {t('misc.cookie.transp')}
             </Link>
+            <div className='font-bold'>
+              &copy; {t('footer.copyright.title')}
+            </div>
           </div>
         </div>
       </div>
