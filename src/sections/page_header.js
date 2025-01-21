@@ -9,9 +9,9 @@ export default function PageHeader () {
 
   return (
     <div
-      className='h-[720px] md:h-[700px] lg:h-[775px] bg-black opacity-[0.99] '
+      className='h-auto bg-black opacity-[0.99] '
       style={{
-        backgroundImage: 'url(\'/landing_images/headerHome.png\')',
+        backgroundImage: "url('/landing_images/headerHome.png')",
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat'
@@ -19,24 +19,24 @@ export default function PageHeader () {
     >
       <NavBar />
 
-      <main className='h-[675px]'>
-        <div className='px-8 lg:px-16 flex items-center h-full'>
+      <main className='h-[500px] md:h-[600px] lg:h-[675px] w-auto flex items-center'>
+        <div className='w-full flex items-center px-8 lg:px-16 h-full'>
           {/* TEXT LEFT */}
-          <div className='w-[90%] sm:w-96 md:w-[36rem] text-white py-16 md:py-10'>
+          <div className='w-full lg:w-[60%] text-white'>
             <h1
-              className='text-6xl md:text-7xl font-extrabold leading-[65px]'
+              className='text-6xl lg:text-[96px] leading-[0.9] font-extrabold '
               dangerouslySetInnerHTML={{ __html: t('home.header.title') }}
             ></h1>
             {t('home.header.text') &&
               t('home.header.text', { returnObjects: true }).map((p) => (
                 <h2
                   key={id()}
-                  className='text-base md:text-xl mt-6 md:mr-14 font-normal text-justify'
+                  className='text-xl md:text-[1.75rem] leading-snug mt-6 md:mr-14 font-normal'
                   dangerouslySetInnerHTML={{ __html: p }}
                 ></h2>
               ))}
 
-            <div className='flex mt-6 space-between gap-5'>
+            <div className='flex mt-8 space-between gap-5'>
               {t('home.header.button') && (
                 <Link href={t('home.header.button1.url')}>
                   <Button text={t('home.header.button1.text')}></Button>

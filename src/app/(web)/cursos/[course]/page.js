@@ -15,6 +15,8 @@ export default function Curso ({ params }) {
   const [course] = t('bootcamps', { returnObjects: true })?.filter((c) => c.url === params.course)
   const curso = t('curso', { returnObjects: true })
   const [downloadSyllabusVisible, setVisible] = useState(false)
+  console.log('desc', course.des)
+
   return (
     <>
       {course && (
@@ -22,9 +24,11 @@ export default function Curso ({ params }) {
           {...curso.heading}
           titleWhite={ course.title }
           courseMode={course.mode}
+          desc={course.des}
           imgSrcArr={course.imgSrcArr}
           imgSrc={course.imgSrc}
           setVisible={setVisible}
+          background={course.background}
         />
       )}
       <CourseInfo course={course} />

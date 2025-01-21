@@ -20,7 +20,9 @@ const bootcamp = {
       stageSyllabus: 622
     }
   ],
+  des: 'En este bootcamp se integran tres disciplinas que te permitirán convertirte en un/a desarrollador/a más completo/a que cualquier otro curso del mercado. El currículum está diseñado de manera progresiva, con un enfoque eminentemente práctico y actualizado, centrándonos en lo que realmente importa para ser un/a gran desarrollador/a.',
   imgSrc: '/students/ai.jpg',
+  background: '/landing_images/headerIA.png',
   url: 'ia',
   mode: 'Full-time / Presencial',
   duration: '760 horas',

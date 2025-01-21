@@ -143,11 +143,12 @@ export const I18NESP = {
   cursos: {
     faq_key: 'pageBootcamps',
     heading: {
-      titleBlue: 'Bootcamps',
+      titleBlue: 'Bootcamp',
       titleWhite: 'Formación acelerada',
       desc: 'Fórmate en las profesiones más demandadas del mundo y consigue tu primer empleo con el método Bootcamp de formación acelerada, intensiva y práctica, sin necesidad de conocimientos previos.',
       // buttonText: 'Escoge tu bootcamp',
-      imgSrcArr: ['prev_partners_2.jpg', 'prev_partners_1.jpg']
+      imgSrcArr: ['prev_partners_2.jpg', 'prev_partners_1.jpg'],
+      background: 'landing_images/CursosHeader.svg'
     },
     advantages: {
       title: 'Ventajas',

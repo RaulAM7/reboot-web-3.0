@@ -82,16 +82,16 @@ export const I18NENG = {
     faq_key: 'pageHome',
     header: {
       title:
-        '<span style="color:#36E0D6;">Reprogram Yourself</span> for Success',
+        '<span style="color:#36E0D6;">Bootcamps</span> that restart your career',
       text: [
-        '<strong>Turn your career around and become a highly sought-after professional in the tech field</strong>',
-        'At Reboot Academy, we provide a constantly evolving training environment up-to-date with the most in-demand technologies. <strong>Our methodology</strong>, designed through reverse engineering, <strong>is based on the skills and knowledge required by industry professionals</strong>, preparing our students to face the current job market.'
+        'Turn your career around and become a highly sought-after professional in the technological field. We provide a training environment that is constantly evolving and up to date with the most in-demand technologies. We prepare our students to face the current job market.'
       ],
       button1: {
         text: 'More Information',
         url: '/courses'
       },
       // button2: 'Schedule an appointment',
+      background: '/landing_images/headerHome.png',
       image1: '/retiro/retiro4.jpg',
       image2: '/elder/students.jpg'
     },
@@ -146,7 +146,8 @@ export const I18NENG = {
       titleBlue: 'Bootcamps',
       titleWhite: 'Accelerated training',
       desc: "Train in the world's most demanded professions and get your first job with the Bootcamp method of accelerated, intensive and practical training, no prior knowledge needed.",
-      imgSrcArr: ['prev_partners_2.jpg', 'prev_partners_1.jpg']
+      imgSrcArr: ['prev_partners_2.jpg', 'prev_partners_1.jpg'],
+      background: 'landing_images/CursosHeader.svg'
     },
     advantages: {
       title: 'Advantages',
