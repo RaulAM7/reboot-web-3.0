@@ -182,6 +182,13 @@ export const I18NESP = {
     }
   },
 
+  talentBanner: {
+    title: 'Refuerza tu empresa con el mayor talento tecnológico',
+    subtitle:
+      'Si tienes un proyecto pero no tienes equipo, te proporcionamos los recursos humanos y técnicos que necesitas',
+    buttonText: 'Contrata talento'
+  },
+
   footer: {
     social: {
       instagram: {

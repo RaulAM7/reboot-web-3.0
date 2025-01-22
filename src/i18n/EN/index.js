@@ -182,6 +182,13 @@ export const I18NENG = {
     }
   },
 
+  talentBanner: {
+    title: 'Boost your team with the best talent',
+    subtitle:
+      'If you have a project but no team, we provide you with the human and technical resources you need.',
+    buttonText: 'Recruit talent'
+  },
+
   footer: {
     social: {
       instagram: {

@@ -8,30 +8,32 @@ import { I18NESP } from './src/i18n/ES/index.js'
 const isBrowser = typeof window !== 'undefined'
 
 const detectorOptions = {
-  order: ['querystring', 'localStorage', 'navigator'], // Preferencia de detección
-  caches: ['localStorage'] // Dónde almacenar el idioma detectado
+  order: ['querystring', 'localStorage', 'navigator'],
+  caches: ['localStorage']
 }
 
-i18n
-  .use(initReactI18next)
-  .use(isBrowser ? LanguageDetector : null)
-  .init({
-    fallbackLng: 'en',
-    supportedLngs: ['en', 'es'],
-    preload: ['en', 'es'],
-    defaultNS: 'index',
-    detection: isBrowser ? detectorOptions : undefined,
-    resources: {
-      en: {
-        index: I18NENG
-      },
-      es: {
-        index: I18NESP
-      }
+i18n.use(initReactI18next)
+
+if (isBrowser) {
+  i18n.use(LanguageDetector) // Solo usa el detector en el navegador
+}
+i18n.init({
+  fallbackLng: 'en',
+  supportedLngs: ['en', 'es'],
+  preload: ['en', 'es'],
+  defaultNS: 'index',
+  detection: isBrowser ? detectorOptions : undefined,
+  resources: {
+    en: {
+      index: I18NENG
     },
-    react: {
-      useSuspense: false
+    es: {
+      index: I18NESP
     }
-  })
+  },
+  react: {
+    useSuspense: false
+  }
+})
 
 export default i18n
