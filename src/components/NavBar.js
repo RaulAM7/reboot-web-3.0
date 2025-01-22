@@ -39,7 +39,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
   return (
     <Disclosure
       as='nav'
-      className={`relative top-0 bg-transparent flex items-center min-h-[110px] md:border-b-[0.4px] md:border-b-[#FFFFFF] ${
+      className={`relative top-0 bg-transparent flex items-center min-h-[110px] md:border-b-[0.4px] md:border-b-white/40 ${
         hidden ? 'hidden' : ''
       }`}
     >

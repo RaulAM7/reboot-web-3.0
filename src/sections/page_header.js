@@ -1,6 +1,5 @@
 import Button from '@/components/Button.js'
 import NavBar from '@/components/NavBar.js'
-import ImgAsBackground from '@/components/ImgAsBackground.js'
 import Link from 'next/link'
 import { v4 as id } from 'uuid'
 import { useTranslation } from 'react-i18next'
@@ -9,33 +8,35 @@ export default function PageHeader () {
   const { t } = useTranslation('index')
 
   return (
-    <div className='h-[720px] md:h-[700px] lg:h-[700px] bg-black opacity-[0.99]'>
+    <div
+      className='h-auto bg-black opacity-[0.99] '
+      style={{
+        backgroundImage: "url('/landing_images/headerHome.png')",
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundRepeat: 'no-repeat'
+      }}
+    >
       <NavBar />
-      <div
-        className='
-        gradient absolute w-screen -z-10 top-0
-        h-[720px] md:h-[700px]
-      '
-      ></div>
 
-      <main>
-        <div className='wrapper relative'>
+      <main className='h-[500px] md:h-[600px] lg:h-[675px] w-auto flex items-center'>
+        <div className='w-full flex items-center px-8 lg:px-16 h-full'>
           {/* TEXT LEFT */}
-          <div className='w-[90%] sm:w-96 md:w-[36rem] text-white py-16 md:py-10'>
+          <div className='w-full lg:w-[60%] text-white'>
             <h1
-              className='text-6xl md:text-7xl font-extrabold leading-[65px]'
+              className='text-6xl lg:text-[96px] leading-[0.9] font-extrabold '
               dangerouslySetInnerHTML={{ __html: t('home.header.title') }}
             ></h1>
             {t('home.header.text') &&
               t('home.header.text', { returnObjects: true }).map((p) => (
                 <h2
                   key={id()}
-                  className='text-base md:text-xl mt-6 md:mr-14 font-normal text-justify'
+                  className='text-xl md:text-[1.75rem] leading-snug mt-6 md:mr-14 font-normal'
                   dangerouslySetInnerHTML={{ __html: p }}
                 ></h2>
               ))}
 
-            <div className='flex mt-6 space-between gap-5'>
+            <div className='flex mt-8 space-between gap-5'>
               {t('home.header.button') && (
                 <Link href={t('home.header.button1.url')}>
                   <Button text={t('home.header.button1.text')}></Button>
@@ -45,19 +46,6 @@ export default function PageHeader () {
                 <Button text={t('home.header.button2')} light></Button>
               )} */}
             </div>
-          </div>
-
-          {/* IMAGES RIGHT */}
-          <div className='hidden min-[1177px]:block'>
-            <ImgAsBackground
-              src={t('home.header.image2')}
-              classNamesDiv='absolute right-10 top-10 h-[350px] w-[350px]'
-              classNamesImg={'object-left'}
-            />
-            <ImgAsBackground
-              src={t('home.header.image1')}
-              classNamesDiv='absolute right-[250px] top-[300px] h-[300px] w-[350px]'
-            />
           </div>
         </div>
       </main>

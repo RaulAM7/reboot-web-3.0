@@ -20,7 +20,9 @@ const bootcamp = {
       stageSyllabus: 622
     }
   ],
+  des: 'This bootcamp integrates three disciplines that will allow you to become a more complete developer than any other course on the market. The curriculum is designed in a progressive way, with an eminently practical and updated approach, focusing on what really matters to be a great developer.',
   imgSrc: '/students/ai.jpg',
+  background: '/landing_images/headerIA.png',
   url: 'ia',
   mode: 'Full-time / In-person',
   duration: '760 hours',

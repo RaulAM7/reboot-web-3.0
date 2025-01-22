@@ -81,16 +81,17 @@ export const I18NESP = {
   home: {
     faq_key: 'pageHome',
     header: {
-      title: '<span style="color:#36E0D6;">Reprográmate</span> para el Éxito',
+      title:
+        '<span style="color:#36E0D6;">Bootcamps</span> que reinician tu carrera',
       text: [
-        '<strong>Da un giro a tu carrera y conviértete en un profesional altamente demandado en el ámbito tecnológico</strong>',
-        'En Reboot Academy, proporcionamos un entorno de formación en constante evolución y al día con las tecnologías más demandadas. <strong>Nuestra metodología</strong>, diseñada mediante ingeniería inversa, <strong>se basa en las habilidades y conocimientos exigidos a los profesionales del sector</strong>, preparando a nuestros estudiantes para enfrentarse al mercado laboral actual.'
+        'Da un giro a tu carrera y conviértete en un profesional altamente demandado en el ámbito tecnológico. Proporcionamos un entorno de formación en constante evolución y al día con las tecnologías más demandadas. Preparamos a nuestros estudiantes para enfrentarse al mercado laboral actual.'
       ],
       button1: {
         text: 'Más información',
         url: '/cursos'
       },
       // button2: 'Pide cita',
+      background: '/landing_images/headerHome.png',
       image1: '/retiro/retiro4.jpg',
       image2: '/elder/students.jpg'
     },
@@ -142,11 +143,12 @@ export const I18NESP = {
   cursos: {
     faq_key: 'pageBootcamps',
     heading: {
-      titleBlue: 'Bootcamps',
+      titleBlue: 'Bootcamp',
       titleWhite: 'Formación acelerada',
       desc: 'Fórmate en las profesiones más demandadas del mundo y consigue tu primer empleo con el método Bootcamp de formación acelerada, intensiva y práctica, sin necesidad de conocimientos previos.',
       // buttonText: 'Escoge tu bootcamp',
-      imgSrcArr: ['prev_partners_2.jpg', 'prev_partners_1.jpg']
+      imgSrcArr: ['prev_partners_2.jpg', 'prev_partners_1.jpg'],
+      background: 'landing_images/CursosHeader.svg'
     },
     advantages: {
       title: 'Ventajas',
