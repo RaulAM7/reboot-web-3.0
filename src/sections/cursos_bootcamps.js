@@ -4,19 +4,19 @@ import { v4 as id } from 'uuid'
 import Heading from '@/components/Heading'
 import BootcampCard from '@/components/BootcampCard'
 import BootcampInfoCard from '@/components/BootcampInfoCard'
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 export default function CursosBootcamps () {
-  const { I18N } = useLanguage()
+  const { t } = useTranslation()
 
-  const courses = I18N.bootcamps
+  const courses = t('bootcamps', { returnObjects: true })
 
   return (
     <>
-      <Heading text={I18N.misc.ourBootcamps} />
+      <Heading text={t('misc.ourBootcamps')} />
 
-      <div className='bg-white w-full'>
-        <div className='wrapper flex flex-wrap sm-max:gap-10 justify-start px-6 lg:p-0'>
+      <div className='bg-creme w-full'>
+        <div className='flex flex-wrap sm-max:gap-10 justify-start lg:p-0'>
           {courses.map((course, idx, arr) => (
             <BootcampCard
               key={id()}

@@ -18,8 +18,8 @@ export default function Cursos () {
         background={cursos.background?.trim()}
         key={cursos.background}
       />
-      <CursosAdvantages />
       <CursosBootcamps />
+      <CursosAdvantages />
       <CursosCompanies />
       <CursosFAQ />
     </>
