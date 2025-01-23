@@ -22,7 +22,7 @@ export default function Accordion ({ items }) {
                         }`}
                       >
                         <Disclosure.Button className='flex w-full items-center justify-between text-left text-black '>
-                          <span className='text-xl py-6  lg:text-[40px] font-bold leading-7'>
+                          <span className='text-xl py-7  lg:text-[40px] font-bold leading-7'>
                             {i.title}
                           </span>
                           <span className='flex items-center'>
@@ -44,7 +44,7 @@ export default function Accordion ({ items }) {
                       </dt>
                       <Disclosure.Panel
                         as='dd'
-                        className={`py-3 paddingBody border-l-4 ${
+                        className={` paddingBody border-l-4 ${
                           open
                             ? 'border-primary bg-whiteCreme '
                             : 'border-transparent'
@@ -54,7 +54,7 @@ export default function Accordion ({ items }) {
                           i.text.map((t) => (
                             <p
                               key={id()}
-                              className='my-14 text-base lg:text-xl  text-black'
+                              className='py-14 text-base lg:text-xl  text-black'
                             >
                               {t}
                             </p>

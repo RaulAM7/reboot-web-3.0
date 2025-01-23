@@ -1,5 +1,5 @@
 const bootcamp = {
-  title: 'Full-stack Web Development',
+  title: 'Full-Stack Web Development',
   editions: [
     // {
     //   title: 'May 2023',

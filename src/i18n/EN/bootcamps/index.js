@@ -11,10 +11,10 @@ import bootcampEcommerce from './bootcamp_ecommerce'
 const bootcamps = [
   // bootcampWise,
   bootcampIA,
-  bootcampEcommerce,
+  bootcampFS,
+  bootcampEcommerce
   // bootcampSCE,
   // bootcampCluster
-  bootcampFS
   // bootcamp2024 // elemento no estará en NavBarDropdown
   // bootcampUX,
   // bootcampSummer

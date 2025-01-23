@@ -9,17 +9,18 @@ export default function BootcampCard ({ title, editions, description, skills, mo
   const { t } = useTranslation()
 
   return (
-    <div
-      className='paddingBody py-12 w-full flex flex-col justify-between gap-9 items-stretch lg:w-1/2 lg:even:border-l bootcampCard border-b border-black'
-    >
-      <h2 className='text-black text-3xl lg:text-6xl lg:min-h-[120px] font-extrabold'>
+    <div className='paddingBody py-12 w-full flex flex-col justify-between gap-9 items-stretch lg:w-1/2 lg:even:border-l bootcampCard border-b border-black'>
+      <h2 className='text-black text-3xl lg:text-[65px] leading-[1] font-extrabold'>
         {title}
       </h2>
       <h3 className=' text-xl md:text-3xl'>
         <span className='font-bold'> {t('misc.buttons.edition')} : </span>
         {editions[0].title}
         {gratis && (
-          <span className='text-primary'> &nbsp; {t('misc.buttons.free')} </span>
+          <span className='text-primary'>
+            {' '}
+            &nbsp; {t('misc.buttons.free')}{' '}
+          </span>
         )}
       </h3>
       <h3 className='grow font-thin text-base md:text-2xl md:leading-[1.3]'>
@@ -34,7 +35,7 @@ export default function BootcampCard ({ title, editions, description, skills, mo
         </div>
         <div className='sm:mt-0'>
           <Link href={url === 'soon' ? '/contacto' : `/cursos/${url}`}>
-            <Button secondary text={t('misc.buttons.more')} className='px-4'/>
+            <Button secondary text={t('misc.buttons.more')} className='px-4' />
           </Link>
         </div>
       </div>
