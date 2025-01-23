@@ -8,8 +8,7 @@ import AnimatedCarousel from '@/components/AnimatedCarousel'
 import { useTranslation } from 'react-i18next'
 
 export default function PageHiringPartners () {
-  const { t } = useTranslation('index')
-  const logos = t('hiringPartners.logos', { returnObjects: true })
+  const { t } = useTranslation()
   return (
     <>
       <Heading text={t('hiringPartners.heading')} />
@@ -18,7 +17,9 @@ export default function PageHiringPartners () {
           className='tracking-wide text-5xl mt-14'
           dangerouslySetInnerHTML={{ __html: t('hiringPartners.des') }}
         ></p>
-        <AnimatedCarousel items={logos} />
+        <AnimatedCarousel
+          items={t('hiringPartners.logos', { returnObjects: true })}
+        />
         <Link href='/contacto' className='mb-12'>
           <Button text={t('hiringPartners.button')} />
         </Link>

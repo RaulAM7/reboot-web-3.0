@@ -2,16 +2,20 @@ import Heading from '@/components/Heading'
 import AnimatedCarousel from '@/components/AnimatedCarousel'
 
 // import { I18N } from '@/i18n'
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 export default function CursosCompanies () {
-  const { I18N } = useLanguage()
+  const { t } = useTranslation()
 
   return (
     <>
-      <Heading text={ I18N.cursos.companies.title } />
+      <Heading text={t('cursos.companies.title')} />
       <div className='wrapper mb-6'>
-        <AnimatedCarousel items={ I18N.hiringPartners.logos } />
+        <AnimatedCarousel
+          items={
+            t('hiringPartners.logos', { returnObjects: true })
+          }
+        />
       </div>
     </>
   )

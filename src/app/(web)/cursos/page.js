@@ -20,8 +20,8 @@ export default function Cursos () {
       />
       <CursosBootcamps />
       <CursosAdvantages />
-      <CursosCompanies />
       <CursosFAQ />
+      <CursosCompanies />
     </>
   )
 }
