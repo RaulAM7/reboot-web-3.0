@@ -6,6 +6,7 @@ import PageTestimonials from '@/sections/page_testimonials.js'
 import PageWhyReboot from '@/sections/page_whyreboot.js'
 import PageHiringPartners from '@/sections/page_hiring_partners.js'
 import { PageTalent } from '@/sections/page_talent'
+import PageRebootVideo from '@/sections/page_reboot_video'
 
 export default function Home () {
   return (
@@ -14,13 +15,7 @@ export default function Home () {
       <PageBootcamps />
       <PageWhyReboot />
       <PageTestimonials />
-      <div className='w-full '>
-        <img
-          src='/imageBannerHome.svg'
-          alt='Reboot Academy Class Image'
-          className='w-full  '
-        />
-      </div>
+      <PageRebootVideo/>
       <PageHiringPartners />
       <PageTalent />
     </>

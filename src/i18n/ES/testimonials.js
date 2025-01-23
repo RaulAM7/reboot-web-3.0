@@ -30,14 +30,14 @@ const testimonials = [
     testimony: 'Sin duda de las mejores experiencias de mi vida. En sólo tres meses no sólo aprendí programación, sino que también crecí como persona, convirtiéndome en una desarrolladora Full-Stack preparada para el mundo real. ¡Gracias por darme esta oportunidad!',
     position: 'Desarrolladora Web Full Stack',
     photo: 'testimonials/vero.jpg'
-  },
-  {
+  }
+  /* {
     name: 'Bruno Aggierni',
     testimony: 'Luego de haber estado los últimos 9 años conociendo los diferentes continentes que nos ofrece el planeta, he decido que siempre voy a querer hacerlo. Pero no sin antes, apostar por un mundo al que siempre quise entrar y nunca lo hice por miedos al fracaso. Un mundo que te abre las puertas al constante aprendizaje y libertad de movimiento. El mundo de la programación. He afrontado miles de retos a lo largo de mis viajes. Pero este, sin duda, es el más desafiante y emocionante a la vez. Y lo más divertido, es que es un viaje que no tiene fin. ',
     position: 'Desarrollador Web Full Stack',
     photo: 'testimonials/bruno.jpeg',
     home: true
-  }
+  } */
 ]
 
 export default testimonials
