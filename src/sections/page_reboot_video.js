@@ -16,10 +16,10 @@ export default function PageRebootVideo () {
   }
 
   return (
-    <div className='w-full mb-12 flex justify-center items-center'>
-      <div className='paddingBody relative '>
+    <div className='w-full flex justify-center items-center'>
+      <div className=' relative '>
         <div
-          className={`absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-10 text-white ${
+          className={`absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2  z-10 text-white ${
             play ? 'hidden' : 'visible'
           }`}
         >
@@ -28,6 +28,7 @@ export default function PageRebootVideo () {
         <video
           ref={videoRef}
           controls={play}
+          className='w-screen h-full object-cover'
           loop
           src='/video_reboot.mp4'
           onPause={pauseVideo}
