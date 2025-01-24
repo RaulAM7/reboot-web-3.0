@@ -9,18 +9,19 @@ import { useTranslation } from 'react-i18next'
 
 export default function PageHiringPartners () {
   const { t } = useTranslation()
+  const logos = t('hiringPartners.logos', { returnObjects: true })
   return (
     <>
       <Heading text={t('hiringPartners.heading')} />
-      <div className='paddingBody flex flex-col items-center mb-6'>
+      <div className='paddingBody '>
         <p
           className='tracking-wide text-5xl mt-14'
           dangerouslySetInnerHTML={{ __html: t('hiringPartners.des') }}
         ></p>
-        <AnimatedCarousel
-          items={t('hiringPartners.logos', { returnObjects: true })}
-        />
-        <Link href='/contacto' className='mb-12'>
+        <AnimatedCarousel items={logos} />
+      </div>
+      <div className='paddingBody flex items-center justify-center pb-20 '>
+        <Link href='/contacto' className=''>
           <Button text={t('hiringPartners.button')} />
         </Link>
       </div>

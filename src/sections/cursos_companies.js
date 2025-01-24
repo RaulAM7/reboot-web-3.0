@@ -10,7 +10,7 @@ export default function CursosCompanies () {
   return (
     <>
       <Heading text={t('cursos.companies.title')} />
-      <div className='wrapper mb-6'>
+      <div className='paddingBody mb-6'>
         <AnimatedCarousel
           items={
             t('hiringPartners.logos', { returnObjects: true })
