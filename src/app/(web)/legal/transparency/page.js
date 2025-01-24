@@ -8,8 +8,8 @@ import SearchBar from '@/components/SearchBar'
 import { useTranslation } from 'react-i18next'
 
 function Transparency () {
-  const {t} = useTranslation()
-  const transparency = t('legal.transparency', {returnObjects: true})
+  const { t } = useTranslation()
+  const transparency = t('legal.transparency', { returnObjects: true })
   const logo = transparency.logo
 
   const [search, setSearch] = useState({})
@@ -80,12 +80,12 @@ function Transparency () {
             className='w-2/5 md:w-1/6 h-auto mt-4 md:mt-0'
             src={logo.img}
             alt={logo.alt}
-            style={{objectFit: 'contain'}}
+            style={{ objectFit: 'contain' }}
           />
         </header>
         <section className='paddingBody my-8'>
           <p
-            dangerouslySetInnerHTML={{__html: transparency.introduction}}
+            dangerouslySetInnerHTML={{ __html: transparency.introduction }}
           ></p>
         <p className=' my-8 text-gray-500'>
           Fecha de última actualización: {transparency.updated}
