@@ -49,7 +49,7 @@ const legal = {
         }
       ]
     },
-    title: 'POLÍTICA DE COOKIES',
+    title: 'Política de cookies',
     texts: [
       {
         title: 'Información en cumplimiento de la normativa de protección de datos personales',
@@ -204,7 +204,7 @@ const legal = {
     ]
   },
   privacy_policy: {
-    title: 'POLÍTICA DE PRIVACIDAD',
+    title: 'Política de privacidad',
     texts: [
       {
         title: 'Información en cumplimiento de la normativa de protección de datos personales',
@@ -315,7 +315,7 @@ const legal = {
     ]
   },
   transparency: {
-    title: 'TRANSPARENCIA',
+    title: 'Transparencia',
     introduction: 'A través de este portal de transparencia se puede acceder a toda la información pública de la empresa. Este portal ha sido creado de acuerdo a las indicaciones del <a href="https://transparenciacanarias.org/evaluacion/entidades-privadas/" style="color:blue" target="_blank">Comisionado de Transparencia</a> del Gobierno de Canarias, en cumplimiento con la <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2015-1114" style="color:blue" target="_blank">Ley 12/2014 del 26 de diciembre</a>, de transparencia y de acceso a la información pública del Gobierno de Canarias y la <a href="https://boe.es/buscar/act.php?id=BOE-A-2013-12887" style="color:blue" target="_blank">Ley 19/2013 del 9 de diciembre</a> de transparencia, acceso a la información pública y buen gobierno.',
     logo: {
       img: '/transparencia.png',

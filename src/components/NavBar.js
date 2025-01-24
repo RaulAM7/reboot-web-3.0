@@ -136,22 +136,6 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                           </Link>
                         )
                     )}
-                  {/*  {common.map((item) => (
-                    <Link
-                      key={id()}
-                      href={item.href}
-                      className={classNames(
-                        item.href === current
-                          ? 'text-primary font-bold border-b-[1px] border-primary'
-                          : 'text-gray-300 hover:border-cyan-800 hover:border-b-[1px] hover:text-white',
-                        'px-3 py-2 text-lg md:text-xl font-medium'
-                      )}
-                      aria-current={item.href === current ? 'page' : undefined}
-                    >
-                      {item.name}
-                    </Link>
-                  ))} */}
-                  {/* <SelectLanguage /> */}
                 </div>
                 <ToggleLanguage
                   handleButton={handleClick}
@@ -171,7 +155,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                           <Button
                             narrow
                             text={t('misc.buttons.hiring')}
-                            className={'lg:h-[40px] w-full sm:line-clamp-1 '}
+                            className={' w-full '}
                           />
                         </Link>
                       )}
@@ -179,7 +163,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                         <Button
                           narrow
                           text={t('misc.buttons.register')}
-                          className={'h-[40px] w-full'}
+                          className={'w-full'}
                         />
                       </Link>
                     </>
@@ -196,19 +180,6 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
               checkStyle={checkLang}
               extraStyles='flex mb-6'
             />
-            {/* <div className="self-start">
-              <button
-                className={`rounded px-2 mr-2 ${checkLang('Español')}`}
-                onClick={() => handleClick('Español')}
-              >
-                ES
-              </button>
-              <button
-                className={`rounded px-2 ${checkLang('English')}`}
-                onClick={() => handleClick('English')}>
-                EN
-              </button>
-            </div> */}
             <div className='space-y-1 px-2 pb-3 pt-2 bg-black sm:px-3'>
               {Array.isArray(optionsNav) &&
                 optionsNav.map((item) => (
@@ -226,21 +197,6 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                     {item.name}
                   </Link>
                 ))}
-              {/* {common.map((item) => (
-                <Link
-                  href={item.href}
-                  key={id()}
-                  className={classNames(
-                    item.href === current
-                      ? 'bg-gray-800 text-white'
-                      : 'text-gray-300 hover:bg-gray-700 hover:text-white',
-                    'block rounded-md px-3 py-2 text-base font-medium'
-                  )}
-                  aria-current={item.href === current ? 'page' : undefined}
-                >
-                  {item.name}
-                </Link>
-              ))} */}
             </div>
           </Disclosure.Panel>
         </>

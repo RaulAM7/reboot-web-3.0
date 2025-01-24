@@ -5,13 +5,11 @@ import NavBar from '@/components/NavBar'
 import Accordion from '@/components/Accordion'
 import Heading from '@/components/Heading'
 import SearchBar from '@/components/SearchBar'
-
-// import { I18N } from '@/i18n'
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 function Transparency () {
-  const { I18N } = useLanguage()
-  const transparency = I18N.legal.transparency
+  const {t} = useTranslation()
+  const transparency = t('legal.transparency', {returnObjects: true})
   const logo = transparency.logo
 
   const [search, setSearch] = useState({})
@@ -31,27 +29,22 @@ function Transparency () {
     return isSearch().map(section => {
       return (
         <>
-          <Heading
-            key={id()}
-            text={ section.title }
-          />
+          <Heading key={id()} text={section.title} />
           <Accordion items={section.subSections} />
-          {
-            section.link &&
+          {section.link && (
             <a
               href={section.link}
-              className='pl-9 mt-0 mb-8 text-blue-700 text-xl'
+              className='paddingBody mt-8 text-blue-700 text-xl'
               download
             >
-                {I18N.misc.buttons.download }
+              {t('misc.buttons.download')}
             </a>
-          }
-          {
-            section.updated &&
-            <p className='pl-9 my-8 text-gray-500'>
-                {I18N.misc.buttons.date } { section.updated }
+          )}
+          {section.updated && (
+            <p className='paddingBody my-8 text-gray-500'>
+              {t('misc.buttons.date')} {section.updated}
             </p>
-          }
+          )}
         </>
       )
     })
@@ -76,31 +69,30 @@ function Transparency () {
 
   return (
     <>
-      <NavBar dark />
+      <NavBar white />
 
-      <div className="wrapper legal-text mt-16 mb-16">
-        <header className="flex flex-col md:flex-row w-full h-1/6 justify-between">
-          <h1 className="font-extrabold sm:text-[80px]/[65px] text-[60px]/[45px]" >
+      <div className='pt-20 text-xl leading-[1]'>
+        <header className='paddingBody flex flex-col md:flex-row w-full h-1/6 justify-between'>
+          <h1 className='font-extrabold sm:text-[80px]/[65px] text-7xl mb-7'>
             {transparency.title}
           </h1>
           <img
             className='w-2/5 md:w-1/6 h-auto mt-4 md:mt-0'
             src={logo.img}
             alt={logo.alt}
-            style={{ objectFit: 'contain' }}
+            style={{objectFit: 'contain'}}
           />
         </header>
-        <section className="w-3/4 mb-4">
-          <p className="mt-4 ml-2"
-            dangerouslySetInnerHTML={{ __html: transparency.introduction }}
-          >
-          </p>
-        </section>
-        <p className='pl-2 my-8 text-gray-500'>
+        <section className='paddingBody my-8'>
+          <p
+            dangerouslySetInnerHTML={{__html: transparency.introduction}}
+          ></p>
+        <p className=' my-8 text-gray-500'>
           Fecha de última actualización: {transparency.updated}
         </p>
-        <SearchBar searchValue={handleChange}/>
-        { transparency?.sections && displayHeaders() }
+        <SearchBar searchValue={handleChange} />
+        </section>
+        {transparency?.sections && displayHeaders()}
       </div>
     </>
   )

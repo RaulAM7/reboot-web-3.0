@@ -6,11 +6,11 @@ import CookiesTable from './CookiesTable'
 import CookieConsent from '@/components/CookieConsent'
 import Button from '@/components/Button'
 import NavBar from '@/components/NavBar'
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 function Cookies () {
-  const { I18N } = useLanguage()
-  const cookies = I18N.legal.cookies
+  const { t } = useTranslation()
+  const cookies = t('legal.cookies', { returnObjects: true })
   const [displayConsent, setDisplayConsent] = useState(false)
 
   const handleClick = () => {
@@ -19,11 +19,11 @@ function Cookies () {
 
   return (
     <>
-      <NavBar dark />
+      <NavBar white />
 
-      <div className="wrapper">
-        <header >
-          <h1 className="font-extrabold sm:text-[80px]/[65px] mt-16 text-[60px]/[45px] " >{cookies.title}</h1>
+      <div className='pl-[60px] lg:w-2/3 py-20 text-xl leading-[1]'>
+        <header>
+          <h1 className='font-extrabold text-7xl mb-7'>{cookies.title}</h1>
         </header>
 
         <main>
@@ -35,11 +35,16 @@ function Cookies () {
         </section>
 
         <Button
-          className="mb-8"
-          text={I18N.misc.cookie.manage}
+          className='mt-10'
+          text={t('misc.cookie.manage')}
           handleClick={handleClick}
         />
-       { displayConsent && <CookieConsent display={displayConsent} setDisplay={setDisplayConsent} />}
+        {displayConsent && (
+          <CookieConsent
+            display={displayConsent}
+            setDisplay={setDisplayConsent}
+          />
+        )}
       </div>
     </>
   )

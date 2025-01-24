@@ -1,10 +1,10 @@
 'use client'
 import React from 'react'
 import { v4 as id } from 'uuid'
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 function CookiesTable ({ cookieTypes }) {
-  const { I18N } = useLanguage()
+  const { t } = useTranslation()
 
   function generateTableRows () {
     const rowElements = cookieTypes.map(cookie => {
@@ -20,13 +20,13 @@ function CookiesTable ({ cookieTypes }) {
   }
 
   return (
-    <div className='mt-6 mb-6 sm:text-[20px]/[20px] text-[16px]/[16px]'>
+    <div className='sm:text-[20px]/[20px] text-[16px]/[16px] my-6 lg:text-xl'>
       <table className='border-spacing-y-2 border-collapse '>
         <thead>
           <tr className='border-transparent border-b-black/60 border-2  '>
-            <th className='pb-6 pt-6'>{I18N.misc.cookie.name}</th>
-            <th>{I18N.misc.cookie.duration}</th>
-            <th>{I18N.misc.cookie.usage}</th>
+            <th className='pb-6 pt-6'>{t('misc.cookie.name')}</th>
+            <th>{t('misc.cookie.duration')}</th>
+            <th>{t('misc.cookie.usage')}</th>
           </tr>
         </thead>
         <tbody>{generateTableRows()}</tbody>

@@ -49,7 +49,7 @@ const legal = {
         }
       ]
     },
-    title: 'COOKIES POLICY',
+    title: 'Cookies policy',
     texts: [
       {
         title: 'Information in compliance with personal data protection regulations',
@@ -204,7 +204,7 @@ const legal = {
     ]
   },
   privacy_policy: {
-    title: 'PRIVACY POLICY',
+    title: 'Privacy policy',
     texts: [
       {
         title: 'Information in compliance with personal data protection regulations',
@@ -315,7 +315,7 @@ const legal = {
     ]
   },
   transparency: {
-    title: 'TRANSPARENCY',
+    title: 'Transparency',
     introduction: 'Through this transparency portal, you can access all the public information of the company. This portal has been created according to the instructions of the <a href="https://transparenciacanarias.org/evaluacion/entidades-privadas/" style="color:blue" target="_blank">Transparency Commissioner</a> of the Government of the Canary Islands, in compliance with the <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2015-1114" style="color:blue" target="_blank">Law 12/2014 of December 26</a>, on transparency and access to public information of the Government of the Canary Islands and the <a href="https://boe.es/buscar/act.php?id=BOE-A-2013-12887" style="color:blue" target="_blank">Law 19/2013 of December 9</a> on transparency, access to public information and good governance.',
     logo: {
       img: '/transparencia.png',

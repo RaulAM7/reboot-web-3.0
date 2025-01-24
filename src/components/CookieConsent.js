@@ -6,15 +6,14 @@ import { hasCookie, setCookie } from 'cookies-next'
 import { Transition } from '@headlessui/react'
 
 import Button from './Button'
-// import { I18N } from '@/i18n'
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 export default function CookieConsent ({ display = false, setDisplay }) {
   const [showConsent, setShowConsent] = useState(display)
   const [showConfiguration, setShowConfiguration] = useState(false)
   const [selected, setSelected] = useState(false)
-  const { I18N } = useLanguage()
-  const { title, texts, settings } = I18N.legal.cookies.banner
+  const { t } = useTranslation()
+  const { title, texts, settings } = t('legal.cookies.banner', { returnObjects: true })
 
   const acceptCookies = (value) => {
     setCookie('cookieConsent', 'true', { maxAge: 60 * 60 * 24 * 365 })
@@ -38,7 +37,7 @@ export default function CookieConsent ({ display = false, setDisplay }) {
 
   const Information = () => {
     return (
-      <>
+      <div>
         {texts &&
           texts.map((t) => (
             <p
@@ -50,17 +49,17 @@ export default function CookieConsent ({ display = false, setDisplay }) {
 
         <div className='flex align-middle justify-end mt-5'>
           <Button
-            text={I18N.misc.cookie.config}
+            text={t('misc.cookie.config')}
             className='mr-2'
             black
             handleClick={() => setShowConfiguration(true)}
           />
           <Button
-            text={I18N.misc.cookie.accept}
+            text={t('misc.cookie.accept')}
             handleClick={() => acceptCookies('all')}
           />
         </div>
-      </>
+      </div>
     )
   }
 
@@ -99,13 +98,13 @@ export default function CookieConsent ({ display = false, setDisplay }) {
         </div>
         <div className='flex align-middle justify-end mt-5'>
           <Button
-            text={I18N.misc.cookie.revoke}
+            text={t('misc.cookie.revoke')}
             className='mr-2'
             black
             handleClick={rejectCookies}
           />
           <Button
-            text={I18N.misc.cookie.select}
+            text={t('misc.cookie.select')}
             handleClick={() => acceptCookies('some')}
           />
         </div>
@@ -128,7 +127,7 @@ export default function CookieConsent ({ display = false, setDisplay }) {
       leaveTo="opacity-0"
     >
       <div
-        className={`fixed z-50 bottom-0 p-5 mx-auto inset-x-0 h-full md:h-fit w-full bg-white border border-opacity-50 border-black shadow-xl text-black ${showConsent ? '' : 'hidden'} overflow-y-auto`}
+        className={`paddingBody py-8  fixed z-50 bottom-0 p-5 mx-auto inset-x-0 h-full md:h-fit w-full bg-white border border-opacity-50 border-black shadow-xl text-black ${showConsent ? '' : 'hidden'} overflow-y-auto`}
       >
         <h1 className='font-bold text-lg mb-4'>{title}</h1>
         <div>
