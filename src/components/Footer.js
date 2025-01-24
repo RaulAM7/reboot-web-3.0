@@ -4,28 +4,16 @@ import { v4 as id } from 'uuid'
 
 import Image from 'next/image'
 import Link from 'next/link'
-// import { I18N } from '@/i18n'
-import { useState } from 'react'
 import { usePathname } from 'next/navigation'
-import CookieConsent from '@/components/CookieConsent'
-import Button from './Button'
 import { checkPage, checkLogo } from '@/utils/'
 import { useTranslation } from 'react-i18next'
 
 export default function Footer () {
   const { t } = useTranslation('index')
   const logosCss = 'h-[50px]'
-  const [displayConsent, setDisplayConsent] = useState(false)
   const current = usePathname()
 
   const page = checkPage(current)
-
-  // const navigation = I18N.navigation[page] || []
-  // const common = I18N.navigation.common
-
-  const handleClick = () => {
-    setDisplayConsent(true)
-  }
 
   return (
     <footer className='bg-[#000] text-white'>
@@ -76,7 +64,7 @@ export default function Footer () {
               </a>
             </div>
 
-            <div className='w-12'>
+            {/* <div className='w-12'>
               <a href={t('footer.social.tiktok.url')} target='_blank'>
                 <Image
                   src='/social_tiktok.svg'
@@ -85,40 +73,13 @@ export default function Footer () {
                   width='200'
                 />
               </a>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>
-      {/* NAVBAR, SOCIAL ICONS */}
-      <div className='wrapper flex flex-col md:flex-row content-stretch justify-between md:items-center min-md:h-24 max-md:px-4'>
-        {/* NAVBAR */}
-        {/*
-        <div className='uppercase grow flex flex-col md:flex-row gap-y-2 max-md:my-4'>
-          {navigation.map((item) => (
-            <a
-              key={id()}
-              href={item.href}
-              className='text-white rounded-md pr-5 py-2 text-sm font-medium text-left hover:font-bold hover:text-primary'
-              aria-current={item.current ? 'page' : undefined}
-            >
-              {item.name}
-            </a>
-          ))}
-          {common.map((item) => (
-            <a
-              key={id()}
-              href={item.href}
-              className='text-white rounded-md pr-5 py-2 text-sm font-medium text-left hover:font-bold hover:text-primary'
-              aria-current={item.current ? 'page' : undefined}
-            >
-              {item.name}
-            </a>
-          ))}
-        </div> */}
-      </div>
 
       {/* SiteMap, FAQ, COPYRIGHT */}
-      <div className='wrapper flex flex-col  md:flex-row content-stretch justify-between  items-stretch'>
+      <div className='paddingBody flex flex-col text-xl md:flex-row content-stretch justify-between  items-stretch'>
         {/* SITEMAP */}
         <div className='grow border-r-[0.5px] border-b-white'>
           <div className='pt-8 max-md:ml-4'>
@@ -139,8 +100,8 @@ export default function Footer () {
         </div>
 
         {/* FAQ */}
-        <div className='grow border-r-[0.5px] border-b-white'>
-          <div className='pt-8 md:px-10 max-md:ml-4'>
+        <div className='paddingBody grow border-r-[0.5px] border-b-white'>
+          <div className='pt-8 '>
             <div className='font-bold text-lg '>{t('footer.faq.title')}</div>
             <Link
               href={'/faq'}
@@ -161,7 +122,7 @@ export default function Footer () {
 
         {/* COPYRIGHT */}
         <div className='grow'>
-          <div className='pt-8 md:px-10 max-md:ml-4'>
+          <div className='paddingBody py-8 '>
             <Link
               href={'/legal/cookies'}
               key={id()}
@@ -190,19 +151,15 @@ export default function Footer () {
         </div>
       </div>
 
-      <div className='flex justify-center mb-8'>
-        <Button handleClick={handleClick} text={t('misc.cookie.manage')} />
-      </div>
-
       {/* COLLABORATORS */}
-      <div className='bg-white'>
+      <div className='bg-white flex flex-col items-center'>
         <div className='pt-6 pb-3 text-center text-black font-bold'>
           {t('footer.supportedBy')}
         </div>
-        <div className='wrapper md:w-4/5 py-6 flex items-center justify-around flex-wrap gap-6 md:gap-x-10'>
+        <div className='paddingBody py-6 flex flex-wrap items-center justify-around gap-5 md:gap-7 md:gap-y-10'>
           <a href='https://www.archipelagonext.com/' target='_blank'>
             <img
-              src='/logo_archipelago.webp'
+              src='/logo_archipielago.png'
               alt='Archipelago Next'
               className={logosCss}
             />
@@ -221,7 +178,7 @@ export default function Footer () {
             target='_blank'
           >
             <img
-              src='/logo_cluster.webp'
+              src='/logo_cluster.png'
               alt='Cluster Canarias Excelencia Tecnológica'
               className={logosCss}
             />
@@ -229,7 +186,7 @@ export default function Footer () {
 
           <a href='http://www.eun.org/' target='_blank'>
             <img
-              src='/logo_european_schoolnet.png'
+              src='/logo_europeanSchool.png'
               alt='European SchoolNet'
               className={logosCss}
             />
@@ -243,19 +200,12 @@ export default function Footer () {
             />
           </a>
 
-          <a href='https://www.sepe.es/HomeSepe' target='_blank'>
-            <img src='/logo_sepe.png' alt='SEPE' className={logosCss} />
+          <a href='https://proexca.es/en/' target='_blank'>
+            <img src='/logo_proexca.png' alt='Proexca' className='h-[50px]' />
           </a>
 
-          <a
-            href='https://www.gobiernodecanarias.org/empleo/sce/principal/index.html'
-            target='_blank'
-          >
-            <img
-              src='/logo_sce.jpeg'
-              alt='Gobierno de Canarias'
-              className={logosCss}
-            />
+          <a href='https://www.spegc.org/en/' target='_blank'>
+            <img src='/logo_spegc.png' alt='SPEGC' className={logosCss} />
           </a>
 
           <a href='https://cabildo.grancanaria.com/' target='_blank'>
@@ -266,8 +216,23 @@ export default function Footer () {
             />
           </a>
 
-          <a href='https://www.spegc.org/en/' target='_blank'>
-            <img src='/logo_spegc.png' alt='SPEGC' className={logosCss} />
+          <a href='https://gobiernodecanarias.org/principal/' target='_blank'>
+            <img
+              src='/logo_gobierno_de_canarias.png'
+              alt='Gobierno de Canarias'
+              className={logosCss}
+            />
+          </a>
+
+          <a
+            href='https://www.gobiernodecanarias.org/empleo/sce/principal/index.html'
+            target='_blank'
+          >
+            <img
+              src='/logo_sce.png'
+              alt='Gobierno de Canarias'
+              className={logosCss}
+            />
           </a>
 
           <a href='https://www.gobiernodecanarias.org/eica/' target='_blank'>
@@ -278,12 +243,8 @@ export default function Footer () {
             />
           </a>
 
-          <a href='https://european-union.europa.eu/index_en' target='_blank'>
-            <img
-              src='/logo_union_europea.png'
-              alt='Union Europea'
-              className={logosCss}
-            />
+          <a href='https://www.sepe.es/HomeSepe' target='_blank'>
+            <img src='/logo_sepe.png' alt='SEPE' className={logosCss} />
           </a>
 
           <a
@@ -293,6 +254,14 @@ export default function Footer () {
             <img
               src='/logo_gobierno_de_españa.png'
               alt='Gobierno de España'
+              className={logosCss}
+            />
+          </a>
+
+          <a href='https://european-union.europa.eu/index_en' target='_blank'>
+            <img
+              src='/logo_union_europea.png'
+              alt='Union Europea'
               className={logosCss}
             />
           </a>
@@ -307,26 +276,8 @@ export default function Footer () {
               className='h-[40px]'
             />
           </a>
-
-          <a href='https://proexca.es/en/' target='_blank'>
-            <img src='/logo_proexca.png' alt='Proexca' className='h-[50px]' />
-          </a>
-
-          <a href='https://gobiernodecanarias.org/principal/' target='_blank'>
-            <img
-              src='/logo_gobierno_de_canarias.png'
-              alt='Gobierno de Canarias'
-              className={logosCss}
-            />
-          </a>
         </div>
       </div>
-      {displayConsent && (
-        <CookieConsent
-          display={displayConsent}
-          setDisplay={setDisplayConsent}
-        />
-      )}
     </footer>
   )
 }
