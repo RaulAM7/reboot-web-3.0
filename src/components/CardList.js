@@ -3,7 +3,7 @@
 import { useRef, useState } from 'react'
 import { v4 as id } from 'uuid'
 
-export default function CardList ({ cards }) {
+export default function CardList ({ cards, primaryColor = false }) {
   const containerRef = useRef(null)
   const [isMouseDown, setIsMouseDown] = useState(false)
   const [startX, setStartX] = useState(0)
@@ -43,10 +43,16 @@ export default function CardList ({ cards }) {
         onMouseLeave={handleMouseLeave}
         onMouseUp={handleMouseUp}
         onMouseMove={handleMouseMove}
-        className='md:hidden max-md:flex flex-row items-stretch overflow-x-auto gap-3 hideScrollBars pl-6'>
-        { cards.map((card, idx) => (
-          <div key={id()} className='bg-black text-white p-6 md:p-9 mb-6 min-w-[250px] noselect cursor-grab'>
-            <span className='block text-secondary font-extrabold text-4xl mb-3'>{idx + 1}</span>
+        className='md:hidden max-md:flex flex-row items-stretch overflow-x-auto gap-3 hideScrollBars pl-6'
+      >
+        {cards?.map((card, idx) => (
+          <div
+            key={id()}
+            className='bg-black text-white p-6 md:p-9 mb-6 min-w-[250px] noselect cursor-grab'
+          >
+            <span className='block text-secondary font-extrabold text-4xl mb-3'>
+              {idx + 1}
+            </span>
             <span className='font-semibold text-2xl'>{card.title}</span>
           </div>
         ))}
@@ -54,10 +60,26 @@ export default function CardList ({ cards }) {
 
       {/* View for MD and LG  */}
       <div className='hidden max-lg:mx-6  md:grid grid-cols-3 gap-x-4 gap-y-4 mb-12 '>
-        { cards.map((card, idx) => (
-          <div key={id()} className='bg-black text-white p-8 rounded-md'>
-            <span className='block text-secondary font-black text-6xl mb-3'>{idx + 1}</span>
+        {cards?.map((card, idx) => (
+          <div
+            key={id()}
+            className={`bg-black p-8 rounded-md ${
+              primaryColor ? 'bg-primary' : 'bg-black text-white'
+            }`}
+          >
+            <span
+              className={`block text-secondary font-black text-6xl mb-3 ${
+                primaryColor ? 'text-white ' : 'text-secondary'
+              }`}
+            >
+              {idx + 1}
+            </span>
             <span className='font-semibold text-3xl'>{card.title}</span>
+            {
+              primaryColor && (
+                <p className='mt-2 text-xl leading-[1.1]'>{card.text}</p>
+              )
+            }
           </div>
         ))}
       </div>

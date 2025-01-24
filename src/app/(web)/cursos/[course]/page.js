@@ -10,6 +10,7 @@ import CourseFAQ from '@/sections/course_faq'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { CourseContent } from '@/sections/course_content'
+import { CourseAdmission } from '@/sections/course_admission'
 
 export default function Curso ({ params }) {
   const { t } = useTranslation('index')
@@ -37,6 +38,7 @@ export default function Curso ({ params }) {
       <CourseUpcoming title={curso.upcoming.title} course={course} />
       {course.gratis && <CourseLogos logos={course.logos} />}
       <CourseContent course={course} />
+      <CourseAdmission course={course} />
       <CourseFAQ title={curso.faq.title} course={course.url} />
       {downloadSyllabusVisible && (
         <DownloadSyllabus

@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import { v4 as id } from 'uuid'
 
-export default function CourseInfoContenidos ({ items }) {
+export default function CourseInfoContenidos ({ items = {} }) {
   const tabs = Object.keys(items)
   const [currentTab, setCurrentTab] = useState(0)
   const defaultStyles = 'noselect text-2xl p-3 capitalize hover:bg-secondary cursor-pointer'
@@ -46,8 +46,8 @@ export default function CourseInfoContenidos ({ items }) {
 
       {/* CONTENT */}
       <div className='col-span-9 '>
-        <p className='text-xl sm:text-2xl font-light'>{contenidos.text}</p>
-        {contenidos.bloques.map((bloque, idx) => (
+        <p className='text-xl sm:text-2xl font-light'>{contenidos?.text}</p>
+        {contenidos?.bloques.map((bloque, idx) => (
           <div className='mt-4 sm:mt-8' key={id()}>
             <div className='text-secondary text-xl md:text-3xl font-bold'>
               Block 0{idx + 1}

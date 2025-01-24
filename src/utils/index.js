@@ -56,3 +56,16 @@ export const checkLogo = (page) => {
       return '/landing_images/academy_title.svg'
   }
 }
+
+export const findKeyIndex = (array, key) => {
+  const equivalences = {
+    detalles: ['detalles', 'details'],
+    contenidos: ['contenidos', 'contents'],
+    admision: ['admission', 'admision'],
+    salidas: ['salidas', 'careers'],
+    requisitos: ['requisitos', 'requirements']
+  }
+
+  const validKeys = equivalences[key]
+  return array.findIndex((key) => validKeys.includes(key))
+}
