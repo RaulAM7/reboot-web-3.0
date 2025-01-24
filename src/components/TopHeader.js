@@ -67,13 +67,11 @@ export default function TopHeader ({
         <div className=' flex flex-col justify-between items-center h-full px-8 lg:px-16 lg:gap-10 lg:flex-row pt-0-8'>
           {/* TEXT LEFT */}
           <div className='w-[90%] sm:w-96 md:w-[65%] text-white'>
-            <h1 className='text-6xl md:text-8xl font-extrabold leading-[65px]'>
-              <span className='text-primary block '>{titleBlue}</span>
+            <h1 className='text-6xl md:text-8xl font-extrabold'>
+              <span className='text-primary block'>{titleBlue}</span>
               <p
                 className={`${
-                  small
-                    ? 'text-2xl md:text-4xl'
-                    : 'text-6xl lg:text-[96px] leading-[0.9]'
+                  small ? 'text-2xl md:text-4xl' : 'text-6xl lg:text-8xl'
                 } leading-tight`}
               >
                 {titleWhite}
@@ -81,18 +79,20 @@ export default function TopHeader ({
             </h1>
 
             <h2
-              className='text-base md:text-[1.75rem] leading-snug mt-6 tracking-wide'
+              className='text-base md:text-[1.75rem] leading-8 mt-6 tracking-wide'
               dangerouslySetInnerHTML={{ __html: desc }}
             ></h2>
 
             {courseMode && (
-              <div
-                className={`
+              <div className='lg:pb-10'>
+                <div
+                  className={`
                 flex items-center w-fit
                 font-black mt-6 bg-black text-secondary
-                text-2xl lg:text-5xl`}
-              >
-                {courseMode}
+                text-2xl lg:text-5xl `}
+                >
+                  {courseMode}
+                </div>
               </div>
             )}
 

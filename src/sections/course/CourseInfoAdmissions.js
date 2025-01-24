@@ -2,7 +2,7 @@ import CardList from '@/components/CardList'
 
 export default function CourseInfoAdmissions ({ items }) {
   return (
-    <div className="wrapper mt-12">
+    <div className="paddingBody">
       <CardList cards={items?.items} />
     </div>
   )

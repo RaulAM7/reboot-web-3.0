@@ -2,65 +2,68 @@
 import { useState } from 'react'
 import { v4 as id } from 'uuid'
 
-export default function CourseInfoDetails ({ items }) {
+export default function CourseInfoContenidos ({ items }) {
   const tabs = Object.keys(items)
   const [currentTab, setCurrentTab] = useState(0)
-  const defaultStyles = 'noselect text-2xl p-3 capitalize hover:bg-primary'
+  const defaultStyles = 'noselect text-2xl p-3 capitalize hover:bg-secondary cursor-pointer'
   const contenidos = items[tabs[currentTab]]
 
   return (
-    <div className='bg-white sm:grid sm:grid-cols-12 py-6'>
+    <div className='paddingBody py-20 bg-white sm:grid sm:grid-cols-12'>
       {/* TABS */}
-      <div className='sm:hidden mb-6'>
+      <div className='sm:hidden '>
         <select
           onChange={(e) => setCurrentTab(e.target.selectedIndex)}
-          className='bg-primary w-full text-xl font-semibold'
+          className='bg-secondary w-full text-xl font-semibold'
           value={currentTab}
         >
-          {tabs.map((tab, idx) =>
-            <option
-              key={id()}
-              value={idx}
-            >
-              { tab.charAt(0).toUpperCase() + tab.slice(1).toLowerCase() }
+          {tabs.map((tab, idx) => (
+            <option key={id()} value={idx}>
+              {tab.charAt(0).toUpperCase() + tab.slice(1).toLowerCase()}
             </option>
-          )}
+          ))}
         </select>
       </div>
 
-      <div className='hidden sm:flex sm:flex-col gap-3 col-span-3 text-right text-2xl'>
-        {tabs.map((tab, idx) =>
+      <div className='hidden sm:flex sm:flex-col gap-6 col-span-3 text-left text-2xl'>
+        {tabs.map((tab, idx) => (
           <div
             key={id()}
             onClick={() => setCurrentTab(idx)}
             className={`
               ${defaultStyles}
-              ${idx === currentTab
-              ? 'bg-primary font-bold'
-              : 'bg-gray-200 font-thin'}`
-            }
+              text-black text-4xl
+              ${
+                idx === currentTab
+                  ? 'bg-secondary font-bold text-white w-fit'
+                  : 'bg-gray-200 font-thin w-fit'
+              }`}
           >
             {tab}
-            <span className='font-thin opacity-20 ml-3'> /{idx + 1}</span>
           </div>
-        )}
+        ))}
       </div>
 
       {/* CONTENT */}
-      <div className='col-span-8 sm:px-9'>
+      <div className='col-span-9 '>
         <p className='text-xl sm:text-2xl font-light'>{contenidos.text}</p>
-        {contenidos.bloques.map((bloque, idx) =>
+        {contenidos.bloques.map((bloque, idx) => (
           <div className='mt-4 sm:mt-8' key={id()}>
-            <div className='text-primary text-xl md:text-2xl font-medium'>Block 0{ idx + 1 }</div>
-            <div className='text-black text-xl md:text-3xl font-semibold'>{bloque.title}</div>
-            {bloque.content.map(parrafo =>
+            <div className='text-secondary text-xl md:text-3xl font-bold'>
+              Block 0{idx + 1}
+            </div>
+            <div className='text-black text-xl md:text-3xl font-bold'>
+              {bloque.title}
+            </div>
+            {bloque.content.map((parrafo) => (
               <div
                 dangerouslySetInnerHTML={{ __html: parrafo }}
                 key={id()}
-                className='font-light text-base md:text-xl mt-3' />
-            )}
+                className=' text-base md:text-2xl mt-3'
+              />
+            ))}
           </div>
-        )}
+        ))}
       </div>
     </div>
   )

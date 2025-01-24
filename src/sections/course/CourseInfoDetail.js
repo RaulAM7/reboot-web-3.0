@@ -3,16 +3,18 @@ import Icon from '@/components/Icon.js'
 
 export default function CourseInfoDetails ({ items }) {
   return (
-    <div className='bg-white grid md:grid-cols-2 py-3 md:py-6'>
-      { items?.map(item => (
+    <div className='paddingBody bg-white grid md:grid-cols-2 gap-12 py-3 md:py-20'>
+      {items?.map((item) => (
         <div
           key={id()}
-          className='border-b last:border-0 flex items-center py-2 md:py-4 courseInfoDetail'
+          className='flex items-center gap-4 courseInfoDetail'
         >
           <Icon icon={item.icon} className='text-primary w-9 h-9' />
-          <p className='text-md lg:text-xl font-thin tracking-wider pl-3'>{item.text}</p>
+          <p className='text-md lg:text-4xl font-thin tracking-wider pl-3'>
+            {item.text}
+          </p>
         </div>
-      )) }
+      ))}
     </div>
   )
 }

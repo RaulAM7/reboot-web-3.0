@@ -12,38 +12,50 @@ export default function CourseUpcoming ({ title, course }) {
     <>
       <Heading text={title} />
 
-      { course &&
+      {course && (
         <div className='my-0 bg-white'>
-          {course.editions.length > 0 && course.editions.map(e => (
-            <div key={id()} className='border-b py-6
-              bg-black text-white border-b-black'>
-              <div className='wrapper'>
-                <div className='flex justify-between'>
-                  <h3 className='text-4xl md:text-6xl font-extrabold'>{ e.title }</h3>
-                  <Link href={{
-                    pathname: '/applyForm',
-                    query: {
-                      bootcamp: course.title,
-                      edition: e.title
-                    }
-                  }}>
-                    <Button text={t('misc.buttons.applyMinus')} secondary></Button>
-                  </Link>
-                </div>
-                <div className='flex justify-between mt-2'>
-                  <p className='text-xl md:text-3xl'>
-                    <span className='font-semibold'>{t('misc.dates')}: </span>
-                    { e.start !== e.end ? `${e.start} - ${e.end}` : `${e.start}`}
-                  </p>
-                  <p className='text-secondary text-xl md:text-3xl font-semibold'>
-                    {`${course?.mode}`}
-                  </p>
+          {course.editions.length > 0 &&
+            course.editions.map((e) => (
+              <div
+                key={id()}
+                className='py-12 paddingBody bg-creme border-b border-b-black'
+              >
+                <div className=''>
+                  <div className='flex justify-between'>
+                    <h3 className='text-4xl md:text-6xl font-extrabold '>
+                      {e.title}
+                    </h3>
+                    <Link
+                      href={{
+                        pathname: '/applyForm',
+                        query: {
+                          bootcamp: course.title,
+                          edition: e.title
+                        }
+                      }}
+                    >
+                      <Button
+                        text={t('misc.buttons.applyMinus')}
+                        secondary
+                      ></Button>
+                    </Link>
+                  </div>
+                  <div className='flex justify-between mt-8'>
+                    <p className='text-xl md:text-3xl'>
+                      <span className='font-semibold'>{t('misc.dates')}: </span>
+                      {e.start !== e.end
+                        ? `${e.start} - ${e.end}`
+                        : `${e.start}`}
+                    </p>
+                    <p className='text-secondary text-xl md:text-3xl font-semibold'>
+                      {`${course?.mode}`}
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
+            ))}
         </div>
-      }
+      )}
     </>
   )
 }

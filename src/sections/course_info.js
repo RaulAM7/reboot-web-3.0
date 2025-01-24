@@ -1,6 +1,5 @@
 import { createContext, useState } from 'react'
 
-import TabNav from '@/components/TabNav'
 import SectionInfo from '@/components/SectionInfo'
 import { v4 as id } from 'uuid'
 import Heading from '@/components/Heading'
@@ -15,7 +14,7 @@ export default function CourseInfo ({ course }) {
       {/* Tablet & Desktop */}
       <div className='hidden md:block'>
         <CourseContext.Provider value={{ currentTab, setCurrentTab }}>
-          <div className='w-full wrapper bg-white'>
+         {/*  <div className='w-full wrapper bg-white'>
             <div className='lg:mx-auto mb-6 bg-white'>
               <TabNav tabs={tabs} />
 
@@ -23,7 +22,9 @@ export default function CourseInfo ({ course }) {
                 <SectionInfo name={tabs[currentTab]} info={course.info[tabs[currentTab]]} />
               </div>
             </div>
-          </div>
+          </div> */}
+          <Heading text={tabs[0]} />
+          <SectionInfo name={tabs[0]} info={course.info[tabs[0]]} />
         </CourseContext.Provider>
       </div>
 

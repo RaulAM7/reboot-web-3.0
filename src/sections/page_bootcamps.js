@@ -28,7 +28,7 @@ export default function PageBootcamps () {
               >
                 <div className=''>
                   <div className='flex justify-between '>
-                    <h3 className='text-4xl md:text-6xl font-extrabold pl-6'>
+                    <h3 className='text-4xl md:text-6xl font-extrabold '>
                       {bootcamp.title}
                     </h3>
                     <Link
@@ -45,7 +45,7 @@ export default function PageBootcamps () {
                       ></Button>
                     </Link>
                   </div>
-                  <div className='flex justify-between mt-8 pl-6'>
+                  <div className='flex justify-between mt-8 '>
                     <p>
                       <span className='text-xl md:text-3xl font-semibold'>
                         {t('home.bootcamps.ediciones')}:{' '}

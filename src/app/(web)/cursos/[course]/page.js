@@ -9,10 +9,13 @@ import DownloadSyllabus from '@/sections/download_syllabus'
 import CourseFAQ from '@/sections/course_faq'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { CourseContent } from '@/sections/course_content'
 
 export default function Curso ({ params }) {
   const { t } = useTranslation('index')
-  const [course] = t('bootcamps', { returnObjects: true })?.filter((c) => c.url === params.course)
+  const [course] = t('bootcamps', { returnObjects: true })?.filter(
+    (c) => c.url === params.course
+  )
   const curso = t('curso', { returnObjects: true })
   const [downloadSyllabusVisible, setVisible] = useState(false)
 
@@ -21,7 +24,7 @@ export default function Curso ({ params }) {
       {course && (
         <TopHeader
           {...curso.heading}
-          titleWhite={ course.title }
+          titleWhite={course.title}
           courseMode={course.mode}
           desc={course.des}
           imgSrcArr={course.imgSrcArr}
@@ -32,16 +35,16 @@ export default function Curso ({ params }) {
       )}
       <CourseInfo course={course} />
       <CourseUpcoming title={curso.upcoming.title} course={course} />
-      { course.gratis && <CourseLogos logos={course.logos} /> }
+      {course.gratis && <CourseLogos logos={course.logos} />}
+      <CourseContent course={course} />
       <CourseFAQ title={curso.faq.title} course={course.url} />
-
-      {downloadSyllabusVisible &&
+      {downloadSyllabusVisible && (
         <DownloadSyllabus
           courseName={course.title}
           courseEditions={course.editions}
           setVisible={setVisible}
         />
-      }
+      )}
     </>
   )
 }

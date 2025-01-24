@@ -46,7 +46,7 @@ export default function Accordion ({ items }) {
                         as='dd'
                         className={` paddingBody border-l-4 ${
                           open
-                            ? 'border-primary bg-whiteCreme '
+                            ? 'border-primary bg-whiteCreme py-14 '
                             : 'border-transparent'
                         }`}
                       >
@@ -54,7 +54,7 @@ export default function Accordion ({ items }) {
                           i.text.map((t) => (
                             <p
                               key={id()}
-                              className='py-14 text-base lg:text-xl  text-black'
+                              className='text-base mb-4 last:mb-0 lg:text-xl  text-black'
                             >
                               {t}
                             </p>
@@ -63,7 +63,7 @@ export default function Accordion ({ items }) {
                           i.linkText.map((d) => (
                             <p
                               key={id()}
-                              className='my-4 px-7 text-base lg:text-xl text-black'
+                              className='my-4 px-7  text-base lg:text-xl text-black'
                               dangerouslySetInnerHTML={{ __html: d }}
                             ></p>
                           ))}

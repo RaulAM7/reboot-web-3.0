@@ -12,7 +12,7 @@ export default function CourseFAQ ({ title, course }) {
     <>
       <Heading text={title} />
 
-      <div className='wrapper mx-auto'>
+      <div className='b-creme'>
         <Accordion items={faqs && faqs.filter(f => f.includedIn.includes(course))} />
         {/* <Button className='w-full' text='Ver todas' /> */}
       </div>
