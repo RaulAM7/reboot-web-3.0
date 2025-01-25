@@ -3,24 +3,29 @@ import { v4 as id } from 'uuid'
 import Button from '@/components/Button'
 import Heading from '@/components/Heading'
 
-export default function KitDigitalSubHeader (
-  { title, text, imgSrc, titleBlue, titleWhite, textButton, url }
-) {
+export default function KitDigitalSubHeader ({
+  title,
+  text,
+  imgSrc,
+  titleBlue,
+  titleWhite,
+  textButton,
+  url
+}) {
   console.log(imgSrc)
   return (
     <>
       <div className="bg-white w-full">
         <Heading text={title} />
 
-        <div className="wrapper flex flex-col lg:flex-row lg:h-[900px]">
+        <div className="pl-[60px] flex flex-col lg:flex-row ">
           {/* TEXT LEFT */}
           <div
-            className="py-6 pl-0 pr-4 z-50
-          md:max-lg:mt-10
-          lg:py-6 lg:flex-1 overflow-y-auto"
+            className="py-20 pr-4 z-50
+          lg:flex-1 overflow-y-auto"
           >
-            <div className="max-w-2xl lg:mx-0 max-h-[1000px]">
-              <h1 className="text-6xl md:text-7xl text-primary font-extrabold tracking-tight text-gray-900 mt-6">
+            <div className="max-w-2xl lg:mx-0">
+              <h1 className="text-6xl md:text-7xl text-primary font-extrabold tracking-tight">
                 {titleBlue} <span className="text-black">{titleWhite}</span>
               </h1>
               <div className="mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify mr-6">

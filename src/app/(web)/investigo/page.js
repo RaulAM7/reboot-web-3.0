@@ -15,7 +15,7 @@ export default function Investigo () {
     <>
       <TopHeader {...info.heading} />
       <div className="bg-white">
-        <div className="wrapper md:w-4/5 py-6 flex items-center justify-around flex-wrap gap-6 md:gap-x-10">
+        <div className="paddingBody py-6 flex flex-wrap md:flex-row items-center justify-around">
           <a
             href="https://next-generation-eu.europa.eu/index_es"
             target="_blank"
@@ -41,7 +41,7 @@ export default function Investigo () {
             target="_blank"
           >
             <img
-              src="/logo_sce.jpeg"
+              src="/logo_sce.png"
               alt="Gobierno de Canarias"
               className={logosCss}
             />
