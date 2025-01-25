@@ -6,7 +6,8 @@ const talent = {
       "Do you have a project you want to carry out but can't find technological talent? ",
       'Reboot Talent provides you with the team you need. You manage the project, we provide the rest.'
     ],
-    imgSrc: '/reboot8.jpg'
+    imgSrc: '/reboot8.jpg',
+    background: '/landing_images/headerHome.png'
   },
   subheader: {
     title:
@@ -19,7 +20,28 @@ const talent = {
       text: 'Tell us your needs',
       url: ''
     },
-    imgSrc: 'elder/nisa.jpg',
+    categories: [
+      {
+        name: 'Full-Stack Web Development',
+        imgSrc: '/talent_fs.jpeg'
+      },
+      {
+        name: 'UX/UI Design',
+        imgSrc: '/talent_ux.jpeg'
+      },
+      {
+        name: 'Artificial Intelligence and Data Science',
+        imgSrc: '/talent_ai.jpeg'
+      },
+      {
+        name: 'Ecommerce',
+        imgSrc: '/talent_ecommerce.jpeg'
+      },
+      {
+        name: 'Mobile Application Development',
+        imgSrc: '/talent_mobile.jpeg'
+      }
+    ],
     form: {
       title: 'Contact Us',
       services: [

@@ -11,12 +11,8 @@ export default function TalentAdvantages () {
   return (
     <>
       <Heading text={t('misc.advantage')} className='my-12' />
-      <div className='wrapper'>
-        <h1
-          className='text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6'
-          dangerouslySetInnerHTML={{ __html: t('talent.advantages.title') }}
-        ></h1>
-        <h2 className='text-3xl text-center font-extrabold my-12'></h2>
+      <div className='paddingBody'>
+        <h2 className='text-3xl text-center font-extrabold my-20'></h2>
         <AdvantageList cards={t('talent.advantages.list', { returnObjects: true })} />
         <div className='mb-10 flex justify-center'>
           <HiringButton text={t('misc.moreinfo')} />

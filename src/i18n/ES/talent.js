@@ -1,23 +1,46 @@
 const talent = {
   heading: {
     titleBlue: 'Talent',
-    titleWhite: 'Refuerza tu empresa con el mayor talento tecnológico',
+    titleWhite: 'Refuerza tu empresa con el mejor talento tecnológico',
     desc: [
-      'Si tienes un proyecto pero no tienes equipo, te proporcionamos los recursos humanos y técnicos que necesitas.'
+      'Reboot Talent pone a tu disposición los recursos técnicos necesarios para desarrolladar los proyectos de tu empresa con nuestro equipo de profesionales especialidad en Full-Stack & App Mobile, e-commerce, Data Science, UX/UI, Marketing, que se convierten en tu mejor recurso.'
     ],
-    imgSrc: '/reboot8.jpg'
+    imgSrc: '/reboot8.jpg',
+    background: '/landing_images/headerHome.png'
   },
   subheader: {
-    title: 'Te conectamos a <span style="color:#36E0D6;">personas cualificadas</span> con garantía',
+    title:
+      'Te conectamos a <span style="color:#36E0D6;">personas cualificadas</span> con garantía',
     text: [
       'Reboot Talent pone a tu disposición los recursos técnicos necesarios para desarrolladar los proyectos de tu empresa con nuestro equipo de profesionales especialidad en Full-Stack & App Mobile, e-commerce, Data Science, UX/UI, Marketing, que se convierten en tu mejor recurso.',
       '<strong>Cada programador contratado a través de Reboot Talent tiene el apoyo de un equipo experimentado que le brinda soporte</strong> y a su vez garantiza a tu empresa la mejor experiencia. <strong>Si la elección no fuera exitosa tenemos soluciones alternativas</strong>: probar con otro perfil o elegir nuestro servicio de consultoría.'
     ],
     button: {
-      text: 'Cuéntanos tus necesidades',
+      text: 'Más información',
       url: ''
     },
-    imgSrc: 'elder/nisa.jpg',
+    categories: [
+      {
+        name: 'Desarrollo Web Full-Stack',
+        imgSrc: '/talent_fs.jpeg'
+      },
+      {
+        name: 'Diseño UX/UI',
+        imgSrc: '/talent_ux.jpeg'
+      },
+      {
+        name: 'Inteligencia Artifical y Data Science',
+        imgSrc: '/talent_ai.jpeg'
+      },
+      {
+        name: 'Ecommerce',
+        imgSrc: '/talent_ecommerce.jpeg'
+      },
+      {
+        name: 'Desarrollo de Aplicaciones Móviles',
+        imgSrc: '/talent_mobile.jpeg'
+      }
+    ],
     form: {
       title: 'Contacta con Nosotros',
       services: [
@@ -57,12 +80,14 @@ const talent = {
     ]
   },
   team: {
-    title: 'Nuestra <span style="color:#36E0D6;">experiencia</span>, tus resultados',
+    title:
+      'Nuestra <span style="color:#36E0D6;">experiencia</span>, tus resultados',
     text: [
       '<strong>En Reboot cultivamos talento tecnológico</strong> a través de nuestra escuela Reboot Academy. Los estudiantes se sumergen en una experiencia de aprendizaje intensiva diseñada para prepararlos para los desafíos del mercado laboral. Al finalizar, dominan tecnologías como HTML, CSS, JavaScript, MySQL, PHP, Node, Express, React JS y React Native.',
       'Contratar a recién graduados puede ser una estrategia eficaz para <strong>empresas que buscan talento nuevo y motivado</strong>. Aunque no tengan amplia experiencia laboral, <strong>su actitud y capacidad de aprendizaje rápido son valiosos activos</strong>.'
     ],
-    subTitle: 'Contrata a recién graduados de nuestros <span style="color:#36E0D6;">bootcamps</span>',
+    subTitle:
+      'Contrata a recién graduados de nuestros <span style="color:#36E0D6;">bootcamps</span>',
     list: [
       {
         logo: 'server-stack',
@@ -93,22 +118,28 @@ const talent = {
     title: '¿Cómo <span style="color:#36E0D6;">contratar</span>?',
     list: [
       {
-        title: 'Envía tu solicitud a través de nuestra web o por email a talent@reboot.academy'
+        title:
+          'Envía tu solicitud a través de nuestra web o por email a talent@reboot.academy'
       },
       {
-        title: 'Programaremos una llamada para conocer las necesidades de tu proyecto'
+        title:
+          'Programaremos una llamada para conocer las necesidades de tu proyecto'
       },
       {
-        title: 'Organizaremos un encuentro para que conozcas los perfiles de varios candidatos'
+        title:
+          'Organizaremos un encuentro para que conozcas los perfiles de varios candidatos'
       },
       {
-        title: 'El equipo de Reboot Talent gestionará la administración del contrato'
+        title:
+          'El equipo de Reboot Talent gestionará la administración del contrato'
       },
       {
-        title: 'Periodo de prueba de 2 semanas para asegurar que la persona es la adecuada'
+        title:
+          'Periodo de prueba de 2 semanas para asegurar que la persona es la adecuada'
       },
       {
-        title: 'Si el programador no se ajusta al proyecto, te proporcionamos otro perfil sin cambiar el contrato'
+        title:
+          'Si el programador no se ajusta al proyecto, te proporcionamos otro perfil sin cambiar el contrato'
       }
     ],
     button: 'Tengo interés en contratar'
@@ -135,21 +166,24 @@ const talent = {
         photo: 'testimonials/rafa.png',
         name: 'Steve Jobs',
         position: 'CEO - Apple Inc.',
-        testimony: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
+        testimony:
+          'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
         home: true
       },
       {
         photo: 'testimonials/rafa.png',
         name: 'Sundar Pichai',
         position: 'CEO - Google LLC.',
-        testimony: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
+        testimony:
+          'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
         home: true
       },
       {
         photo: 'testimonials/rafa.png',
         name: 'Bill Gates',
         position: 'CEO - Microsoft Inc.',
-        testimony: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
+        testimony:
+          'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
       }
     ]
   }

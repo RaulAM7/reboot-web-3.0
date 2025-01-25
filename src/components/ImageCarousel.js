@@ -5,7 +5,8 @@ import { ArrowLeftIcon, ArrowRightIcon } from '@heroicons/react/24/outline'
 import Image from 'next/image'
 
 export default function ImageCarousel ({ images }) {
-  const numTestimonials = images.length
+  console.log('images', images)
+  const numTestimonials = images?.length
   const [index, setIndex] = useState(0)
   const [resetInterval, setResetInterval] = useState(false)
   const [loaded, setLoaded] = useState(false)

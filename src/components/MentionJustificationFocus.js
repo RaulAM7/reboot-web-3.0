@@ -1,17 +1,25 @@
 import { useTranslation } from 'react-i18next'
+import Heading from './Heading'
 export default function MentionJustificationFocus () {
   const { t } = useTranslation('')
 
   return (
-    <div className=' bg-primary 2xl:px-32 py-8 mt-12 pb-12'>
-      <div className='wrapper'>
-        <div className='flex flex-col xl:flex-row items-center gap-6 xl:gap-16 text-base md:text-xl font-normal leading-7 text-black text-justify '>
-          <div className='w-full xl:w-3/4 p-2 xl:p-0'>
+    <div className='w-full'>
+      <Heading text={t('focusMention.title')} />
+      <div className=' bg-white paddingBody py-14'>
+        <div className='flex flex-col xl:flex-row items-center gap-6 lg:gap-16 text-base md:text-xl font-normal leading-7 text-black text-justify '>
+          <div className='w-full xl:w-3/4  xl:p-0 text-base md:text-2xl'>
             <h1
-              className='text-6xl md:text-7xl font-extrabold  tracking-tight text-gray-900 mb-4'
-              dangerouslySetInnerHTML={{ __html: t('focusMention.talent.title') }}
+              className='text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mb-6'
+              dangerouslySetInnerHTML={{
+                __html: t('focusMention.talent.title')
+              }}
             ></h1>
-            <p className='text-base md:text-xl font-normal leading-7 text-black '>
+            <div className="flex flex-col gap-4">
+            <p className=' font-normal leading-8 text-black '>
+              <span className='font-bold'>
+                {t('focusMention.talent.subtitle')}
+              </span>
               {t('focusMention.talent.text')}
             </p>
             <div className='flex gap-2'>
@@ -38,8 +46,10 @@ export default function MentionJustificationFocus () {
                 </span>
               </p>
             </div>
-            <p className='mt-3'>{t('focusMention.funded.title')}</p>
+            <p className=''>{t('focusMention.funded.title')}</p>
           </div>
+
+            </div>
           <img
             src='/gob-economíaLogo.png'
             alt='Logo Consejería de Economía, Conocimiento y Empleo del Gobierno de Canarias'

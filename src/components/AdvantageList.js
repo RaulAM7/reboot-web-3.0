@@ -43,10 +43,16 @@ export default function AdvantageList ({ cards }) {
         onMouseLeave={handleMouseLeave}
         onMouseUp={handleMouseUp}
         onMouseMove={handleMouseMove}
-        className='md:hidden max-md:flex flex-row items-stretch overflow-x-auto gap-3 hideScrollBars pl-6'>
-        { cards.map((card, idx) => (
-          <div key={id()} className='bg-black text-white p-6 mb-6 min-w-[300px] noselect cursor-grab'>
-            <span className='block text-secondary font-black text-3xl mb-3'>{card.title}</span>
+        className='md:hidden max-md:flex flex-row items-stretch overflow-x-auto gap-3 hideScrollBars pl-6'
+      >
+        {cards.map((card, idx) => (
+          <div
+            key={id()}
+            className='bg-black text-white p-6 mb-6 min-w-[300px] noselect cursor-grab'
+          >
+            <span className='block text-secondary font-black text-3xl mb-3'>
+              {card.title}
+            </span>
             <span className='mt-3 grow text-xl'>{card.text}</span>
           </div>
         ))}
@@ -54,10 +60,17 @@ export default function AdvantageList ({ cards }) {
 
       {/* View for MD and LG  */}
       <div className='hidden max-lg:mx-6 md:grid grid-cols-3 gap-x-4 gap-y-4 mb-12 '>
-        { cards.map((card, idx) => (
-          <div key={id()} className='bg-black text-white p-6 hover:bg-gray-800'>
-            <span className='block text-secondary font-black text-2xl md:text-3xl mb-3'>{card.title}</span>
-            <span className='mt-3 grow text-base md:text-xl'>{card.text}</span>
+        {cards.map((card, idx) => (
+          <div
+            key={id()}
+            className='bg-secondary tracking-tight font-bold px-9 py-16 rounded-[4px]'
+          >
+            <span className='block text-black text-2xl md:text-3xl mb-2 '>
+              {card.title}
+            </span>
+            <span className='mt-3 grow text-white text-2xl md:text-3xl'>
+              {card.text}
+            </span>
           </div>
         ))}
       </div>

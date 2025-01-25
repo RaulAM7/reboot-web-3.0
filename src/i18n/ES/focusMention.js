@@ -1,7 +1,10 @@
 const focusMention = {
+  title: 'Nuestras herramientas',
   talent: {
-    title: 'Herramientas Reboot Talent',
-    text: 'Reboot Talent ha permitido crear una comunidad de personas preparadas para incorporarse al mercado laboral. Esto gracias a las herramientas desarrolladas mediante: '
+    title:
+      'Herramientas <span style="color:#36E0D6;">Reboot Talent</span>',
+    subtitle: 'Reboot Talent ',
+    text: 'ha permitido crear una comunidad de personas preparadas para incorporarse al mercado laboral. Esto gracias a las herramientas desarrolladas mediante: '
   },
   name: {
     title: 'TeamFocus.ai: ',
