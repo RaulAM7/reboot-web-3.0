@@ -38,7 +38,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
 
   return (
     <Disclosure
-      as='nav'
+      as="nav"
       className={`relative top-0 bg-transparent flex items-center min-h-[110px] md:border-b-[0.4px] md:border-b-white/40 ${
         hidden ? 'hidden' : ''
       }`}
@@ -55,9 +55,9 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                 dark ? 'bg-black max-width-full' : ''
               } flex h-16 justify-between`}
             >
-              <div className='flex'>
+              <div className="flex">
                 {/* Mobile menu button */}
-                <div className='-ml-2 mr-2 flex items-center md:hidden'>
+                <div className="-ml-2 mr-2 flex items-center md:hidden">
                   <Disclosure.Button
                     className={`inline-flex items-center justify-center rounded-md p-2 ${
                       white
@@ -65,41 +65,41 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                         : 'text-gray-400 hover:bg-gray-700 hover:text-white'
                     } focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white`}
                   >
-                    <span className='sr-only'>Open main menu</span>
+                    <span className="sr-only">Open main menu</span>
                     {open
                       ? (
                       <XMarkIcon
-                        className='block h-6 w-6 '
-                        aria-hidden='true'
+                        className="block h-6 w-6 "
+                        aria-hidden="true"
                       />
                         )
                       : (
-                      <Bars3Icon className='block h-6 w-6' aria-hidden='true' />
+                      <Bars3Icon className="block h-6 w-6" aria-hidden="true" />
                         )}
                   </Disclosure.Button>
                 </div>
 
                 {/* LOGO REBOOT */}
-                <div className='flex items-center ml-4 md:ml-0'>
-                  <Link href='/'>
+                <div className="flex items-center mx-4 md:mx-0">
+                  <Link href="/">
                     <Image
-                      className='block h-7 md:h-7 lg:w-auto'
+                      className="block h-7  lg:w-auto"
                       src={
                         white
                           ? '/logos/RB_logoBLACK.svg'
                           : checkLogo(current.split('/')[1])
                       }
-                      height='50'
-                      width='200'
+                      height="50"
+                      width="200"
                       priority
-                      alt='Reboot Academy Logo'
+                      alt="Reboot Academy Logo"
                     />
                   </Link>
                 </div>
               </div>
 
-              <div className='flex items-center'>
-                <div className='hidden md:flex items-center md:space-x-4'>
+              <div className="flex items-center">
+                <div className="hidden md:flex items-center gap-4">
                   <NavBarDropdown
                     item={optionsNav && optionsNav[0]}
                     current={current}
@@ -126,7 +126,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                                       ? 'text-black hover:bg-gray-300'
                                       : 'text-gray-400 hover:bg-gray-700 hover:text-white'
                                   }`,
-                              'px-3 py-2 text-xl md:text-2xl font-medium'
+                              'lg:px-3 py-2 text-xl lg:text-2xl font-medium'
                             )}
                             aria-current={
                               item.href === current ? 'page' : undefined
@@ -140,10 +140,10 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                 <ToggleLanguage
                   handleButton={handleClick}
                   checkStyle={checkLang}
-                  extraStyles='hidden md:flex mr-6'
+                  extraStyles="hidden md:flex sm:flex-col lg:flex-row mr-6"
                 />
 
-                <div className='flex flex-col lg:flex-row gap-2'>
+                <div className="hidden sm:flex flex-col lg:flex-row gap-2">
                   {current === '/talent'
                     ? (
                     <HiringButton text={t('misc.buttons.talent')} narrow />
@@ -151,7 +151,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                     : (
                     <>
                       {current !== '/contacto' && (
-                        <Link href='/talent'>
+                        <Link href="/talent">
                           <Button
                             narrow
                             text={t('misc.buttons.hiring')}
@@ -159,7 +159,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                           />
                         </Link>
                       )}
-                      <Link href='/applyForm'>
+                      <Link href="/applyForm">
                         <Button
                           narrow
                           text={t('misc.buttons.register')}
@@ -173,14 +173,14 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
             </div>
           </div>
 
-          <Disclosure.Panel className='absolute w-full top-[110px] z-10 border-b-[0.4px] border-b-[#FFFFFF] md:hidden '>
+          <Disclosure.Panel className="absolute w-full top-[110px] z-10 border-b-[0.4px] border-b-[#FFFFFF] md:hidden bg-black py-8">
             {/* <SelectLanguage /> */}
             <ToggleLanguage
               handleButton={handleClick}
               checkStyle={checkLang}
-              extraStyles='flex mb-6'
+              extraStyles="flex mb-6"
             />
-            <div className='space-y-1 px-2 pb-3 pt-2 bg-black sm:px-3'>
+            <div className="space-y-1 px-2 pb-3 pt-2 bg-black sm:px-3">
               {Array.isArray(optionsNav) &&
                 optionsNav.map((item) => (
                   <Link

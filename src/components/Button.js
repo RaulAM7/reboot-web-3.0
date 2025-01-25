@@ -17,7 +17,7 @@ export default function Button ({ className = '', text, light, outlined, black, 
   return (
     <button
       type='button'
-      className={`flex items-center justify-center ${className} w-auto text-center text-lg md:text-2xl md:leading-3 font-bold shadow-sm rounded-[4px] text-black min-w-[130px]`}
+      className={`flex items-center justify-center ${className} w-auto text-center text-lg lg:text-2xl leading-[0.8] lg:leading-3 font-bold shadow-sm rounded-[4px] text-black min-w-[130px]`}
       disabled={disabled}
       onClick={handleClick}
     >

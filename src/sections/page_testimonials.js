@@ -19,15 +19,17 @@ export default function PageTestimonials () {
     <>
       <Heading text={t('misc.buttons.students')} />
 
-      <div className=''>
+      <div className="paddingBody">
         {/* View for Mobile -- Carousel  */}
-        <div className='md:hidden max-md:block relative'>
+        <div className="md:hidden max-md:block relative">
           <ArrowLeftIcon
-            className='p-2 h-9 w-9 absolute top-4 right-12 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary'
+            className="p-2 h-9 w-9 absolute top-4 right-12 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary"
+            strokeWidth={3}
             onClick={prevItem}
           />
           <ArrowRightIcon
-            className='p-2 h-9 w-9 absolute top-4 right-3 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary'
+            className="p-2 h-9 w-9 absolute top-4 right-3 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary"
+            strokeWidth={3}
             onClick={nextItem}
           />
           <TestimonialCard testimonial={testimonials[index]} />
@@ -39,11 +41,11 @@ export default function PageTestimonials () {
             key={id()}
             className={`hidden md:flex md:min-h-[190px] ${
               idx === testimonials.length - 1 ? '' : 'border-b border-black'
-            } md:py-5 lg:py-6 gap-2.5 md:px-8 xl:paddingBody`}
+            } md:py-5 lg:py-6 gap-2.5 `}
           >
-            <div className='md:basis-2/12 lg:basis-1/12 flex justify-center items-center pl-4 '>
+            <div className="md:basis-2/12 lg:basis-1/12 flex justify-center items-center pl-4 ">
               <div
-                className='mx-auto rounded-full w-20 h-20'
+                className="mx-auto rounded-full w-20 h-20"
                 style={{
                   backgroundImage: `url(${testimonial.photo})`,
                   backgroundSize: 'cover',
@@ -52,17 +54,17 @@ export default function PageTestimonials () {
               />
             </div>
 
-            <div className='md:basis-4/12 lg:basis-3/12 flex flex-col justify-center gap-1'>
-              <h3 className='text-2xl md:text-3xl font-bold'>
+            <div className="md:basis-4/12 lg:basis-3/12 flex flex-col justify-center gap-1">
+              <h3 className="text-2xl lg:text-3xl font-bold">
                 {testimonial.name}
               </h3>
-              <p className='text-2xl md:text-3xl tracking-tighter'>
+              <p className="text-2xl lg:text-3xl tracking-tighter">
                 {testimonial.position}
               </p>
             </div>
 
-            <div className='md:basis-8/12 lg:basis-8/12 text-base leading-1 md:text-lg text-justify flex items-center'>
-              <p className='text-base md:text-xl pr-4'>
+            <div className="md:basis-8/12 lg:basis-8/12 text-base leading-1 md:text-lg text-justify flex items-center">
+              <p className="text-lg lg:text-xl leading-[1.2] ">
                 {testimonial.testimony}
               </p>
             </div>

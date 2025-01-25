@@ -16,21 +16,21 @@ export default function PageRebootVideo () {
   }
 
   return (
-    <div className='w-full flex justify-center items-center'>
-      <div className=' relative '>
+    <div className="px-6 py-6 md:py-0 md:px-0 md:w-full flex justify-center items-center e">
+      <div className=" relative ">
         <div
           className={`absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2  z-10 text-white ${
             play ? 'hidden' : 'visible'
           }`}
         >
-          <PlayCircleIcon width='100' onClick={playVideo} />
+          <PlayCircleIcon width="100" onClick={playVideo} />
         </div>
         <video
           ref={videoRef}
           controls={play}
-          className='w-screen h-full object-cover'
+          className="w-screen h-full object-cover rounded-[4px] md:rounded-non"
           loop
-          src='/video_reboot.mp4'
+          src="/video_reboot.mp4"
           onPause={pauseVideo}
         />
       </div>
