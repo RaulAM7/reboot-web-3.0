@@ -43,18 +43,30 @@ const bootcamp = {
     detalles: {
       items: [
         {
-          text: 'Presencial',
-          icon: 'map-pin'
+          text: '100% Práctica',
+          icon: 'laptopCheck'
         },
         {
-          text: '6 meses',
-          icon: 'calendar'
+          text: 'Sin conocimientos previos',
+          icon: 'book-open'
         },
         {
-          text: 'Lunes a viernes: 9:00-16:00 (GMT)',
-          icon: 'clock'
+          text: 'Contenido actualizado al mercado',
+          icon: 'fileRead'
         },
         {
+          text: 'Preparación + Red de contratación',
+          icon: 'network'
+        },
+        {
+          text: 'Aprender practicando y por proyectos',
+          icon: 'code-bracket'
+        },
+        {
+          text: 'Formación acelerada',
+          icon: 'acelerated-learning'
+        }
+        /* {
           text: 'Grupos reducidos',
           icon: 'chat-bubble-left-right'
         },
@@ -73,7 +85,7 @@ const bootcamp = {
         {
           text: 'Gratuito. 100% Financiado',
           icon: 'currency-euro'
-        }
+        } */
       ]
     },
     contenidos: {

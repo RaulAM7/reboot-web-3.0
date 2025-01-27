@@ -43,14 +43,30 @@ const bootcamp = {
     details: {
       items: [
         {
-          text: 'In-person',
-          icon: 'map-pin'
+          text: '100% Practice',
+          icon: 'laptopCheck'
         },
         {
-          text: '6 months',
-          icon: 'calendar'
+          text: 'No prior knowledge',
+          icon: 'book-open'
         },
         {
+          text: 'Content updated to market',
+          icon: 'fileRead'
+        },
+        {
+          text: 'Preparation + Recruitment network',
+          icon: 'network'
+        },
+        {
+          text: 'Learning by doing and project-based learning',
+          icon: 'code-bracket'
+        },
+        {
+          text: 'Accelerated-learning',
+          icon: 'acelerated-learning'
+        }
+        /* {
           text: 'Monday to Friday: 9:00 - 16:00 (GMT)',
           icon: 'clock'
         },
@@ -73,7 +89,7 @@ const bootcamp = {
         {
           text: 'Free. 100% Funded',
           icon: 'currency-euro'
-        }
+        } */
       ]
     },
     contents: {

@@ -1,7 +1,6 @@
 import { createContext, useState } from 'react'
 
 import SectionInfo from '@/components/SectionInfo'
-import { v4 as id } from 'uuid'
 import Heading from '@/components/Heading'
 import { findKeyIndex } from '@/utils'
 export const CourseContext = createContext(null)
@@ -14,7 +13,7 @@ export default function CourseInfo ({ course }) {
   return (
     <>
       {/* Tablet & Desktop */}
-      <div className='hidden md:block'>
+      <div >
         <CourseContext.Provider value={{ currentTab, setCurrentTab }}>
          {/*  <div className='w-full wrapper bg-white'>
             <div className='lg:mx-auto mb-6 bg-white'>
@@ -31,7 +30,7 @@ export default function CourseInfo ({ course }) {
       </div>
 
       {/* Mobile only */}
-      <div className='md:hidden'>
+     {/*  <div className='md:hidden'>
           <div className='mb-6 bg-white'>
             {tabs.filter((c) => c === 'detalles').map(tab =>
               <div key={id()}>
@@ -46,7 +45,7 @@ export default function CourseInfo ({ course }) {
             )}
 
           </div>
-      </div>
+      </div> */}
 
     </>
   )
