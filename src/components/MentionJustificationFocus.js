@@ -10,7 +10,7 @@ export default function MentionJustificationFocus () {
         <div className='flex flex-col xl:flex-row items-center gap-6 lg:gap-16 text-base md:text-xl font-normal leading-7 text-black text-justify '>
           <div className='w-full xl:w-3/4  xl:p-0 text-base md:text-2xl'>
             <h1
-              className='text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mb-6'
+              className='hidden sm:block text-6xl lg:text-7xl font-extrabold tracking-tight text-gray-900 mb-6'
               dangerouslySetInnerHTML={{
                 __html: t('focusMention.talent.title')
               }}

@@ -14,7 +14,7 @@ export default function ContactForm () {
   const info = t('talent', { returnObjects: true })
   return (
     <>
-      <TopHeader {...info.heading} small />
+      <TopHeader {...info.heading} />
       <TalentSubheader />
       <TalentAdvantages />
       <TalentProjects/>
