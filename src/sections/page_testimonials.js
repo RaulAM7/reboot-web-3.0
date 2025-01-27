@@ -39,11 +39,8 @@ export default function PageTestimonials () {
         {testimonials.map((testimonial, idx) => (
           <div
             key={id()}
-            className={`hidden md:flex md:min-h-[190px] ${
-              idx === testimonials.length - 1
-                ? ''
-                : 'border-b border-black paddingBody'
-            } md:py-5 lg:py-6 gap-2.5 `}
+            className='paddingBody hidden md:flex md:min-h-[190px]
+              border-b border-black   md:py-5 lg:py-6 gap-2.5'
           >
             <div className='md:basis-2/12 lg:basis-1/12 flex justify-center items-center pl-4 '>
               <div

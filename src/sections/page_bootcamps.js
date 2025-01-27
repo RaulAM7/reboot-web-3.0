@@ -15,7 +15,7 @@ export default function PageBootcamps () {
     <>
       <Heading text={t('home.bootcamps.title')} />
 
-      <div className='my-0'>
+      <div className='my-0 bg-creme'>
         {bootcamps &&
           bootcamps.map((bootcamp, index, array) => (
             <React.Fragment key={id()}>

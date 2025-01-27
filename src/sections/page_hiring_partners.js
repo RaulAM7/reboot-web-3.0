@@ -26,7 +26,7 @@ export default function PageHiringPartners () {
       </div>
       <div className="paddingBody flex items-center justify-center pb-14 lg:pb-20 ">
         <Link href="/contacto" className="">
-          <Button text={t('hiringPartners.button')} />
+          <Button text={t('hiringPartners.button')} className='h-fit p-3 lg:py-5'/>
         </Link>
       </div>
     </>

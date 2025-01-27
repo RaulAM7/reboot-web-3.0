@@ -6,29 +6,31 @@ export const PageTalent = () => {
   const { t } = useTranslation('index')
 
   return (
-    <div className="flex flex-col md:flex-row">
-      <div className="md:w-1/2">
-        <img src={'/talentBanner.png'} alt="text" className="w-full h-full" />
+    <div className='flex flex-col md:flex-row'>
+      <div className='md:w-1/2'>
+        <img src={'/talentBanner.png'} alt='text' className='w-full h-full' />
       </div>
-      <div className="md:w-1/2 px-6 md:px-10 lg:px-16 py-12 lg:py-24 flex flex-col gap-6 md:gap-4 lg:gap-6 bg-creme">
-        <img
-          src="/landing_images/Reboot_Talent_Logo_Black.svg"
-          alt="Reboot Talent Logo"
-          className="w-full "
-        />
-        <p className="text-4xl md:text-5xllg:text-7xl font-extrabold lg:mt-6 text-wrap">
+      <div className='w-full md:w-1/2 px-6 md:px-10 lg:px-16 py-12 lg:py-24 flex flex-col gap-6 md:gap-4 lg:gap-6 bg-black text-white'>
+        <div className='w-full flex items-center justify-center'>
+          <img
+            src='/landing_images/reboot_talent_title.svg'
+            alt='Reboot Talent Logo'
+            className='w-full place-self-center '
+          />
+        </div>
+        <p className='text-4xl md:text-4xl lg:text-7xl font-extrabold lg:mt-6 text-wrap'>
           {t('talentBanner.title')}
         </p>
-        <p className=" md:text-xl lg:text-3xl tracking-wider ">
+        <p className=' md:text-xl lg:text-3xl tracking-wider '>
           {t('talentBanner.subtitle')}
         </p>
-        <div className="w-full flex justify-center md:w-fit">
+        <div className='w-full flex justify-center items-center '>
           <Link href={'/talent'}>
             <Button
               narrow
               text={t('talentBanner.buttonText')}
               className={
-                'self-center md:self-end lg:h-[50px] md:mt-4 px-6 sm:line-clamp-1 '
+                'self-center lg:h-[50px] md:mt-4 px-6 sm:line-clamp-1 '
               }
             />
           </Link>
