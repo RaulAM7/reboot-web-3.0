@@ -12,23 +12,22 @@ export default function KitDigitalSubHeader ({
   textButton,
   url
 }) {
-  console.log(imgSrc)
   return (
     <>
       <div className="bg-white w-full">
         <Heading text={title} />
 
-        <div className="pl-[60px] flex flex-col lg:flex-row ">
+        <div className="px-8 lg:px-0 lg:pl-[60px] flex flex-col lg:flex-row ">
           {/* TEXT LEFT */}
           <div
-            className="py-20 pr-4 z-50
+            className="py-12 lg:py-20 lg:pr-4 z-50
           lg:flex-1 overflow-y-auto"
           >
             <div className="max-w-2xl lg:mx-0">
               <h1 className="text-6xl md:text-7xl text-primary font-extrabold tracking-tight">
                 {titleBlue} <span className="text-black">{titleWhite}</span>
               </h1>
-              <div className="mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify mr-6">
+              <div className="mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify">
                 {text &&
                   text.map((t) => (
                     <p

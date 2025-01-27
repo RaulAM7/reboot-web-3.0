@@ -63,10 +63,10 @@ export default function TopHeader ({
 
       <div className={` absolute ${fixedHeight()}`}></div>
 
-      <main className='h-[675px]'>
-        <div className=' flex flex-col justify-between items-center h-full px-8 lg:px-16 lg:gap-10 lg:flex-row pt-0-8'>
+      <main className='flex flex-col items-center  pb-6 md:py-12 lg:py-20'>
+        <div className=' flex flex-col justify-between items-center h-full px-6 md:px-16 lg:gap-10 md:flex-row pt-0-8'>
           {/* TEXT LEFT */}
-          <div className='w-[90%] sm:w-96 md:w-[65%] text-white'>
+          <div className='w-[90%] lg:w-[65%] text-white'>
             <h1 className='text-6xl md:text-8xl font-extrabold'>
               <span className='text-primary block'>{titleBlue}</span>
               <p

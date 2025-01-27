@@ -1,7 +1,7 @@
 const talent = {
   heading: {
-    titleBlue: 'Talent',
-    titleWhite: 'Refuerza tu empresa con el mejor talento tecnológico',
+    titleBlue: 'Refuerza tu empresa ',
+    titleWhite: 'con el mejor talento tecnológico',
     desc: [
       'Reboot Talent pone a tu disposición los recursos técnicos necesarios para desarrolladar los proyectos de tu empresa con nuestro equipo de profesionales especialidad en Full-Stack & App Mobile, e-commerce, Data Science, UX/UI, Marketing, que se convierten en tu mejor recurso.'
     ],

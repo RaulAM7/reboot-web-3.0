@@ -15,7 +15,7 @@ export default function PageBootcamps () {
     <>
       <Heading text={t('home.bootcamps.title')} />
 
-      <div className="my-0">
+      <div className='my-0'>
         {bootcamps &&
           bootcamps.map((bootcamp, index, array) => (
             <React.Fragment key={id()}>
@@ -26,9 +26,9 @@ export default function PageBootcamps () {
                   'max-sm:hidden py-12 paddingBody bg-creme border-b border-b-black'
                 }
               >
-                <div className="">
-                  <div className="flex justify-between ">
-                    <h3 className="text-4xl md:text-6xl font-extrabold ">
+                <div className=''>
+                  <div className='flex justify-between '>
+                    <h3 className='text-4xl md:text-5xl lg:text-6xl font-extrabold '>
                       {bootcamp.title}
                     </h3>
                     <Link
@@ -41,20 +41,20 @@ export default function PageBootcamps () {
                       <Button
                         text={t('home.bootcamps.masInfo')}
                         secondary
-                        className="px-6"
+                        className='px-6'
                       ></Button>
                     </Link>
                   </div>
-                  <div className="flex justify-between mt-8 ">
+                  <div className='flex justify-between mt-8 '>
                     <p>
-                      <span className="text-xl md:text-3xl font-semibold">
+                      <span className='text-xl md:text-2xl lg:text-3xl font-semibold'>
                         {t('home.bootcamps.ediciones')}:{' '}
                       </span>
                       {bootcamp.editions.map((edition, idx, arr) => (
                         <React.Fragment key={id()}>
                           <span
                             key={id()}
-                            className="text-xl md:text-3xl font-light"
+                            className='text-xl md:text-2xl lg:text-3xl font-light'
                           >
                             {edition.title}
                           </span>
@@ -62,7 +62,7 @@ export default function PageBootcamps () {
                         </React.Fragment>
                       ))}
                     </p>
-                    <p className="text-secondary text-xl md:text-3xl font-semibold">
+                    <p className='text-secondary text-xl md:text-2xl lg:text-3xl font-semibold'>
                       {`${bootcamp.mode} / ${bootcamp.duration}`}
                     </p>
                   </div>
@@ -74,25 +74,25 @@ export default function PageBootcamps () {
                 key={id()}
                 className='bg-creme sm:hidden hover-block py-6 pr-2 border-b border-black'
               >
-                <div className="md:pr-6">
-                  <div className="flex flex-col justify-between pl-6">
-                    <h3 className="text-3xl font-extrabold ">
+                <div className='md:pr-6'>
+                  <div className='flex flex-col justify-between pl-6'>
+                    <h3 className='text-3xl font-extrabold '>
                       {bootcamp.title}
                     </h3>
-                    <p className="pt-3">
-                      <span className="text-xl font-extrabold">
+                    <p className='pt-3'>
+                      <span className='text-xl font-extrabold'>
                         {t('home.bootcamps.ediciones')}:{' '}
                       </span>
                       {bootcamp.editions.map((edition, idx, arr) => (
                         <React.Fragment key={id()}>
-                          <span key={id()} className="font-light text-3xl">
+                          <span key={id()} className='font-light text-2xl'>
                             {edition.title}
                           </span>
                           {idx !== arr.length - 1 && ' - '}
                         </React.Fragment>
                       ))}
                     </p>
-                    <p className="text-secondary font-extrabold text-xl pt-2">
+                    <p className='text-secondary font-extrabold text-xl pt-2'>
                       {`${bootcamp.mode} / ${bootcamp.duration}`}
                     </p>
                     <p>
@@ -101,7 +101,7 @@ export default function PageBootcamps () {
                           text={t('home.bootcamps.masInfo')}
                           secondary
                           narrow
-                          className="mt-6"
+                          className='mt-6'
                         ></Button>
                       </Link>
                     </p>

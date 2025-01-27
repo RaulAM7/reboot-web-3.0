@@ -14,7 +14,7 @@ export default function TalentSubheader () {
   return (
     <>
       <div className='bg-creme w-full'>
-        <div className='paddingBody py-14'>
+        <div className='paddingBody py-12 lg:py-14'>
           <h2
             className='text-6xl md:text-[80px] font-extrabold text-gray-900 '
             dangerouslySetInnerHTML={{ __html: title }}

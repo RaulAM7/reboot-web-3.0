@@ -18,11 +18,11 @@ export default function CourseUpcoming ({ title, course }) {
             course.editions.map((e) => (
               <div
                 key={id()}
-                className='py-12 paddingBody bg-creme border-b border-b-black'
+                className='py-6 md:py-12 paddingBody bg-creme border-b border-b-black'
               >
                 <div className=''>
                   <div className='flex justify-between'>
-                    <h3 className='text-4xl md:text-6xl font-extrabold '>
+                    <h3 className='text-4xl md:text-6xl font-extrabold  '>
                       {e.title}
                     </h3>
                     <Link
@@ -37,10 +37,11 @@ export default function CourseUpcoming ({ title, course }) {
                       <Button
                         text={t('misc.buttons.applyMinus')}
                         secondary
+                        className='hidden md:block'
                       ></Button>
                     </Link>
                   </div>
-                  <div className='flex justify-between mt-8'>
+                  <div className='flex flex-col md:flex-row justify-between mt-8'>
                     <p className='text-xl md:text-3xl'>
                       <span className='font-semibold'>{t('misc.dates')}: </span>
                       {e.start !== e.end
@@ -51,6 +52,21 @@ export default function CourseUpcoming ({ title, course }) {
                       {`${course?.mode}`}
                     </p>
                   </div>
+                  <Link
+                    href={{
+                      pathname: '/applyForm',
+                      query: {
+                        bootcamp: course.title,
+                        edition: e.title
+                      }
+                    }}
+                  >
+                    <Button
+                      text={t('misc.buttons.applyMinus')}
+                      secondary
+                      className='md:hidden mt-6 h-fit py-3'
+                    ></Button>
+                  </Link>
                 </div>
               </div>
             ))}

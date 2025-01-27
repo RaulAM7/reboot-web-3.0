@@ -3,7 +3,7 @@ import Icon from '@/components/Icon.js'
 
 export default function CourseInfoDetails ({ items }) {
   return (
-    <div className='paddingBody bg-white grid md:grid-cols-2 gap-12 py-3 md:py-20'>
+    <div className='paddingBody bg-white grid md:grid-cols-2 gap-6 lg:gap-12 py-6 md:py-12 lg:py-20'>
       {items?.map((item) => (
         <div
           key={id()}

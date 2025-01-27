@@ -15,7 +15,7 @@ export default function PageHiringPartners () {
       <Heading text={t('hiringPartners.heading')} />
       <div className="paddingBody ">
         <p
-          className="hidden md:block tracking-wide text-5xl mt-14"
+          className="hidden md:block tracking-wide text-4xl lg:text-5xl mt-14"
           dangerouslySetInnerHTML={{ __html: t('hiringPartners.des') }}
         ></p>
         <AnimatedCarousel items={logos} />
@@ -24,7 +24,7 @@ export default function PageHiringPartners () {
           dangerouslySetInnerHTML={{ __html: t('hiringPartners.des') }}
         ></p>
       </div>
-      <div className="paddingBody flex items-center justify-center pb-14 md:pb-20 ">
+      <div className="paddingBody flex items-center justify-center pb-14 lg:pb-20 ">
         <Link href="/contacto" className="">
           <Button text={t('hiringPartners.button')} />
         </Link>

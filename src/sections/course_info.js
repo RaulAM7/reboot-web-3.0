@@ -9,7 +9,6 @@ export const CourseContext = createContext(null)
 export default function CourseInfo ({ course }) {
   const [currentTab, setCurrentTab] = useState(0)
   const tabIndex = findKeyIndex(Object.keys(course.info), 'detalles')
-  console.log(tabIndex)
   const tabs = Object.keys(course.info)
 
   return (
@@ -32,9 +31,9 @@ export default function CourseInfo ({ course }) {
       </div>
 
       {/* Mobile only */}
-      <div className='block md:hidden'>
+      <div className='md:hidden'>
           <div className='mb-6 bg-white'>
-            {tabs.map(tab =>
+            {tabs.filter((c) => c === 'detalles').map(tab =>
               <div key={id()}>
                 <Heading text={tab} />
                 <div className='wrapper'>
