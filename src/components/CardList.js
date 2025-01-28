@@ -98,14 +98,14 @@ export default function CardList ({ cards, primaryColor = false }) {
             </span>
             <p
               className={`${
-                primaryColor ? 'text-black' : 'text-white font-extrabold'
+                primaryColor ? 'text-black' : 'text-white font-bold'
               }  mt-2 text-xl lg:text-3xl leading-[1.1]`}
             >
               {card.text}
             </p>
             <p
               className={`${
-                primaryColor ? 'text-black' : 'text-white font-extrabold'
+                primaryColor ? 'text-black' : 'text-white font-bold'
               }  mt-2 text-xl lg:text-3xl leading-[1.1]`}
             >
               {card.subtext}

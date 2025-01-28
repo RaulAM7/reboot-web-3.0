@@ -122,12 +122,12 @@ export const I18NESP = {
         text: 'Inicia tu formación desde cero. Te enviaremos un curso previo diseñado para consolidar los conceptos básicos, preparándote para empezar con confianza el curso.'
       },
       {
-        title: 'Alta Empleabilidad',
-        text: 'El 93% de nuestros estudiantes han logrado empleo tras salir del bootcamp, gracias a nuestro programa de acompañamiento a la empleabilidad.'
+        title: 'Formación en profesiones demandadas.',
+        text: 'Te preparamos en las profesiones más demandadas , asegurando que tus habilidades son las que necesita el mercado actual.'
       },
       {
-        title: 'Subvenciones',
-        text: 'Queremos asegurarnos de que la economía no sea una barrera para alcanzar tus metas. Ofrecemos subvenciones y becas especiales en cada edición.'
+        title: 'Formaciones gratuitas',
+        text: '¡Tu economía no será un límite para tus sueños! Ofrecemos formación 100% gratuita y contamos con becas disponibles gracias a nuestras colaboraciones. ¡Pregúntanos!'
       },
       {
         title: 'Comunidad Reboot',

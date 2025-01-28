@@ -278,7 +278,7 @@ const bootcamp = {
         {
           title: '¡Empezamos!',
           text: 'Prepárate para iniciar un crecimiento profesional y personal que no tiene fin. Bienvenido a una experiencia transformadora.',
-          subtext: '¡Comenzamos!'
+          subtext: 'Comenzamos'
         }
       ]
     }

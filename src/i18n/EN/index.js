@@ -114,28 +114,28 @@ export const I18NENG = {
     },
     whyReboot: [
       {
-        title: 'You will be part of the technological revolution',
-        text: 'We train you as a multidisciplinary professional with a comprehensive program, enhancing your soft skills to complement your technical abilities.'
+        title: '360º Training',
+        text: 'We train you as a multidisciplinary professional with a complete programme enhancing your soft skills to complement your technical skills.'
       },
       {
-        title: 'Choose the shape that suits you best',
-        text: 'Start your training from scratch. We will send you a pre-course designed to consolidate the basic concepts, preparing you to start the course with confidence.'
+        title: 'No Prior Knowledge',
+        text: "Start your training from scratch. We'll send you a pre-course designed to consolidate the basics, preparing you to start the course with confidence."
       },
       {
-        title: 'We support you in your career',
-        text: '93% of our students have secured employment after completing the bootcamp, thanks to our employability support program.'
+        title: 'Training in in-demand professions',
+        text: "We prepare you for the most in-demand professions, ensuring that your skills are the ones needed in today's market."
       },
       {
-        title: 'You will learn what really matters',
-        text: 'We want to ensure that finances are not a barrier to achieving your goals. We offer special grants and scholarships in each edition.'
+        title: 'Free trainings',
+        text: "Your economy won't be a limit to your dreams! We offer 100% free training and we have scholarships available thanks to our partnerships - ask us!"
       },
       {
-        title: 'No prior knowledge required',
-        text: 'Join an active community where you can generate synergies, learn about new training opportunities, and access our network of contacts.'
+        title: 'Reboot Community',
+        text: 'Join an active community where you can generate synergies, find out about new trainings and access our network of contacts.'
       },
       {
-        title: 'Teachers with international experience',
-        text: 'Develop a project portfolio that will complement your CV, serving as the best cover letter to get a job.'
+        title: 'Project Portfolio',
+        text: 'Desarrolla un portafolio de proyectos que complementará tu CV, sirviendo como la mejor carta de presentación para conseguir empleo.'
       }
     ]
   },

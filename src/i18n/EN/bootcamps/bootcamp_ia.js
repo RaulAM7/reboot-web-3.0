@@ -256,11 +256,11 @@ const bootcamp = {
         },
         {
           title: 'Personal Interview',
-          text: 'Our admissions team will call you to understand your needs, professional goals, and together determine if our program is what you need to take the next step.'
+          text: 'Our admissions team will contact you to validate whether or not you fit with the philosophy of the programme and whether or not it is a good fit for your personal goals.'
         },
         {
-          title: 'Acceptance',
-          text: 'If your interviews are successful and your enthusiasm grows, we will officially welcome you to the Reboot family.'
+          title: 'Confirmation of your place',
+          text: 'If you meet the requirements and your interviews are successful, you will receive confirmation of your acceptance to the programme. Welcome to the Reboot family!'
         },
         {
           title: 'Prework',
@@ -268,7 +268,8 @@ const bootcamp = {
         },
         {
           title: "Let's Start!",
-          text: "Get ready to embark on a professional and personal growth journey with no end. Welcome to a transformative experience. Let's begin!"
+          text: 'Get ready to embark on a professional and personal growth journey with no end. Welcome to a transformative experience.',
+          subtext: "Let's begin!"
         }
       ]
     }
