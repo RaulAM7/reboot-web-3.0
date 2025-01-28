@@ -13,7 +13,7 @@ export default function CourseUpcoming ({ title, course }) {
       <Heading text={title} />
 
       {course && (
-        <div className='my-0 bg-white'>
+        <div className='my-0 bg-creme'>
           {course.editions.length > 0 &&
             course.editions.map((e) => (
               <div
