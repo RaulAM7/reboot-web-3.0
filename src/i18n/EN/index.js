@@ -152,14 +152,30 @@ export const I18NENG = {
     advantages: {
       title: 'Advantages',
       advantages: [
-        {icon: 'computer-desktop', text: '100% Practical'},
-        {icon: 'book-open', text: 'No prior knowledge'},
-        {icon: 'arrow-path', text: 'Content updated to the market'},
-        {icon: 'globe-alt', text: 'Preparation + Hiring Network'},
-        {icon: 'user-plus', text: 'Professional teaching team'},
-        {icon: 'code-bracket', text: 'Project-based teaching'},
-        {icon: 'chat-bubble-left-right', text: 'Accelerated training'},
-        {icon: 'power-icon', text: 'Reboot Experience'}
+        {
+          text: '100% Practice',
+          icon: 'laptopCheck'
+        },
+        {
+          text: 'No prior knowledge',
+          icon: 'book-open'
+        },
+        {
+          text: 'Content updated to market',
+          icon: 'fileRead'
+        },
+        {
+          text: 'Preparation + Recruitment network',
+          icon: 'network'
+        },
+        {
+          text: 'Learning by doing and project-based learning',
+          icon: 'code-bracket'
+        },
+        {
+          text: 'Accelerated-learning',
+          icon: 'acelerated-learning'
+        }
       ]
     },
     companies: {

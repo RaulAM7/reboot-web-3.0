@@ -35,7 +35,7 @@ export default function BootcampCard ({ title, editions, description, skills, mo
         </div>
         <div className='sm:mt-0'>
           <Link href={url === 'soon' ? '/contacto' : `/cursos/${url}`}>
-            <Button secondary text={t('misc.buttons.more')} className='px-4' />
+            <Button secondary text={t('misc.buttons.more')} className='h-fit py-3 px-3 md:py-4 md:px-4' />
           </Link>
         </div>
       </div>

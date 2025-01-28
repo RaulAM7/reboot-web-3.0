@@ -153,14 +153,30 @@ export const I18NESP = {
     advantages: {
       title: 'Ventajas',
       advantages: [
-        {icon: 'computer-desktop', text: '100% Práctica'},
-        {icon: 'book-open', text: 'Sin conocimientos previos'},
-        {icon: 'arrow-path', text: 'Contenido actualizado al mercado'},
-        {icon: 'globe-alt', text: 'Preparación + Red de contratación'},
-        {icon: 'user-plus', text: 'Equipo docente profesional'},
-        {icon: 'code-bracket', text: 'Enseñanza por proyectos'},
-        {icon: 'chat-bubble-left-right', text: 'Formación acelerada'},
-        {icon: 'power-icon', text: 'Experiencia Reboot'}
+        {
+          text: '100% Práctica',
+          icon: 'laptopCheck'
+        },
+        {
+          text: 'Sin conocimientos previos',
+          icon: 'book-open'
+        },
+        {
+          text: 'Contenido actualizado al mercado',
+          icon: 'fileRead'
+        },
+        {
+          text: 'Preparación + Red de contratación',
+          icon: 'network'
+        },
+        {
+          text: 'Aprender practicando y por proyectos',
+          icon: 'code-bracket'
+        },
+        {
+          text: 'Formación acelerada',
+          icon: 'acelerated-learning'
+        }
       ]
     },
     companies: {

@@ -39,23 +39,19 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
   return (
     <Disclosure
       as='nav'
-      className={`relative paddingBody mx-auto max-w-[1440px] top-0 bg-transparent flex items-center min-h-[110px] md:border-b-[0.4px] md:border-b-white/40 ${
+      className={`relative mx-auto max-w-[1440px]  md:px-12 lg:px-16  top-0 bg-transparent flex items-center min-h-[110px] md:border-b-[0.4px] md:border-b-white/40 ${
         hidden ? 'hidden' : ''
       }`}
     >
       {({ open }) => (
         <>
-          <div
-            className={
-              dark ? 'bg-black max-width-full' : 'w-full '
-            }
-          >
+          <div className={dark ? 'bg-black max-width-full' : 'w-full '}>
             <div
               className={`${
                 dark ? 'bg-black max-width-full' : ''
               } flex h-16 justify-between`}
             >
-              <div className='flex'>
+              <div className='flex px-6 md:px-0'>
                 {/* Mobile menu button */}
                 <div className='-ml-2 mr-2 flex items-center md:hidden'>
                   <Disclosure.Button
