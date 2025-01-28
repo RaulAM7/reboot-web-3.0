@@ -20,6 +20,7 @@ const bootcamp = {
     }
   ],
   imgSrc: '/students/fs.png',
+  background: '/landing_images/heroFS.png',
   url: 'full-stack',
   faq_key: 'pageBootcamps',
   mode: 'Part-time / Streaming',

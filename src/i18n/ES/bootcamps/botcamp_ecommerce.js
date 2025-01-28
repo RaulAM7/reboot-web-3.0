@@ -12,6 +12,7 @@ const bootcamp = {
     }
   ],
   imgSrc: '/students/ecommerce.jpg',
+  background: '/landing_images/HeroEcommerce.png',
   url: 'e-commerce',
   mode: 'Full-time / Presencial',
   duration: '760 horas',

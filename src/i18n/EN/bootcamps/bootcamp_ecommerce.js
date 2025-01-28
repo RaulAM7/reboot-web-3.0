@@ -12,13 +12,25 @@ const bootcamp = {
     }
   ],
   imgSrc: '/students/ecommerce.jpg',
+  background: '/landing_images/HeroEcommerce.png',
   url: 'e-commerce',
   mode: 'Full-time / Presencial',
   duration: '760 horas',
   hours: 'L a V 9h00 a 17h00',
-  description: 'Training aimed at individuals enthusiastic about technology and interested in changing their professional sector or complementing their current job or education. Exclusive to unemployed individuals registered with the Canary Islands Employment Service. Passing a technical test to assess logical thinking ability, English level B1 or higher, prior education, and a positive attitude will be valued.',
+  description:
+    'Training aimed at individuals enthusiastic about technology and interested in changing their professional sector or complementing their current job or education. Exclusive to unemployed individuals registered with the Canary Islands Employment Service. Passing a technical test to assess logical thinking ability, English level B1 or higher, prior education, and a positive attitude will be valued.',
   // gratis: true,
-  skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'Magento', 'Wordpress', 'Prestashop'],
+  skills: [
+    'HTML',
+    'CSS',
+    'Javascript',
+    'PHP',
+    'Laravel',
+    'MySQL',
+    'Magento',
+    'Wordpress',
+    'Prestashop'
+  ],
   info: {
     details: {
       items: [
@@ -241,8 +253,8 @@ const bootcamp = {
           text: 'We will give you access to a basic course so you can prepare at your own pace or refresh concepts before starting the bootcamp, ensuring that every student begins with the same knowledge.'
         },
         {
-          title: 'Let\'s Start!',
-          text: 'Get ready to embark on a professional and personal growth journey with no end. Welcome to a transformative experience. Let\'s begin!'
+          title: "Let's Start!",
+          text: "Get ready to embark on a professional and personal growth journey with no end. Welcome to a transformative experience. Let's begin!"
         }
       ]
     }

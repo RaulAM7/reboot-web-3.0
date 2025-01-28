@@ -20,14 +20,28 @@ const bootcamp = {
     }
   ],
   imgSrc: '/students/fs.png',
+  background: '/landing_images/heroFS.png',
   url: 'full-stack',
   faq_key: 'pageBootcamps',
   mode: 'Part-time / Streaming',
   duration: '28 semanas / 273 horas',
   hours: 'L a J - 18h a 21h',
-  description: 'Formación diseñada para personas apasionadas por la tecnología que buscan hacer un cambio en su carrera profesional o enriquecer su actual trabajo o formación. Nuestro bootcamp part-time es es perfecto para quienes trabajan, con clases en horario de tarde que permiten compaginar empleo y aprendizaje. Este programa es una oportunidad única para adquirir habilidades tecnológicas avanzadas sin tener que dejar tu trabajo actual, abriendo puertas a nuevas oportunidades profesionales.',
+  description:
+    'Formación diseñada para personas apasionadas por la tecnología que buscan hacer un cambio en su carrera profesional o enriquecer su actual trabajo o formación. Nuestro bootcamp part-time es es perfecto para quienes trabajan, con clases en horario de tarde que permiten compaginar empleo y aprendizaje. Este programa es una oportunidad única para adquirir habilidades tecnológicas avanzadas sin tener que dejar tu trabajo actual, abriendo puertas a nuevas oportunidades profesionales.',
   gratis: false,
-  skills: ['HTML', 'CSS', 'Javascript', 'MySQL', 'ExpressJS', 'React', 'UX/UI', 'Digital Marketing', 'Sales', 'Soft Skills', 'Empleabilidad'],
+  skills: [
+    'HTML',
+    'CSS',
+    'Javascript',
+    'MySQL',
+    'ExpressJS',
+    'React',
+    'UX/UI',
+    'Digital Marketing',
+    'Sales',
+    'Soft Skills',
+    'Empleabilidad'
+  ],
   info: {
     detalles: {
       items: [
@@ -97,15 +111,21 @@ const bootcamp = {
         bloques: [
           {
             title: 'Design Thinking & User Experience',
-            content: ['El primer bloque se centra en aprender UX para crear productos/servicios que tus usuarios amarán y hacen el mundo un poco mejor. Incluye técnicas de investigación de usuario, análisis de tareas, diseño de servicios, patrones de diseño, heurísticas de diseño y un taller completo de Design Thinking.']
+            content: [
+              'El primer bloque se centra en aprender UX para crear productos/servicios que tus usuarios amarán y hacen el mundo un poco mejor. Incluye técnicas de investigación de usuario, análisis de tareas, diseño de servicios, patrones de diseño, heurísticas de diseño y un taller completo de Design Thinking.'
+            ]
           },
           {
             title: 'User Interface Design',
-            content: ['Empezando por el análisis de la arquitectura de la información, transformarás tu investigación en un diseño usable, bien pensado y responsivo que testear con usuarios reales para asegurarse que cumple todos tus objetivos. Incluye: Flujos de usuario, Layouts, Grids, Figma, Mapas de Sitio y técnicas de testeo de usuarios.']
+            content: [
+              'Empezando por el análisis de la arquitectura de la información, transformarás tu investigación en un diseño usable, bien pensado y responsivo que testear con usuarios reales para asegurarse que cumple todos tus objetivos. Incluye: Flujos de usuario, Layouts, Grids, Figma, Mapas de Sitio y técnicas de testeo de usuarios.'
+            ]
           },
           {
             title: 'Interaction Design',
-            content: ['Domina el arte de la creación de Guías de Estilo para dirigir tus diseños basados en componentes. Aprende teoría del color, tipografía, iconografía e ilustración. Crea aplicaciones para iOS usando las Guías de Interfaces Humanas de Apple, y aplicaciones Android siguiendo la especificación de Material Design de Google. Haz brillar tus diseños con preciosas micro y macro interacciones y animaciones. Realiza tests de usabilidad y aplica Data-driven UX para mejorar tus diseños. Aprende cómo comunicarte asertivamente con desarrolladores y clientes. Vende tus diseños.']
+            content: [
+              'Domina el arte de la creación de Guías de Estilo para dirigir tus diseños basados en componentes. Aprende teoría del color, tipografía, iconografía e ilustración. Crea aplicaciones para iOS usando las Guías de Interfaces Humanas de Apple, y aplicaciones Android siguiendo la especificación de Material Design de Google. Haz brillar tus diseños con preciosas micro y macro interacciones y animaciones. Realiza tests de usabilidad y aplica Data-driven UX para mejorar tus diseños. Aprende cómo comunicarte asertivamente con desarrolladores y clientes. Vende tus diseños.'
+            ]
           }
         ]
       },
@@ -114,11 +134,15 @@ const bootcamp = {
         bloques: [
           {
             title: 'Marketing Digital',
-            content: ['Es módulo del curso se centra en cómo construir embudos de ventas efectivos mediante marketing digital. Aprenderás cómo la optimización en motores de búsqueda (SEO), campañas de marketing (SEM) y A/B testing te ayudarán a darle visibilidad de tus proyectos. Aprenderás el poder de analíticas y cómo trabajar con indicadores clave (KPI) para lanzar y afinar campañas que aumenten tus ingresos']
+            content: [
+              'Es módulo del curso se centra en cómo construir embudos de ventas efectivos mediante marketing digital. Aprenderás cómo la optimización en motores de búsqueda (SEO), campañas de marketing (SEM) y A/B testing te ayudarán a darle visibilidad de tus proyectos. Aprenderás el poder de analíticas y cómo trabajar con indicadores clave (KPI) para lanzar y afinar campañas que aumenten tus ingresos'
+            ]
           },
           {
             title: 'Impulsa tu Potencial',
-            content: ['En este bloque aprenderán habilidades de comunicación y ventas esenciales que les permitirán expresarse y persuadir con eficacia. Exploraremos la gestión de su carrera y el trabajo remoto, proporcionándoles herramientas para el éxito en sus trayectorias profesionales. Aprenderán a establecer y alcanzar metas ambiciosas con OKR y a construir una marca personal única que les distinguirá en el mercado laboral. ¡Estamos ansiosos por verlos crecer y triunfar en esta etapa!']
+            content: [
+              'En este bloque aprenderán habilidades de comunicación y ventas esenciales que les permitirán expresarse y persuadir con eficacia. Exploraremos la gestión de su carrera y el trabajo remoto, proporcionándoles herramientas para el éxito en sus trayectorias profesionales. Aprenderán a establecer y alcanzar metas ambiciosas con OKR y a construir una marca personal única que les distinguirá en el mercado laboral. ¡Estamos ansiosos por verlos crecer y triunfar en esta etapa!'
+            ]
           }
         ]
       }
@@ -160,7 +184,8 @@ const bootcamp = {
                     <li>Analista de Software</li>
                     <li>Quality Assurance</li>
                     <li>Diseñador/a UX / UI</li>
-                  </ul>`]
+                  </ul>`
+          ]
         }
       ]
     },
@@ -202,7 +227,8 @@ const bootcamp = {
       becas: {
         title: 'Becas',
         text: 'Nuestras becas son limitadas, nuestro equipo de admisiones valorará tu candidatura.',
-        discount: 'Women in Tech: -2000€ | Oferta especial Agosto: -2600€ | Septiembre: -1000€'
+        discount:
+          'Women in Tech: -2000€ | Oferta especial Agosto: -2600€ | Septiembre: -1000€'
       }
     }
   }
