@@ -64,7 +64,7 @@ export default function CourseInfoContenidos ({ items = {} }) {
 
       {/* CONTENT */}
       <div className='col-span-9 '>
-        <p className='text-xl sm:text-2xl font-light mt-6 md:mt-0 mb-8 md:mb-0'>{contenidos?.text}</p>
+        <p className='text-2xl font-light tracking-wide mt-6 md:mt-0 mb-8 md:mb-0'>{contenidos?.text}</p>
         {contenidos?.bloques.map((bloque, idx) => (
           <div className='mt-4 sm:mt-8' key={id()}>
             <div className='text-secondary text-xl md:text-3xl font-bold'>
@@ -77,7 +77,7 @@ export default function CourseInfoContenidos ({ items = {} }) {
               <div
                 dangerouslySetInnerHTML={{ __html: parrafo }}
                 key={id()}
-                className=' text-base md:text-2xl mt-3'
+                className=' text-xl md:text-2xl mt-3'
               />
             ))}
           </div>

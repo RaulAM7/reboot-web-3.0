@@ -257,19 +257,19 @@ const bootcamp = {
       items: [
         {
           title: 'Aplica',
-          text: 'Inscríbete a través de nuestra web. Nuestro equipo de admisiones te llamará para conocerte y valorar contigo tu candidatura.'
-        },
-        {
-          title: 'Entrevista personal',
-          text: 'Nuestro equipo de admisiones te hará una llamada para entender tus necesidades, objetivos profesionales y juntos/as determinarán si nuestro programa es lo que necesitas para pasar al siguiente nivel.'
+          text: 'Cuando te inscribas en esta web al bootcamp que deseas hacer, el equipo de admisiones te llamará para conocerte y valorar contigo tu candidatura.'
         },
         {
           title: 'Entrevista técnica',
           text: 'Sin necesidad de conocimientos previos, te enfrentarás a una divertida prueba técnica donde evaluaremos tus habilidades lógicas y tu sensación al terminarla. ¡Para programar hay que disfrutar programando!'
         },
         {
-          title: 'Aceptación',
-          text: 'Si tus entrevistas son exitosas y tu ilusión cada vez es mayor, te daremos la bienvenida oficial a la familia Reboot.'
+          title: 'Entrevista personal',
+          text: 'Nuestro equipo de admisiones contactará para validar contigo si encajas con la filosofía del programa y si finalmente es o no una buena opción para tus objetivos personales.'
+        },
+        {
+          title: 'Confirmación de tu plaza',
+          text: 'Si cumples con los requisitos y tus entrevistas son exitosas, recibirás la confirmación de tu aceptación al programa. ¡Bienvenido a la familia Reboot!'
         },
         {
           title: 'Prework',
@@ -277,7 +277,8 @@ const bootcamp = {
         },
         {
           title: '¡Empezamos!',
-          text: 'Prepárate para iniciar un crecimiento profesional y personal que no tiene fin. Bienvenido a una experiencia transformadora. ¡Comenzamos!'
+          text: 'Prepárate para iniciar un crecimiento profesional y personal que no tiene fin. Bienvenido a una experiencia transformadora.',
+          subtext: '¡Comenzamos!'
         }
       ]
     }

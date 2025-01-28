@@ -248,15 +248,15 @@ const bootcamp = {
       items: [
         {
           title: 'Apply',
-          text: 'Register through our website. Our admissions team will call you to get to know you and discuss your application.'
-        },
-        {
-          title: 'Personal Interview',
-          text: 'Our admissions team will call you to understand your needs, professional goals, and together determine if our program is what you need to take the next step.'
+          text: 'When you register on this website for the bootcamp you wish to attend, the admissions team will call you to meet you and assess your application.'
         },
         {
           title: 'Technical Interview',
           text: 'Without requiring prior knowledge, you will face a fun technical test where we will evaluate your logical skills and your experience completing it. To program, you need to enjoy programming!'
+        },
+        {
+          title: 'Personal Interview',
+          text: 'Our admissions team will call you to understand your needs, professional goals, and together determine if our program is what you need to take the next step.'
         },
         {
           title: 'Acceptance',
