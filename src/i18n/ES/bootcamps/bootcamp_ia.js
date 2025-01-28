@@ -59,7 +59,7 @@ const bootcamp = {
           icon: 'acelerated-learning'
         },
         {
-          text: 'Lunes a Jueves: 9:00 - 16:00 (GMT)',
+          text: 'Lunes a Viernes: 9:00 - 16:00 (GMT)',
           icon: 'clock'
         },
         {

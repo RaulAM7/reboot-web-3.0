@@ -37,35 +37,36 @@ const bootcamp = {
       items: [
         {
           text: 'Presencial',
-          icon: 'map-pin'
+          icon: 'users'
         },
+        {
+          text: 'Método Bootcamp',
+          icon: 'graduate'
+        },
+
         {
           text: '6 meses',
           icon: 'calendar'
         },
         {
-          text: 'Lunes a viernes: 9:00-17:00 (GMT)',
+          text: 'Formación actualizada al mercado',
+          icon: 'acelerated-learning'
+        },
+        {
+          text: 'Lunes a Viernes: 9:00 - 17:00 (GMT)',
           icon: 'clock'
-        },
-        {
-          text: 'Grupos reducidos',
-          icon: 'chat-bubble-left-right'
-        },
-        {
-          text: 'Método Bootcamp',
-          icon: 'power-icon'
         },
         {
           text: 'Desarrollo E-commerce',
           icon: 'computer-desktop'
         },
         {
-          text: 'Plazas limitadas',
-          icon: 'information-circle'
-        },
-        {
           text: 'Gratuito. 100% Financiado',
           icon: 'currency-euro'
+        },
+        {
+          text: 'Portfolio: 3 proyectos',
+          icon: 'fileCode'
         }
       ]
     },

@@ -47,32 +47,37 @@ const bootcamp = {
     detalles: {
       items: [
         {
-          text: 'Streaming (Clases en directo)',
-          icon: 'map-pin'
+          text: 'Presencial',
+          icon: 'users'
         },
+        {
+          text: 'Método Bootcamp',
+          icon: 'graduate'
+        },
+
         {
           text: '6 meses',
           icon: 'calendar'
         },
         {
-          text: 'Lunes a jueves: 18:00-21:00 (GMT)',
+          text: 'Formación actualizada al mercado',
+          icon: 'acelerated-learning'
+        },
+        {
+          text: 'Lunes a Viernes: 9:00 - 17:00 (GMT)',
           icon: 'clock'
         },
         {
-          text: 'Grupos reducidos',
-          icon: 'chat-bubble-left-right'
+          text: 'Desarrollo Frontend y Backend',
+          icon: 'computer-desktop'
         },
         {
-          text: 'Método Bootcamp',
-          icon: 'power-icon'
-        },
-        {
-          text: 'Tech 70% + Diseño 20% + Negocio 10%',
-          icon: 'academic-cap'
+          text: 'Gratuito. 100% Financiado',
+          icon: 'currency-euro'
         },
         {
           text: 'Portfolio: 3 proyectos',
-          icon: 'computer-desktop'
+          icon: 'fileCode'
         }
         /* {
           text: 'Bootcamp de pago',

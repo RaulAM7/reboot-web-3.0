@@ -36,36 +36,37 @@ const bootcamp = {
     details: {
       items: [
         {
-          text: 'In-person',
-          icon: 'map-pin'
+          text: 'In person',
+          icon: 'users'
         },
+        {
+          text: 'Bootcamp Method',
+          icon: 'graduate'
+        },
+
         {
           text: '6 months',
           icon: 'calendar'
         },
         {
-          text: 'Monday to Friday: 9:00 AM - 5:00 PM (GMT)',
+          text: 'Market updated training',
+          icon: 'acelerated-learning'
+        },
+        {
+          text: 'Monday to Friday: 9:00 - 16:00 (GMT)',
           icon: 'clock'
-        },
-        {
-          text: 'Small groups',
-          icon: 'chat-bubble-left-right'
-        },
-        {
-          text: 'Bootcamp method',
-          icon: 'power-icon'
         },
         {
           text: 'E-commerce Development',
           icon: 'computer-desktop'
         },
         {
-          text: 'Limited spots',
-          icon: 'information-circle'
-        },
-        {
           text: 'Free. 100% Funded',
           icon: 'currency-euro'
+        },
+        {
+          text: 'Portfolio: 3 projects',
+          icon: 'fileCode'
         }
       ]
     },

@@ -50,7 +50,6 @@ const bootcamp = {
           text: 'Bootcamp Method',
           icon: 'graduate'
         },
-
         {
           text: '6 months',
           icon: 'calendar'
