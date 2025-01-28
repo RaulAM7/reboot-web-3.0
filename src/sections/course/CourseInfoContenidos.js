@@ -22,7 +22,7 @@ export default function CourseInfoContenidos ({ items = {} }) {
                 text-black lg:text-4xl h-fit w-fit
                 ${
                   idx === currentTab
-                    ? 'bg-primary font-bold text-black'
+                    ? 'bg-secondary font-bold text-black'
                     : 'bg-creme font-thin'
                 }`}
             >

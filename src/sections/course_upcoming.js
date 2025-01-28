@@ -41,7 +41,7 @@ export default function CourseUpcoming ({ title, course }) {
                       ></Button>
                     </Link>
                   </div>
-                  <div className='flex flex-col md:flex-row justify-between mt-8'>
+                  <div className='flex flex-col md:flex-row justify-between gap-6 mt-8'>
                     <p className='text-xl md:text-3xl'>
                       <span className='font-semibold'>{t('misc.dates')}: </span>
                       {e.start !== e.end
