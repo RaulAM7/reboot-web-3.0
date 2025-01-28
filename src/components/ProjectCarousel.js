@@ -28,8 +28,8 @@ export default function ArrowCarousel ({ slides }) {
   }
 
   return (
-    <div>
-      <div className='hidden md:flex flex-col items-center py-8 pt-12 justify-center w-full'>
+    <div className="bg-creme">
+      <div className='hidden paddingBody md:flex flex-col items-center py-8 pt-12 justify-center w-full'>
         <div
           ref={containerRef}
           className='flex flex-col md:flex-row items-center gap-6 w-full overflow-hidden bg-creme'
