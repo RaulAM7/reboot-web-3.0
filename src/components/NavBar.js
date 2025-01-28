@@ -136,7 +136,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                 <ToggleLanguage
                   handleButton={handleClick}
                   checkStyle={checkLang}
-                  extraStyles='hidden md:flex sm:flex-col lg:flex-row mr-6'
+                  extraStyles='hidden md:flex sm:flex-col md:flex-row mr-6'
                 />
 
                 <div className='hidden sm:flex flex-col lg:flex-row gap-2 '>

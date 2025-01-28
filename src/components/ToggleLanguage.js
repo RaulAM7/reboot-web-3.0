@@ -13,7 +13,7 @@ const ToggleLanguage = ({ handleButton, checkStyle, extraStyles = '' }) => {
   }
   return (
     <div
-      className={`${extraStyles}  ml-4 text-lg md:text-2xl gap-2 mx-8`}
+      className={`${extraStyles}  ml-4 text-lg lg:text-2xl gap-2 mx-8`}
     >
       <div
         className={`rounded-md flex items-center justify-center px-2 ${checkStyle(
