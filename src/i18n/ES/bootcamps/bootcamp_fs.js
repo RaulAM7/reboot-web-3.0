@@ -19,6 +19,7 @@ const bootcamp = {
       stageSyllabus: 371
     }
   ],
+  des: 'En este bootcamp se integran tres disciplinas que te permitirán convertirte en un/a desarrollador/a más completo/a que cualquier otro curso del mercado. El currículum está diseñado de manera progresiva, con un enfoque eminentemente práctico y actualizado, centrándonos en lo que realmente importa para ser un/a gran desarrollador/a.',
   imgSrc: '/students/fs.png',
   background: '/landing_images/heroFS.png',
   url: 'full-stack',
