@@ -89,6 +89,27 @@ const LaptopCheckIcon = ({ className }) => {
   )
 }
 
+const FileCodeIcon = ({ className }) => {
+  return (
+    <svg
+      className={className}
+      width='36'
+      height='36'
+      viewBox='0 0 36 36'
+      fill='none'
+      xmlns='http://www.w3.org/2000/svg'
+    >
+      <path
+        d='M15 25.5L12 22.5L15 19.5M21 19.5L24 22.5L21 25.5M19.5 4.5H12.3C10.6198 4.5 9.77976 4.5 9.13803 4.82698C8.57354 5.1146 8.1146 5.57354 7.82698 6.13803C7.5 6.77976 7.5 7.61984 7.5 9.3V26.7C7.5 28.3802 7.5 29.2202 7.82698 29.862C8.1146 30.4265 8.57354 30.8854 9.13803 31.173C9.77976 31.5 10.6198 31.5 12.3 31.5H23.7C25.3802 31.5 26.2202 31.5 26.862 31.173C27.4265 30.8854 27.8854 30.4265 28.173 29.862C28.5 29.2202 28.5 28.3802 28.5 26.7V13.5M19.5 4.5L28.5 13.5M19.5 4.5V12C19.5 12.8284 20.1716 13.5 21 13.5H28.5'
+        stroke='#36E0D6'
+        stroke-width='2.5'
+        stroke-linecap='round'
+        stroke-linejoin='round'
+      />
+    </svg>
+  )
+}
+
 const AceleratedLearningIcon = ({ className }) => {
   return (
     <svg
@@ -168,6 +189,8 @@ export default function Icon ({
       {icon === 'acelerated-learning' && (
         <AceleratedLearningIcon className={className} />
       )}
+      {icon === 'graduate' && <AcademicCapIcon className={className} />}
+      { icon === 'fileCode' && <FileCodeIcon className={className} />}
     </>
   )
 }

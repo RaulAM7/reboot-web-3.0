@@ -43,49 +43,37 @@ const bootcamp = {
     detalles: {
       items: [
         {
-          text: '100% Práctica',
-          icon: 'laptopCheck'
-        },
-        {
-          text: 'Sin conocimientos previos',
-          icon: 'book-open'
-        },
-        {
-          text: 'Contenido actualizado al mercado',
-          icon: 'fileRead'
-        },
-        {
-          text: 'Preparación + Red de contratación',
-          icon: 'network'
-        },
-        {
-          text: 'Aprender practicando y por proyectos',
-          icon: 'code-bracket'
-        },
-        {
-          text: 'Formación acelerada',
-          icon: 'acelerated-learning'
-        }
-        /* {
-          text: 'Grupos reducidos',
-          icon: 'chat-bubble-left-right'
+          text: 'Presencial',
+          icon: 'users'
         },
         {
           text: 'Método Bootcamp',
-          icon: 'power-icon'
+          icon: 'graduate'
+        },
+        {
+          text: '6 meses',
+          icon: 'calendar'
+        },
+        {
+          text: 'Formación actualizada al mercado',
+          icon: 'acelerated-learning'
+        },
+        {
+          text: 'Lunes a Jueves: 9:00 - 16:00 (GMT)',
+          icon: 'clock'
         },
         {
           text: 'Desarrollo IA',
           icon: 'computer-desktop'
         },
         {
-          text: 'Plazas limitadas',
-          icon: 'information-circle'
-        },
-        {
           text: 'Gratuito. 100% Financiado',
           icon: 'currency-euro'
-        } */
+        },
+        {
+          text: 'Portfolio: 3 proyectos',
+          icon: 'fileCode'
+        }
       ]
     },
     contenidos: {

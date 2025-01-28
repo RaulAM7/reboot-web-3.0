@@ -43,53 +43,38 @@ const bootcamp = {
     details: {
       items: [
         {
-          text: '100% Practice',
-          icon: 'laptopCheck'
+          text: 'In person',
+          icon: 'users'
         },
         {
-          text: 'No prior knowledge',
-          icon: 'book-open'
+          text: 'Bootcamp Method',
+          icon: 'graduate'
+        },
+
+        {
+          text: '6 months',
+          icon: 'calendar'
         },
         {
-          text: 'Content updated to market',
-          icon: 'fileRead'
-        },
-        {
-          text: 'Preparation + Recruitment network',
-          icon: 'network'
-        },
-        {
-          text: 'Learning by doing and project-based learning',
-          icon: 'code-bracket'
-        },
-        {
-          text: 'Accelerated-learning',
+          text: 'Market updated training',
           icon: 'acelerated-learning'
-        }
-        /* {
+        },
+        {
           text: 'Monday to Friday: 9:00 - 16:00 (GMT)',
           icon: 'clock'
-        },
-        {
-          text: 'Small groups',
-          icon: 'chat-bubble-left-right'
-        },
-        {
-          text: 'Bootcamp method',
-          icon: 'power-icon'
         },
         {
           text: 'AI Development',
           icon: 'computer-desktop'
         },
         {
-          text: 'Limited spots',
-          icon: 'information-circle'
-        },
-        {
           text: 'Free. 100% Funded',
           icon: 'currency-euro'
-        } */
+        },
+        {
+          text: 'Portfolio: 3 projects',
+          icon: 'fileCode'
+        }
       ]
     },
     contents: {
