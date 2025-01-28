@@ -44,7 +44,7 @@ export default function TalentSubheader () {
                 </div>
               ))}
           </div>
-          <div className='flex justify-center'>
+          <div className='hidden md:flex justify-center'>
             <HiringButton text={button.text} />
           </div>
         </div>

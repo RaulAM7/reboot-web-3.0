@@ -6,8 +6,8 @@ export default function MentionJustificationFocus () {
   return (
     <div className='w-full'>
       <Heading text={t('focusMention.title')} />
-      <div className=' bg-white paddingBody py-14'>
-        <div className='flex flex-col xl:flex-row items-center gap-6 lg:gap-16 text-base md:text-xl font-normal leading-7 text-black text-justify '>
+      <div className=' bg-white paddingBody py-12 md:py-14'>
+        <div className='flex flex-col xl:flex-row items-center gap-6 lg:gap-16 text-base md:text-xl font-normal leading-tight md:leading-7 text-black text-justify '>
           <div className='w-full xl:w-3/4  xl:p-0 text-base md:text-2xl'>
             <h1
               className='hidden sm:block text-6xl lg:text-7xl font-extrabold tracking-tight text-gray-900 mb-6'
@@ -15,41 +15,40 @@ export default function MentionJustificationFocus () {
                 __html: t('focusMention.talent.title')
               }}
             ></h1>
-            <div className="flex flex-col gap-4">
-            <p className=' font-normal leading-8 text-black '>
-              <span className='font-bold'>
-                {t('focusMention.talent.subtitle')}
-              </span>
-              {t('focusMention.talent.text')}
-            </p>
-            <div className='flex gap-2'>
-              <p className='font-bold'>
-                {t('focusMention.name.title')}{' '}
-                <span className='font-normal'>
-                  {t('focusMention.name.text')}
+            <div className='flex flex-col gap-4'>
+              <p className=' font-normal md:leading-7 text-black '>
+                <span className='font-bold'>
+                  {t('focusMention.talent.subtitle')}
                 </span>
+                {t('focusMention.talent.text')}
               </p>
+              <div className='flex gap-2'>
+                <p className='font-bold'>
+                  {t('focusMention.name.title')}{' '}
+                  <span className='font-normal'>
+                    {t('focusMention.name.text')}
+                  </span>
+                </p>
+              </div>
+              <div className='flex gap-2'>
+                <p className='font-bold'>
+                  {t('focusMention.goal.title')}{' '}
+                  <span className='font-normal'>
+                    {t('focusMention.goal.text')}
+                  </span>
+                </p>
+              </div>
+              <div className='flex gap-2'>
+                <p className='font-bold'>
+                  {t('focusMention.result.title')}
+                  <span className='font-normal'>
+                    {t('focusMention.result.text')}
+                  </span>
+                </p>
+              </div>
+              <p className=''>{t('focusMention.funded.title')}</p>
             </div>
-            <div className='flex gap-2'>
-              <p className='font-bold'>
-                {t('focusMention.goal.title')}{' '}
-                <span className='font-normal'>
-                  {t('focusMention.goal.text')}
-                </span>
-              </p>
-            </div>
-            <div className='flex gap-2'>
-              <p className='font-bold'>
-                {t('focusMention.result.title')}
-                <span className='font-normal'>
-                  {t('focusMention.result.text')}
-                </span>
-              </p>
-            </div>
-            <p className=''>{t('focusMention.funded.title')}</p>
           </div>
-
-            </div>
           <img
             src='/gob-economíaLogo.png'
             alt='Logo Consejería de Economía, Conocimiento y Empleo del Gobierno de Canarias'

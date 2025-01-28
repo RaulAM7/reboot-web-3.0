@@ -63,19 +63,19 @@ export default function TopHeader ({
 
       <div className={` absolute ${fixedHeight()}`}></div>
 
-      <main className='paddingBody flex flex-col items-center pb-6 md:py-12 lg:py-20'>
+      <main className='paddingBody flex flex-col items-center pb-6 md:py-16 lg:py-20 lg:pb-24'>
         <div className=' flex flex-col justify-between items-center h-full  lg:gap-10 md:flex-row pt-0-8'>
           {/* TEXT LEFT */}
           <div className='w-full lg:w-[65%] text-white'>
-            <h1 className='text-6xl lg:text-8xl leading-[1] font-extrabold'>
+            <h1 className='text-6xl lg:text-8xl leading-[0.9] lg:leading-[0.9] font-extrabold'>
               <span className='text-primary block'>{titleBlue}</span>
-              <p className='text-6xl leading-[0.9] lg:text-8xl '>
+              <p className='text-6xl leading-[0.9]  lg:leading-[0.9] lg:text-8xl '>
                 {titleWhite}
               </p>
             </h1>
 
             <h2
-              className='text-base leading-[1] md:leading-tight md:text-[1.75rem] mt-6 mb-6 md:mb-0 tracking-wide'
+              className='text-base leading-[1] md:text-3xl lg:text-4xl mt-6 mb-6 md:mb-0 tracking-wide'
               dangerouslySetInnerHTML={{ __html: desc }}
             ></h2>
 

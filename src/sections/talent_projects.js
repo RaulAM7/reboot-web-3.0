@@ -26,7 +26,7 @@ export const TalentProjects = () => {
     }
   ]
   return (
-    <div>
+    <div className='hidden md:block'>
       <Heading text='Proyectos' />
       <ProjectCarousel slides={items} />
     </div>

@@ -265,7 +265,7 @@ const misc = {
   phone: 'Phone',
   errorPhone: 'Invalid phone format',
   select: 'Select one...',
-  moreinfo: 'Request more information',
+  moreinfo: 'More information',
   profesion: 'Professional Experience in',
   jump: 'TAKE THE BIG LEAP!',
   full: 'Download full program of ',

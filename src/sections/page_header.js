@@ -9,7 +9,7 @@ export default function PageHeader () {
 
   return (
     <div
-      className="h-auto bg-black opacity-[0.99] "
+      className='h-auto bg-black opacity-[0.99] '
       style={{
         backgroundImage: "url('/landing_images/headerHome.png')",
         backgroundSize: 'cover',
@@ -19,28 +19,35 @@ export default function PageHeader () {
     >
       <NavBar />
 
-      <main className="h-[500px] md:h-[600px] lg:h-[675px] w-auto flex items-center">
-        <div className="w-full paddingBody flex items-center h-full">
+      <main className='h-[500px] md:h-[600px] lg:h-[675px] w-auto flex items-center'>
+        <div className='w-full paddingBody flex items-center h-full'>
           {/* TEXT LEFT */}
-          <div className="w-full lg:w-[60%] text-white">
+          <div className='w-full lg:w-[60%] text-white'>
             <h1
-              className="text-6xl md:text-7xl lg:text-[96px] leading-[0.9] font-extrabold "
+              className='text-6xl md:text-7xl lg:text-[96px] leading-[0.9] font-extrabold '
               dangerouslySetInnerHTML={{ __html: t('home.header.title') }}
             ></h1>
             {t('home.header.text') &&
               t('home.header.text', { returnObjects: true }).map((p) => (
                 <h2
                   key={id()}
-                  className="text-base md:text-xl md:text-[1.75rem] leading-snug mt-6 md:mr-14 font-normal"
+                  className='text-base leading-snug  md:text-3xl lg:text-4xl mt-6 md:mr-14 font-normal'
                   dangerouslySetInnerHTML={{ __html: p }}
                 ></h2>
               ))}
 
-            <div className="flex mt-6 space-between gap-5">
+            <div className='flex mt-6 space-between gap-5'>
               {t('home.header.button') && (
                 <Link href={t('home.header.button1.url')}>
-                  <Button text={t('home.header.button1.text')} className='hidden md:block'></Button>
-                  <Button text={t('home.header.button1.text')} narrow className='md:hidden'></Button>
+                  <Button
+                    text={t('home.header.button1.text')}
+                    className='hidden md:block'
+                  ></Button>
+                  <Button
+                    text={t('home.header.button1.text')}
+                    narrow
+                    className='md:hidden'
+                  ></Button>
                 </Link>
               )}
               {/* {button2 && (

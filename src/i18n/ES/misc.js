@@ -268,7 +268,7 @@ const misc = {
   phone: 'Teléfono',
   errorPhone: 'Formato de teléfono inválido',
   select: 'Seleccione uno...',
-  moreinfo: 'Solicita más información',
+  moreinfo: 'Más información',
   profesion: 'Experiencia Profesional en',
   jump: '¡DA EL GRAN SALTO!',
   full: 'Descargue programa completo de ',

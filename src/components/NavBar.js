@@ -39,7 +39,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
   return (
     <Disclosure
       as='nav'
-      className={`relative mx-auto max-w-[1440px] top-0 bg-transparent flex items-center min-h-[110px] md:border-b-[0.4px] md:border-b-white/40 ${
+      className={`relative paddingBody mx-auto max-w-[1440px] top-0 bg-transparent flex items-center min-h-[110px] md:border-b-[0.4px] md:border-b-white/40 ${
         hidden ? 'hidden' : ''
       }`}
     >
@@ -47,7 +47,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
         <>
           <div
             className={
-              dark ? 'bg-black max-width-full' : 'w-full px-8 lg:paddingBody'
+              dark ? 'bg-black max-width-full' : 'w-full '
             }
           >
             <div

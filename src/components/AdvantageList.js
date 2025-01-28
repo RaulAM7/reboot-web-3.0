@@ -48,12 +48,12 @@ export default function AdvantageList ({ cards }) {
         {cards.map((card, idx) => (
           <div
             key={id()}
-            className='bg-secondary rounded-[4px] text-white p-6 mb-6 min-w-[300px] noselect cursor-grab'
+            className='bg-secondary rounded-[4px] text-white p-6 mb-6 min-w-[300px] font-bold noselect cursor-grab'
           >
-            <span className='block text-black font-black text-3xl mb-3'>
+            <span className='block text-black text-xl md:text-3xl mb-3'>
               {card.title}
             </span>
-            <span className='mt-3 grow text-xl font-extrabold'>{card.text}</span>
+            <span className='mt-3 grow text-xl font-bold'>{card.text}</span>
           </div>
         ))}
       </div>
