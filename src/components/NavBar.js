@@ -139,7 +139,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                   extraStyles='hidden md:flex sm:flex-col md:flex-row mr-6'
                 />
 
-                <div className='hidden sm:flex flex-col lg:flex-row gap-2 '>
+                <div className='hidden md:flex flex-col lg:flex-row gap-2 '>
                   {current === '/talent'
                     ? (
                     <HiringButton text={t('misc.buttons.talent')} narrow />

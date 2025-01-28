@@ -19,14 +19,14 @@ const bootcamp = {
       stageSyllabus: 371
     }
   ],
-  des: 'This bootcamp integrates three disciplines that will allow you to become a more complete developer than any other course on the market. The curriculum is designed in a progressive way, with an eminently practical and updated approach, focusing on what really matters to be a great developer.',
+  des: 'Become a Full-Stack web developer from scratch.Learn to build complete web applications with the most demanded technologies in the market. Master both frontend and backend with a practical approach and real projects that will prepare you for the working world.',
   imgSrc: '/students/fs.png',
   background: '/landing_images/heroFS.png',
   url: 'full-stack',
   faq_key: 'pageBootcamps',
-  mode: 'Part-time / Streaming',
-  duration: '28 weeks / 273 hours',
-  hours: 'Mon to Thu - 18h to 21h',
+  mode: 'Full-time / In-person',
+  duration: '760 hours',
+  hours: 'M to F 9h00 a 16h00',
   description:
     'Training designed for technology enthusiasts looking to make a change in their professional career or enhance their current job or training. Our part-time bootcamp is perfect for those who work, with evening classes that allow combining employment and learning. This program is a unique opportunity to acquire advanced technological skills without having to leave your current job, opening doors to new professional opportunities.',
   gratis: false,

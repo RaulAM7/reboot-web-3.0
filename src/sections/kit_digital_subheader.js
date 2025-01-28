@@ -17,7 +17,7 @@ export default function KitDigitalSubHeader ({
       <div className="bg-white w-full">
         <Heading text={title} />
 
-        <div className="px-8 lg:px-0 lg:pl-[60px] flex flex-col lg:flex-row ">
+        <div className="paddingBody lg:px-0 lg:pl-[60px] flex flex-col lg:flex-row ">
           {/* TEXT LEFT */}
           <div
             className="py-12 lg:py-20 lg:pr-4 z-50

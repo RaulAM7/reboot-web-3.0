@@ -16,7 +16,7 @@ export default function CursosBootcamps () {
       <Heading text={t('misc.ourBootcamps')} />
 
       <div className='bg-creme w-full'>
-        <div className='flex flex-wrap sm-max:gap-10 justify-start lg:p-0'>
+        <div className='flex flex-wrap paddingBody sm-max:gap-10 justify-start lg:p-0'>
           {courses.map((course, idx, arr) => (
             <BootcampCard
               key={id()}

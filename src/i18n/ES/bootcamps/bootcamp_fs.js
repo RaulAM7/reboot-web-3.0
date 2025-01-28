@@ -19,14 +19,14 @@ const bootcamp = {
       stageSyllabus: 371
     }
   ],
-  des: 'En este bootcamp se integran tres disciplinas que te permitirán convertirte en un/a desarrollador/a más completo/a que cualquier otro curso del mercado. El currículum está diseñado de manera progresiva, con un enfoque eminentemente práctico y actualizado, centrándonos en lo que realmente importa para ser un/a gran desarrollador/a.',
+  des: 'Conviértete en un desarrollador web Full-Stack desde cero.Aprende a construir aplicaciones web completas con las tecnologías más demandadas del mercado. Domina tanto el frontend como el backend con un enfoque práctico y proyectos reales que te prepararán para el mundo laboral.',
   imgSrc: '/students/fs.png',
   background: '/landing_images/heroFS.png',
   url: 'full-stack',
   faq_key: 'pageBootcamps',
-  mode: 'Part-time / Streaming',
-  duration: '28 semanas / 273 horas',
-  hours: 'L a J - 18h a 21h',
+  mode: 'Full-time / Presencial',
+  duration: '760 horas',
+  hours: 'L a V 9h00 a 17h00',
   description:
     'Formación diseñada para personas apasionadas por la tecnología que buscan hacer un cambio en su carrera profesional o enriquecer su actual trabajo o formación. Nuestro bootcamp part-time es es perfecto para quienes trabajan, con clases en horario de tarde que permiten compaginar empleo y aprendizaje. Este programa es una oportunidad única para adquirir habilidades tecnológicas avanzadas sin tener que dejar tu trabajo actual, abriendo puertas a nuevas oportunidades profesionales.',
   gratis: false,

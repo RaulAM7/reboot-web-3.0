@@ -12,12 +12,12 @@ const bootcamp = {
     }
   ],
   imgSrc: '/students/ecommerce.jpg',
-  des: 'This bootcamp integrates three disciplines that will allow you to become a more complete developer than any other course on the market. The curriculum is designed in a progressive way, with an eminently practical and updated approach, focusing on what really matters to be a great developer.',
+  des: 'Master digital commerce with a practical and strategic approach.Learn how to create, manage and optimise online shops from scratch with the best tools and strategies on the market. Become an e-commerce expert and grow your digital business successfully.',
   background: '/landing_images/HeroEcommerce.png',
   url: 'e-commerce',
-  mode: 'Full-time / Presencial',
-  duration: '760 horas',
-  hours: 'L a V 9h00 a 17h00',
+  mode: 'Full-time / In-person',
+  duration: '760 hours',
+  hours: 'M to F 9h00 a 17h00',
   description:
     'Training aimed at individuals enthusiastic about technology and interested in changing their professional sector or complementing their current job or education. Exclusive to unemployed individuals registered with the Canary Islands Employment Service. Passing a technical test to assess logical thinking ability, English level B1 or higher, prior education, and a positive attitude will be valued.',
   // gratis: true,

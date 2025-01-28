@@ -19,7 +19,7 @@ const bootcamp = {
   duration: '760 horas',
   hours: 'L a V 9h00 a 17h00',
   description:
-    'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
+    'Domina el comercio digital con un enfoque práctico y estratégico.Aprende a crear, gestionar y optimizar tiendas online desde cero con las mejores herramientas y estrategias del mercado. Conviértete en un experto en comercio electrónico y haz crecer negocios digitales con éxito.',
   // gratis: true,
   skills: [
     'HTML',
