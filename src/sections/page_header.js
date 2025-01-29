@@ -31,7 +31,7 @@ export default function PageHeader () {
               t('home.header.text', { returnObjects: true }).map((p) => (
                 <h2
                   key={id()}
-                  className='text-base leading-snug  md:text-3xl mt-6 md:mr-14 font-normal'
+                  className='text-base leading-snug sm:text-xl md:text-3xl mt-6 md:mr-14 font-normal'
                   dangerouslySetInnerHTML={{ __html: p }}
                 ></h2>
               ))}
