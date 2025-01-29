@@ -8,7 +8,7 @@ export default function BootcampInfoCard ({ isDigitalKit = false }) {
   return (
     <>
       {!isDigitalKit && (
-        <div className='hidden paddingBody py-12 lg:flex flex-col gap-9 border-l border-black p-8 w-full lg:w-1/2 bg-primary'>
+        <div className='hidden paddingBody py-12 lg:flex flex-col gap-9 border-black border-l 3xl:border-r p-8 w-full lg:w-1/2 bg-primary'>
           <div className='text-black text-3xl md:text-[65px] leading-[1] font-extrabold'>
             {t('misc.kitD.boot.title')}
           </div>

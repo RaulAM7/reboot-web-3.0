@@ -9,7 +9,7 @@ export default function BootcampCard ({ title, editions, description, skills, mo
   const { t } = useTranslation()
 
   return (
-    <div className='paddingBody py-12 w-full flex flex-col justify-between gap-6 md:gap-9 items-stretch lg:w-1/2 lg:even:border-l bootcampCard border-b border-black'>
+    <div className='paddingBody px-6 md:px-12 py-12 w-full flex flex-col justify-between gap-6 md:gap-9 items-stretch lg:w-1/2 lg:even:border-l bootcampCard border-b border-black border3xl'>
       <h2 className='text-black text-3xl md:text-6xl lg:text-[65px] leading-[0.9] md:leading-[1] font-extrabold'>
         {title}
       </h2>
@@ -29,13 +29,16 @@ export default function BootcampCard ({ title, editions, description, skills, mo
       <div className='flex flex-wrap gap-2'>
         {skills && skills.map((s) => <Badge key={id()} text={s} />)}
       </div>
-      <div className='flex flex-col lg:flex-row sm:justify-between gap-6 md:items-end'>
+      <div className='flex flex-col lg:flex-row sm:justify-between gap-4 lg:gap-6 md:items-end'>
         <div className='text-secondary w-full lg:w-2/3 flex items-center font-bold text-xl md:text-3xl'>
           {mode} / {duration}
         </div>
-        <div className='sm:mt-0'>
+        <div>
           <Link href={url === 'soon' ? '/contacto' : `/cursos/${url}`}>
-            <Button secondary text={t('misc.buttons.more')} className='h-fit py-3 px-3 md:py-4 md:px-4' />
+            <Button
+              secondary
+              text={t('misc.buttons.more')}
+            />
           </Link>
         </div>
       </div>

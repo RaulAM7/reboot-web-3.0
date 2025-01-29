@@ -13,9 +13,12 @@ body, html {
 
 /* Padding for large screens */
 .paddingBody {
-  @apply mx-auto max-w-[1900px]  md:px-6 md:px-12 lg:px-16;
+  @apply mx-auto max-w-[1920px] md:px-12 lg:px-16;
 }
 
+.border3xl {
+  @apply xl:border-b-[0.5px] 3xl:odd:border-l 3xl:even:border-r ;
+}
 
 /* Centers content for large screens */
 .wrapper {

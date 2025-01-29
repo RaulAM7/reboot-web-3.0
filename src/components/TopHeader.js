@@ -65,7 +65,7 @@ export default function TopHeader ({
 
       <div className={` absolute ${fixedHeight()}`}></div>
 
-      <main className='paddingBody flex flex-col items-center pb-6 md:py-16 lg:py-20 lg:pb-24'>
+      <main className='paddingBody px-6 flex flex-col items-center pb-6 md:py-16 lg:py-20 lg:pb-24'>
         <div className=' flex flex-col justify-between items-center lg:gap-10 md:flex-row pt-0-8'>
           {/* TEXT LEFT */}
           <div className='w-full h-full lg:w-[65%] text-white'>
