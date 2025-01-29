@@ -39,7 +39,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
   return (
     <Disclosure
       as='nav'
-      className={`relative mx-auto max-w-[1440px]  md:px-12 lg:px-16  top-0 bg-transparent flex items-center min-h-[110px] md:border-b-[0.4px] md:border-b-white/40 ${
+      className={`relative mx-auto max-w-[1900px] md:px-12 lg:px-16  top-0 bg-transparent flex items-center min-h-[110px] md:border-b-[0.4px] md:border-b-white/40 ${
         hidden ? 'hidden' : ''
       }`}
     >
@@ -122,7 +122,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                                       ? 'text-black hover:bg-gray-300'
                                       : 'text-gray-400 hover:bg-gray-700 hover:text-white'
                                   }`,
-                              'lg:px-3 py-2 text-xl lg:text-2xl font-medium'
+                              'lg:px-3 py-2 text-lg lg:text-2xl font-medium'
                             )}
                             aria-current={
                               item.href === current ? 'page' : undefined

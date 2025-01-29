@@ -153,7 +153,7 @@ export default function Footer () {
         </div>
       </div>
       {/* COLLABORATORS */}
-      <div className='bg-white flex flex-col items-center'>
+      <div className='bg-white flex flex-col items-center px-6'>
         <div className='pt-6 pb-3 text-center text-black font-bold'>
           {t('footer.supportedBy')}
         </div>

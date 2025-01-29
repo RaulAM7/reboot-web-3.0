@@ -20,7 +20,7 @@ export default function PageHeader () {
       <NavBar />
 
       <main className='h-[500px] md:h-[600px] lg:h-[675px] w-auto flex items-center'>
-        <div className='w-full paddingBody flex items-center h-full'>
+        <div className='w-full px-6 paddingBody flex items-center h-full '>
           {/* TEXT LEFT */}
           <div className='w-full lg:w-[60%] text-white'>
             <h1
@@ -42,11 +42,6 @@ export default function PageHeader () {
                   <Button
                     text={t('home.header.button1.text')}
                     className='hidden md:block'
-                  ></Button>
-                  <Button
-                    text={t('home.header.button1.text')}
-                    narrow
-                    className='md:hidden'
                   ></Button>
                 </Link>
               )}

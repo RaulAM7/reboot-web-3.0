@@ -23,12 +23,12 @@ export default function PageTestimonials () {
         {/* View for Mobile -- Carousel  */}
         <div className='md:hidden max-md:block relative'>
           <ArrowLeftIcon
-            className='p-2 h-9 w-9 absolute top-4 right-12 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary'
+            className='p-2 h-9 w-9 absolute top-4 right-16 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary'
             strokeWidth={3}
             onClick={prevItem}
           />
           <ArrowRightIcon
-            className='p-2 h-9 w-9 absolute top-4 right-3 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary'
+            className='p-2 h-9 w-9 absolute top-4 right-6 z-10 border-1 rounded-full  bg-white/80 hover:bg-primary'
             strokeWidth={3}
             onClick={nextItem}
           />
