@@ -7,7 +7,8 @@ export const TalentProjects = () => {
   // const { t } = useTranslation()
   const items = [
     {
-      image: '/page_header1.jgep',
+      image: '/projectTalent/bg_taro.svg',
+      logo: '/projectTalent/logo_taro.png',
       title: 'Proyecto 1',
       description:
         'lorem ipsum dolor sit amet dolor sit amet dolor sit amet dolor sit amet lorem ipsum dolor sit amet dolor sit amet dolor sit amet dolor sit amet lorem ipsum dolor sit amet dolor'

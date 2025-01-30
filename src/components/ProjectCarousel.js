@@ -28,30 +28,44 @@ export default function ArrowCarousel ({ slides }) {
   }
 
   return (
-    <div className="bg-creme">
-      <div className='hidden paddingBody md:flex flex-col items-center py-8 pt-12 justify-center w-full'>
+    <div className='bg-creme'>
+      <div className=' max-w-[1900px] mx-auto flex flex-col items-center pb-8 lg:py-8 lg:pt-12 justify-center w-full'>
         <div
           ref={containerRef}
-          className='flex flex-col md:flex-row items-center gap-6 w-full overflow-hidden bg-creme'
+          className='flex flex-col lg:flex-row items-center w-full overflow-hidden bg-creme'
         >
-          <div className='relative w-full md:w-1/2 h-[400px] overflow-hidden'>
+          <div className='relative w-full lg:w-1/2 h-[400px] lg:h-[800px] overflow-hidden'>
             <Image
               src={slides[currentIndex].image}
               alt={slides[currentIndex].title}
+              className='w-full h-full object-cover object-center'
               fill
-              style={{ objectFit: 'cover' }}
             />
           </div>
 
           {/* Texto */}
-          <div className='paddingBodyw-full md:w-1/2 flex flex-col gap-6 justify-center text-center '>
-            <h2 className='text-8xl font-bold'>{slides[currentIndex].title}</h2>
+          <div className='px-14 w-full mt-12 lg:mt-0 lg:w-1/2 flex flex-col gap-12 justify-center text-center '>
+            {slides[currentIndex].logo
+              ? (
+              <Image
+                src={slides[currentIndex].logo}
+                alt={slides[currentIndex].title}
+                className=' mx-auto max-h-[95px] object-cover object-center'
+                width={400}
+                height={400}
+              />
+                )
+              : (
+              <h2 className='text-8xl font-bold'>
+                {slides[currentIndex].title}
+              </h2>
+                )}
             <p className='mt-4 text-2xl leading-8'>
               {slides[currentIndex].description}
             </p>
             <HiringButton
               text={t('misc.buttons.hiring')}
-              className={'max-w-[300px] self-center'}
+              className={'self-center h-14'}
               narrow
             />
           </div>
@@ -60,7 +74,7 @@ export default function ArrowCarousel ({ slides }) {
           <div onClick={handlePrev}>
             <Icon
               icon='arrowLeft'
-              className='text-customGray w-5 h-5 font-extrabold cursor-pointer'
+              className='text-customGray w-8 h-8 font-extrabold cursor-pointer'
               strokeWidth={3}
             />
           </div>
@@ -70,7 +84,7 @@ export default function ArrowCarousel ({ slides }) {
               <button
                 key={index}
                 onClick={() => handleDotClick(index)}
-                className={`w-3 h-3 rounded-full transition ${
+                className={`w-4 h-4 rounded-full transition ${
                   currentIndex === index
                     ? 'bg-primary'
                     : 'bg-customGray hover:bg-gray-500'
@@ -81,7 +95,7 @@ export default function ArrowCarousel ({ slides }) {
           <div onClick={handleNext}>
             <Icon
               icon='arrowLeft'
-              className='text-customGray w-5 h-5 font-extrabold cursor-pointer rotate-180'
+              className='text-customGray w-8 h-8 font-extrabold cursor-pointer rotate-180'
               strokeWidth={3}
             />
           </div>

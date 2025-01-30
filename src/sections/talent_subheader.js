@@ -14,7 +14,7 @@ export default function TalentSubheader () {
   return (
     <>
       <div className='bg-creme w-full'>
-        <div className='paddingBody py-12 lg:py-14'>
+        <div className='paddingBody px-6 py-12 lg:py-14'>
           <h2
             className='text-6xl lg:text-[80px] font-extrabold text-gray-900 whitespace-pre-wrap break-keep'
             dangerouslySetInnerHTML={{ __html: title }}
@@ -29,12 +29,12 @@ export default function TalentSubheader () {
                 ></p>
               ))}
           </div>
-          <div className='flex flex-wrap items-center justify-center lg:justify-between lg:flex-row gap-4 md:gap-6 py-7 lg:py-14'>
+          <div className='flex flex-col sm:flex-row sm:flex-wrap items-center sm:justify-center lg:flex-row lg:justify-evenly gap-4 md:gap-6 py-7 lg:py-14'>
             {categories &&
               categories.map((c) => (
                 <div
                   key={id()}
-                  className='relative flex items-end font-extrabold rounded-2xl w-full h-[292px] md:w-[200px] md:h-[200px] lg:w-[242px] lg:h-[222px] text-xl text-white bg-cover bg-center'
+                  className='relative flex items-end font-extrabold rounded-2xl w-full h-[292px] sm:w-[48%] md:w-[30%] lg:w-[242px] md:h-[200px] lg:h-[222px] text-xl text-white bg-cover bg-center'
                 >
                   <div
                     style={{ backgroundImage: `url(${c.imgSrc})` }}

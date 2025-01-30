@@ -11,7 +11,7 @@ export default function TalentAdvantages () {
   return (
     <>
       <Heading text={t('misc.advantage')} className='my-12' />
-      <div className='paddingBody'>
+      <div className='paddingBody px-6'>
         <h2 className='text-3xl text-center font-extrabold my-12 lg:my-20'></h2>
         <AdvantageList
           cards={t('talent.advantages.list', { returnObjects: true })}

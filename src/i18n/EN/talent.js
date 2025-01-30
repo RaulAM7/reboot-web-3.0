@@ -56,7 +56,7 @@ const talent = {
     list: [
       {
         title: 'Multidisciplinary Team',
-        text: 'Specialized in web and mobile development'
+        text: 'We have people with skills that match your needs.'
       },
       {
         title: 'Support and Mentorship',
