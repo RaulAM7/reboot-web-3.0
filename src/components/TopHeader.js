@@ -21,8 +21,8 @@ export default function TopHeader ({
   // Main div and gradient have same height
   const fixedHeight = () => {
     return courseMode
-      ? 'min-h-[720px] md:min-h-[700px] lg:min-h-[775px]'
-      : 'min-h-[720px] md:min-h-[700px] lg:min-h-[775px]'
+      ? 'min-h-[720px] md:min-h-[800px] lg:min-h-[975px]'
+      : 'min-h-[720px] md:min-h-[800px] lg:min-h-[975px]'
   }
 
   /*   const topPosition = () => {
@@ -57,7 +57,7 @@ export default function TopHeader ({
   return (
     <div
       className={
-        'min-h-[400px] md:min-h-[600px] lg:min-h-[600px] bg-black opacity-[0.99] select-none'
+        'min-h-[600px] md:min-h-[800px] lg:min-h-[775px] h-[600px] md:h-[800px] lg:h-[775px] bg-black opacity-[0.99] select-none'
       }
       style={bgStyle}
     >
@@ -65,10 +65,10 @@ export default function TopHeader ({
 
       <div className={` absolute ${fixedHeight()}`}></div>
 
-      <main className='paddingBody px-6 flex flex-col items-center pb-6 md:py-16 lg:py-20 lg:pb-24'>
-        <div className=' flex flex-col justify-between items-center lg:gap-10 md:flex-row pt-0-8'>
+      <main className='h-[85%] flex flex-col justify-between items-center gap-10 paddingBody px-6 pb-6 md:py-16 lg:py-20 lg:pb-24'>
+        <div className='h-full flex flex-col justify-center md:justify-start items-center lg:gap-10 md:flex-row pt-0-8'>
           {/* TEXT LEFT */}
-          <div className='w-full h-full lg:w-[65%] text-white'>
+          <div className='w-full lg:w-[65%] text-white'>
             <h1 className='text-6xl lg:text-8xl leading-[0.9] lg:leading-[0.9] font-extrabold'>
               <span className='text-primary block'>{titleBlue}</span>
               <p className='text-6xl leading-[0.9] lg:leading-[0.9] lg:text-8xl '>

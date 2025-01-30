@@ -7,6 +7,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { checkPage, checkLogo } from '@/utils/'
 import { useTranslation } from 'react-i18next'
+import { InstagramIcon, LinkedInIcon, WhatsappIcon } from './CustomIcons'
 
 export default function Footer () {
   const { t } = useTranslation('index')
@@ -16,10 +17,10 @@ export default function Footer () {
   const page = checkPage(current)
 
   return (
-    <footer className='bg-[#000] text-white '>
-      <div className='paddingBody'>
+    <footer className='bg-black text-white '>
+      <div className='paddingBody py-9 md:py-0'>
         {/* LOGO, NEWSLETTER */}
-        <div className='w-full '>
+        <div className='w-full'>
           <div className='flex flex-col md:flex-row border-b-[0.5px] border-b-gray-500 justify-between items-center paddingBody md:py-9'>
             <Image
               className='block h-7 w-auto mb-8 md:mb-0'
@@ -30,38 +31,23 @@ export default function Footer () {
             />
             {/* SOCIAL ICONS */}
             <div className='w-screen md:w-auto flex flex-row items-center justify-around md:justify-end gap-8 p-8 md:p-0 border-t-[0.5px] border-b-gray-500 md:border-none '>
-              <div className='w-12'>
+              <div>
                 <a
                   href={t('footer.social.instagram.url')}
                   target='_blank'
                   className='flex align-middle'
                 >
-                  <Image
-                    src='/social_instagram.svg'
-                    height='50'
-                    alt={t('footer.social.instagram.text')}
-                    width='200'
-                  />
+                  <InstagramIcon className='lg:w-16 lg:h-16' />
                 </a>
               </div>
-              <div className='w-12'>
+              <div>
                 <a href={t('footer.social.linkedin.url')} target='_blank'>
-                  <Image
-                    src='/social_linkedin.svg'
-                    height='50'
-                    alt={t('footer.social.linkedin.text')}
-                    width='200'
-                  />
+                  <LinkedInIcon className='lg:w-14 lg:h-14' />
                 </a>
               </div>
-              <div className='w-12'>
+              <div>
                 <a href={t('footer.social.whatsapp.url')} target='_blank'>
-                  <Image
-                    src='/social_whatsapp.svg'
-                    height='50'
-                    alt={t('footer.social.whatsapp.text')}
-                    width='200'
-                  />
+                  <WhatsappIcon className='lg:w-16 lg:h-16' />
                 </a>
               </div>
 
