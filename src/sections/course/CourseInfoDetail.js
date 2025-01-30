@@ -4,7 +4,7 @@ import Icon from '@/components/Icon.js'
 export default function CourseInfoDetails ({ items }) {
   return (
     <div className='bg-creme'>
-      <div className='paddingBody grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-6 lg:gap-10 py-6 md:py-12'>
+      <div className='paddingBody px-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-6 lg:gap-10 py-6 md:py-12'>
         {items?.map((item) => (
           <div key={id()} className='flex justify-start items-center gap-4 courseInfoDetail'>
             <Icon

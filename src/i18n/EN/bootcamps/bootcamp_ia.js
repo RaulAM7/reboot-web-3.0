@@ -55,25 +55,29 @@ const bootcamp = {
           icon: 'calendar'
         },
         {
+          text: 'Small groups',
+          icon: 'users'
+        },
+        /* {
           text: 'Market updated training',
           icon: 'acelerated-learning'
-        },
+        }, */
         {
           text: 'Monday to Friday: 9:00 - 16:00 (GMT)',
           icon: 'clock'
         },
-        {
+        /*  {
           text: 'AI Development',
           icon: 'computer-desktop'
-        },
+        }, */
         {
           text: 'Free. 100% Funded',
-          icon: 'currency-euro'
-        },
-        {
+          icon: 'coinIcon'
+        }
+      /*  {
           text: 'Portfolio: 3 projects',
           icon: 'fileCode'
-        }
+        } */
       ]
     },
     contents: {

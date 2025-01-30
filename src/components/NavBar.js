@@ -194,7 +194,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                   </Link>
                 ))}
             </div>
-            <div className='flex flex-row w-full px-10 sm:hidden gap-6 mt-4'>
+            <div className='flex flex-row justify-end w-full px-10 md:hidden gap-6 mt-4'>
               {current === '/talent'
                 ? (
                 <HiringButton text={t('misc.buttons.talent')} narrow />

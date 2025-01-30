@@ -54,31 +54,34 @@ const bootcamp = {
           text: 'Método Bootcamp',
           icon: 'graduate'
         },
-
         {
           text: '6 meses',
           icon: 'calendar'
         },
         {
+          text: 'Grupos reducidos',
+          icon: 'users'
+        },
+        /* {
           text: 'Formación actualizada al mercado',
           icon: 'acelerated-learning'
-        },
+        }, */
         {
           text: 'Lunes a Viernes: 9:00 - 17:00 (GMT)',
           icon: 'clock'
         },
-        {
+        /* {
           text: 'Desarrollo Frontend y Backend',
           icon: 'computer-desktop'
-        },
+        }, */
         {
           text: 'Gratuito. 100% Financiado',
-          icon: 'currency-euro'
-        },
-        {
+          icon: 'coinIcon'
+        }
+        /*  {
           text: 'Portfolio: 3 proyectos',
           icon: 'fileCode'
-        }
+        } */
         /* {
           text: 'Bootcamp de pago',
           icon: 'currency-euro'

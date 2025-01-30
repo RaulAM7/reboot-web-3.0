@@ -22,7 +22,7 @@ export default function CourseLogos ({ logos }) {
   return (
     <>
       <Heading text={I18N.misc.financed} />
-      <div className="wrapper my-6 flex flex-col sm:flex-row max-sm:justify-center gap-6">
+      <div className="paddingBody px-6 my-6 flex flex-col sm:flex-row max-sm:justify-center gap-6">
         {
           logos
             ? renderLogos()

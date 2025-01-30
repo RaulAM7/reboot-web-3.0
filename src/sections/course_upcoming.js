@@ -18,7 +18,7 @@ export default function CourseUpcoming ({ title, course }) {
             course.editions.map((e) => (
               <div
                 key={id()}
-                className='py-6 md:py-12 paddingBody bg-creme border-b border-b-black'
+                className='py-6 md:py-12 paddingBody px-6 bg-creme border-b border-b-black'
               >
                 <div className=''>
                   <div className='flex justify-between'>
@@ -48,7 +48,7 @@ export default function CourseUpcoming ({ title, course }) {
                         ? `${e.start} - ${e.end}`
                         : `${e.start}`}
                     </p>
-                    <p className='text-secondary text-xl md:text-3xl font-semibold'>
+                    <p className='text-secondary text-xl md:text-3xl md:text-end font-semibold'>
                       {`${course?.mode}`}
                     </p>
                   </div>

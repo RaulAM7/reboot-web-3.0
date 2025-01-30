@@ -68,7 +68,7 @@ export default function Footer () {
         {/* SiteMap, FAQ, COPYRIGHT */}
         <div className='flex flex-col text-xl md:flex-row content-stretch justify-between  items-stretch'>
           {/* SITEMAP */}
-          <div className='w-screen md:w-fit md:px-12 lg:px-[60px] md:grow border-b-[0.5px] border-b-gray-500 md:border-r-[0.5px] md:border-r-gray-500'>
+          <div className='w-screen md:w-fit px-6 md:px-12 lg:px-[60px] md:grow border-b-[0.5px] border-b-gray-500 md:border-r-[0.5px] md:border-r-gray-500'>
             <div className='py-6 md:py-0 md:pt-8 max-md:ml-4'>
               <div className='font-bold text-lg pb-2'>
                 {t('footer.sitemap.title')}
@@ -87,7 +87,7 @@ export default function Footer () {
           </div>
 
           {/* FAQ */}
-          <div className='w-screen md:w-fit md:px-12 lg:px-[60px] grow border-b-[0.5px] border-b-gray-500 md:border-r-[0.5px] md:border-r-gray-500'>
+          <div className='w-screen md:w-fit px-6 md:px-12 lg:px-[60px] grow border-b-[0.5px] border-b-gray-500 md:border-r-[0.5px] md:border-r-gray-500'>
             <div className='py-6 md:py-0 md:pt-8 max-md:ml-4'>
               <div className='font-bold text-lg '>{t('footer.faq.title')}</div>
               <Link
@@ -108,7 +108,7 @@ export default function Footer () {
           </div>
 
           {/* COPYRIGHT */}
-          <div className='w-screen md:w-fit md:px-12 lg:px-[60px] grow'>
+          <div className='w-screen md:w-fit px-6 md:px-12 lg:px-[60px] grow'>
             <div className='py-6 md:py-8 max-md:ml-4'>
               <Link
                 href={'/legal/cookies'}

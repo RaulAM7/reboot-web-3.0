@@ -27,7 +27,7 @@ import {
   PresentationChartLineIcon,
   ChevronLeftIcon
 } from '@heroicons/react/24/outline'
-import { AceleratedLearningIcon, FileCodeIcon, FileReadIcon, LaptopCheckIcon, NetworkIcon } from './CustomIcons'
+import { AceleratedLearningIcon, CoinsIcon, FileCodeIcon, FileReadIcon, LaptopCheckIcon, NetworkIcon } from './CustomIcons'
 
 export default function Icon ({
   icon = 'power-icon',
@@ -89,7 +89,8 @@ export default function Icon ({
         <AceleratedLearningIcon className={className} />
       )}
       {icon === 'graduate' && <AcademicCapIcon className={className} />}
-      { icon === 'fileCode' && <FileCodeIcon className={className} />}
+      {icon === 'fileCode' && <FileCodeIcon className={className} />}
+      {icon === 'coinIcon' && <CoinsIcon className={className} />}
     </>
   )
 }

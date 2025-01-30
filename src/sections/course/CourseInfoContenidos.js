@@ -9,7 +9,7 @@ export default function CourseInfoContenidos ({ items = {} }) {
   const contenidos = items[tabs[currentTab]]
 
   return (
-    <div className='paddingBody py-6 md:py-12 lg:py-20 bg-white sm:grid sm:grid-cols-12'>
+    <div className='paddingBody px-6 py-6 md:py-12 lg:py-20 bg-white sm:grid sm:grid-cols-12'>
       {/* TABS */}
       <div className='sm:hidden flex flex-wrap justify-center gap-2'>
         {

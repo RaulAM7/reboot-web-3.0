@@ -82,7 +82,7 @@ export default function TopHeader ({
             ></h2>
 
             {courseMode && (
-              <div className='flex flex-col-reverse sm:flex-row sm:justify-start sm:items-center gap-6 mt-6 space-between'>
+              <div className='flex flex-col-reverse sm:flex-row sm:justify-start sm:items-center gap-6 mt-12 space-between'>
                 <div className=''>
                   <Button
                     handleClick={checkFunction}
