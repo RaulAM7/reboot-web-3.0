@@ -14,31 +14,31 @@ export default function KitDigitalSubHeader ({
 }) {
   return (
     <>
-      <div className="bg-white w-full">
+      <div className='bg-white w-full'>
         <Heading text={title} />
 
-        <div className="paddingBody lg:px-0 lg:pl-[60px] flex flex-col lg:flex-row ">
+        <div className=' max-w-[1920px] mx-auto flex flex-col lg:flex-row'>
           {/* TEXT LEFT */}
           <div
-            className="py-12 lg:py-20 lg:pr-4 z-50
-          lg:flex-1 overflow-y-auto"
+            className='paddingBody px-6 py-12 lg:py-20 lg:pr-4 z-50
+          lg:flex-1 overflow-y-auto'
           >
-            <div className="max-w-2xl lg:mx-0">
-              <h1 className="text-6xl md:text-7xl text-primary font-extrabold tracking-tight">
-                {titleBlue} <span className="text-black">{titleWhite}</span>
+            <div className='max-w-2xl lg:mx-0'>
+              <h1 className='text-6xl md:text-7xl text-primary font-extrabold tracking-tight'>
+                {titleBlue} <span className='text-black'>{titleWhite}</span>
               </h1>
-              <div className="mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify">
+              <div className='mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify'>
                 {text &&
                   text.map((t) => (
                     <p
                       key={id()}
-                      className="mb-6"
-                      dangerouslySetInnerHTML={{ __html: t }}
+                      className='mb-6 leading-[1] md:leading-[1.3]'
+                      dangerouslySetInnerHTML={{__html: t}}
                     ></p>
                   ))}
               </div>
-              <div className="mt-8">
-                <div className="mt-4 sm:mt-0">
+              <div className='mt-8'>
+                <div className='mt-4 sm:mt-0'>
                   <Button
                     text={textButton}
                     secondary={true}
@@ -53,7 +53,7 @@ export default function KitDigitalSubHeader ({
           {/* IMAGE */}
           <div
             key={id()}
-            className="w-[100%] max-lg:h-[250px] lg:flex-1 lg:-mr-8 xl:-mr-0"
+            className=' max-lg:h-[250px] lg:flex-1'
             style={{
               backgroundImage: `url(${imgSrc})`,
               backgroundSize: 'cover',

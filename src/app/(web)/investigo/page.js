@@ -9,40 +9,44 @@ export default function Investigo () {
   const { t } = useTranslation('index')
   const info = t('investigo', { returnObjects: true })
 
-  const logosCss = 'h-[50px]'
+  const logosCss = 'h-[50px] self-start'
 
   return (
     <>
       <TopHeader {...info.heading} />
-      <div className="bg-white">
-        <div className="paddingBody py-6 flex flex-wrap md:flex-row items-center justify-around">
+      <div className='bg-white'>
+        <div
+          className='paddingBody px-6 py-6
+        grid grid-cols-2 justify-items-center gap-4
+        md:flex md:flex-row md:items-center lg:justify-around'
+        >
           <a
-            href="https://next-generation-eu.europa.eu/index_es"
-            target="_blank"
+            href='https://next-generation-eu.europa.eu/index_es'
+            target='_blank'
           >
             <img
-              src="/financiadoEU.png"
-              alt="Unión Europea"
+              src='/financiadoEU.png'
+              alt='Unión Europea'
               className={logosCss}
             />
           </a>
-          <a href="https://www.sepe.es/HomeSepe" target="_blank">
-            <img src="/logo_sepe.png" alt="SEPE" className={logosCss} />
+          <a href='https://www.sepe.es/HomeSepe' target='_blank'>
+            <img src='/logo_sepe.png' alt='SEPE' className={logosCss} />
           </a>
-          <a href="https://planderecuperacion.gob.es/" target="_blank">
+          <a href='https://planderecuperacion.gob.es/' target='_blank'>
             <img
-              src="/planrecuperacion.png"
-              alt="Plann de Recuperación, Transformación y Resiliencia"
-              className="h-[120px]"
+              src='/planrecuperacion.png'
+              alt='Plann de Recuperación, Transformación y Resiliencia'
+              className={logosCss}
             />
           </a>
           <a
-            href="https://www.gobiernodecanarias.org/empleo/sce/principal/index.html"
-            target="_blank"
+            href='https://www.gobiernodecanarias.org/empleo/sce/principal/index.html'
+            target='_blank'
           >
             <img
-              src="/logo_sce.png"
-              alt="Gobierno de Canarias"
+              src='/logo_sce.png'
+              alt='Gobierno de Canarias'
               className={logosCss}
             />
           </a>
