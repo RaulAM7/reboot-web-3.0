@@ -8,50 +8,57 @@ export default function PageHeader () {
   const { t } = useTranslation('index')
 
   return (
-    <div
-      className='h-auto bg-black opacity-[0.99] '
-      style={{
-        backgroundImage: "url('/landing_images/headerHome.png')",
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-        backgroundRepeat: 'no-repeat'
-      }}
-    >
-      <NavBar />
+    <div className='h-auto w-full bg-[rgba(0,0,0,1)] flex justify-center'>
+      <div
+        className='hidden lg:block h-auto bg-black w-full max-w-[1920px]'
+        style={{
+          backgroundImage: `linear-gradient(to right, 
+                                rgba(0, 0, 0, 1) 0%, 
+                                rgba(0, 0, 0, 0) 10%, 
+                                rgba(0, 0, 0, 0) 90%, 
+                                rgba(0, 0, 0, 1) 105%), 
+                              url('/landing_images/headerHome.png')`,
+          backgroundImageSize: 'cover',
+          backgroundRepeat: 'no-repeat',
+          backgroundPosition: 'center'
+        }}
+      >
+        <NavBar />
 
-      <main className='h-[500px] md:h-[600px] lg:h-[675px] w-auto flex items-center'>
-        <div className='w-full px-6 paddingBody flex items-center h-full '>
-          {/* TEXT LEFT */}
-          <div className='w-full lg:w-[60%] text-white'>
-            <h1
-              className='text-6xl md:text-7xl lg:text-[96px] leading-[0.9] font-extrabold '
-              dangerouslySetInnerHTML={{ __html: t('home.header.title') }}
-            ></h1>
-            {t('home.header.text') &&
-              t('home.header.text', { returnObjects: true }).map((p) => (
-                <h2
-                  key={id()}
-                  className='text-base leading-snug sm:text-xl md:text-3xl mt-6 md:mr-14 font-normal'
-                  dangerouslySetInnerHTML={{ __html: p }}
-                ></h2>
-              ))}
+        <main className='h-[500px] md:h-[600px] lg:h-[675px] w-auto flex items-center'>
+          <div className='w-full px-6 paddingBody flex items-center h-full '>
+            {/* TEXT LEFT */}
+            <div className='w-full lg:w-[60%] text-white'>
+              <h1
+                className='text-6xl md:text-7xl lg:text-[96px] leading-[0.9] font-extrabold '
+                dangerouslySetInnerHTML={{ __html: t('home.header.title') }}
+              ></h1>
+              {t('home.header.text') &&
+                t('home.header.text', { returnObjects: true }).map((p) => (
+                  <h2
+                    key={id()}
+                    className='text-base leading-snug sm:text-xl md:text-3xl mt-6 md:mr-14 font-normal'
+                    dangerouslySetInnerHTML={{ __html: p }}
+                  ></h2>
+                ))}
 
-            <div className='flex mt-6 space-between gap-5'>
-              {t('home.header.button') && (
-                <Link href={t('home.header.button1.url')}>
-                  <Button
-                    text={t('home.header.button1.text')}
-                    className='hidden md:block'
-                  ></Button>
-                </Link>
-              )}
-              {/* {button2 && (
+              <div className='flex mt-6 space-between gap-5'>
+                {t('home.header.button') && (
+                  <Link href={t('home.header.button1.url')}>
+                    <Button
+                      text={t('home.header.button1.text')}
+                      className='hidden md:block'
+                    ></Button>
+                  </Link>
+                )}
+                {/* {button2 && (
                 <Button text={t('home.header.button2')} light></Button>
               )} */}
+              </div>
             </div>
           </div>
-        </div>
-      </main>
+        </main>
+      </div>
     </div>
   )
 }

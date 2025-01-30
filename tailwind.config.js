@@ -16,6 +16,10 @@ module.exports = {
       },
       screens: {
         '3xl': '1920px'
+      },
+      maskImage: {
+        'gradient-mask':
+          'linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 20%, rgba(0, 0, 0, 1) 80%, rgba(0, 0, 0, 0) 100%)'
       }
     }
   },
