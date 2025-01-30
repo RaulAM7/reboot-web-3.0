@@ -61,8 +61,8 @@ export default function PageBootcamps () {
                     </div>
                   </div>
                 </div>
-
-                {/* MOBILE */}
+                </Link>
+                 {/* MOBILE */}
                 <div
                   key={id()}
                   className='bg-creme sm:hidden hover-block py-6 pr-2 border-b border-black'
@@ -101,7 +101,6 @@ export default function PageBootcamps () {
                     </div>
                   </div>
                 </div>
-              </Link>
             </React.Fragment>
           ))}
       </div>
