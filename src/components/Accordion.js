@@ -54,7 +54,7 @@ export default function Accordion ({ items }) {
                           i.text.map((t) => (
                             <p
                               key={id()}
-                              className='text-base mb-4 last:mb-0 lg:text-xl text-black'
+                              className='text-base mb-4 last:mb-0 lg:text-2xl text-black'
                             >
                               {t}
                             </p>
@@ -63,7 +63,7 @@ export default function Accordion ({ items }) {
                           i.linkText.map((d) => (
                             <p
                               key={id()}
-                              className='my-4 px-7 text-base lg:text-xl text-black'
+                              className='my-4 px-7 text-base lg:text-2xl text-black'
                               dangerouslySetInnerHTML={{ __html: d }}
                             ></p>
                           ))}

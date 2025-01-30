@@ -4,7 +4,7 @@
 import TopHeader from '@/components/TopHeader'
 import CourseInfo from '@/sections/course_info'
 import CourseUpcoming from '@/sections/course_upcoming'
-import CourseLogos from '@/sections/course_logos'
+// import CourseLogos from '@/sections/course_logos'
 import DownloadSyllabus from '@/sections/download_syllabus'
 import CourseFAQ from '@/sections/course_faq'
 import { useState } from 'react'
@@ -36,10 +36,10 @@ export default function Curso ({ params }) {
       )}
       <CourseInfo course={course} />
       <CourseUpcoming title={curso.upcoming.title} course={course} />
-      {course.gratis && <CourseLogos logos={course.logos} />}
+      {/* {course?.gratis && <CourseLogos logos={course.logos} />} */}
       <CourseContent course={course} />
       <CourseAdmission course={course} />
-      <CourseFAQ title={curso.faq.title} course={course.url} />
+      <CourseFAQ title={curso.faq.title} course={course?.url} />
       {downloadSyllabusVisible && (
         <DownloadSyllabus
           courseName={course.title}

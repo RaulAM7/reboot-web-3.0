@@ -15,7 +15,7 @@ const bootcamp = {
   des: 'Master digital commerce with a practical and strategic approach.Learn how to create, manage and optimise online shops from scratch with the best tools and strategies on the market. Become an e-commerce expert and grow your digital business successfully.',
   background: '/landing_images/HeroEcommerce.png',
   url: 'e-commerce',
-  mode: 'Full-time / In-person',
+  mode: 'Full-time / On-site',
   duration: '760 hours',
   hours: 'M to F 9h00 a 17h00',
   description:
@@ -36,7 +36,7 @@ const bootcamp = {
     details: {
       items: [
         {
-          text: 'In person',
+          text: 'On-site',
           icon: 'users'
         },
         {

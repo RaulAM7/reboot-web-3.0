@@ -1,57 +1,61 @@
 const bootcamp = {
-  title: 'Full-stack Web Development Unemployed',
+  title: 'Full-Stack Web Development',
   editions: [
     {
-      title: 'May 2024',
-      start: 'May 6, 2024',
-      end: 'June 27, 2024',
+      title: 'Coming Soon',
+      start: 'To be determined',
+      end: 'To be determined',
       activeKey: 65,
       stageKey: 605,
       stageSyllabus: 605
     }
   ],
+  des: 'Become a Full-Stack web developer from scratch.Learn to build complete web applications with the most demanded technologies in the market. Master both frontend and backend with a practical approach and real projects that will prepare you for the working world.',
   imgSrc: '/page_header1.jpeg',
   url: 'full-stack-desempleados',
-  mode: 'Full-time / Onsite',
-  duration: '8 weeks / 300 hours',
+  background: '/landing_images/heroFS.png',
+  mode: 'Full-time / On-site',
+  duration: '760 hours',
   hours: 'Mon to Fri 9h00 to 17h00',
-  description: 'Training aimed at people enthusiastic about technology and interested in changing professional sectors or complementing their current job or training. Exclusive for unemployed individuals registered with the Canarian Employment Service. A technical test will be valued to assess logical thinking ability, English B1 or higher, previous training, and a good attitude.',
+  description:
+    'Training aimed at people enthusiastic about technology and interested in changing professional sectors or complementing their current job or training. Exclusive for unemployed individuals registered with the Canarian Employment Service. A technical test will be valued to assess logical thinking ability, English B1 or higher, previous training, and a good attitude.',
   gratis: true,
-  skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'ExpressJS', 'React'],
+  skills: [
+    'HTML',
+    'CSS',
+    'Javascript',
+    'PHP',
+    'Laravel',
+    'MySQL',
+    'ExpressJS',
+    'React'
+  ],
   info: {
     details: {
       items: [
         {
-          text: 'Onsite',
-          icon: 'map-pin'
+          text: 'On-site',
+          icon: 'users'
         },
         {
-          text: '3 months',
+          text: 'Bootcamp Method',
+          icon: 'graduate'
+        },
+        {
+          text: '6 months',
           icon: 'calendar'
         },
         {
-          text: 'Monday to Friday: 9:00-17:00 (GMT)',
+          text: 'Small groups',
+          icon: 'users'
+        },
+        {
+          text: 'Monday to Friday: 9:00 - 16:00 (GMT)',
           icon: 'clock'
         },
         {
-          text: 'Small groups',
-          icon: 'chat-bubble-left-right'
-        },
-        {
-          text: 'Bootcamp method',
-          icon: 'power-icon'
-        },
-        {
-          text: 'Web development',
-          icon: 'computer-desktop'
-        },
-        {
-          text: 'Limited spots',
-          icon: 'information-circle'
-        },
-        {
           text: 'Free. 100% Funded',
-          icon: 'currency-euro'
+          icon: 'coinIcon'
         }
       ]
     },
@@ -85,15 +89,20 @@ const bootcamp = {
         bloques: [
           {
             title: 'SQL Databases',
-            content: ['The first block of this module focuses on providing the necessary knowledge to design, implement, and manage your own SQL databases. You will learn the fundamentals of the relational model, how to perform queries using SQL query language, and database setup using MySQL.']
+            content: [
+              'The first block of this module focuses on providing the necessary knowledge to design, implement, and manage your own SQL databases. You will learn the fundamentals of the relational model, how to perform queries using SQL query language, and database setup using MySQL.'
+            ]
           },
           {
             title: 'PHP',
-            content: ['In this second part, we will use the algorithmic knowledge acquired in the first block of training to delve into PHP as a web server development language. You will see control statements, data structures, and creation and use of classes using this language, and how to perform queries to the database and render the data obtained in the browser.']
+            content: [
+              'In this second part, we will use the algorithmic knowledge acquired in the first block of training to delve into PHP as a web server development language. You will see control statements, data structures, and creation and use of classes using this language, and how to perform queries to the database and render the data obtained in the browser.'
+            ]
           },
           {
             title: 'REST API',
-            content: ['Once you have mastered PHP as a language, you will begin to delve into Laravel, a set of libraries designed to support the development of complete web applications. We will see how to use it to perform database queries and render them in a view, or return them to a client through an API.',
+            content: [
+              'Once you have mastered PHP as a language, you will begin to delve into Laravel, a set of libraries designed to support the development of complete web applications. We will see how to use it to perform database queries and render them in a view, or return them to a client through an API.',
               'The module concludes with one of the most used stacks in the development of application backends: you will learn to execute JavaScript code on the computer using Node and to launch a server with Express.'
             ]
           }
@@ -104,11 +113,15 @@ const bootcamp = {
         bloques: [
           {
             title: 'ReactJS',
-            content: ['Learn ReactJS to create web pages based on components that communicate with servers using APIs. Add functionalities to your application such as authentication and more. In this module, you will create impressive applications using Google Material Design and Material UI.']
+            content: [
+              'Learn ReactJS to create web pages based on components that communicate with servers using APIs. Add functionalities to your application such as authentication and more. In this module, you will create impressive applications using Google Material Design and Material UI.'
+            ]
           },
           {
             title: 'Student Project',
-            content: ['To conclude, once all the pieces of the puzzle are learned, you will create a web application from scratch as a final project using all the tools seen during the course, allowing you to show what you are capable of and how you can apply learning in a real and tangible context.']
+            content: [
+              'To conclude, once all the pieces of the puzzle are learned, you will create a web application from scratch as a final project using all the tools seen during the course, allowing you to show what you are capable of and how you can apply learning in a real and tangible context.'
+            ]
           }
         ]
       }
@@ -136,7 +149,8 @@ const bootcamp = {
           icon: 'arrow-top-right-on-square',
           header: 'What can I do after finishing?',
           text: [
-            'Upon completing the Bootcamp, you will have sufficient knowledge and experience to start a professional career as a freelancer or joining a team in a technology company.', 'Here are some of the job positions that Bootcamp students have secured:',
+            'Upon completing the Bootcamp, you will have sufficient knowledge and experience to start a professional career as a freelancer or joining a team in a technology company.',
+            'Here are some of the job positions that Bootcamp students have secured:',
             `
             <ul>
               <li>Web Developer (FrontEnd, BackEnd, Full-Stack)</li>
@@ -153,27 +167,28 @@ const bootcamp = {
       items: [
         {
           title: 'Apply',
-          text: 'Register through our website. Our admissions team will call you to get to know you and assess your application together.'
+          text: 'When you register on this website for the bootcamp you wish to attend, the admissions team will call you to meet you and assess your application.'
         },
         {
-          title: 'Personal interview',
-          text: 'Our admissions team will make a call to understand your needs, professional goals, and together determine if our program is what you need to move to the next level.'
+          title: 'Technical Interview',
+          text: 'Without requiring prior knowledge, you will face a fun technical test where we will evaluate your logical skills and your experience completing it. To program, you need to enjoy programming!'
         },
         {
-          title: 'Technical interview',
-          text: 'Without the need for prior knowledge, you will face a fun technical test where we will evaluate your logical skills and your feeling upon finishing it. To program, you have to enjoy programming!'
+          title: 'Personal Interview',
+          text: 'Our admissions team will contact you to validate whether or not you fit with the philosophy of the programme and whether or not it is a good fit for your personal goals.'
         },
         {
-          title: 'Acceptance',
-          text: 'If your interviews are successful and your excitement is ever increasing, we will officially welcome you to the Reboot family.'
+          title: 'Confirmation of your place',
+          text: 'If you meet the requirements and your interviews are successful, you will receive confirmation of your acceptance to the programme. Welcome to the Reboot family!'
         },
         {
           title: 'Prework',
-          text: 'We will give you access to a basic course so that you can prepare at your own pace or refresh concepts before starting the bootcamp, thus ensuring that each student starts with the same knowledge.'
+          text: 'We will give you access to a basic course so you can prepare at your own pace or refresh concepts before starting the bootcamp, ensuring that every student begins with the same knowledge.'
         },
         {
-          title: 'Let\'s start!',
-          text: 'Prepare to start a professional and personal growth that has no end. Welcome to a transformative experience. Let\'s begin!'
+          title: "Let's Start!",
+          text: 'Get ready to embark on a professional and personal growth journey with no end. Welcome to a transformative experience.',
+          subtext: "Let's begin!"
         }
       ]
     }

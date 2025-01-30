@@ -1,5 +1,5 @@
 const bootcamp = {
-  title: 'Desarrollo web full-stack Desempleados',
+  title: 'Desarrollo web Full-Stack',
   editions: [
     // {
     //   title: 'Marzo 2024',
@@ -18,56 +18,60 @@ const bootcamp = {
     //   stageSyllabus: mismo que el stageKey pero en caso de quererlos en stages distintos
     // },
     {
-      title: 'Mayo 2024',
-      start: '6 Mayo 2024',
-      end: '27 Junio 2024',
+      title: 'Próximamente',
+      start: 'A concretar',
+      end: 'A concretar',
       activeKey: 65,
       stageKey: 605,
       stageSyllabus: 605
     }
   ],
+  des: 'Conviértete en un desarrollador web Full-Stack desde cero.Aprende a construir aplicaciones web completas con las tecnologías más demandadas del mercado. Domina tanto el frontend como el backend con un enfoque práctico y proyectos reales que te prepararán para el mundo laboral.',
   imgSrc: '/page_header1.jpeg',
   url: 'full-stack-desempleados',
   mode: 'Full-time / Presencial',
-  duration: '8 semanas / 300 horas',
+  background: '/landing_images/heroFS.png',
+  duration: '760 horas',
   hours: 'L a V 9h00 a 17h00',
-  description: 'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
+  description:
+    'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
   gratis: true,
-  skills: ['HTML', 'CSS', 'Javascript', 'PHP', 'Laravel', 'MySQL', 'ExpressJS', 'React'],
+  skills: [
+    'HTML',
+    'CSS',
+    'Javascript',
+    'PHP',
+    'Laravel',
+    'MySQL',
+    'ExpressJS',
+    'React'
+  ],
   info: {
     detalles: {
       items: [
         {
           text: 'Presencial',
-          icon: 'map-pin'
-        },
-        {
-          text: '3 meses',
-          icon: 'calendar'
-        },
-        {
-          text: 'Lunes a viernes: 9:00-17:00 (GMT)',
-          icon: 'clock'
-        },
-        {
-          text: 'Grupos reducidos',
-          icon: 'chat-bubble-left-right'
+          icon: 'users'
         },
         {
           text: 'Método Bootcamp',
-          icon: 'power-icon'
+          icon: 'graduate'
         },
         {
-          text: 'Desarrollo web',
-          icon: 'computer-desktop'
+          text: '6 meses',
+          icon: 'calendar'
         },
         {
-          text: 'Plazas limitadas',
-          icon: 'information-circle'
+          text: 'Grupos reducidos',
+          icon: 'users'
+        },
+        {
+          text: 'Lunes a Viernes: 9:00 - 16:00 (GMT)',
+          icon: 'clock'
         },
         {
           text: 'Gratuito. 100% Financiado',
-          icon: 'currency-euro'
+          icon: 'coinIcon'
         }
       ]
     },
@@ -101,15 +105,20 @@ const bootcamp = {
         bloques: [
           {
             title: 'Bases de Datos SQL',
-            content: ['El primer bloque de este módulo se enfoca en proporcionar los conocimientos necesarios para diseñar, implementar y gestionar bases de datos SQL propias. Aprenderás los fundamentos del modelo relacional, cómo realizar consultas utilizando el lenguaje de queries SQL, y la configuración de bases de datos usando MySQL']
+            content: [
+              'El primer bloque de este módulo se enfoca en proporcionar los conocimientos necesarios para diseñar, implementar y gestionar bases de datos SQL propias. Aprenderás los fundamentos del modelo relacional, cómo realizar consultas utilizando el lenguaje de queries SQL, y la configuración de bases de datos usando MySQL'
+            ]
           },
           {
             title: 'PHP',
-            content: ['En esta segunda parte usaremos los conocimientos de algoritmia adquiridos en el primer bloque de la formación para adentrarnos en PHP como lenguaje de desarrollo web en el servidor. Verás sentencias de control, estructuras de datos y creación y uso de clases utilizando este lenguaje, y cómo realizar consultas a la base de datos y renderizar los datos obtenidos en el navegador.']
+            content: [
+              'En esta segunda parte usaremos los conocimientos de algoritmia adquiridos en el primer bloque de la formación para adentrarnos en PHP como lenguaje de desarrollo web en el servidor. Verás sentencias de control, estructuras de datos y creación y uso de clases utilizando este lenguaje, y cómo realizar consultas a la base de datos y renderizar los datos obtenidos en el navegador.'
+            ]
           },
           {
             title: 'API REST',
-            content: ['Una vez dominado PHP como lenguaje, comenzarás a introducirte en Laravel, un conjunto de librerías diseñadas para dar apoyo en el desarrollo de aplicaciones web completas. Veremos cómo usarlo para realizar consultas a la base de datos y renderizarlas en una vista, o bien devolverlas a un cliente a través de una API.',
+            content: [
+              'Una vez dominado PHP como lenguaje, comenzarás a introducirte en Laravel, un conjunto de librerías diseñadas para dar apoyo en el desarrollo de aplicaciones web completas. Veremos cómo usarlo para realizar consultas a la base de datos y renderizarlas en una vista, o bien devolverlas a un cliente a través de una API.',
               'El módulo concluye con uno de los Stacks más utilizados en el desarrollo de backends de aplicaciones: aprenderás a ejecutar código JavaScript en el ordenador usando Node y a lanzar un servidor con Express'
             ]
           }
@@ -124,7 +133,9 @@ const bootcamp = {
         bloques: [
           {
             title: 'ReactJS',
-            content: ['Aprende ReactJS para crear páginas web basadas en componentes que se comunican con servidores usando APIs. Añade funcionalidades a tu aplicación como autenticación y más. En este módulo crearás, desarrolarás aplicaciones utilizando principios de diseño moderno..']
+            content: [
+              'Aprende ReactJS para crear páginas web basadas en componentes que se comunican con servidores usando APIs. Añade funcionalidades a tu aplicación como autenticación y más. En este módulo crearás, desarrolarás aplicaciones utilizando principios de diseño moderno..'
+            ]
           },
           // {
           //   title: 'React Native',
@@ -132,7 +143,9 @@ const bootcamp = {
           // },
           {
             title: 'Proyecto Estudiantil',
-            content: ['Para finalizar, una vez aprendidas todas las piezas del puzzle, crearás una aplicación web desde cero como proyecto final usando todas las herramientas vistas durante el curso permitiéndote mostrar de lo que eres capaz y cómo puedes aplicar el aprendizaje en un contexto real y tangible.']
+            content: [
+              'Para finalizar, una vez aprendidas todas las piezas del puzzle, crearás una aplicación web desde cero como proyecto final usando todas las herramientas vistas durante el curso permitiéndote mostrar de lo que eres capaz y cómo puedes aplicar el aprendizaje en un contexto real y tangible.'
+            ]
           }
         ]
       }
@@ -160,7 +173,8 @@ const bootcamp = {
           icon: 'arrow-top-right-on-square',
           header: '¿Qué podré hacer al terminar?',
           text: [
-            'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica.', 'Estos son algunos de los puestos de trabajo que han conseguido estudiantes del Bootcamp:',
+            'Al terminar el Bootcamp tendrás suficientes conocimientos y experiencia para empezar una carrera profesional como freelance o uniéndote a un equipo en una empresa tecnológica.',
+            'Estos son algunos de los puestos de trabajo que han conseguido estudiantes del Bootcamp:',
             `
             <ul>
               <li>Desarrollador/a Web (FrontEnd, BackEnd, Full-Stack)</li>
@@ -168,7 +182,8 @@ const bootcamp = {
               <li>Desarrollador/a de Apps Móviles</li>
               <li>Analista de Software</li>
               <li>Quality Assurance</li>
-            </ul>`]
+            </ul>`
+          ]
         }
       ]
     },
@@ -176,19 +191,19 @@ const bootcamp = {
       items: [
         {
           title: 'Aplica',
-          text: 'Inscríbete a través de nuestra web. Nuestro equipo de admisiones te llamará para conocerte y valorar contigo tu candidatura.'
-        },
-        {
-          title: 'Entrevista personal',
-          text: 'Nuestro equipo de admisiones te hará una llamada para entender tus necesidades, objetivos profesionales y juntos/as determinarán si nuestro programa es lo que necesitas para pasar al siguiente nivel.'
+          text: 'Cuando te inscribas en esta web al bootcamp que deseas hacer, el equipo de admisiones te llamará para conocerte y valorar contigo tu candidatura.'
         },
         {
           title: 'Entrevista técnica',
           text: 'Sin necesidad de conocimientos previos, te enfrentarás a una divertida prueba técnica donde evaluaremos tus habilidades lógicas y tu sensación al terminarla. ¡Para programar hay que disfrutar programando!'
         },
         {
-          title: 'Aceptación',
-          text: 'Si tus entrevistas son exitosas y tu ilusión cada vez es mayor, te daremos la bienvenida oficial a la familia Reboot.'
+          title: 'Entrevista personal',
+          text: 'Nuestro equipo de admisiones contactará para validar contigo si encajas con la filosofía del programa y si finalmente es o no una buena opción para tus objetivos personales.'
+        },
+        {
+          title: 'Confirmación de tu plaza',
+          text: 'Si cumples con los requisitos y tus entrevistas son exitosas, recibirás la confirmación de tu aceptación al programa. ¡Bienvenido a la familia Reboot!'
         },
         {
           title: 'Prework',
@@ -196,7 +211,8 @@ const bootcamp = {
         },
         {
           title: '¡Empezamos!',
-          text: 'Prepárate para iniciar un crecimiento profesional y personal que no tiene fin. Bienvenido a una experiencia transformadora. ¡Comenzamos!'
+          text: 'Prepárate para iniciar un crecimiento profesional y personal que no tiene fin. Bienvenido a una experiencia transformadora.',
+          subtext: 'Comenzamos'
         }
       ]
     }

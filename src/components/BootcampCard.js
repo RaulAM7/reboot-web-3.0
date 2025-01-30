@@ -16,12 +16,12 @@ export default function BootcampCard ({ title, editions, description, skills, mo
       <h3 className='text-xl md:text-3xl'>
         <span className='font-bold'> {t('misc.buttons.edition')} : </span>
         {editions[0].title}
-        {gratis && (
+        {/* {gratis && (
           <span className='text-primary'>
             {' '}
             &nbsp; {t('misc.buttons.free')}{' '}
           </span>
-        )}
+        )} */}
       </h3>
       <h3 className=' font-thin text-base md:text-2xl md:leading-[1.3]'>
         {description}

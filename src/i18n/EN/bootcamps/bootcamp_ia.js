@@ -24,7 +24,7 @@ const bootcamp = {
   imgSrc: '/students/ai.jpg',
   background: '/landing_images/headerIA.png',
   url: 'ia',
-  mode: 'Full-time / In-person',
+  mode: 'Full-time / On-site',
   duration: '760 hours',
   hours: 'M to F 9:00 to 16:00',
   description:
@@ -43,7 +43,7 @@ const bootcamp = {
     details: {
       items: [
         {
-          text: 'In person',
+          text: 'On-site',
           icon: 'users'
         },
         {
@@ -74,7 +74,7 @@ const bootcamp = {
           text: 'Free. 100% Funded',
           icon: 'coinIcon'
         }
-      /*  {
+        /*  {
           text: 'Portfolio: 3 projects',
           icon: 'fileCode'
         } */

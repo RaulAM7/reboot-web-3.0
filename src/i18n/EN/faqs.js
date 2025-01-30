@@ -45,7 +45,7 @@ const faqs = [
   {
     title: 'In what language are the classes taught?',
     text: [
-      'Communication with the teaching team of all powercamps is in Spanish. However, in specialized powercamps like React Native, as programming languages are in English, the materials used throughout the program are in English. That is why we require a minimum level of language knowledge at the start of the admissions process.'
+      'Communication with the teaching staff of all bootcamps is in Spanish. However, as the programming languages are in English, the materials used throughout the programme are in English.'
     ],
     includedIn: [
       'general',
@@ -71,7 +71,7 @@ const faqs = [
   {
     title: 'What is the admission process like?',
     text: [
-      'All programs must start with the submission of an application form. After reviewing it, we will call you for a personal and technical interview. If you are suitable, you can make the initial deposit, and you will receive the prework right away, to practice about 60 hours before starting the bootcamp. Thus, you will be ready to start.'
+      'To apply for any of our programmes, you must first submit an application form. After reviewing it, you will be invited to a technical interview and, if you advance, to a personal interview. If you are selected and accept the place, you will receive the pre-work (about 60 hours of content) for you to practice before the bootcamp. This way, you will be well prepared for the start.'
     ],
     includedIn: [
       'general',
@@ -104,12 +104,71 @@ const faqs = [
     ],
     includedIn: [
       'full-stack',
-      'full-stack-unemployed',
+      'full-stack-desempleados',
       'full-stack-employed',
       'wise',
-      'e-commerce',
-      'ia'
+      'e-commerce'
     ],
+    category: 'Admissions'
+  },
+  {
+    title:
+      'What prior knowledge do I need to enrol in the Artificial Intelligence course?',
+    text: [
+      'Our programme is designed to be accessible even to those with no previous AI experience. However, a basic understanding of mathematics and programming is recommended to get the most out of the course content.'
+    ],
+    includedIn: ['ia'],
+    category: 'Admissions'
+  },
+  {
+    title: 'What certification will I get at the end of the course?',
+    text: [
+      'Upon successful completion of the course, you will receive a certificate certifying your competencies in the bootcamp, endorsed by Reboot Academy.'
+    ],
+    includedIn: ['ia', 'full-stack-desempleados', 'e-commerce'],
+    category: 'Admissions'
+  },
+  {
+    title: 'What kind of support will I receive during the course?',
+    text: [
+      'You will have the support of experienced instructors, access to online resources and the opportunity to participate in study groups to facilitate your learning.'
+    ],
+    includedIn: ['ia', 'full-stack-desempleados', 'e-commerce'],
+    category: 'Admissions'
+  },
+
+  {
+    title:
+      'What job opportunities will I have when I finish the Artificial Intelligence bootcamp?',
+    text: [
+      'At the end of the bootcamp, you will be prepared for roles such as Software Developer, Data Scientist, Data Analyst, among others. In addition, you will have access to our job board and post-bootcamp follow-up to help you get your first job in the technology sector.'
+    ],
+    includedIn: ['ia'],
+    category: 'Admissions'
+  },
+  {
+    title:
+      'What job opportunities will I have at the end of the eCommerce course?',
+    text: [
+      'Upon completion of the bootcamp, you will be prepared for roles such as eCommerce Web Developer and Full-Stack Developer for online shops. You will learn how to create and optimise digital sales platforms, integrating payment solutions, product management and user experience to maximise conversions.'
+    ],
+    includedIn: ['e-commerce'],
+    category: 'Admissions'
+  },
+  {
+    title: 'What job opportunities will I have at the end of the course?',
+    text: [
+      'After completing the bootcamp, you will be prepared for roles such as Full-Stack Web Developer, Frontend Developer or Backend Developer. You will learn the most in-demand technologies in the sector, which will allow you to work in both startups and large companies.'
+    ],
+    includedIn: ['full-stack-desempleados'],
+    category: 'Admissions'
+  },
+  {
+    title: 'What sets this course apart from other programmes available?',
+    text: [
+      "Our hands-on approach, combined with experienced trainers and a strong network of employers, provides you with comprehensive training geared to today's job market."
+    ],
+    includedIn: ['ia', 'full-stack-desempleados', 'e-commerce'],
     category: 'Admissions'
   },
   {
@@ -125,12 +184,7 @@ const faqs = [
     text: [
       'No, we provide everything you will need: laptop, comfortable chairs, individual work areas and external monitors.'
     ],
-    includedIn: [
-      'full-stack',
-      'full-stack-unemployed',
-      'e-commerce',
-      'ia'
-    ],
+    includedIn: ['full-stack', 'full-stack-desempleados', 'e-commerce', 'ia'],
     category: 'Admissions'
   },
   {
@@ -139,11 +193,11 @@ const faqs = [
       'Private courses are open to people from any background. However, to access subsidized courses, it is essential that candidates reside in the Canary Islands.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-unemployed',
-      'full-stack-employed',
-      'ia',
-      'e-commerce'
+      // 'full-stack',
+      // 'full-stack-desempleados',
+      // 'full-stack-employed',
+      // 'ia',
+      // 'e-commerce'
       // 'digital-product-design'
     ],
     category: 'Admissions'
@@ -191,11 +245,11 @@ const faqs = [
       'This will vary depending on the program. But as we have a project-based curriculum, we guarantee that you will start programming from the first day! Throughout the programming bootcamp, you will develop more than 15 technical practices and 4 real projects.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-unemployed',
-      'full-stack-employed',
-      'ia',
-      'e-commerce'
+      // 'full-stack',
+      // 'full-stack-desempleados',
+      // 'full-stack-employed',
+      // 'ia',
+      // 'e-commerce'
     ],
     category: 'About bootcamps'
   },
@@ -232,7 +286,7 @@ const faqs = [
       'At Reboot Academy, we are committed to offering as much help as possible so that all candidates can become students of our courses. We have partnered with top-level financial institutions to offer qualified applicants loans with very low interest rates.'
     ],
     includedIn: [
-      'general'
+      // 'general'
       // 'full-stack',
       // 'digital-product-design',
       // 'summer-codecamp'

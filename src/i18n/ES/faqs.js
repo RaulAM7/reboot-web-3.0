@@ -45,7 +45,7 @@ const faqs = [
   {
     title: '¿En qué idioma se imparten las clases?',
     text: [
-      'La comunicación con el equipo docente de todos los powercamps es en español. Sin embargo, en los powercamp de especialización como el de React Native, como los lenguajes de programación son en inglés, los materiales utilizados durante todo el programa son en inglés. Es por ello que requerimos un mínimo de conocimientos del idioma al comenzar el proceso de admisiones.'
+      'La comunicación con el equipo docente de todos los bootcamps es en español. Sin embargo, como los lenguajes de programación son en inglés, los materiales utilizados durante todo el programa son en inglés.'
     ],
     includedIn: [
       'general',
@@ -67,7 +67,7 @@ const faqs = [
   {
     title: '¿Cómo es el proceso de admisión?',
     text: [
-      'Todos los programas deben comenzar con el envío de un formulario de solicitud. Tras revisarlo te convocamos para una entrevista personal y técnica. Si eres apto/a podrás realizar el depósito inicial y al momento recibirás el prework, para practicar unas 60h antes de comenzar el bootcamp. Así ya estarás listo/a para empezar.'
+      'Para inscribirte en cualquiera de nuestros programas, primero debes enviar un formulario de solicitud. Luego de revisarlo, te invitaremos a una entrevista técnica y, posteriormente, a una personal. Si resultas seleccionadx y aceptas la plaza, recibirás el prework (unas 60 horas de contenido) para que practiques antes de iniciar el bootcamp. De esta manera, llegarás bien preparadx para el comienzo.'
     ],
     includedIn: [
       'general',
@@ -94,17 +94,74 @@ const faqs = [
   {
     title: '¿Se requieren conocimientos previos para ser admitido?',
     text: [
-      'Si bien un título en informática o experiencia en programación es realmente útil, no es necesario para nuestros programas. Los/as solicitantes sin experiencia previa a menudo han pasado un tiempo considerable aprendiendo por su cuenta, se han dado cuenta de que les encanta y están listos/as para llevar su aprendizaje al siguiente nivel con tutoría y orientación.',
-      'Tengas o no experiencia en programación, prepárate para trabajar muy duro durante nuestros bootcamp, crecerás personalmente y profesionalmente.'
+      'Nuestro bootcamp está diseñado para ser accesible tanto para principiantes como para personas con experiencia en programación. No es necesario tener conocimientos previos, pero sí una gran motivación y compromiso. Prepárate para un aprendizaje intensivo, donde desarrollarás habilidades técnicas y crecerás tanto personal como profesionalmente.'
     ],
     includedIn: [
       'full-stack',
       'full-stack-desempleados',
       'full-stack-ocupados',
       'wise',
-      'ia',
       'e-commerce'
     ],
+    category: 'Admisiones'
+  },
+  {
+    title:
+      '¿Qué conocimientos previos necesito para inscribirme en el curso de Inteligencia Artificial?',
+    text: [
+      'Nuestro programa está diseñado para ser accesible incluso para aquellos sin experiencia previa en IA. Sin embargo, es recomendable tener una comprensión básica de matemáticas y programación para aprovechar al máximo el contenido del curso.'
+    ],
+    includedIn: ['ia'],
+    category: 'Admisiones'
+  },
+  {
+    title: '¿Qué certificación obtendré al finalizar el curso?',
+    text: [
+      'Al completar con éxito el curso, recibirás un certificado que acredita tus competencias en el bootcamp cursado, respaldado por Reboot Academy.'
+    ],
+    includedIn: ['ia', 'full-stack-desempleados', 'e-commerce'],
+    category: 'Admisiones'
+  },
+  {
+    title: '¿Qué tipo de soporte recibiré durante el curso?',
+    text: [
+      'Contarás con el apoyo de instructores experimentados, acceso a recursos en línea y la oportunidad de participar en grupos de estudio para facilitar tu aprendizaje.'
+    ],
+    includedIn: ['ia', 'full-stack-desempleados', 'e-commerce'],
+    category: 'Admisiones'
+  },
+  {
+    title:
+      '¿Qué oportunadades laborales tendré el finalizar el bootcamp de Inteligencia Artificial?',
+    text: [
+      'Al finalizar, estarás preparado para desempeñar roles como Desarrollador de Software, Científico de Datos, Analista de Datos, entre otros. Además, tendrás acceso a nuestra bolsa de empleo y seguimiento post-bootcamp para ayudarte a conseguir tu primer empleo en el sector tecnológico.'
+    ],
+    includedIn: ['ia'],
+    category: 'Admisiones'
+  },
+  {
+    title:
+      '¿Qué oportunidades laborales tendré al finalizar el curso de E-commerce?',
+    text: [
+      'Al completar el bootcamp, estarás preparado para desempeñar roles como Desarrollador Web para eCommerce y  Full-Stack Developer para tiendas online. Aprenderás a crear y optimizar plataformas de venta digital, integrando soluciones de pago, gestión de productos y experiencia de usuario para maximizar conversiones.'
+    ],
+    includedIn: ['e-commerce'],
+    category: 'Admisiones'
+  },
+  {
+    title: '¿Qué oportunidades laborales tendré al finalizar el curso?',
+    text: [
+      'Al completar el bootcamp, estarás preparado para desempeñar roles como Desarrollador Web Full-Stack, Frontend Developer o Backend Developer. Aprenderás las tecnologías más demandadas en el sector, lo que te permitirá trabajar tanto en startups como en grandes empresas.'
+    ],
+    includedIn: ['full-stack-desempleados'],
+    category: 'Admisiones'
+  },
+  {
+    title: '¿Qué diferencia a este curso de otros programas disponibles?',
+    text: [
+      'Nuestro enfoque práctico, combinado con instructores experimentados y una sólida red de empleadores, te brinda una formación integral y orientada al mercado laboral actual.'
+    ],
+    includedIn: ['ia', 'full-stack-desempleados', 'e-commerce'],
     category: 'Admisiones'
   },
   {
@@ -120,7 +177,7 @@ const faqs = [
     text: [
       'No, le proporcionamos todo lo que necesita: ordenador portátil, sillas cómodas, zonas de trabajo individuales y monitores externos.'
     ],
-    includedIn: ['full-stack', 'full-stack-unemployed', 'e-commerce', 'ia'],
+    includedIn: ['full-stack', 'full-stack-desempleados', 'e-commerce', 'ia'],
     category: 'Admissions'
   },
   {
@@ -129,11 +186,11 @@ const faqs = [
       'Los cursos privados están abiertos a personas de cualquier procedencia. Sin embargo, para acceder a los cursos subvencionados, es esencial que los candidatos residan en Canarias.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-desempleados',
-      'full-stack-ocupados',
-      'ia',
-      'e-commerce'
+      // 'full-stack',
+      // 'full-stack-desempleados',
+      // 'full-stack-ocupados',
+      // 'ia',
+      // 'e-commerce'
       // 'digital-product-design'
     ],
     category: 'Admisiones'
@@ -181,11 +238,11 @@ const faqs = [
       'Esto variará según el programa. Pero como tenemos un plan de estudios basado en proyectos, ¡te garantizamos que comenzarás a programar desde el primer día! A lo largo del bootcamp de programación, desarrollarás más de 15 prácticas tecnológicas y 4 proyectos reales.'
     ],
     includedIn: [
-      'full-stack',
-      'full-stack-desempleados',
-      'full-stack-ocupados',
-      'ia',
-      'e-commerce'
+      // 'full-stack',
+      // 'full-stack-desempleados',
+      // 'full-stack-ocupados',
+      // 'ia',
+      // 'e-commerce'
     ],
     category: 'Sobre los bootcamps'
   },
@@ -222,7 +279,7 @@ const faqs = [
       'En Reboot Academy estamos comprometidas/os a ofrecer la mayor ayuda posible para que todos/as los/as candidatos/as puedan convertirse en estudiantes de nuestros cursos. Nos hemos asociado con instituciones financieras de alto nivel para ofrecer a los/as aspirantes calificados/as préstamos con tasas de interés muy bajas.'
     ],
     includedIn: [
-      'general'
+      // 'general'
       // 'full-stack',
       // 'digital-product-design',
       // 'summer-codecamp'
