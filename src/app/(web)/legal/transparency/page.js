@@ -34,14 +34,14 @@ function Transparency () {
           {section.link && (
             <a
               href={section.link}
-              className='paddingBody mt-8 text-blue-700 text-xl'
+              className='paddingBody px-6 mt-8 text-blue-700 text-xl'
               download
             >
               {t('misc.buttons.download')}
             </a>
           )}
           {section.updated && (
-            <p className='paddingBody my-8 text-gray-500'>
+            <p className='paddingBody px-6 my-8 text-gray-500'>
               {t('misc.buttons.date')} {section.updated}
             </p>
           )}
@@ -71,8 +71,8 @@ function Transparency () {
     <>
       <NavBar white />
 
-      <div className='pt-20 text-xl leading-[1]'>
-        <header className='paddingBody flex flex-col md:flex-row w-full h-1/6 justify-between'>
+      <div className='pt-6 md:pt-20 text-xl leading-[1]'>
+        <header className='paddingBody px-6 flex flex-col md:flex-row w-full h-1/6 justify-between'>
           <h1 className='font-extrabold sm:text-[80px]/[65px] text-7xl mb-7'>
             {transparency.title}
           </h1>
@@ -83,7 +83,7 @@ function Transparency () {
             style={{ objectFit: 'contain' }}
           />
         </header>
-        <section className='paddingBody my-8'>
+        <section className='paddingBody px-6 my-8'>
           <p
             dangerouslySetInnerHTML={{ __html: transparency.introduction }}
           ></p>

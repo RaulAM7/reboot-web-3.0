@@ -21,9 +21,9 @@ function Cookies () {
     <>
       <NavBar white />
 
-      <div className='pl-[60px] lg:w-2/3 py-20 text-xl leading-[1]'>
+      <div className='paddingBody px-6 lg:w-2/3 py-6 md:py-20 text-xl leading-[1]'>
         <header>
-          <h1 className='font-extrabold text-7xl mb-7'>{cookies.title}</h1>
+          <h1 className='font-extrabold text-6xl md:text-7xl mb-7'>{cookies.title}</h1>
         </header>
 
         <main>
