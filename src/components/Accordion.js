@@ -17,12 +17,12 @@ export default function Accordion ({ items }) {
                   {({ open }) => (
                     <>
                       <dt
-                        className={`paddingBody flex items-center p-2 hover:border-primary border-l-4 ${
+                        className={`paddingBody px-6 flex items-center p-2 ${
                           open ? 'border-primary' : 'border-transparent'
                         }`}
                       >
                         <Disclosure.Button className='flex w-full items-center justify-between text-left text-black '>
-                          <span className='text-xl py-7  lg:text-[40px] font-bold leading-7'>
+                          <span className='text-2xl py-7 lg:text-4xl font-bold leading-7'>
                             {i.title}
                           </span>
                           <span className='flex items-center'>
@@ -44,9 +44,9 @@ export default function Accordion ({ items }) {
                       </dt>
                       <Disclosure.Panel
                         as='dd'
-                        className={` paddingBody border-l-4 ${
+                        className={`paddingBody px-6 ${
                           open
-                            ? 'border-primary bg-whiteCreme py-14 '
+                            ? 'border-primary bg-whiteCreme py-6 md:py-14 3xl:bg-creme'
                             : 'border-transparent'
                         }`}
                       >
@@ -54,7 +54,7 @@ export default function Accordion ({ items }) {
                           i.text.map((t) => (
                             <p
                               key={id()}
-                              className='text-base mb-4 last:mb-0 lg:text-xl  text-black'
+                              className='text-base mb-4 last:mb-0 lg:text-xl text-black'
                             >
                               {t}
                             </p>
@@ -63,7 +63,7 @@ export default function Accordion ({ items }) {
                           i.linkText.map((d) => (
                             <p
                               key={id()}
-                              className='my-4 px-7  text-base lg:text-xl text-black'
+                              className='my-4 px-7 text-base lg:text-xl text-black'
                               dangerouslySetInnerHTML={{ __html: d }}
                             ></p>
                           ))}
