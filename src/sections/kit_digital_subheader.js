@@ -33,7 +33,7 @@ export default function KitDigitalSubHeader ({
                     <p
                       key={id()}
                       className='mb-6 leading-[1] md:leading-[1.3]'
-                      dangerouslySetInnerHTML={{__html: t}}
+                      dangerouslySetInnerHTML={{ __html: t }}
                     ></p>
                   ))}
               </div>
