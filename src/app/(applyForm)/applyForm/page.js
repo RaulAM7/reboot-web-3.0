@@ -16,6 +16,7 @@ import SelectInput from '@/components/SelectInput'
 import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
 import useLanguage from '@/hooks/useLanguage'
+import Link from 'next/link'
 
 export default function ApplyForm () {
   const { I18N } = useLanguage()
@@ -186,14 +187,14 @@ export default function ApplyForm () {
         title={I18N.misc.applyForm.header}
         desc={I18N.misc.applyForm.desc}
       />
-      <div className="h-full">
-        <form className="flex-column w-4/5 lg:w-3/5 m-auto">
-          <div className="pt-10 mb-5">
+      <div className='h-full'>
+        <form className='flex-column w-4/5 lg:w-3/5 m-auto'>
+          <div className='pt-10 mb-5'>
             {/* MOSTRAR OPCIONES DE CURSOS */}
-            <h2 className="text-black text-center text-3xl mt-10">
+            <h2 className='text-black text-center text-3xl mt-10'>
               {I18N.misc.applyForm.curso}
             </h2>
-            <div className="mt-10 flex flex-col space-y-1 gap-6 lg:flex-row lg:space-y-0 justify-around">
+            <div className='mt-10 flex flex-col space-y-1 gap-6 lg:flex-row lg:space-y-0 justify-around'>
               {courses.map((course) => (
                 <Button
                   key={id()}
@@ -241,13 +242,13 @@ export default function ApplyForm () {
             } */}
           </div>
 
-          <div className="border-b border-gray-900/10 pb-12 flex-column">
+          <div className='border-b border-gray-900/10 pb-12 flex-column'>
             {bootcamp && bootcamp.editions && (
               <TextInput
                 label={I18N.misc.applyForm.inputNombre}
                 value={name}
-                name="first-name"
-                placeholder="Reboot"
+                name='first-name'
+                placeholder='Reboot'
                 autofocus={true}
                 handleChange={(e) => {
                   setName(e.target.value)
@@ -258,8 +259,8 @@ export default function ApplyForm () {
               <TextInput
                 label={I18N.misc.applyForm.inputApellido}
                 value={surname}
-                name="last-name"
-                placeholder="Academy"
+                name='last-name'
+                placeholder='Academy'
                 handleChange={(e) => {
                   setSurname(e.target.value)
                 }}
@@ -299,11 +300,11 @@ export default function ApplyForm () {
               />
             )} */}
             {!isInvalidPhone() && phone && (
-              <div className="mt-6 space-y-6">
-                <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
+              <div className='mt-6 space-y-6'>
+                <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
                   {I18N.misc.applyForm.genero.label}
                 </label>
-                <div className="flex flex-row justify-around">
+                <div className='flex flex-row justify-around'>
                   <CheckboxInput
                     label={I18N.misc.applyForm.genero.gen1}
                     value={gender.includes(
@@ -326,20 +327,20 @@ export default function ApplyForm () {
               </div>
             )}
             {gender.length > 0 && (
-              <div className="mt-6 space-y-6">
+              <div className='mt-6 space-y-6'>
                 <TextInput
                   label={I18N.misc.applyForm.postalCode}
                   value={postalCode}
-                  name="postal-code"
-                  placeholder="35XXX"
+                  name='postal-code'
+                  placeholder='35XXX'
                   handleChange={(e) => {
                     setPostalCode(e.target.value)
                   }}
                 />
-                <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
+                <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
                   {I18N.misc.applyForm.inputEstudios.label}
                 </label>
-                <div className="flex flex-row justify-around">
+                <div className='flex flex-row justify-around'>
                   <CheckboxInput
                     label={I18N.misc.applyForm.inputEstudios.grado}
                     value={knowledge.includes(
@@ -380,11 +381,11 @@ export default function ApplyForm () {
               </div>
             )}
             {knowledge.length > 0 && (
-              <div className="mt-6 space-y-6">
-                <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
+              <div className='mt-6 space-y-6'>
+                <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
                   {I18N.misc.applyForm.inputIngles.label}
                 </label>
-                <div className="flex flex-row justify-around">
+                <div className='flex flex-row justify-around'>
                   <CheckboxInput
                     label={I18N.misc.applyForm.inputIngles.alto}
                     value={english.includes(
@@ -425,11 +426,11 @@ export default function ApplyForm () {
               </div>
             )}
             {english.length > 0 && (
-              <div className="mt-6 space-y-6">
-                <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
+              <div className='mt-6 space-y-6'>
+                <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
                   {I18N.misc.applyForm.empleo}
                 </label>
-                <div className="flex flex-row justify-around">
+                <div className='flex flex-row justify-around'>
                   <CheckboxInput
                     label={I18N.misc.buttons.yes}
                     value={employeeStatus.includes(`${I18N.misc.buttons.yes}`)}
@@ -467,16 +468,27 @@ export default function ApplyForm () {
                     setWhy(e.target.value)
                   }}
                 />
-                <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
+                <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
                   {I18N.misc.applyForm.know.questions}
                 </label>
               </>
             )}
           </div>
           {know && (
-            <div className="border-b border-gray-900/10 pb-12">
-              <div className="mt-5 space-y-10">
-                <div className="mt-6 space-y-6">
+            <div className='border-b border-gray-900/10 pb-12'>
+              <div className='mt-5 space-y-10'>
+                <div className='border-2 border-black p-3 text-sm'>
+                  {I18N.misc.applyForm.textPrivacyPolicy}{' '}
+                  <Link
+                    href='/legal/privacy-policy'
+                    target='_blank'
+                    className='underline text-blue-500'
+                  >
+                    {I18N.misc.applyForm.linkPrivacyPolicy}
+                  </Link>
+                  .
+                </div>
+                <div className='mt-6 space-y-6'>
                   <CheckboxInput
                     label={I18N.misc.applyForm.know.consent}
                     value={consent}
@@ -494,7 +506,7 @@ export default function ApplyForm () {
                   />
                 </div>
               </div>
-              <div className="py-5 flex justify-center">
+              <div className='py-5 flex justify-center'>
                 <Button
                   disabled={!formValidated()}
                   black={!formValidated()}

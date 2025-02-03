@@ -70,14 +70,14 @@ const misc = {
       }
     },
     know: {
-      label:
-        '¿Por qué te gustaría estudiar en Reboot Academy?',
+      label: '¿Por qué te gustaría estudiar en Reboot Academy?',
       placeholder: 'Cuéntanos un poco!',
-      questions: ' Si tienes cualquier duda, manda un WhatsApp a +34 722 77 75 05',
+      questions:
+        ' Si tienes cualquier duda, manda un WhatsApp a +34 722 77 75 05',
       consent:
-        'Consiento el uso de mis datos para los fines indicados en la política de privacidad “SUS DATOS SEGUROS” disponibles en la web www.reboot.academy.',
+        'He leído y estoy conforme con la política de privacidad de Reboot.',
       advertise:
-        'Consiento el uso de mis datos personales para recibir publicidad de su entidad con opción a darme de baja en cualquier momento.',
+        'Quiero recibir comunicaciones informativas sobre otros cursos, formaciones, eventos o acciones convocados por Reboot.',
       basic: 'Información básica sobre la protección de datos',
       responsible: 'Responsable del tratamiento',
       direccion: 'Dirección del responsable',
@@ -90,7 +90,10 @@ const misc = {
     },
     contact: 'Déjanos tus datos para poder ponernos en contacto contigo.',
     helpLabel: 'Cuéntanos en qué te podemos ayudar',
-    helpPlace: 'Escribe tu consulta aquí...'
+    helpPlace: 'Escribe tu consulta aquí...',
+    textPrivacyPolicy:
+      'Los datos personales proporcionados al cumplimentar este formulario serán tratados por Reboot Academy, S.L., para gestionar tu solicitud de inscripción a nuestros cursos, así como para ponernos en contacto contigo en relación a los mismos o a la convocatoria de una entrevista. También, si así lo consientes, podremos enviarte comunicaciones informativas sobre otros cursos, formaciones, eventos y acciones en general convocadas por Reboot. Puedes ejercitar tus derechos de acceso, rectificación y supresión, entre otros, y saber más sobre cómo tratamos tus datos, visitando la información adicional que consta en nuestra ',
+    linkPrivacyPolicy: 'política de privacidad'
   },
   company: {
     name: 'Reboot Academy SL.',
