@@ -81,25 +81,25 @@ const bootcamp = {
       ]
     },
     contents: {
-      excel: {
-        text: `This module is designed to provide comprehensive training in data analysis, combining essential tools such as Excel, SQL databases, and Google Looker Studio to prepare students for handling data in professional environments. The fundamental skills to master Excel will be acquired, ranging from basic abilities such as working with formulas, cell formatting, and references, to advanced techniques like data analysis, database connections, creating charts and pivot tables, as well as importing and exporting CSV files.
+      spreadsheets: {
+        text: `This module is designed to provide comprehensive training in data analysis, combining essential tools such as spreadsheets, SQL databases, and Google Looker Studio to prepare students for handling data in professional environments. The fundamental skills to master spreadsheets will be acquired, ranging from basic abilities such as working with formulas, cell formatting, and references, to advanced techniques like data analysis, database connections, creating charts and pivot tables, as well as importing and exporting CSV files.
         Additionally, key concepts for organizing and visualizing data using SQL will be explored, ensuring data accuracy and integrity while managing it efficiently. Finally, Google Looker Studio will be integrated as a tool for creating interactive dashboards, enabling the transformation of data into dynamic and comprehensible visualizations, enhancing data-driven decision-making. Practical skills will be developed to tackle real-world challenges and improve efficiency in data management and presentation.`,
         bloques: [
           {
-            title: 'Basic Excel',
+            title: 'Basic Spreadsheets',
             content: [
-              'We will learn to manage the Excel interface, handle workbooks and spreadsheets, enter and edit data, use basic formulas and functions, format cells, manage relative and absolute references, and configure printing and page management. This block will provide the fundamental skills needed to use Excel efficiently in the workplace.'
+              'We will learn to manage the spreadsheets interface, handle workbooks and spreadsheets, enter and edit data, use basic formulas and functions, format cells, manage relative and absolute references, and configure printing and page management. This block will provide the fundamental skills needed to use spreadsheets efficiently in the workplace.'
             ]
           },
           {
-            title: 'Excel for Data Analysis',
+            title: 'Spreadsheets for Data Analysis',
             content: [
               'In this block, we will focus on using advanced functions and complex formulas, analyzing data with statistical functions, creating and customizing charts, using pivot tables for data analysis, connecting and handling external databases, importing and exporting CSV files, and automating tasks with basic macros. This block is designed to equip you with the advanced techniques necessary for data analysis in a professional environment.'
             ]
           }
         ]
       },
-      'Bases de Datos': {
+      Databases: {
         text: 'We will start by exploring fundamental concepts for organizing and visualizing data clearly, using SQL as the main tool. We will progress by learning to maintain data accuracy and integrity, using SQL to update and manage information effectively. We will delve into advanced techniques to handle complex operations and make precise adjustments to data structures. Developing skills to manage and maintain complex databases, prepared to face real challenges in professional environments and improve efficiency in data management.',
         bloques: [
           {
@@ -157,14 +157,14 @@ const bootcamp = {
           }
         ]
       },
-      IA: {
+      AI: {
         text: `In this final module, we enter the world of artificial intelligence with Python. Having solidified the foundations of data analysis in previous modules, we will focus on managing and visualizing large volumes of information applied to the development of AI models. We will continue with machine learning, mastering techniques to develop and train predictive models, both supervised and unsupervised, and we will explore automation in the development of these models to optimize AI projects.
         We will conclude by investigating advanced language models, where we will use the necessary tools to tackle challenges in professional environments, equipping ourselves with deep practical knowledge on the effective implementation of artificial intelligence.`,
         bloques: [
           {
             title: 'Python for Machine Learning',
             content: [
-              'In this block, we will learn the basic concepts of machine learning, including types of learning and data processing techniques such as scaling and normalization. We will use SciPy to build and evaluate supervised and unsupervised learning models, addressing regression, classification, clustering, and dimensionality reduction. We will also cover model validation and hyperparameter tuning.'
+              'In this block, we will learn the basic concepts of machine learning, including types of learning and data processing techniques such as scaling and normalization. We will use Scikit-learn to build and evaluate supervised and unsupervised learning models, addressing regression, classification, clustering, and dimensionality reduction. We will also cover model validation and hyperparameter tuning.'
             ]
           },
           {
@@ -180,9 +180,9 @@ const bootcamp = {
             ]
           },
           {
-            title: 'Python for Large Language Models (LLMs)',
+            title: 'Python for Generative AI and Automation',
             content: [
-              'Finally, we will dive into advanced language models and their implementation in Python. We will explore techniques and tools to handle large volumes of textual data, develop and train language models, and apply these models to tasks such as natural language processing and text generation.'
+              'In this block we will explore the fundamentals of Generative Artificial Intelligence, from implementation in code to process automation using platforms such as Make. We will learn how to use generative models such as generative adversarial networks (GANs), diffusion models and transformers to create images, text, audio and other types of content. In addition, we will see how to integrate these models into automated workflows, optimising their use in applications such as content generation, data synthesis and personalisation of experiences. We will also address the ethical and technical challenges of Generative AI in different industries.'
             ]
           },
           {

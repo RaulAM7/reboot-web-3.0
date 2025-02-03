@@ -132,7 +132,7 @@ const faqs = [
   },
   {
     title:
-      '¿Qué oportunadades laborales tendré el finalizar el bootcamp de Inteligencia Artificial?',
+      '¿Qué oportunidades laborales tendré el finalizar el bootcamp de Inteligencia Artificial?',
     text: [
       'Al finalizar, estarás preparado para desempeñar roles como Desarrollador de Software, Científico de Datos, Analista de Datos, entre otros. Además, tendrás acceso a nuestra bolsa de empleo y seguimiento post-bootcamp para ayudarte a conseguir tu primer empleo en el sector tecnológico.'
     ],

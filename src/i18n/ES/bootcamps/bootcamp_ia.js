@@ -20,7 +20,7 @@ const bootcamp = {
       stageSyllabus: 622
     }
   ],
-  des: 'Conviértete en un experto en IA y análisis de datos.Aprende a procesar, interpretar y modelar datos con inteligencia artificial y machine learning. Domina las herramientas clave para extraer insights valiosos y transformar datos en decisiones estratégicas.',
+  des: 'Conviértete en un experto en IA y análisis de datos. Aprende a procesar, interpretar y modelar datos con inteligencia artificial y machine learning. Domina las herramientas clave para extraer insights valiosos y transformar datos en decisiones estratégicas.',
   imgSrc: '/students/ai.jpg',
   background: '/landing_images/headerIA.png',
   url: 'ia',
@@ -81,17 +81,17 @@ const bootcamp = {
       ]
     },
     contenidos: {
-      excel: {
-        text: 'Este bloque está diseñado para proporcionar una formación integral en el análisis de datos, combinando herramientas esenciales como Excel, bases de datos SQL y Google Looker Studio para preparar a los estudiantes en el manejo de datos en entornos profesionales. Se adquirirán las bases fundamentales para dominar Excel, desde habilidades básicas como el manejo de fórmulas, formato de celdas y referencias, hasta técnicas avanzadas como análisis de datos, conexión con bases de datos, creación de gráficos y tablas dinámicas, así como la importación y exportación de archivos CSV.Asimismo, se explorarán los conceptos clave para organizar y visualizar datos utilizando SQL, manteniendo la precisión e integridad de los mismos, y gestionándolos eficazmente. Finalmente, se integrará Google Looker Studio como una herramienta para la creación de dashboards interactivos, permitiendo transformar datos en visualizaciones dinámicas y comprensibles, mejorando la toma de decisiones basada en datos. Se desarrollarán habilidades prácticas para enfrentar desafíos reales y mejorar la eficiencia en la gestión y presentación de datos.',
+      'Hojas de Cálculo': {
+        text: 'Este bloque está diseñado para proporcionar una formación integral en el análisis de datos, combinando herramientas esenciales como hojas de cálculo, bases de datos SQL y Google Looker Studio para preparar a los estudiantes en el manejo de datos en entornos profesionales. Se adquirirán las bases fundamentales para dominar las hojas de cálculo, desde habilidades básicas como el manejo de fórmulas, formato de celdas y referencias, hasta técnicas avanzadas como análisis de datos, conexión con bases de datos, creación de gráficos y tablas dinámicas, así como la importación y exportación de archivos CSV.Asimismo, se explorarán los conceptos clave para organizar y visualizar datos utilizando SQL, manteniendo la precisión e integridad de los mismos, y gestionándolos eficazmente. Finalmente, se integrará Google Looker Studio como una herramienta para la creación de dashboards interactivos, permitiendo transformar datos en visualizaciones dinámicas y comprensibles, mejorando la toma de decisiones basada en datos. Se desarrollarán habilidades prácticas para enfrentar desafíos reales y mejorar la eficiencia en la gestión y presentación de datos.',
         bloques: [
           {
-            title: 'Excel básico',
+            title: 'Hojas de cálculo',
             content: [
-              'Aprenderemos a manejar la interfaz de Excel, gestionar libros y hojas de cálculo, introducir y editar datos, utilizar fórmulas y funciones básicas, dar formato a celdas, manejar referencias relativas y absolutas, y configurar la impresión y gestión de páginas. Este bloque proporcionará las habilidades fundamentales necesarias para utilizar Excel de manera eficiente en el entorno laboral.'
+              'Aprenderemos a manejar la interfaz de una aplicación de hojas de cálculo, gestionar libros y hojas de cálculo, introducir y editar datos, utilizar fórmulas y funciones básicas, dar formato a celdas, manejar referencias relativas y absolutas, y configurar la impresión y gestión de páginas. Este bloque proporcionará las habilidades fundamentales necesarias para utilizar Excel de manera eficiente en el entorno laboral.'
             ]
           },
           {
-            title: 'Excel para Análisis de Datos',
+            title: 'Hojas de cálculo para Análisis de Datos',
             content: [
               'En este bloque nos enfocaremos en el uso de funciones avanzadas y fórmulas complejas, el análisis de datos con funciones estadísticas, la creación y personalización de gráficos, el uso de tablas dinámicas para análisis de datos, la conexión y manejo de bases de datos externas, la importación y exportación de archivos CSV, y la automatización de tareas con macros básicas. Este bloque está diseñado para equiparte con técnicas avanzadas necesarias para el análisis de datos en el entorno profesional.'
             ]
@@ -145,7 +145,7 @@ const bootcamp = {
             ]
           },
           {
-            title: 'Python para Análisis de Datos',
+            title: 'Python para el Análisis de Datos',
             content: [
               'Nos centraremos en el uso de Python para la manipulación y análisis de datos. Aprenderemos a utilizar bibliotecas como Pandas, NumPy y Matplotlib para manejar estructuras de datos complejas, realizar análisis estadísticos, y crear visualizaciones informativas mediante Seaborn y HuggingFace.'
             ]
@@ -174,7 +174,7 @@ const bootcamp = {
           {
             title: 'Python para Machine Learning',
             content: [
-              'En este bloque aprenderemos los conceptos básicos de machine learning, incluyendo tipos de aprendizaje y técnicas de procesamiento de datos como escalado y normalización. Utilizaremos SciPy para construir y evaluar modelos de aprendizaje supervisado y no supervisado, abordando regresión, clasificación, clustering y reducción de dimensionalidad. También veremos la validación de modelos y el ajuste de hiperparámetros.'
+              'En este bloque aprenderemos los conceptos básicos de machine learning, incluyendo tipos de aprendizaje y técnicas de procesamiento de datos como escalado y normalización. Utilizaremos Scikit-learn para construir y evaluar modelos de aprendizaje supervisado y no supervisado, abordando regresión, clasificación, clustering y reducción de dimensionalidad. También veremos la validación de modelos y el ajuste de hiperparámetros.'
             ]
           },
           {
@@ -190,9 +190,9 @@ const bootcamp = {
             ]
           },
           {
-            title: 'Python para Modelos de Lenguaje Grande (LLMs)',
+            title: 'Python para IA Generativa y Automatización',
             content: [
-              'Por último, nos adentraremos en los modelos de lenguaje avanzados y su implementación en Python. Exploraremos técnicas y herramientas para manejar grandes volúmenes de datos textuales, desarrollar y entrenar modelos de lenguaje, y aplicar estos modelos en tareas como el procesamiento del lenguaje natural y la generación de texto.'
+              'En este bloque exploraremos los fundamentos de la Inteligencia Artificial Generativa, desde la implementación en código hasta la automatización de procesos mediante plataformas como Make. Aprenderemos a utilizar modelos generativos como redes generativas adversarias (GANs), modelos de difusión y transformers para crear imágenes, texto, audio y otros tipos de contenido. Además, veremos cómo integrar estos modelos en flujos de trabajo automatizados, optimizando su uso en aplicaciones como la generación de contenido, síntesis de datos y personalización de experiencias. También abordaremos los desafíos éticos y técnicos de la IA Generativa en diferentes industrias.'
             ]
           },
           {
