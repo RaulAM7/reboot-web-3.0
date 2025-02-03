@@ -16,10 +16,14 @@ import SelectInput from '@/components/SelectInput'
 import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
 import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
+import Link from 'next/link'
 
 export default function ApplyForm () {
   const { I18N } = useLanguage()
-  const courses = I18N.bootcamps
+  const { t } = useTranslation()
+
+  const courses = t('bootcamps', { returnObjects: true })
   const router = useRouter()
   const query = useSearchParams()
   const queryBootcamp = query.get('bootcamp')
@@ -183,17 +187,17 @@ export default function ApplyForm () {
     <>
       <FormBar />
       <FormHeader
-        title={I18N.misc.applyForm.header}
-        desc={I18N.misc.applyForm.desc}
+        title={t('misc.applyForm.header')}
+        desc={t('misc.applyForm.desc')}
       />
-      <div className="h-full">
-        <form className="flex-column w-4/5 lg:w-3/5 m-auto">
-          <div className="pt-10 mb-5">
+      <div className='h-full'>
+        <form className='flex-column w-4/5 lg:w-3/5 m-auto'>
+          <div className='pt-10 mb-5'>
             {/* MOSTRAR OPCIONES DE CURSOS */}
-            <h2 className="text-black text-center text-3xl mt-10">
-              {I18N.misc.applyForm.curso}
+            <h2 className='text-black text-center text-3xl mt-10'>
+              {t('misc.applyForm.curso')}
             </h2>
-            <div className="mt-10 flex flex-col space-y-1 gap-6 lg:flex-row lg:space-y-0 justify-around">
+            <div className='mt-10 flex flex-col space-y-1 gap-6 lg:flex-row lg:space-y-0 justify-around'>
               {courses.map((course) => (
                 <Button
                   key={id()}
@@ -241,13 +245,13 @@ export default function ApplyForm () {
             } */}
           </div>
 
-          <div className="border-b border-gray-900/10 pb-12 flex-column">
+          <div className='border-b border-gray-900/10 pb-12 flex-column'>
             {bootcamp && bootcamp.editions && (
               <TextInput
-                label={I18N.misc.applyForm.inputNombre}
+                label={t('misc.applyForm.inputNombre')}
                 value={name}
-                name="first-name"
-                placeholder="Reboot"
+                name='first-name'
+                placeholder='Reboot'
                 autofocus={true}
                 handleChange={(e) => {
                   setName(e.target.value)
@@ -256,10 +260,10 @@ export default function ApplyForm () {
             )}
             {name && (
               <TextInput
-                label={I18N.misc.applyForm.inputApellido}
+                label={t('misc.applyForm.inputApellido')}
                 value={surname}
-                name="last-name"
-                placeholder="Academy"
+                name='last-name'
+                placeholder='Academy'
                 handleChange={(e) => {
                   setSurname(e.target.value)
                 }}
@@ -299,80 +303,80 @@ export default function ApplyForm () {
               />
             )} */}
             {!isInvalidPhone() && phone && (
-              <div className="mt-6 space-y-6">
-                <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
-                  {I18N.misc.applyForm.genero.label}
+              <div className='mt-6 space-y-6'>
+                <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
+                  {t('misc.applyForm.genero.label')}
                 </label>
-                <div className="flex flex-row justify-around">
+                <div className='flex flex-row justify-around'>
                   <CheckboxInput
-                    label={I18N.misc.applyForm.genero.gen1}
+                    label={t('misc.applyForm.genero.gen1')}
                     value={gender.includes(
-                      `${I18N.misc.applyForm.genero.gen1}`
+                      `${t('misc.applyForm.genero.gen1')}`
                     )}
                     handleChange={(e) =>
-                      handleGender(e, `${I18N.misc.applyForm.genero.gen1}`)
+                      handleGender(e, `${t('misc.applyForm.genero.gen1')}`)
                     }
                   />
                   <CheckboxInput
-                    label={I18N.misc.applyForm.genero.gen2}
+                    label={t('misc.applyForm.genero.gen2')}
                     value={gender.includes(
-                      `${I18N.misc.applyForm.genero.gen2}`
+                      `${t('misc.applyForm.genero.gen2')}`
                     )}
                     handleChange={(e) =>
-                      handleGender(e, `${I18N.misc.applyForm.genero.gen2}`)
+                      handleGender(e, `${t('misc.applyForm.genero.gen2')}`)
                     }
                   />
                 </div>
               </div>
             )}
             {gender.length > 0 && (
-              <div className="mt-6 space-y-6">
+              <div className='mt-6 space-y-6'>
                 <TextInput
-                  label={I18N.misc.applyForm.postalCode}
+                  label={t('misc.applyForm.postalCode')}
                   value={postalCode}
-                  name="postal-code"
-                  placeholder="35XXX"
+                  name='postal-code'
+                  placeholder='35XXX'
                   handleChange={(e) => {
                     setPostalCode(e.target.value)
                   }}
                 />
-                <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
-                  {I18N.misc.applyForm.inputEstudios.label}
+                <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
+                  {t('misc.applyForm.inputEstudios.label')}
                 </label>
-                <div className="flex flex-row justify-around">
+                <div className='flex flex-row justify-around'>
                   <CheckboxInput
-                    label={I18N.misc.applyForm.inputEstudios.grado}
+                    label={t('misc.applyForm.inputEstudios.grado')}
                     value={knowledge.includes(
-                      `${I18N.misc.applyForm.inputEstudios.grado}`
+                      `${t('misc.applyForm.inputEstudios.grado')}`
                     )}
                     handleChange={(e) =>
                       handleKnowledge(
                         e,
-                        `${I18N.misc.applyForm.inputEstudios.grado}`
+                        `${t('misc.applyForm.inputEstudios.grado')}`
                       )
                     }
                   />
                   <CheckboxInput
-                    label={I18N.misc.applyForm.inputEstudios.fp}
+                    label={t('misc.applyForm.inputEstudios.fp')}
                     value={knowledge.includes(
-                      `${I18N.misc.applyForm.inputEstudios.fp}`
+                      `${t('misc.applyForm.inputEstudios.fp')}`
                     )}
                     handleChange={(e) =>
                       handleKnowledge(
                         e,
-                        `${I18N.misc.applyForm.inputEstudios.fp}`
+                        `${t('misc.applyForm.inputEstudios.fp')}`
                       )
                     }
                   />
                   <CheckboxInput
-                    label={I18N.misc.applyForm.inputEstudios.otros}
+                    label={t('misc.applyForm.inputEstudios.otros')}
                     value={knowledge.includes(
-                      `${I18N.misc.applyForm.inputEstudios.otros}`
+                      `${t('misc.applyForm.inputEstudios.otros')}`
                     )}
                     handleChange={(e) =>
                       handleKnowledge(
                         e,
-                        `${I18N.misc.applyForm.inputEstudios.otros}`
+                        `${t('misc.applyForm.inputEstudios.otros')}`
                       )
                     }
                   />
@@ -380,44 +384,44 @@ export default function ApplyForm () {
               </div>
             )}
             {knowledge.length > 0 && (
-              <div className="mt-6 space-y-6">
-                <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
-                  {I18N.misc.applyForm.inputIngles.label}
+              <div className='mt-6 space-y-6'>
+                <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
+                  {t('misc.applyForm.inputIngles.label')}
                 </label>
-                <div className="flex flex-row justify-around">
+                <div className='flex flex-row justify-around'>
                   <CheckboxInput
-                    label={I18N.misc.applyForm.inputIngles.alto}
+                    label={t('misc.applyForm.inputIngles.alto')}
                     value={english.includes(
-                      `${I18N.misc.applyForm.inputIngles.alto}`
+                      `${t('misc.applyForm.inputIngles.alto')}`
                     )}
                     handleChange={(e) =>
                       handleEnglish(
                         e,
-                        `${I18N.misc.applyForm.inputIngles.alto}`
+                        `${t('misc.applyForm.inputIngles.alto')}`
                       )
                     }
                   />
                   <CheckboxInput
-                    label={I18N.misc.applyForm.inputIngles.medio}
+                    label={t('misc.applyForm.inputIngles.medio')}
                     value={english.includes(
-                      `${I18N.misc.applyForm.inputIngles.medio}`
+                      `${t('misc.applyForm.inputIngles.medio')}`
                     )}
                     handleChange={(e) =>
                       handleEnglish(
                         e,
-                        `${I18N.misc.applyForm.inputIngles.medio}`
+                        `${t('misc.applyForm.inputIngles.medio')}`
                       )
                     }
                   />
                   <CheckboxInput
-                    label={I18N.misc.applyForm.inputIngles.bajo}
+                    label={t('misc.applyForm.inputIngles.bajo')}
                     value={english.includes(
-                      `${I18N.misc.applyForm.inputIngles.bajo}`
+                      `${t('misc.applyForm.inputIngles.bajo')}`
                     )}
                     handleChange={(e) =>
                       handleEnglish(
                         e,
-                        `${I18N.misc.applyForm.inputIngles.bajo}`
+                        `${t('misc.applyForm.inputIngles.bajo')}`
                       )
                     }
                   />
@@ -425,23 +429,23 @@ export default function ApplyForm () {
               </div>
             )}
             {english.length > 0 && (
-              <div className="mt-6 space-y-6">
-                <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
-                  {I18N.misc.applyForm.empleo}
+              <div className='mt-6 space-y-6'>
+                <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
+                  {t('misc.applyForm.empleo')}
                 </label>
-                <div className="flex flex-row justify-around">
+                <div className='flex flex-row justify-around'>
                   <CheckboxInput
-                    label={I18N.misc.buttons.yes}
-                    value={employeeStatus.includes(`${I18N.misc.buttons.yes}`)}
+                    label={t('misc.buttons.yes')}
+                    value={employeeStatus.includes(`${t('misc.buttons.yes')}`)}
                     handleChange={(e) =>
-                      handleEmployeeStatus(e, `${I18N.misc.buttons.yes}`)
+                      handleEmployeeStatus(e, `${t('misc.buttons.yes')}`)
                     }
                   />
                   <CheckboxInput
-                    label={I18N.misc.buttons.no}
-                    value={employeeStatus.includes(`${I18N.misc.buttons.no}`)}
+                    label={t('misc.buttons.no')}
+                    value={employeeStatus.includes(`${t('misc.buttons.no')}`)}
                     handleChange={(e) =>
-                      handleEmployeeStatus(e, `${I18N.misc.buttons.no}`)
+                      handleEmployeeStatus(e, `${t('misc.buttons.no')}`)
                     }
                   />
                 </div>
@@ -449,36 +453,42 @@ export default function ApplyForm () {
             )}
             {employeeStatus.length > 0 && (
               <SelectInput
-                label={I18N.misc.applyForm.how.heading}
+                label={t('misc.applyForm.how.heading')}
                 value={know}
                 handleChange={(e) => {
                   setKnow(e.target.value)
                 }}
-                options={Object.values(I18N.misc.applyForm.how.options)}
+                options={Object.values(t('misc.applyForm.how.options', { returnObjects: true }))}
               />
             )}
             {know && (
               <>
                 <TextAreaInput
-                  label={I18N.misc.applyForm.know.label}
+                  label={t('misc.applyForm.know.label')}
                   value={why}
-                  placeholder={I18N.misc.applyForm.know.placeholder}
+                  placeholder={t('misc.applyForm.know.placeholder')}
                   handleChange={(e) => {
                     setWhy(e.target.value)
                   }}
                 />
-                <label className="block text-xl font-medium leading-6 text-gray-900 mt-5">
-                  {I18N.misc.applyForm.know.questions}
+                <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
+                  {t('misc.applyForm.know.questions')}
                 </label>
               </>
             )}
           </div>
           {know && (
-            <div className="border-b border-gray-900/10 pb-12">
-              <div className="mt-5 space-y-10">
-                <div className="mt-6 space-y-6">
+            <div className='border-b border-gray-900/10 pb-12'>
+              <div className='mt-5 space-y-10'>
+                <div className='border-2 border-black p-3 text-sm'>
+                  {t('misc.applyForm.know.textPrivacyPolicy')}
+                  <Link href='/legal/policy-privacy' className='underline text-blue-600'>
+                    {t('misc.applyForm.know.linkPrivacyPolicy')}
+                  </Link>
+                </div>
+                <div className='mt-6 space-y-6'>
                   <CheckboxInput
-                    label={I18N.misc.applyForm.know.consent}
+                    label={t('misc.applyForm.know.consent')}
                     value={consent}
                     handleChange={(e) => {
                       setConsent(e.target.checked)
@@ -486,7 +496,7 @@ export default function ApplyForm () {
                     autofocus={true}
                   />
                   <CheckboxInput
-                    label={I18N.misc.applyForm.know.advertise}
+                    label={t('misc.applyForm.know.advertise')}
                     value={advertise}
                     handleChange={(e) => {
                       setAdvertise(e.target.checked)
@@ -494,7 +504,7 @@ export default function ApplyForm () {
                   />
                 </div>
               </div>
-              <div className="py-5 flex justify-center">
+              <div className='py-5 flex justify-center'>
                 <Button
                   disabled={!formValidated()}
                   black={!formValidated()}

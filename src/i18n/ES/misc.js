@@ -88,7 +88,9 @@ const misc = {
       legal: 'Legitimación',
       dest: 'Destinatarios',
       rights: 'Derechos',
-      info: 'Información adicional'
+      info: 'Información adicional',
+      textPrivacyPolicy: 'Los datos personales proporcionados al cumplimentar este formulario serán tratados por Reboot Academy, S.L., para gestionar tu solicitud de inscripción a nuestros cursos, así como para ponernos en contacto contigo en relación a los mismos o a la convocatoria de una entrevista. También, si así lo consientes, podremos enviarte comunicaciones informativas sobre otros cursos, formaciones, eventos y acciones en general convocadas por Reboot. Puedes ejercitar tus derechos de acceso, rectificación y supresión, entre otros, y saber más sobre cómo tratamos tus datos, visitando la información adicional que consta en nuestra ',
+      linkPrivacyPolicy: 'política de privacidad'
     },
     contact: 'Déjanos tus datos para poder ponernos en contacto contigo.',
     helpLabel: 'Cuéntanos en qué te podemos ayudar',
