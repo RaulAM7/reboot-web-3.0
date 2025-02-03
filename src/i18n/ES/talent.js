@@ -186,6 +186,22 @@ const talent = {
           'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
       }
     ]
-  }
+  },
+  projects: [
+    {
+      title: 'Taro Electrolinera',
+      logo: '/projectTalent/logo_taro.png',
+      image: '/projectTalent/bg_taro.svg',
+      description:
+        'TARO Electrolinera es una innovadora solución de gestión de carga para electrolineras que simplifica la experiencia del usuario. Permite la carga de vehículos eléctricos de forma rápida y directa, sin necesidad de registros ni aplicaciones.'
+    },
+    {
+      title: 'Complex Caos',
+      logo: '/projectTalent/logo_ComplexChaos.png',
+      image: '/projectTalent/bg_complexCaos.svg',
+      description:
+        'ComplexChaos es una plataforma impulsada por inteligencia artificial diseñada para mejorar la colaboración. Su objetivo es simplificar y agilizar la recopilación de información, la participación y la alineación de los stakeholders, reduciendo hasta un 90% el tiempo y esfuerzo dedicados a estas actividades.'
+    }
+  ]
 }
 export default talent
