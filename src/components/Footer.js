@@ -37,12 +37,12 @@ export default function Footer () {
                   target='_blank'
                   className='flex align-middle'
                 >
-                  <InstagramIcon className='lg:w-16 lg:h-16' />
+                  <InstagramIcon className='lg:w-16 lg:h-20' />
                 </a>
               </div>
               <div>
                 <a href={t('footer.social.linkedin.url')} target='_blank'>
-                  <LinkedInIcon className='lg:w-14 lg:h-14' />
+                  <LinkedInIcon className='lg:w-12 lg:h-14'/>
                 </a>
               </div>
               <div>
