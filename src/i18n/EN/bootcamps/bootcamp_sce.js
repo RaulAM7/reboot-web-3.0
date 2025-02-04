@@ -19,7 +19,7 @@ const bootcamp = {
   hours: 'Mon to Fri 9h00 to 17h00',
   description:
     'Training aimed at people enthusiastic about technology and interested in changing professional sectors or complementing their current job or training. Exclusive for unemployed individuals registered with the Canarian Employment Service. A technical test will be valued to assess logical thinking ability, English B1 or higher, previous training, and a good attitude.',
-  gratis: true,
+  gratis: false,
   skills: [
     'HTML',
     'CSS',

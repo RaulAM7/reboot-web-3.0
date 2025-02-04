@@ -29,7 +29,14 @@ const bootcamp = {
   hours: 'M to F 9:00 to 16:00',
   description:
     'Training aimed at individuals enthusiastic about technology and interested in changing their professional sector or complementing their current job or education. Exclusive to unemployed individuals registered with the Canary Islands Employment Service. Passing a technical test to assess logical thinking ability, English level B1 or higher, prior education, and a positive attitude will be valued.',
-  // gratis: true,
+  gratis: true,
+  subsidisedIcons: [
+    {
+      src: '/logo_sce.png',
+      alt: 'Canary Islands Employment Service logo'
+    }
+  ],
+  subsidisedText: 'Subsidised by the Canary Islands Employment Service:',
   skills: [
     'Excel',
     'Python',
