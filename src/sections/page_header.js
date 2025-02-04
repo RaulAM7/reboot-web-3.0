@@ -10,7 +10,7 @@ export default function PageHeader () {
   return (
     <div className='h-auto w-full bg-[rgba(0,0,0,1)] flex justify-center'>
       <div
-        className='hidden lg:block h-auto bg-black w-full max-w-[1920px]'
+        className='h-auto bg-black w-full max-w-[1920px]'
         style={{
           backgroundImage: `linear-gradient(to right, 
                                 rgba(0, 0, 0, 1) 0%, 
