@@ -39,13 +39,13 @@ export default function DownloadSyllabus ({ courseName, setVisible, courseEditio
     consent && !isInvalidEmail() && !isInvalidPhone() && name && lastName && email && phone && prefix && know
 
   const validate = async () => {
-    const { activeKey, stageSyllabus } = courseEditions.find(e => e.title === edition)
+    const { activeKey, stageKey } = courseEditions.find(e => e.title === edition)
 
     await axios.post(
       'https://hooks.zapier.com/hooks/catch/4510970/ozdxfsr/',
       JSON.stringify({
         activeKey,
-        stageKey: stageSyllabus,
+        stageKey,
         name,
         surname: lastName,
         email,

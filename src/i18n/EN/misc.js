@@ -94,7 +94,10 @@ const misc = {
     },
     contact: 'Leave us your details so we can get in touch with you.',
     helpLabel: 'Tell us how we can assist you',
-    helpPlace: 'Write your query here...'
+    helpPlace: 'Write your query here...',
+    textPrivacyPolicy:
+      'The personal data provided when completing this form will be processed by Reboot Academy, S.L., to manage your application for registration to our courses, as well as to contact you in relation to the same or to the call for an interview. Also, if you consent, we may send you information about other courses, training, events and actions in general organised by Reboot. You can exercise your rights of access, rectification and deletion, among others, and learn more about how we treat your data, by visiting the additional information contained in our ',
+    linkPrivacyPolicy: 'privacy policy'
   },
   company: {
     name: 'Reboot Academy SL.',
