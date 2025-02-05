@@ -10,15 +10,15 @@ export default function PageHeader () {
   return (
     <div className='h-auto w-full bg-[rgba(0,0,0,1)] flex justify-center'>
       <div
-        className='h-auto bg-black w-full max-w-[1920px]'
+        className='h-auto bg-black w-full max-w-[1920px] header-bg'
         style={{
           backgroundImage: `linear-gradient(to right, 
-                                rgba(0, 0, 0, 1) 0%, 
-                                rgba(0, 0, 0, 0) 10%, 
-                                rgba(0, 0, 0, 0) 90%, 
-                                rgba(0, 0, 0, 1) 105%), 
-                              url('/landing_images/headerHome.png')`,
-          backgroundImageSize: 'cover',
+                      rgba(0, 0, 0, 1) 0%, 
+                      rgba(0, 0, 0, 0) 10%, 
+                      rgba(0, 0, 0, 0) 90%, 
+                      rgba(0, 0, 0, 1) 105%), 
+                    url('/landing_images/headerHome.png')`,
+          backgroundSize: 'cover',
           backgroundRepeat: 'no-repeat',
           backgroundPosition: 'center'
         }}

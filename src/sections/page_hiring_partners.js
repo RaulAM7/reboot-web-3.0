@@ -13,7 +13,7 @@ export default function PageHiringPartners () {
   return (
     <>
       <Heading text={t('hiringPartners.heading')} />
-      <div className="paddingBody ">
+      <div className="paddingBody px-6">
         <p
           className="hidden md:block tracking-wide text-4xl lg:text-5xl mt-14"
           dangerouslySetInnerHTML={{ __html: t('hiringPartners.des') }}
