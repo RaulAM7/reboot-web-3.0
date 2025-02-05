@@ -44,9 +44,9 @@ const useLanguage = () => {
   const [currentLang, setCurrentLang] = useState(null)
 
   useEffect(() => {
-    const lang = i18n?.language
+    const lang = i18n?.language || localStorage.getItem('i18nextLng') || 'es'
     setCurrentLang(lang)
-  }, [currentLang, i18n])
+  }, [i18n.language])
 
   const setLanguage = (newLang) => {
     // Server side components cannot access localStorage
