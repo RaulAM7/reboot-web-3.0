@@ -57,10 +57,10 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
             >
               <div className='flex justify-between w-full md:w-fit px-6 md:px-0'>
                 {/* LOGO REBOOT */}
-                <div className='flex items-center md:mx-0'>
+                <div className='flex items-center mr-3'>
                   <Link href={current !== '/talent' ? '/' : '/talent'}>
                     <Image
-                      className={`block h-7  lg:w-auto ${current === '/talent' ? 'cursor-default' : ''}`}
+                      className={`block h-7 w-auto ${current === '/talent' ? 'cursor-default' : ''}`}
                       src={
                         white
                           ? '/logos/RB_logoBLACK.svg'
@@ -98,7 +98,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
               </div>
 
               <div className='flex items-center w-fit'>
-                <div className='hidden md:flex items-center gap-4'>
+                <div className='hidden md:flex items-center min-w-fit gap-4'>
                   {
                     talentOrAcademy.map(o =>
                       <Link
