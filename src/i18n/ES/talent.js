@@ -3,17 +3,17 @@ const talent = {
     titleBlue: 'Refuerza tu empresa ',
     titleWhite: 'con el mejor talento tecnológico',
     desc: [
-      'Reboot Talent pone a tu disposición los recursos técnicos necesarios para desarrolladar los proyectos de tu empresa con nuestro equipo de profesionales especialidad en Full-Stack & App Mobile, e-commerce, Data Science, UX/UI, Marketing, que se convierten en tu mejor recurso.'
+      'Reboot Talent es la solución premium de Reboot Academy diseñada para empresas que buscan talento tecnológico de alto nivel. Seleccionamos a los mejores profesionales que han pasado por nuestros bootcamps para ayudarte a desarrollar tus proyectos con un servicio completamente a medida.'
     ],
     imgSrc: '/reboot8.jpg',
     background: '/landing_images/headerHome.png'
   },
   subheader: {
     title:
-      'Nuestra <span style = "color:#36E0D6;">experiencia</span>, tus <span style = "color:#36E0D6;">resultados</span>',
+      'Tu <span style = "color:#36E0D6;">éxito,</span> nuestra <span style = "color:#36E0D6;">misión</span>',
     text: [
-      'Reboot Talent pone a tu disposición los recursos técnicos necesarios para desarrollar los proyectos de tu empresa con nuestro equipo de profesionales especialidad en Full-Stack & App Mobile, e-commerce, Data Science, UX/UI, Marketing, que se convierten en tu mejor recurso.',
-      '<strong>Cada programador contratado a través de Reboot Talent tiene el apoyo de un equipo experimentado que le brinda soporte</strong> y a su vez garantiza a tu empresa la mejor experiencia. <strong>Si la elección no fuera exitosa tenemos soluciones alternativas</strong>: probar con otro perfil o elegir nuestro servicio de consultoría.'
+      'Ponemos a tu disposición los mejores experto/as en Inteligencia Artificial, Full-Stack, App Mobile, eCommerce, UX/UI, que pueden integrarse en tu equipo o encargarse del desarrollo de tus proyectos “llave en mano”. Con nuestro innovador modelo de outsourcing y construcción de equipos personalizados, garantizamos que cada profesional cuenta con el respaldo de un equipo experimentado que le ofrece soporte continuo asegurando un alto rendimiento y una integración fluida en tu empresa.',
+      'Potenciamos la capacidad de innovación de tu negocio a un coste competitivo, garantizando el éxito de tus iniciativas y acelerando tu crecimiento.'
     ],
     button: {
       text: 'Más información',

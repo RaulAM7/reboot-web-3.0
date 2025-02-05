@@ -46,15 +46,34 @@ export default function TopHeader ({
 
   useEffect(() => {
     if (background) {
-      setBgStyle({
-        backgroundImage: `linear-gradient(to right, 
-                                rgba(0, 0, 0, 1) 5%, 
-                                rgba(0, 0, 0, 0) 12%, 
-                                rgba(0, 0, 0, 0) 90%, 
-                                rgba(0, 0, 0, 1) 95%), 
-                             url(${background})`,
-        backgroundRepeat: 'no-repeat'
-      })
+      const updateBgStyle = () => {
+        if (window.innerWidth > 1940) {
+          setBgStyle({
+            backgroundImage: `linear-gradient(to right, 
+                              rgba(0, 0, 0, 1) 5%, 
+                              rgba(0, 0, 0, 0) 12%, 
+                              rgba(0, 0, 0, 0) 90%, 
+                              rgba(0, 0, 0, 1) 95%), 
+                           url(${background})`,
+            backgroundRepeat: 'no-repeat',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center'
+          })
+        } else {
+          setBgStyle({
+            backgroundImage: `url(${background})`,
+            backgroundRepeat: 'no-repeat',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center'
+          })
+        }
+      }
+
+      updateBgStyle()
+
+      window.addEventListener('resize', updateBgStyle)
+
+      return () => window.removeEventListener('resize', updateBgStyle)
     }
   }, [background])
 
@@ -66,7 +85,7 @@ export default function TopHeader ({
     >
       <div
         className={
-          'h-auto-full select-none bg-center bg-cover w-full max-w-[1940px]'
+          'h-auto-full select-none bg-center bg-cover w-full max-w-[1940px] '
         }
         style={bgStyle}
       >
@@ -109,7 +128,7 @@ export default function TopHeader ({
                 </div>
               )}
               {courseFunded?.funded && (
-                <div className='flex flex-col md:flex-row items-start justify-start gap-4 text-lg mt-6 pb-12 md:mb-0'>
+                <div className='flex flex-col md:flex-row md:items-center md:justify-start gap-4 text-lg mt-6 pb-12 md:mb-0'>
                   <p>{courseFunded.subsidisedText}</p>
                   {courseFunded.subsidisedIcons?.map((icon, idx) => (
                     <img

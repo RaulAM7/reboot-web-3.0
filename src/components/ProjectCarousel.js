@@ -28,7 +28,7 @@ export default function ArrowCarousel ({ slides }) {
     <div className='bg-white'>
       <div
         className='
-      max-w-[1900px] mx-auto w-full
+      max-w-[1940px] mx-auto w-full
       flex flex-col items-center justify-center
       pb-8 lg:py-8 pt-8 lg:pt-12 '
       >
@@ -46,7 +46,7 @@ export default function ArrowCarousel ({ slides }) {
               alt={slides[currentIndex].title}
               className='w-full h-full object-cover object-center'
               fill
-              sizes='(max-width: 1024px) 100vw, (max-width: 1536px) 50vw, 800px'
+              sizes='(max-width: 1024px) 100vw, (max-width: 1536px) 50vw, full'
             />
           </div>
 

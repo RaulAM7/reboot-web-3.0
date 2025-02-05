@@ -1,20 +1,19 @@
 const talent = {
   heading: {
-    titleBlue: 'Talent',
-    titleWhite: 'Make your project grow',
+    titleBlue: 'Strengthen your business ',
+    titleWhite: 'with the best tech talent',
     desc: [
-      "Do you have a project you want to carry out but can't find technological talent? ",
-      'Reboot Talent provides you with the team you need. You manage the project, we provide the rest.'
+      "Reboot Talent is Reboot Academy's premium solution designed for companies looking for high-level technological talent. We select the best professionals who have gone through our bootcamps to help you develop your projects with a completely customised service."
     ],
     imgSrc: '/reboot8.jpg',
     background: '/landing_images/headerHome.png'
   },
   subheader: {
     title:
-      'We have the <span style="color:#36E0D6;">talent</span> your company needs',
+      'Your <span style="color:#36E0D6;">success, </span> our <span style="color:#36E0D6;">mission</span>',
     text: [
-      'We provide <strong>trained programmers</strong>, highly committed and motivated, for companies looking to develop and diversify their work teams. At <strong>Reboot Talent</strong> we generate talents from our school, where we offer a constantly evolving training environment',
-      'Our <strong>curriculum</strong> is designed by <strong>reverse engineering</strong>, meaning we start from the skills, knowledge, and attitudes that the current job market demands from a professional in Full-Stack & Mobile Web Development. With our innovative methodology, each student is prepared to enter the job market. All stand out for their exceptional attitude, which allows them to quickly advance from junior to senior positions at the beginning of their working life.'
+      'We provide you with the best experts in Artificial Intelligence, Full-Stack, App Mobile, eCommerce, UX/UI, who can be integrated into your team or take charge of the development of your turnkey projects. With our innovative outsourcing model and custom team building, we guarantee that each professional has the backing of an experienced team that offers continuous support ensuring high performance and a smooth integration into your company.',
+      'We boost the innovation capacity of your business at a competitive cost, guaranteeing the success of your initiatives and accelerating your growth.'
     ],
     button: {
       text: 'Tell us your needs',

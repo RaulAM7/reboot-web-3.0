@@ -24,7 +24,7 @@ export default function TalentSubheader () {
               text.map((t) => (
                 <p
                   key={id()}
-                  className='mmd:mb-6'
+                  className='md:mb-4'
                   dangerouslySetInnerHTML={{ __html: t }}
                 ></p>
               ))}
