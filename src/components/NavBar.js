@@ -38,7 +38,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
 
   const checkLang = (l) => {
     return l === currentLang
-      ? 'bg-primary border border-transparent cursor-none'
+      ? 'bg-primary border border-transparent'
       : 'border border-primary text-primary cursor-pointer'
   }
 

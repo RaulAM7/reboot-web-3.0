@@ -15,7 +15,7 @@ export default function Home () {
       <PageBootcamps />
       <PageWhyReboot />
       <PageTestimonials />
-      <PageRebootVideo/>
+      <PageRebootVideo />
       <PageHiringPartners />
       <PageTalent />
     </>

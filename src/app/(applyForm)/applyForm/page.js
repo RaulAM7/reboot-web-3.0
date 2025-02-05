@@ -203,12 +203,11 @@ export default function ApplyForm () {
                   key={id()}
                   text={course.title}
                   handleClick={selectBootcamp}
-                  className={`min-w-[220px] hover:bg-secondary
-                  ${
-                    bootcamp.title === course.title
+                  className={`!min-w-fit hover:bg-secondary
+                  ${bootcamp.title === course.title
                       ? 'bg-secondary'
                       : 'bg-primary'
-                  }`}
+                    }`}
                 />
               ))}
             </div>
@@ -511,9 +510,8 @@ export default function ApplyForm () {
                   primary={formValidated()}
                   text={I18N.misc.buttons.apply}
                   handleClick={validate}
-                  className={`w-3/5 min-w-2/5 h-16 ${
-                    formValidated() ? 'hover:bg-secondary' : ''
-                  }`}
+                  className={`w-3/5 min-w-2/5 h-16 ${formValidated() ? 'hover:bg-secondary' : ''
+                    }`}
                 />
               </div>
             </div>

@@ -1,6 +1,5 @@
 import React from 'react'
 import { useTranslation } from 'react-i18next'
-// import useLanguage from '@/hooks/useLanguage'
 
 const ToggleLanguage = ({ handleButton, checkStyle, extraStyles = '' }) => {
   const { i18n } = useTranslation()
