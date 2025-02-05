@@ -35,13 +35,18 @@ import { useState, useEffect } from 'react'
 import { I18NENG } from '@/i18n/EN'
 import { I18NESP } from '@/i18n/ES'
 
+import config from '../../i18n'
+
+import { useTranslation } from 'react-i18next'
+
 const useLanguage = () => {
+  const { i18n } = useTranslation()
   const [currentLang, setCurrentLang] = useState(null)
 
   useEffect(() => {
-    const lang = localStorage.getItem('i18nextLng') || 'es'
+    const lang = config?.language || i18n?.language
     setCurrentLang(lang)
-  }, [currentLang])
+  }, [currentLang, i18n])
 
   const setLanguage = (newLang) => {
     // Server side components cannot access localStorage

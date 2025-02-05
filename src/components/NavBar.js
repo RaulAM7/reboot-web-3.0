@@ -225,7 +225,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
             <ToggleLanguage
               handleButton={handleClick}
               checkStyle={checkLang}
-              extraStyles='flex'
+              extraStyles='flex mt-3 mb-5'
             />
             <div className='flex flex-row justify-center w-full px-10 md:hidden gap-6 mt-4'>
               {current === '/talent'

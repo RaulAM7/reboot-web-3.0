@@ -30,7 +30,7 @@ export const I18NESP = {
 
   talentOrAcademy: [
     { name: 'Reboot Talent', href: '/talent', current: true },
-    { name: 'Academy', href: '/', current: true }
+    { name: 'Reboot Academy', href: '/', current: true }
   ],
   navigation: [
     { name: 'Bootcamps', href: '/cursos', current: true },
