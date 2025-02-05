@@ -28,10 +28,9 @@ export const PageTalent = () => {
           <div className='w-full flex justify-center items-center '>
             <Link href={'/talent'}>
               <Button
-                narrow
                 text={t('talentBanner.buttonText')}
                 className={
-                  'self-center lg:h-[50px]  md:mt-4 px-6 sm:line-clamp-1 '
+                  'self-center md:mt-4 px-6 sm:line-clamp-1 '
                 }
               />
             </Link>

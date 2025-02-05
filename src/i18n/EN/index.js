@@ -127,7 +127,7 @@ export const I18NENG = {
       },
       {
         title: 'Free trainings',
-        text: "Your economy won't be a limit to your dreams! We offer 100% free training and we have scholarships available thanks to our partnerships - ask us!"
+        text: "Your economy won't be a limit to your dreams! We offer 100% free training and we have scholarships available thanks to our partnerships - Ask us!"
       },
       {
         title: 'Reboot Community',
@@ -135,7 +135,7 @@ export const I18NENG = {
       },
       {
         title: 'Project Portfolio',
-        text: 'Desarrolla un portafolio de proyectos que complementará tu CV, sirviendo como la mejor carta de presentación para conseguir empleo.'
+        text: 'Develop a portfolio of projects that will complement your CV, serving as your best cover letter to get a job.'
       }
     ]
   },
