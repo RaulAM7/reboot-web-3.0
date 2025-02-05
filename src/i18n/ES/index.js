@@ -28,15 +28,19 @@ export const I18NESP = {
   misc,
   focusMention,
 
+  talentOrAcademy: [
+    { name: 'Talent', href: '/talent', current: true },
+    { name: 'Academy', href: '/', current: true }
+  ],
   navigation: [
-    {name: 'Bootcamps', href: '/cursos', current: true},
+    { name: 'Bootcamps', href: '/cursos', current: true },
     // {name: 'Talent', href: '/talent', current: false},
     // { name: 'Digital Kit', href: '/kit-digital', current: false },
     // { name: 'Consulting Kit', href: '/asesor-digital', current: false }
 
     // edtech: [{name: 'Edtech', href: '/edtech', current: false}],
-    {name: 'Investigo', href: '/investigo', current: false},
-    {name: 'Contacto', href: '/contacto', current: false}
+    { name: 'Investigo', href: '/investigo', current: false },
+    { name: 'Contacto', href: '/contacto', current: false }
     // { name: 'Team', href: '/equipo', current: false },
   ],
   landing: {

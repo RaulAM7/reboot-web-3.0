@@ -21,6 +21,9 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
   const { setLanguage: setI18NLanguage, currentLang } = useLanguage()
 
   const current = usePathname()
+  const talentOrAcademy = t('talentOrAcademy', { returnObjects: true })
+    .filter(option => option.href !== current)
+
   const optionsNav = t('navigation', { returnObjects: true })
 
   const bootcamps = t('bootcamps', { returnObjects: true })
@@ -39,39 +42,36 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
   return (
     <Disclosure
       as='nav'
-      className={`relative mx-auto max-w-[1900px] md:px-12 lg:px-16  top-0 bg-transparent flex items-center min-h-[110px] md:border-b-[0.4px] md:border-b-white/40 ${
-        hidden ? 'hidden' : ''
-      }`}
+      className={`relative mx-auto max-w-[1900px] md:px-12 lg:px-16  top-0 bg-transparent flex items-center min-h-[110px] md:border-b-[0.4px] md:border-b-white/40 ${hidden ? 'hidden' : ''
+        }`}
     >
       {({ open }) => (
         <>
           <div className={dark ? 'bg-black max-width-full' : 'w-full '}>
             <div
-              className={`${
-                dark ? 'bg-black max-width-full' : ''
-              } flex h-16 justify-between`}
+              className={`${dark ? 'bg-black max-width-full' : ''
+                } flex h-16 justify-between`}
             >
               <div className='flex px-6 md:px-0'>
                 {/* Mobile menu button */}
                 <div className='-ml-2 mr-2 flex items-center md:hidden'>
                   <Disclosure.Button
-                    className={`inline-flex items-center justify-center rounded-md p-2 ${
-                      white
-                        ? 'text-black hover:bg-gray-700 hover:text-white'
-                        : 'text-gray-400 hover:bg-gray-700 hover:text-white'
-                    } focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white`}
+                    className={`inline-flex items-center justify-center rounded-md p-2 ${white
+                      ? 'text-black hover:bg-gray-700 hover:text-white'
+                      : 'text-gray-400 hover:bg-gray-700 hover:text-white'
+                      } focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white`}
                   >
                     <span className='sr-only'>Open main menu</span>
                     {open
                       ? (
-                      <XMarkIcon
-                        className='block h-6 w-6 '
-                        aria-hidden='true'
-                      />
-                        )
+                        <XMarkIcon
+                          className='block h-6 w-6 '
+                          aria-hidden='true'
+                        />)
                       : (
-                      <Bars3Icon className='block h-6 w-6' aria-hidden='true' />
-                        )}
+                        <Bars3Icon className='block h-6 w-6' aria-hidden='true' />
+                        )
+                    }
                   </Disclosure.Button>
                 </div>
 
@@ -96,6 +96,28 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
 
               <div className='flex items-center'>
                 <div className='hidden md:flex items-center gap-4'>
+                  {
+                    talentOrAcademy.map(o =>
+                      <Link
+                        key={id()}
+                        href={o.href}
+                        className={classNames(
+                          o.href === current
+                            ? 'text-primary font-bold border-b-[1px] border-primary'
+                            : `${white
+                              ? 'text-black hover:bg-gray-300'
+                              : 'text-gray-400 hover:bg-gray-700 hover:text-white'
+                            }`,
+                          'lg:px-3 py-2 text-lg lg:text-2xl font-medium'
+                        )}
+                        aria-current={
+                          o.href === current ? 'page' : undefined
+                        }
+                      >
+                        {o.name}
+                      </Link>
+                    )
+                  }
                   <NavBarDropdown
                     item={optionsNav && optionsNav[0]}
                     current={current}
@@ -117,11 +139,10 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                             className={classNames(
                               item.href === current
                                 ? 'text-primary font-bold border-b-[1px] border-primary'
-                                : `${
-                                    white
-                                      ? 'text-black hover:bg-gray-300'
-                                      : 'text-gray-400 hover:bg-gray-700 hover:text-white'
-                                  }`,
+                                : `${white
+                                  ? 'text-black hover:bg-gray-300'
+                                  : 'text-gray-400 hover:bg-gray-700 hover:text-white'
+                                }`,
                               'lg:px-3 py-2 text-lg lg:text-2xl font-medium'
                             )}
                             aria-current={
@@ -142,27 +163,25 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                 <div className='hidden md:flex flex-col lg:flex-row gap-2 '>
                   {current === '/talent'
                     ? (
-                    <HiringButton text={t('misc.buttons.talent')} narrow />
+                      <HiringButton text={t('misc.buttons.talent')} narrow />
                       )
                     : (
-                    <>
-                      {current !== '/contacto' && (
-                        <Link href='/talent'>
+                      <>
+                        {current !== '/contacto' && (
+                          <Link href='/talent'>
+                            <Button
+                              text={t('misc.buttons.hiring')}
+                              className={' w-full '}
+                            />
+                          </Link>
+                        )}
+                        <Link href='/applyForm'>
                           <Button
-                            narrow
-                            text={t('misc.buttons.hiring')}
-                            className={' w-full '}
+                            text={t('misc.buttons.register')}
+                            className={'w-full'}
                           />
                         </Link>
-                      )}
-                      <Link href='/applyForm'>
-                        <Button
-                          narrow
-                          text={t('misc.buttons.register')}
-                          className={'w-full'}
-                        />
-                      </Link>
-                    </>
+                      </>
                       )}
                 </div>
               </div>
@@ -197,27 +216,27 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
             <div className='flex flex-row justify-end w-full px-10 md:hidden gap-6 mt-4'>
               {current === '/talent'
                 ? (
-                <HiringButton text={t('misc.buttons.talent')} narrow />
+                  <HiringButton text={t('misc.buttons.talent')} narrow />
                   )
                 : (
-                <>
-                  {current !== '/contacto' && (
-                    <Link href='/talent'>
+                  <>
+                    {current !== '/contacto' && (
+                      <Link href='/talent'>
+                        <Button
+                          narrow
+                          text={t('misc.buttons.hiring')}
+                          className={'w-full'}
+                        />
+                      </Link>
+                    )}
+                    <Link href='/applyForm'>
                       <Button
                         narrow
-                        text={t('misc.buttons.hiring')}
-                        className={'w-full'}
+                        text={t('misc.buttons.register')}
+                        className={'w-full px-8'}
                       />
                     </Link>
-                  )}
-                  <Link href='/applyForm'>
-                    <Button
-                      narrow
-                      text={t('misc.buttons.register')}
-                      className={'w-full px-8'}
-                    />
-                  </Link>
-                </>
+                  </>
                   )}
             </div>
           </Disclosure.Panel>
