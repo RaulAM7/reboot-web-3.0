@@ -16,8 +16,6 @@ import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
 import useLanguage from '@/hooks/useLanguage'
 
-/* import { I18N } from '@/i18n' */
-
 export default function HiringButton ({ text, light, black, secondary, className, narrow, isDigitalKit = false, consulting }) {
   // Styling stuff
   if (light) {

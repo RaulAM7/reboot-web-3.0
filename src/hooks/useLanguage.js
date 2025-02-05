@@ -35,7 +35,7 @@ import { useState, useEffect } from 'react'
 import { I18NENG } from '@/i18n/EN'
 import { I18NESP } from '@/i18n/ES'
 
-import config from '../../i18n'
+// import config from '../../i18n'
 
 import { useTranslation } from 'react-i18next'
 
@@ -44,7 +44,7 @@ const useLanguage = () => {
   const [currentLang, setCurrentLang] = useState(null)
 
   useEffect(() => {
-    const lang = config?.language || i18n?.language
+    const lang = i18n?.language
     setCurrentLang(lang)
   }, [currentLang, i18n])
 
