@@ -3,7 +3,7 @@ const talent = {
     titleBlue: 'Refuerza tu empresa ',
     titleWhite: 'con el mejor talento tecnológico',
     desc: [
-      'Reboot Talent pone a tu disposición los recursos técnicos necesarios para desarrolladar los proyectos de tu empresa con nuestro equipo de profesionales especialidad en Full-Stack & App Mobile, e-commerce, Data Science, UX/UI, Marketing, que se convierten en tu mejor recurso.'
+      'Reboot Talent pone a tu disposición los recursos técnicos necesarios para desarrollar los proyectos de tu empresa con nuestro equipo de profesionales especialidad en Full-Stack & App Mobile, e-commerce, Data Science, UX/UI, Marketing, que se convierten en tu mejor recurso.'
     ],
     imgSrc: '/reboot8.jpg',
     background: '/landing_images/headerHome.png'
@@ -12,7 +12,7 @@ const talent = {
     title:
       'Nuestra <span style = "color:#36E0D6;">experiencia</span>, tus <span style = "color:#36E0D6;">resultados</span>',
     text: [
-      'Reboot Talent pone a tu disposición los recursos técnicos necesarios para desarrolladar los proyectos de tu empresa con nuestro equipo de profesionales especialidad en Full-Stack & App Mobile, e-commerce, Data Science, UX/UI, Marketing, que se convierten en tu mejor recurso.',
+      'Reboot Talent pone a tu disposición los recursos técnicos necesarios para desarrollar los proyectos de tu empresa con nuestro equipo de profesionales especialidad en Full-Stack & App Mobile, e-commerce, Data Science, UX/UI, Marketing, que se convierten en tu mejor recurso.',
       '<strong>Cada programador contratado a través de Reboot Talent tiene el apoyo de un equipo experimentado que le brinda soporte</strong> y a su vez garantiza a tu empresa la mejor experiencia. <strong>Si la elección no fuera exitosa tenemos soluciones alternativas</strong>: probar con otro perfil o elegir nuestro servicio de consultoría.'
     ],
     button: {

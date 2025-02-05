@@ -29,7 +29,7 @@ export const I18NESP = {
   focusMention,
 
   talentOrAcademy: [
-    { name: 'Talent', href: '/talent', current: true },
+    { name: 'Reboot Talent', href: '/talent', current: true },
     { name: 'Academy', href: '/', current: true }
   ],
   navigation: [
