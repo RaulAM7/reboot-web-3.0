@@ -25,30 +25,43 @@ export default function ArrowCarousel ({ slides }) {
   }
 
   return (
-    <div className='bg-creme'>
-      <div className='max-w-[1900px] mx-auto flex flex-col items-center pb-8 lg:py-8 lg:pt-12 justify-center w-full'>
+    <div className='bg-white'>
+      <div
+        className='
+      max-w-[1900px] mx-auto w-full
+      flex flex-col items-center justify-center
+      pb-8 lg:py-8 pt-8 lg:pt-12 '
+      >
         <div
           ref={containerRef}
           className='flex flex-col lg:flex-row items-center w-full overflow-hidden bg-creme'
         >
-          <div className='relative w-full lg:w-1/2 h-[300px] md:h-[400px] lg:h-[800px] overflow-hidden'>
+          <div
+            className='
+            relative w-full overflow-hidden
+            h-1/2 lg:w-1/2 min-h-[360px] sm:h-[400px] lg:h-[800px] '
+          >
             <Image
               src={slides[currentIndex].image}
               alt={slides[currentIndex].title}
               className='w-full h-full object-cover object-center'
               fill
+              sizes='(max-width: 1024px) 100vw, (max-width: 1536px) 50vw, 800px'
             />
           </div>
 
-          <div className='px-6 md:px-14 w-full mt-12 lg:mt-0 lg:w-1/2 flex flex-col gap-6 lg:gap-12 justify-center text-center '>
+          <div
+            className='
+            flex flex-col gap-6 lg:gap-12 justify-center text-center
+            min-h-[360px] w-full
+            px-6 md:px-14 py-10 lg:py-0 lg:mt-12 lg:w-1/2 '
+          >
             {slides[currentIndex].logo
               ? (
-              <Image
+              <img
                 src={slides[currentIndex].logo}
                 alt={slides[currentIndex].title}
-                className='mx-auto max-h-[95px] object-cover object-center'
-                width={400}
-                height={400}
+                className='mx-auto w-auto h-14 md:h-auto object-cover object-center'
               />
                 )
               : (
@@ -56,21 +69,21 @@ export default function ArrowCarousel ({ slides }) {
                 {slides[currentIndex].title}
               </h2>
                 )}
-            <p className='lg:mt-4 text-xl md:text-3xl text-start leading-8'>
+            <p className='lg:mt-4 text-xl leading-[1.2] md:text-3xl text-start md:leading-8'>
               {slides[currentIndex].description}
             </p>
           </div>
         </div>
-        <div className='flex flex-row gap-6 mt-8 justify-between items-center'>
+        <div className='flex flex-row gap-8 md:gap-12 mt-6 md:mt-10 md:mb-4 justify-between items-center'>
           <div onClick={handlePrev}>
             <Icon
               icon='arrowLeft'
-              className='text-customGray w-6 h-6 md:w-8 md:h-8 font-extrabold cursor-pointer'
+              className='text-customGray w-4 h-4 md:w-8 md:h-8 font-extrabold cursor-pointer'
               strokeWidth={3}
             />
           </div>
 
-          <div className='flex gap-2 '>
+          <div className='flex gap-2 md:gap-6 '>
             {slides.map((_, index) => (
               <button
                 key={index}
@@ -86,7 +99,7 @@ export default function ArrowCarousel ({ slides }) {
           <div onClick={handleNext}>
             <Icon
               icon='arrowLeft'
-              className='text-customGray w-6 h-6 md:w-8 md:h-8 font-extrabold cursor-pointer rotate-180'
+              className='text-customGray w-4 h-4  md:w-8 md:h-8 font-extrabold cursor-pointer rotate-180'
               strokeWidth={3}
             />
           </div>

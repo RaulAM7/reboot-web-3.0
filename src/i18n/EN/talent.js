@@ -182,6 +182,13 @@ const talent = {
   },
   projects: [
     {
+      title: 'Edukami',
+      logo: '/projectTalent/logo_edukami.png',
+      image: '/projectTalent/bg_edukami.svg',
+      description:
+        'Edukami is an artificial intelligence-powered corporate training platform that automates course creation, personalises learning and measures the impact of training in real time. It allows companies to train their teams in an efficient and scalable way, optimising the time and resources dedicated to internal education.'
+    },
+    {
       title: 'Taro Electrolinera',
       logo: '/projectTalent/logo_taro.png',
       image: '/projectTalent/bg_taro.svg',
