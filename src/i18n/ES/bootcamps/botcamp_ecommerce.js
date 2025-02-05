@@ -21,6 +21,16 @@ const bootcamp = {
   description:
     'Domina el comercio digital con un enfoque práctico y estratégico.Aprende a crear, gestionar y optimizar tiendas online desde cero con las mejores herramientas y estrategias del mercado. Conviértete en un experto en comercio electrónico y haz crecer negocios digitales con éxito.',
   // gratis: true,
+  fundedCourse: {
+    funded: false,
+    subsidisedIcons: [
+      {
+        src: '/logo_sce.png',
+        alt: 'Logo del Servicio Canario de Empleo'
+      }
+    ],
+    subsidisedText: 'Subvencionado por el Servicio Canario de Empleo'
+  },
   skills: [
     'HTML',
     'CSS',

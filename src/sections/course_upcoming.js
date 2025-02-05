@@ -68,14 +68,6 @@ export default function CourseUpcoming ({ title, course }) {
                     ></Button>
                   </Link>
                 </div>
-                {course.gratis && (
-                  <div className='flex flex-col md:flex-row justify-end gap-4 text-lg mt-6'>
-                    <p>{course.subsidisedText}</p>
-                    {course.subsidisedIcons?.map((icon) => (
-                      <img key={id()} src={icon.src} alt={icon.alt} className='w-32 max-w-full  self-end' />
-                    ))}
-                  </div>
-                )}
               </div>
             ))}
         </div>
