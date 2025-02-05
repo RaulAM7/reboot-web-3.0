@@ -26,7 +26,7 @@ const bootcamp = {
       stageSyllabus: 605
     }
   ],
-  des: 'Conviértete en un desarrollador web Full-Stack desde cero.Aprende a construir aplicaciones web completas con las tecnologías más demandadas del mercado. Domina tanto el frontend como el backend con un enfoque práctico y proyectos reales que te prepararán para el mundo laboral.',
+  des: 'Conviértete en un desarrollador web Full-Stack desde cero. Aprende a construir aplicaciones web completas con las tecnologías más demandadas del mercado. Domina tanto el frontend como el backend con un enfoque práctico y proyectos reales que te prepararán para el mundo laboral.',
   imgSrc: '/page_header1.jpeg',
   url: 'full-stack-desempleados',
   mode: 'Full-time / Presencial',

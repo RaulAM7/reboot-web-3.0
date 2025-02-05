@@ -71,7 +71,7 @@ const faqs = [
   {
     title: 'What is the admission process like?',
     text: [
-      'To apply for any of our programmes, you must first submit an application form. After reviewing it, you will be invited to a technical interview and, if you advance, to a personal interview. If you are selected and accept the place, you will receive the pre-work (about 60 hours of content) for you to practice before the bootcamp. This way, you will be well prepared for the start.'
+      'To apply for any of our programmes, you must first submit an application form. After reviewing it, you will be invited for a technical interview and then a personal interview. If you are selected and accept the place, you will receive the pre-work (about 60 hours of content) for you to practice before the bootcamp. This way, you will be well prepared for the start.'
     ],
     includedIn: [
       'general',
@@ -99,8 +99,7 @@ const faqs = [
   {
     title: 'Are prior knowledge required to be admitted?',
     text: [
-      'While a degree in computer science or experience in programming is really useful, it is not necessary for our programs. Applicants without previous experience have often spent considerable time learning on their own, realized they love it, and are ready to take their learning to the next level with mentoring and guidance.',
-      'Whether you have programming experience or not, prepare to work very hard during our bootcamps, you will grow personally and professionally.'
+      'Our bootcamp is designed to be accessible to both beginners and experienced programmers. No previous knowledge is required, but you need to be highly motivated and committed. Get ready for intensive learning, where you will develop technical skills and grow both personally and professionally.'
     ],
     includedIn: [
       'full-stack',

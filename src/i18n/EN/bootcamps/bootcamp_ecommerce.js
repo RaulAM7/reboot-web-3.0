@@ -12,7 +12,7 @@ const bootcamp = {
     }
   ],
   imgSrc: '/students/ecommerce.jpg',
-  des: 'Master digital commerce with a practical and strategic approach.Learn how to create, manage and optimise online shops from scratch with the best tools and strategies on the market. Become an e-commerce expert and grow your digital business successfully.',
+  des: 'This bootcamp integrates three disciplines that will allow you to become a more complete developer than any other course on the market. The curriculum is designed in a progressive way, with an eminently practical and updated approach, focusing on what really matters to be a great developer.',
   background: '/landing_images/HeroEcommerce.png',
   url: 'e-commerce',
   mode: 'Full-time / On-site',

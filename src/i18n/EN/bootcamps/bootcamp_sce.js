@@ -10,7 +10,7 @@ const bootcamp = {
       stageSyllabus: 605
     }
   ],
-  des: 'Become a Full-Stack web developer from scratch.Learn to build complete web applications with the most demanded technologies in the market. Master both frontend and backend with a practical approach and real projects that will prepare you for the working world.',
+  des: 'Become a Full-Stack web developer from scratch. Learn to build complete web applications with the most demanded technologies in the market. Master both frontend and backend with a practical approach and real projects that will prepare you for the working world.',
   imgSrc: '/page_header1.jpeg',
   url: 'full-stack-desempleados',
   background: '/landing_images/heroFS.png',

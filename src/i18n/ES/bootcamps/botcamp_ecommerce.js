@@ -12,7 +12,7 @@ const bootcamp = {
     }
   ],
   imgSrc: '/students/ecommerce.jpg',
-  des: 'En este bootcamp se integran tres disciplinas que te permitirán convertirte en un/a desarrollador/a más completo/a que cualquier otro curso del mercado. El currículum está diseñado de manera progresiva, con un enfoque eminentemente práctico y actualizado, centrándonos en lo que realmente importa para ser un/a gran desarrollador/a.',
+  des: 'En este bootcamp se integran tres disciplinas que te permitirán convertirte en un/a desarrollador/a más completo/a que cualquier otro curso del mercado. El currículum está diseñado de manera progresiva, con un enfoque eminentemente práctico y actualizado, centrándonos en lo que realmente importa para ser un/a gran desarrolladorx.',
   background: '/landing_images/HeroEcommerce.png',
   url: 'e-commerce',
   mode: 'Full-time / Presencial',
@@ -76,7 +76,7 @@ const bootcamp = {
     },
     contenidos: {
       frontend: {
-        text: 'El primer bloque te aportará las bases de la programación web y las herramientas que usan profesionales del desarrollo web. Nos centraremos en HTML y CSS para crear páginas web responsive y en aprende los fundamentos del diseño de algoritmos y estructuras de datos con JavaScript. Finalmente, aprenderás a crear sitios interactivos manipulando el DOM.',
+        text: 'El primer bloque te aportará las bases de la programación web y las herramientas que usan profesionales del desarrollo web. Nos centraremos en HTML y CSS para crear páginas web responsive y en aprender los fundamentos del diseño de algoritmos y estructuras de datos con JavaScript. Finalmente, aprenderás a crear sitios interactivos manipulando el DOM. Por último, en este bloque también aprenderás a utilizar herramientas profesionales como Git/Github, VSCode y a trabajar desde la terminal.',
         bloques: [
           {
             title: 'HTML5 y CSS3',
