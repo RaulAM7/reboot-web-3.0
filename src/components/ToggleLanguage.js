@@ -8,7 +8,7 @@ const ToggleLanguage = ({ handleButton, checkStyle, extraStyles = '' }) => {
   const handleLang = (lang) => {
     i18n.changeLanguage(lang)
     i18n.on('languageChanged', (lang) => {
-      localStorage.setItem('lang', lang)
+      localStorage.setItem('i18nextLng', lang)
     })
   }
   return (

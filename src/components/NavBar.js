@@ -32,7 +32,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
   const bootcamps = t('bootcamps', { returnObjects: true })
   const handleClick = (lang) => {
     i18n.changeLanguage(lang)
-    localStorage.setItem('lang', lang)
+    localStorage.setItem('i18nextLng', lang)
     setI18NLanguage(lang)
   }
 

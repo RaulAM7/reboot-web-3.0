@@ -24,7 +24,6 @@ export default function PageHeader () {
         }}
       >
         <NavBar />
-
         <main className='h-[500px] md:h-[600px] lg:h-[675px] w-auto flex items-center'>
           <div className='w-full px-6 paddingBody flex items-center h-full '>
             {/* TEXT LEFT */}

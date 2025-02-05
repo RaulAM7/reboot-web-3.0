@@ -18,7 +18,7 @@ if (isBrowser) {
   i18n.use(LanguageDetector) // Solo usa el detector en el navegador
 }
 i18n.init({
-  fallbackLng: 'en',
+  fallbackLng: isBrowser ? undefined : 'en',
   supportedLngs: ['en', 'es'],
   preload: ['en', 'es'],
   defaultNS: 'index',
