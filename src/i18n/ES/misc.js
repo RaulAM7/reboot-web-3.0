@@ -29,6 +29,7 @@ const misc = {
     students: 'Nuestros/as Estudiantes',
     choose: 'Escoge tu bootcamp',
     talent: 'Cuéntanos',
+    information: 'Infórmate',
     go: 'Ir a'
   },
   applyForm: {

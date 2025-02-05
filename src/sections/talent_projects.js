@@ -9,7 +9,7 @@ export const TalentProjects = () => {
   const items = t('talent.projects', { returnObjects: true })
 
   return (
-    <div className='hidden md:block'>
+    <div>
       <Heading text='Proyectos' />
       <ProjectCarousel slides={items} />
     </div>
