@@ -3,7 +3,7 @@ import Button from '@/components/Button.js'
 import NavBar from '@/components/NavBar.js'
 import { useRouter } from 'next/navigation'
 
-export default function TopHeader({
+export default function TopHeader ({
   titleBlue,
   titleWhite,
   desc,
