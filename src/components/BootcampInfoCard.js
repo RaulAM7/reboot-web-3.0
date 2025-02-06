@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next'
-import Button from './Button'
+// import Button from './Button'
 import HiringButton from './HiringButton'
 
 export default function BootcampInfoCard ({ isDigitalKit = false }) {
@@ -17,7 +17,7 @@ export default function BootcampInfoCard ({ isDigitalKit = false }) {
           </div>
           <div className='text-xl'>
             <div>
-              <Button black text={t('misc.buttons.choose')} />
+              {/* <Button black text={t('misc.buttons.choose')} /> */}
             </div>
           </div>
         </div>
