@@ -12,11 +12,11 @@ export default function TalentAdvantages () {
     <>
       <Heading text={t('misc.advantage')} className='my-12' />
       <div className='paddingBody px-6'>
-        <h2 className='text-3xl text-center font-extrabold my-12 lg:my-20'></h2>
+        <h2 className='text-3xl text-center font-extrabold mb-12 lg:mb-20'></h2>
         <AdvantageList
           cards={t('talent.advantages.list', { returnObjects: true })}
         />
-        <div className='mb-10 flex justify-center'>
+        <div className='mb-12 flex justify-center'>
           <HiringButton text={t('misc.moreinfo')} />
         </div>
       </div>

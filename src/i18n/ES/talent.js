@@ -193,22 +193,42 @@ const talent = {
       title: 'Complex Caos',
       logo: '/projectTalent/logo_ComplexChaos.png',
       image: '/projectTalent/bg_complexChaos.svg',
-      description:
-      'ComplexChaos es una plataforma impulsada por inteligencia artificial diseñada para mejorar la colaboración. Su objetivo es simplificar y agilizar la recopilación de información, la participación y la alineación de los stakeholders, reduciendo hasta un 90% el tiempo y esfuerzo dedicados a estas actividades.'
+      description: [
+        'ComplexChaos es una plataforma de colaboración con IA que simplifica y acelera la resolución de problemas complejos.',
+        'La herramienta entrevista a expertos, recopila información y genera conclusiones basadas en el análisis de los datos. Los usuarios acceden a resúmenes que destacan puntos clave, patrones y áreas de consenso, asegurando que cada voz sea escuchada.',
+        'Con ComplexChaos, la colaboración se vuelve estructurada, eficiente y adaptada a los desafíos actuales.'
+      ]
     },
     {
       title: 'Taro Electrolinera',
       logo: '/projectTalent/logo_taro.png',
       image: '/projectTalent/bg_taro.svg',
-      description:
-      'EcoTARO es una innovadora solución de gestión de carga para electrolineras que simplifica la experiencia del usuario. Permite la carga de vehículos eléctricos de forma rápida y directa, sin necesidad de registros ni aplicaciones.'
+      description: [
+        'Hemos desarrollado para El Taro, una de las estaciones de servicio más innovadoras de Canarias, un sistema pionero para la carga de vehículos eléctricos con energía 100% renovable.',
+        'Gracias a la plataforma móvil en la que trabajamos, los usuarios pueden gestionar recargas fácilmente mediante un escaneo de código QR, conectándose en tiempo real al cargador a través de tecnología WebSocket.',
+        'Además, integramos blockchain para garantizar un registro seguro e inmutable del consumo energético, reforzando así el compromiso con la sostenibilidad.'
+      ]
     },
     {
       title: 'Edukami',
       logo: '/projectTalent/logo_edukami.png',
       image: '/projectTalent/bg_edukami.svg',
+      description: [
+        'Edukami es una plataforma de formación corporativa con IA que automatiza la creación de cursos, personaliza el aprendizaje y mide su impacto en tiempo real.',
+        'Las empresas pueden formar a sus equipos de manera eficiente y escalable, optimizando recursos. La plataforma asiste a los empleados con una IA que actúa como tutor personalizado, mejorando la retención de conocimientos.',
+        'Además, ofrece métricas precisas para evaluar el progreso y los resultados de la capacitación.'
+      ]
+    },
+    {
+      title: 'Hi Card',
+      logo: '/projectTalent/logo_hiCard.png',
+      image: '/projectTalent/bg_hiCard.svg',
       description:
-        'Edukami es una plataforma de formación corporativa impulsada por inteligencia artificial que automatiza la creación de cursos, personaliza el aprendizaje y mide el impacto de la capacitación en tiempo real. Permite a las empresas formar a sus equipos de manera eficiente y escalable, optimizando el tiempo y los recursos dedicados a la educación interna'
+        [
+          'Hi Card es una tarjeta de identificación sanitaria internacional en formato de app, diseñada para gestionar y consultar registros médicos (EMR) de forma segura.',
+          'Permite a los usuarios almacenar datos como vacunas, alergias o tratamientos, accesibles en cualquier lugar. Esto mejora la seguridad al viajar, ofreciendo acceso rápido a la información médica en emergencias.',
+          'La plataforma utiliza blockchain, cifrado militar y doble autorización para proteger los datos según la normativa GDPR.'
+        ]
     }
   ]
 }
