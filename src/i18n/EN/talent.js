@@ -179,27 +179,28 @@ const talent = {
       }
     ]
   },
+  headingProject: 'Featured projects',
   projects: [
     {
-      title: 'Edukami',
-      logo: '/projectTalent/logo_edukami.png',
-      image: '/projectTalent/bg_edukami.svg',
+      title: 'Complex Caos',
+      logo: '/projectTalent/logo_ComplexChaos.png',
+      image: '/projectTalent/bg_complexChaos.svg',
       description:
-        'Edukami is an artificial intelligence-powered corporate training platform that automates course creation, personalises learning and measures the impact of training in real time. It allows companies to train their teams in an efficient and scalable way, optimising the time and resources dedicated to internal education.'
+        'ComplexChaos is an artificial intelligence-powered platform designed to improve collaboration. It aims to simplify and streamline information gathering, stakeholder engagement and alignment, reducing the time and effort spent on these activities by up to 90%.'
     },
     {
       title: 'Taro Electrolinera',
       logo: '/projectTalent/logo_taro.png',
       image: '/projectTalent/bg_taro.svg',
       description:
-        'TARO Electrolinera is an innovative charging management solution for electric charging stations that simplifies the user experience. It enables fast and direct charging of electric vehicles, without the need for registration or applications.'
+        'EcoTARO is an innovative charging management solution for electric charging stations that simplifies the user experience. It enables fast and direct charging of electric vehicles, without the need for registration or applications.'
     },
     {
-      title: 'Complex Caos',
-      logo: '/projectTalent/logo_ComplexChaos.png',
-      image: '/projectTalent/bg_complexCaos.svg',
+      title: 'Edukami',
+      logo: '/projectTalent/logo_edukami.png',
+      image: '/projectTalent/bg_edukami.svg',
       description:
-        'ComplexChaos is an artificial intelligence-powered platform designed to improve collaboration. It aims to simplify and streamline information gathering, stakeholder engagement and alignment, reducing the time and effort spent on these activities by up to 90%.'
+        'Edukami is an artificial intelligence-powered corporate training platform that automates course creation, personalises learning and measures the impact of training in real time. It allows companies to train their teams in an efficient and scalable way, optimising the time and resources dedicated to internal education.'
     }
   ]
 }
