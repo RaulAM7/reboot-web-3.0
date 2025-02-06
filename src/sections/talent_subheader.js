@@ -4,6 +4,7 @@ import { v4 as id } from 'uuid'
 // import { I18N } from '@/i18n'
 import { useTranslation } from 'react-i18next'
 import HiringButton from '@/components/HiringButton'
+import Heading from '@/components/Heading'
 
 export default function TalentSubheader () {
   const { t } = useTranslation('index')
@@ -13,6 +14,7 @@ export default function TalentSubheader () {
 
   return (
     <>
+      <Heading text={t('misc.profiles')} />
       <div className='bg-creme w-full'>
         <div className='paddingBody px-6 py-12 lg:py-14'>
           <h2
@@ -24,7 +26,7 @@ export default function TalentSubheader () {
               text.map((t) => (
                 <p
                   key={id()}
-                  className='mmd:mb-6'
+                  className='md:mb-4'
                   dangerouslySetInnerHTML={{ __html: t }}
                 ></p>
               ))}

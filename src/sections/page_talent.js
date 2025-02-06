@@ -11,7 +11,7 @@ export const PageTalent = () => {
         <div className='md:w-1/2'>
           <img src={'/talentBanner.png'} alt='text' className='w-full h-full' />
         </div>
-        <div className='w-full md:w-1/2 px-6 md:px-10 lg:px-16 py-12 lg:py-24 flex flex-col justify-center gap-6 md:gap-4 lg:gap-6 bg-black text-white md:border-b-[0.5px] md:border-b-gray-500 lg:border-none'>
+        <div className='md:w-1/2 px-6 md:px-10 lg:px-16 py-12 lg:py-24 flex flex-col justify-center gap-6 md:gap-4 lg:gap-6 bg-black text-white border-b-[0.5px] md:border-b-gray-500'>
           <div className='w-full flex items-center justify-center'>
             <img
               src='/landing_images/reboot_talent_title.svg'
@@ -28,10 +28,9 @@ export const PageTalent = () => {
           <div className='w-full flex justify-center items-center '>
             <Link href={'/talent'}>
               <Button
-                narrow
                 text={t('talentBanner.buttonText')}
                 className={
-                  'self-center lg:h-[50px]  md:mt-4 px-6 sm:line-clamp-1 '
+                  'self-center md:mt-4 px-6 sm:line-clamp-1 '
                 }
               />
             </Link>

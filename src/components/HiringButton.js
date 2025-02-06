@@ -15,6 +15,7 @@ import PhoneInput from '@/components/PhoneInput'
 import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
 import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 
 export default function HiringButton ({ text, light, black, secondary, className, narrow, isDigitalKit = false, consulting }) {
   // Styling stuff
@@ -51,6 +52,7 @@ export default function HiringButton ({ text, light, black, secondary, className
   const [services, setServices] = useState([])
 
   const [showModal, setShowModal] = useState(false)
+  const { t } = useTranslation()
 
   const { I18N } = useLanguage()
 
@@ -191,7 +193,7 @@ export default function HiringButton ({ text, light, black, secondary, className
               <div className='border-b border-gray-900/10 pb-12 flex-column mb-10'>
                 <div className='flex justify-around'>
                   {isDigitalKit &&
-                    [...I18N.kitDigital.services.services].map((s) => (
+                    t('kitDigital.services.services', { returnObjects: true }).map((s) => (
                       <CheckboxInput
                         key={id()}
                         id={s.id}
@@ -201,7 +203,7 @@ export default function HiringButton ({ text, light, black, secondary, className
                       />
                     ))}
                   {consulting &&
-                    [...I18N.asesorDigital.services.services].map((s) => (
+                    t('asesorDigital.services.services', { returnObjects: true }).map((s) => (
                       <CheckboxInput
                         key={id()}
                         id={s.id}
@@ -213,7 +215,7 @@ export default function HiringButton ({ text, light, black, secondary, className
                 </div>
                 {
                   <TextInput
-                    label={I18N.misc.company.label}
+                    label={t('misc.company.label')}
                     value={company}
                     name='company'
                     placeholder='Reboot Academy'
@@ -223,7 +225,7 @@ export default function HiringButton ({ text, light, black, secondary, className
                 }
                 {company && (
                   <TextInput
-                    label={I18N.misc.applyForm.inputNombre}
+                    label={t('misc.applyForm.inputNombre')}
                     value={name}
                     name='first-name'
                     placeholder='Reboot'
@@ -232,7 +234,7 @@ export default function HiringButton ({ text, light, black, secondary, className
                 )}
                 {name && (
                   <TextInput
-                    label={I18N.misc.applyForm.inputApellido}
+                    label={t('misc.applyForm.inputApellido')}
                     value={lastName}
                     name='last-name'
                     placeholder='Academy'
@@ -257,7 +259,7 @@ export default function HiringButton ({ text, light, black, secondary, className
                 )}
                 {!isInvalidPhone() && phone && (
                   <TextAreaInput
-                    label={I18N.misc.company.cuenta}
+                    label={t('misc.company.cuenta')}
                     value={description}
                     name='description'
                     placeholder={I18N.misc.company.desc}
@@ -270,12 +272,12 @@ export default function HiringButton ({ text, light, black, secondary, className
                   <div className='mt-5 space-y-10'>
                     <div className='mt-6 space-y-6'>
                       <CheckboxInput
-                        label={I18N.misc.applyForm.know.consent}
+                        label={t('misc.applyForm.know.consent')}
                         value={consent}
                         handleChange={handleConsent}
                       />
                       <CheckboxInput
-                        label={I18N.misc.applyForm.know.advertise}
+                        label={t('misc.applyForm.know.advertise')}
                         value={advertise}
                         handleChange={handleAdvertise}
                       />
@@ -286,7 +288,7 @@ export default function HiringButton ({ text, light, black, secondary, className
                       disabled={!formValidated()}
                       black={!formValidated()}
                       primary={formValidated()}
-                      text={I18N.misc.buttons.contact}
+                      text={t('misc.buttons.contact')}
                       handleClick={validate}
                       className={`w-3/5 min-w-2/5 h-16 ${
                         formValidated() ? 'hover:bg-secondary' : ''

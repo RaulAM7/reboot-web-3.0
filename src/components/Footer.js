@@ -18,10 +18,10 @@ export default function Footer () {
 
   return (
     <footer className='bg-black text-white '>
-      <div className='paddingBody py-9 md:py-0'>
+      <div className=' py-9 md:py-0'>
         {/* LOGO, NEWSLETTER */}
         <div className='w-full'>
-          <div className='flex flex-col md:flex-row border-b-[0.5px] border-b-gray-500 justify-between items-center paddingBody md:py-9'>
+          <div className='flex flex-col md:flex-row justify-between items-center paddingBody md:py-9'>
             <Image
               className='block h-7 w-auto mb-8 md:mb-0'
               src={checkLogo(page)}
@@ -64,11 +64,11 @@ export default function Footer () {
             </div>
           </div>
         </div>
-
+        <hr className='w-screen border-b-[0px] border-b-gray-500' />
         {/* SiteMap, FAQ, COPYRIGHT */}
-        <div className='flex flex-col text-xl md:flex-row content-stretch justify-between  items-stretch'>
+        <div className='paddingBody flex flex-col text-xl md:flex-row content-stretch justify-between  items-stretch'>
           {/* SITEMAP */}
-          <div className='w-screen md:w-fit px-6 md:px-12 lg:px-[60px] md:grow border-b-[0.5px] border-b-gray-500 md:border-r-[0.5px] md:border-r-gray-500'>
+          <div className='w-screen md:w-fit px-6 md:px-0 md:grow border-b-[0.5px] border-b-gray-500 md:border-r-[0.5px] md:border-r-gray-500'>
             <div className='py-6 md:py-0 md:pt-8 max-md:ml-4'>
               <div className='font-bold text-lg pb-2'>
                 {t('footer.sitemap.title')}
@@ -89,14 +89,7 @@ export default function Footer () {
           {/* FAQ */}
           <div className='w-screen md:w-fit px-6 md:px-12 lg:px-[60px] grow border-b-[0.5px] border-b-gray-500 md:border-r-[0.5px] md:border-r-gray-500'>
             <div className='py-6 md:py-0 md:pt-8 max-md:ml-4'>
-              <div className='font-bold text-lg '>{t('footer.faq.title')}</div>
-              <Link
-                href={'/faq'}
-                key={id()}
-                className='block font-[300] my-2 hover:text-primary border-transparent capitalize border-2  hover:border-l-primary'
-              >
-                {t('footer.faq.faq_title')}
-              </Link>
+              <div className='font-bold text-lg mb-2 '>{t('footer.faq.title')}</div>
               <Link
                 href={'/contacto'}
                 key={id()}
@@ -188,7 +181,7 @@ export default function Footer () {
           </a>
 
           <a href='https://proexca.es/en/' target='_blank'>
-            <img src='/logo_proexca.png' alt='Proexca' className='h-[50px]' />
+            <img src='/logo_proexca.png' alt='Proexca' className='h-4 md:h-8' />
           </a>
 
           <a href='https://www.spegc.org/en/' target='_blank'>

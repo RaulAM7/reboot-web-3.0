@@ -29,6 +29,7 @@ const misc = {
     students: 'Nuestros/as Estudiantes',
     choose: 'Escoge tu bootcamp',
     talent: 'Cuéntanos',
+    information: 'Infórmate',
     go: 'Ir a'
   },
   applyForm: {
@@ -284,6 +285,7 @@ const misc = {
     'Con una valiosa red de contactos y la <strong>colaboración con el Servicio Canario de Empleo</strong>, la mayoría de nuestros alumnos consiguen empleo tras su formación, evidenciando un cambio notable tras su paso por nuestra academia.'
   ],
   advantage: 'Ventajas',
+  profiles: 'Nuestros Perfiles',
   consult: 'Consultoría',
   contract: 'Contratación',
   team: 'Equipo',

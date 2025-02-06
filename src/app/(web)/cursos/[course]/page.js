@@ -32,6 +32,7 @@ export default function Curso ({ params }) {
           imgSrc={course.imgSrc}
           setVisible={setVisible}
           background={course.background}
+          courseFunded={course.fundedCourse}
         />
       )}
       <CourseInfo course={course} />

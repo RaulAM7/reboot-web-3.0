@@ -26,7 +26,7 @@ const bootcamp = {
       stageSyllabus: 605
     }
   ],
-  des: 'Conviértete en un desarrollador web Full-Stack desde cero.Aprende a construir aplicaciones web completas con las tecnologías más demandadas del mercado. Domina tanto el frontend como el backend con un enfoque práctico y proyectos reales que te prepararán para el mundo laboral.',
+  des: 'Conviértete en un desarrollador web Full-Stack desde cero. Aprende a construir aplicaciones web completas con las tecnologías más demandadas del mercado. Domina tanto el frontend como el backend con un enfoque práctico y proyectos reales que te prepararán para el mundo laboral.',
   imgSrc: '/page_header1.jpeg',
   url: 'full-stack-desempleados',
   mode: 'Full-time / Presencial',
@@ -36,6 +36,16 @@ const bootcamp = {
   description:
     'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
   gratis: false,
+  fundedCourse: {
+    funded: false,
+    subsidisedIcons: [
+      {
+        src: '/logo_sce.png',
+        alt: 'Logo del Servicio Canario de Empleo'
+      }
+    ],
+    subsidisedText: 'Subvencionado por el Servicio Canario de Empleo'
+  },
   skills: [
     'HTML',
     'CSS',

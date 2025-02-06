@@ -12,12 +12,11 @@ export default function CourseInfoContenidos ({ items = {} }) {
     <div className='paddingBody px-6 py-6 md:py-12 lg:py-20 bg-white sm:grid sm:grid-cols-12'>
       {/* TABS */}
       <div className='sm:hidden flex flex-wrap justify-center gap-2'>
-        {
-          tabs.map((tab, idx) => (
-            <div
-              key={id()}
-              onClick={() => setCurrentTab(idx)}
-              className={`
+        {tabs.map((tab, idx) => (
+          <div
+            key={id()}
+            onClick={() => setCurrentTab(idx)}
+            className={`
                 ${defaultStyles}
                 text-black lg:text-4xl h-fit w-fit
                 ${
@@ -25,12 +24,11 @@ export default function CourseInfoContenidos ({ items = {} }) {
                     ? 'bg-secondary font-bold text-black'
                     : 'bg-creme font-thin'
                 }`}
-            >
-              {tab}
-            </div>
-          ))
-        }
-{/*         <select
+          >
+            {tab}
+          </div>
+        ))}
+        {/*         <select
           onChange={(e) => setCurrentTab(e.target.selectedIndex)}
           className='bg-secondary w-full text-xl font-semibold'
           value={currentTab}
@@ -63,8 +61,10 @@ export default function CourseInfoContenidos ({ items = {} }) {
       </div>
 
       {/* CONTENT */}
-      <div className='col-span-9 '>
-        <p className='text-2xl font-light tracking-wide mt-6 md:mt-0 mb-8 md:mb-0'>{contenidos?.text}</p>
+      <div className='col-span-9'>
+        <p className='text-2xl tracking-wide leading-7 mt-6 md:mt-0 mb-8 md:mb-0'>
+          {contenidos?.text}
+        </p>
         {contenidos?.bloques.map((bloque, idx) => (
           <div className='mt-4 sm:mt-8' key={id()}>
             <div className='text-secondary text-xl md:text-3xl font-bold'>
@@ -77,7 +77,7 @@ export default function CourseInfoContenidos ({ items = {} }) {
               <div
                 dangerouslySetInnerHTML={{ __html: parrafo }}
                 key={id()}
-                className=' text-xl md:text-2xl mt-3'
+                className=' text-xl md:text-2xl mt-3 leading-7'
               />
             ))}
           </div>

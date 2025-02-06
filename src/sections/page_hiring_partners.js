@@ -13,7 +13,7 @@ export default function PageHiringPartners () {
   return (
     <>
       <Heading text={t('hiringPartners.heading')} />
-      <div className="paddingBody ">
+      <div className="paddingBody px-6">
         <p
           className="hidden md:block tracking-wide text-4xl lg:text-5xl mt-14"
           dangerouslySetInnerHTML={{ __html: t('hiringPartners.des') }}
@@ -26,7 +26,7 @@ export default function PageHiringPartners () {
       </div>
       <div className="paddingBody flex items-center justify-center pb-14 lg:pb-20 ">
         <Link href="/contacto" className="">
-          <Button text={t('hiringPartners.button')} className='h-fit p-3 lg:py-5'/>
+          <Button text={t('hiringPartners.button')} className='p-3 lg:py-5'/>
         </Link>
       </div>
     </>

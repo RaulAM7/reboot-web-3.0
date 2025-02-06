@@ -12,7 +12,7 @@ const bootcamp = {
     }
   ],
   imgSrc: '/students/ecommerce.jpg',
-  des: 'Master digital commerce with a practical and strategic approach.Learn how to create, manage and optimise online shops from scratch with the best tools and strategies on the market. Become an e-commerce expert and grow your digital business successfully.',
+  des: 'This bootcamp integrates three disciplines that will allow you to become a more complete developer than any other course on the market. The curriculum is designed in a progressive way, with an eminently practical and updated approach, focusing on what really matters to be a great developer.',
   background: '/landing_images/HeroEcommerce.png',
   url: 'e-commerce',
   mode: 'Full-time / On-site',
@@ -21,6 +21,16 @@ const bootcamp = {
   description:
     'Training aimed at individuals enthusiastic about technology and interested in changing their professional sector or complementing their current job or education. Exclusive to unemployed individuals registered with the Canary Islands Employment Service. Passing a technical test to assess logical thinking ability, English level B1 or higher, prior education, and a positive attitude will be valued.',
   // gratis: true,
+  fundedCourse: {
+    funded: false,
+    subsidisedIcons: [
+      {
+        src: '/logo_sce.png',
+        alt: 'Canary Islands Employment Service logo'
+      }
+    ],
+    subsidisedText: 'Subsidised by the Canary Islands Employment Service:'
+  },
   skills: [
     'HTML',
     'CSS',

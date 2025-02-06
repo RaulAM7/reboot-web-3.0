@@ -20,7 +20,7 @@ const bootcamp = {
       stageSyllabus: 622
     }
   ],
-  des: 'Become an expert in AI and data analysis.Learn how to process, interpret and model data with artificial intelligence and machine learning. Master the key tools to extract valuable insights and transform data into strategic decisions.',
+  des: 'Become an expert in AI and data analysis. Learn how to process, interpret and model data with artificial intelligence and machine learning. Master the key tools to extract valuable insights and transform data into strategic decisions.',
   imgSrc: '/students/ai.jpg',
   background: '/landing_images/headerIA.png',
   url: 'ia',
@@ -30,13 +30,16 @@ const bootcamp = {
   description:
     'Training aimed at individuals enthusiastic about technology and interested in changing their professional sector or complementing their current job or education. Exclusive to unemployed individuals registered with the Canary Islands Employment Service. Passing a technical test to assess logical thinking ability, English level B1 or higher, prior education, and a positive attitude will be valued.',
   gratis: true,
-  subsidisedIcons: [
-    {
-      src: '/logo_sce.png',
-      alt: 'Canary Islands Employment Service logo'
-    }
-  ],
-  subsidisedText: 'Subsidised by the Canary Islands Employment Service:',
+  fundedCourse: {
+    funded: true,
+    subsidisedIcons: [
+      {
+        src: '/logo_sce_white.png',
+        alt: 'Canary Islands Employment Service logo'
+      }
+    ],
+    subsidisedText: 'Subsidised by the Canary Islands Employment Service:'
+  },
   skills: [
     'Excel',
     'Python',

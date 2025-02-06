@@ -30,13 +30,16 @@ const bootcamp = {
   description:
     'Formación dirigida a personas entusiasmadas por la tecnología y que tienen interés en cambiar de sector profesional o complementar su actual trabajo o formación. Exclusivo para personas desempleadas inscritas en el Servicio Canario de Empleo. Se valorará la superación de una prueba técnica para conocer la capacidad de pensamiento lógico, inglés B1 o más, formación previa y buena actitud.',
   gratis: true,
-  subsidisedIcons: [
-    {
-      src: '/logo_sce.png',
-      alt: 'Logo del Servicio Canario de Empleo'
-    }
-  ],
-  subsidisedText: 'Subvencionado por el Servicio Canario de Empleo',
+  fundedCourse: {
+    funded: true,
+    subsidisedIcons: [
+      {
+        src: '/logo_sce_white.png',
+        alt: 'Logo del Servicio Canario de Empleo'
+      }
+    ],
+    subsidisedText: 'Subvencionado por el Servicio Canario de Empleo'
+  },
   skills: [
     'Excel',
     'Python',
@@ -89,7 +92,7 @@ const bootcamp = {
     },
     contenidos: {
       'Hojas de Cálculo': {
-        text: 'Este bloque está diseñado para proporcionar una formación integral en el análisis de datos, combinando herramientas esenciales como hojas de cálculo, bases de datos SQL y Google Looker Studio para preparar a los estudiantes en el manejo de datos en entornos profesionales. Se adquirirán las bases fundamentales para dominar las hojas de cálculo, desde habilidades básicas como el manejo de fórmulas, formato de celdas y referencias, hasta técnicas avanzadas como análisis de datos, conexión con bases de datos, creación de gráficos y tablas dinámicas, así como la importación y exportación de archivos CSV.Asimismo, se explorarán los conceptos clave para organizar y visualizar datos utilizando SQL, manteniendo la precisión e integridad de los mismos, y gestionándolos eficazmente. Finalmente, se integrará Google Looker Studio como una herramienta para la creación de dashboards interactivos, permitiendo transformar datos en visualizaciones dinámicas y comprensibles, mejorando la toma de decisiones basada en datos. Se desarrollarán habilidades prácticas para enfrentar desafíos reales y mejorar la eficiencia en la gestión y presentación de datos.',
+        text: 'Este bloque está diseñado para proporcionar una formación integral en el análisis de datos, combinando herramientas esenciales como hojas de cálculo, bases de datos SQL y Google Looker Studio para preparar a los estudiantes en el manejo de datos en entornos profesionales. Se adquirirán las bases fundamentales para dominar las hojas de cálculo, desde habilidades básicas como el manejo de fórmulas, formato de celdas y referencias, hasta técnicas avanzadas como análisis de datos, conexión con bases de datos, creación de gráficos y tablas dinámicas, así como la importación y exportación de archivos CSV. Asimismo, se explorarán los conceptos clave para organizar y visualizar datos utilizando SQL, manteniendo la precisión e integridad de los mismos, y gestionándolos eficazmente. Finalmente, se integrará Google Looker Studio como una herramienta para la creación de dashboards interactivos, permitiendo transformar datos en visualizaciones dinámicas y comprensibles, mejorando la toma de decisiones basada en datos. Se desarrollarán habilidades prácticas para enfrentar desafíos reales y mejorar la eficiencia en la gestión y presentación de datos.',
         bloques: [
           {
             title: 'Hojas de cálculo',
