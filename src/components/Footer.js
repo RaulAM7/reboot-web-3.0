@@ -17,7 +17,7 @@ export default function Footer () {
   const page = checkPage(current)
 
   return (
-    <footer className='bg-black text-white '>
+    <footer className='bg-black text-white border-t-2 border-t-gray-500'>
       <div className=' py-9 md:py-0'>
         {/* LOGO, NEWSLETTER */}
         <div className='w-full'>
@@ -42,7 +42,7 @@ export default function Footer () {
               </div>
               <div>
                 <a href={t('footer.social.linkedin.url')} target='_blank'>
-                  <LinkedInIcon className='lg:w-12 lg:h-14'/>
+                  <LinkedInIcon className='lg:w-12 lg:h-14' />
                 </a>
               </div>
               <div>
@@ -64,7 +64,7 @@ export default function Footer () {
             </div>
           </div>
         </div>
-        <hr className='w-screen border-b-[0px] border-b-gray-500' />
+        <div className='w-screen border-b-2 border-b-gray-500' />
         {/* SiteMap, FAQ, COPYRIGHT */}
         <div className='paddingBody flex flex-col text-xl md:flex-row content-stretch justify-between  items-stretch'>
           {/* SITEMAP */}
@@ -89,7 +89,9 @@ export default function Footer () {
           {/* FAQ */}
           <div className='w-screen md:w-fit px-6 md:px-12 lg:px-[60px] grow border-b-[0.5px] border-b-gray-500 md:border-r-[0.5px] md:border-r-gray-500'>
             <div className='py-6 md:py-0 md:pt-8 max-md:ml-4'>
-              <div className='font-bold text-lg mb-2 '>{t('footer.faq.title')}</div>
+              <div className='font-bold text-lg mb-2 '>
+                {t('footer.faq.title')}
+              </div>
               <Link
                 href={'/contacto'}
                 key={id()}
