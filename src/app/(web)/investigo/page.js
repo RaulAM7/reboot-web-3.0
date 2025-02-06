@@ -5,11 +5,11 @@ import TopHeader from '@/components/TopHeader'
 import KitDigitalSubHeader from '@/sections/kit_digital_subheader'
 import { useTranslation } from 'react-i18next'
 
-export default function Investigo () {
+export default function Investigo() {
   const { t } = useTranslation('index')
   const info = t('investigo', { returnObjects: true })
 
-  const logosCss = 'h-[50px] self-start'
+  const logosCss = 'h-[50px] w-auto self-start'
 
   return (
     <>

@@ -8,7 +8,7 @@ export default function PageHeader () {
   const { t } = useTranslation('index')
 
   return (
-    <div className='h-auto w-full bg-[rgba(0,0,0,1)] flex justify-center select-none'>
+    <div className='sm:min-h-[800px] h-auto w-full bg-[rgba(0,0,0,1)] flex justify-center select-none'>
       <div
         className='h-auto bg-black w-full max-w-[1920px] header-bg'
         style={{
