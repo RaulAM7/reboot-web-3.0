@@ -73,7 +73,7 @@ function Transparency () {
 
       <div className='pt-6 md:pt-20 text-xl leading-[1]'>
         <header className='paddingBody px-6 flex flex-col md:flex-row w-full h-1/6 justify-between'>
-          <h1 className='font-extrabold sm:text-[80px]/[65px] text-7xl mb-7'>
+          <h1 className='font-extrabold sm:text-[80px]/[65px] text-5xl mb-7'>
             {transparency.title}
           </h1>
           <img
@@ -87,10 +87,10 @@ function Transparency () {
           <p
             dangerouslySetInnerHTML={{ __html: transparency.introduction }}
           ></p>
-        <p className=' my-8 text-gray-500'>
-          Fecha de última actualización: {transparency.updated}
-        </p>
-        <SearchBar searchValue={handleChange} />
+          <p className=' my-8 text-gray-500'>
+            Fecha de última actualización: {transparency.updated}
+          </p>
+          <SearchBar searchValue={handleChange} />
         </section>
         {transparency?.sections && displayHeaders()}
       </div>

@@ -5,7 +5,7 @@ import { v4 as id } from 'uuid'
 import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { checkPage, checkLogo } from '@/utils/'
+import { checkLogo } from '@/utils/'
 import { useTranslation } from 'react-i18next'
 import { InstagramIcon, LinkedInIcon, WhatsappIcon } from './CustomIcons'
 
@@ -13,8 +13,6 @@ export default function Footer () {
   const { t } = useTranslation('index')
   const logosCss = 'h-[24px] md:h-[36px] lg:h-[50px]'
   const current = usePathname()
-
-  const page = checkPage(current)
 
   return (
     <footer className='bg-black text-white border-t-2 border-t-gray-500'>
@@ -24,7 +22,7 @@ export default function Footer () {
           <div className='flex flex-col md:flex-row justify-between items-center paddingBody md:py-9'>
             <Image
               className='block h-7 w-auto mb-8 md:mb-0'
-              src={checkLogo(page)}
+              src={checkLogo(current.split('/')[1])}
               height='50'
               alt='Reboot Academy Logo'
               width='200'
