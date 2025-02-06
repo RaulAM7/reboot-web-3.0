@@ -61,7 +61,7 @@ const bootcamp = {
       items: [
         {
           text: 'Presencial',
-          icon: 'users'
+          icon: 'map-pin'
         },
         {
           text: 'Método Bootcamp',

@@ -19,25 +19,6 @@ export default function TopHeader ({
   // const [loaded, setLoaded] = useState(false)
   const [bgStyle, setBgStyle] = useState({})
   const router = useRouter()
-  // Main div and gradient have same height
-  /* const fixedHeight = () => {
-    return courseMode
-      ? 'min-h-[720px] md:min-h-[800px] lg:min-h-[975px]'
-      : 'min-h-[720px] md:min-h-[800px] lg:min-h-[975px]'
-  } */
-
-  /*   const topPosition = () => {
-    switch (imgSrc) {
-      case '/AI-Developer.jpg':
-        return 'object-top'
-      case '/elder/fer2.jpg':
-        return 'object-top'
-      case '/elder/team2.jpg':
-        return 'object-bottom'
-      default:
-        return ''
-    }
-  } */
 
   const checkFunction = () => {
     if (setVisible) return setVisible(true)
@@ -120,7 +101,7 @@ export default function TopHeader ({
                   </div>
                   <div
                     className='flex items-start w-fit
-                font-black  bg-black text-secondary
+                font-black  text-secondary
                 text-2xl lg:text-5xl'
                   >
                     {courseMode}
