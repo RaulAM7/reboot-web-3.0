@@ -282,6 +282,7 @@ const misc = {
     'With a valuable network of contacts and the <strong>collaboration with the Canary Islands Employment Service</strong>, most of our students find employment after their training, showing a notable change after their time at our academy.'
   ],
   advantage: 'Advantages',
+  profiles: 'Our Profiles',
   consult: 'Consulting',
   contract: 'Contracting',
   team: 'Team',

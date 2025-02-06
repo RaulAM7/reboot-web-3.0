@@ -64,7 +64,7 @@ export default function Footer () {
             </div>
           </div>
         </div>
-        <hr className='w-screen border-b-[0.5px] border-b-gray-500' />
+        <hr className='w-screen border-b-[0px] border-b-gray-500' />
         {/* SiteMap, FAQ, COPYRIGHT */}
         <div className='paddingBody flex flex-col text-xl md:flex-row content-stretch justify-between  items-stretch'>
           {/* SITEMAP */}
