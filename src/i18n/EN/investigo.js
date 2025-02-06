@@ -4,7 +4,7 @@ const investigo = {
     titleWhite: 'Program',
     desc: 'Thanks to the support of the <strong>Recovery, Transformation and Resilience Plan - Next Generation EU</strong>, we can invest in junior talent, receiving funding for the <strong>Investigo Program</strong> to hire young job seekers to carry out research and innovation initiatives.',
     imgSrc: '/reboot11.jpg',
-    background: '/reboot11.1.jpg'
+    background: '/reboot11.png'
   },
   introduction: {
     title: 'Information',
