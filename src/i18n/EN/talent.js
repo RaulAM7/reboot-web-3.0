@@ -214,7 +214,7 @@ const talent = {
     {
       title: 'Hi Card',
       logo: '/projectTalent/logo_hiCard.png',
-      image: '/projectTalent/bg_hiCard4.png',
+      image: '/projectTalent/bg_hiCard5.png',
       description: [
         'Hi Card is an international health ID card in app format, designed to securely manage and consult medical records (EMR).',
         'It allows users to store data such as vaccinations, allergies or treatments, accessible anywhere. This improves travel safety by providing quick access to medical information in emergencies.',

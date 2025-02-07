@@ -222,7 +222,7 @@ const talent = {
     {
       title: 'Hi Card',
       logo: '/projectTalent/logo_hiCard.png',
-      image: '/projectTalent/bg_hiCard4.png',
+      image: '/projectTalent/bg_hiCard5.png',
       description:
         [
           'Hi Card es una tarjeta de identificación sanitaria internacional en formato de app, diseñada para gestionar y consultar registros médicos (EMR) de forma segura.',
