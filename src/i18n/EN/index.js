@@ -92,7 +92,7 @@ export const I18NENG = {
       ],
       button1: {
         text: 'More Information',
-        url: '/courses'
+        url: '/cursos'
       },
       // button2: 'Schedule an appointment',
       background: '/landing_images/headerHome.png',
@@ -107,7 +107,7 @@ export const I18NENG = {
       ],
       button: {
         text: 'Explore Bootcamps',
-        url: '/courses'
+        url: '/cursos'
       },
       photos: ['elder/audience.jpg']
     },
