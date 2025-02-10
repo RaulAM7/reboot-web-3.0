@@ -1,24 +1,24 @@
 const bootcamp = {
   title: 'Artificial Intelligence and Data Analysis',
   editions: [
-    // {
-    //   title: 'Coming Soon',
-    //   start: 'To be determined',
-    //   end: 'To be determined',
-    //   activeKey: 70,
-    //   stageKey: 666,
-    //   eventStageKey: 665,
-    //   stageSyllabus: 622
-    // },
     {
-      title: 'Februrary 2025',
-      start: '17 February 2025',
-      end: '04 August 2025',
+      title: 'Coming Soon',
+      start: 'To be determined',
+      end: 'To be determined',
       activeKey: 70,
       stageKey: 666,
       eventStageKey: 665,
       stageSyllabus: 622
     }
+    // {
+    //   title: 'Februrary 2025',
+    //   start: '17 February 2025',
+    //   end: '04 August 2025',
+    //   activeKey: 70,
+    //   stageKey: 666,
+    //   eventStageKey: 665,
+    //   stageSyllabus: 622
+    // }
   ],
   des: 'Become an expert in AI and data analysis. Learn how to process, interpret and model data with artificial intelligence and machine learning. Master the key tools to extract valuable insights and transform data into strategic decisions.',
   imgSrc: '/students/ai.jpg',

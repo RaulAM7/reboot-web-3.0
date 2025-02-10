@@ -1,24 +1,24 @@
 const bootcamp = {
   title: 'Inteligencia Artificial y Análisis de Datos',
   editions: [
-    // {
-    //   title: 'Próximamente',
-    //   start: 'A concretar',
-    //   end: 'A concretar',
-    //   activeKey: 70,
-    //   stageKey: 666,
-    //   eventStageKey: 665,
-    //   stageSyllabus: 622
-    // }
     {
-      title: 'Febrero 2025',
-      start: '17 Febrero 2025',
-      end: '04 Agosto 2025',
+      title: 'Próximamente',
+      start: 'A concretar',
+      end: 'A concretar',
       activeKey: 70,
       stageKey: 666,
       eventStageKey: 665,
       stageSyllabus: 622
     }
+    // {
+    //   title: 'Febrero 2025',
+    //   start: '17 Febrero 2025',
+    //   end: '04 Agosto 2025',
+    //   activeKey: 70,
+    //   stageKey: 666,
+    //   eventStageKey: 665,
+    //   stageSyllabus: 622
+    // }
   ],
   des: 'Conviértete en un experto en IA y análisis de datos. Aprende a procesar, interpretar y modelar datos con inteligencia artificial y machine learning. Domina las herramientas clave para extraer insights valiosos y transformar datos en decisiones estratégicas.',
   imgSrc: '/students/ai.jpg',
