@@ -24,9 +24,9 @@ export default function KitDigitalSubHeader ({
           lg:flex-1 overflow-y-auto'
           >
             <div className='max-w-2xl lg:mx-0'>
-              <h1 className='text-6xl md:text-7xl text-primary font-extrabold tracking-tight'>
+              <h2 className='text-6xl md:text-7xl text-primary font-extrabold tracking-tight'>
                 {titleBlue} <span className='text-black'>{titleWhite}</span>
-              </h1>
+              </h2>
               <div className='mt-6 text-base md:text-xl font-normal leading-7 text-gray-600 text-justify'>
                 {text &&
                   text.map((t) => (
