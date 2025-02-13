@@ -21,7 +21,7 @@ const bootcamp = {
   ],
   des: 'Conviértete en un desarrollador web Full-Stack desde cero.Aprende a construir aplicaciones web completas con las tecnologías más demandadas del mercado. Domina tanto el frontend como el backend con un enfoque práctico y proyectos reales que te prepararán para el mundo laboral.',
   imgSrc: '/students/fs.png',
-  background: '/landing_images/heroFS.png',
+  background: '/landing_images/heroFS.webp',
   url: 'full-stack',
   faq_key: 'pageBootcamps',
   mode: 'Full-time / Presencial',

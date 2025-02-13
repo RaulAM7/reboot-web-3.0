@@ -13,7 +13,7 @@ const bootcamp = {
   des: 'Become a Full-Stack web developer from scratch. Learn to build complete web applications with the most demanded technologies in the market. Master both frontend and backend with a practical approach and real projects that will prepare you for the working world.',
   imgSrc: '/page_header1.jpeg',
   url: 'full-stack-desempleados',
-  background: '/landing_images/heroFS.png',
+  background: '/landing_images/heroFS.webp',
   mode: 'Full-time / On-site',
   duration: '760 hours',
   hours: 'Mon to Fri 9h00 to 17h00',

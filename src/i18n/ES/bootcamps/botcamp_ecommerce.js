@@ -13,7 +13,7 @@ const bootcamp = {
   ],
   imgSrc: '/students/ecommerce.jpg',
   des: 'En este bootcamp se integran tres disciplinas que te permitirán convertirte en un/a desarrollador/a más completo/a que cualquier otro curso del mercado. El currículum está diseñado de manera progresiva, con un enfoque eminentemente práctico y actualizado, centrándonos en lo que realmente importa para ser un/a gran desarrolladorx.',
-  background: '/landing_images/HeroEcommerce.png',
+  background: '/landing_images/HeroEcommerce.webp',
   url: 'e-commerce',
   mode: 'Full-time / Presencial',
   duration: '760 horas',

@@ -95,7 +95,7 @@ export const I18NENG = {
         url: '/cursos'
       },
       // button2: 'Schedule an appointment',
-      background: '/landing_images/headerHome.png',
+      background: '/landing_images/headerHome.jpg',
       image1: '/retiro/retiro4.jpg',
       image2: '/elder/students.jpg'
     },
@@ -151,7 +151,7 @@ export const I18NENG = {
       titleWhite: 'Accelerated training',
       desc: "Train in the world's most demanded professions and get your first job with the Bootcamp method of accelerated, intensive and practical training, no prior knowledge needed.",
       imgSrcArr: ['prev_partners_2.jpg', 'prev_partners_1.jpg'],
-      background: 'landing_images/heroBootcamps.png'
+      background: 'landing_images/heroBootcamps.webp'
     },
     advantages: {
       title: 'Advantages',

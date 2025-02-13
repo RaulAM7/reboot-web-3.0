@@ -95,7 +95,7 @@ export const I18NESP = {
         url: '/cursos'
       },
       // button2: 'Pide cita',
-      background: '/landing_images/headerHome.png',
+      background: '/landing_images/headerHome.jpg',
       image1: '/retiro/retiro4.jpg',
       image2: '/elder/students.jpg'
     },
@@ -152,7 +152,7 @@ export const I18NESP = {
       desc: 'Fórmate en las profesiones más demandadas del mundo y consigue tu primer empleo con el método Bootcamp de formación acelerada, intensiva y práctica, sin necesidad de conocimientos previos.',
       // buttonText: 'Escoge tu bootcamp',
       imgSrcArr: ['prev_partners_2.jpg', 'prev_partners_1.jpg'],
-      background: 'landing_images/heroBootcamps.png'
+      background: 'landing_images/heroBootcamps.webp'
     },
     advantages: {
       title: 'Ventajas',

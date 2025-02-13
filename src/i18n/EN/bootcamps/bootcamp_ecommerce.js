@@ -13,7 +13,7 @@ const bootcamp = {
   ],
   imgSrc: '/students/ecommerce.jpg',
   des: 'This bootcamp integrates three disciplines that will allow you to become a more complete developer than any other course on the market. The curriculum is designed in a progressive way, with an eminently practical and updated approach, focusing on what really matters to be a great developer.',
-  background: '/landing_images/HeroEcommerce.png',
+  background: '/landing_images/HeroEcommerce.webp',
   url: 'e-commerce',
   mode: 'Full-time / On-site',
   duration: '760 hours',

@@ -22,7 +22,7 @@ const bootcamp = {
   ],
   des: 'Become an expert in AI and data analysis. Learn how to process, interpret and model data with artificial intelligence and machine learning. Master the key tools to extract valuable insights and transform data into strategic decisions.',
   imgSrc: '/students/ai.jpg',
-  background: '/landing_images/headerIA.png',
+  background: '/landing_images/headerIA.jpg',
   url: 'ia',
   mode: 'Full-time / On-site',
   duration: '760 hours',
