@@ -17,7 +17,6 @@ export default function PageTestimonials () {
     isTalent ? 'talent.testimonials.list' : 'testimonials',
     { returnObjects: true }
   )
-  console.log(testimonials)
 
   const nextItem = () => setIndex((index + 1) % testimonials.length)
   const prevItem = () => setIndex((index - 1 + testimonials.length) % testimonials.length)

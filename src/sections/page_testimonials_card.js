@@ -1,7 +1,10 @@
 import Image from 'next/image'
 import { v4 as id } from 'uuid'
+import { usePathname } from 'next/navigation'
 
 export default function TestimonialCard ({ testimonial }) {
+  const current = usePathname()
+  const isTalent = current.includes('talent')
   return (
     <div
       key={id()}
@@ -9,7 +12,7 @@ export default function TestimonialCard ({ testimonial }) {
     >
       <div className='md:basis-2/12 lg:basis-1/12 flex justify-start items-center'>
         <Image
-          className='rounded-full'
+          className={isTalent ? '' : 'rounded-full'}
           src={testimonial.photo}
           alt={testimonial.name}
           width={80}

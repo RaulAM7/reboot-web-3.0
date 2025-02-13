@@ -20,8 +20,8 @@ export const ProjectsCard = ({ project, idx }) => {
             h-1/2 lg:h-auto lg:w-1/2 min-h-[400px] lg:min-h-[800px]'
         >
           <Image
-            src={project.image}
-            alt={project.title}
+            src={project?.image}
+            alt={project?.title}
             className={`w-full h-full object-contain object-center transition-opacity duration-500 ${
               loaded ? 'opacity-100' : 'opacity-0'
             }`}
