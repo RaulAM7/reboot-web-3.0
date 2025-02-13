@@ -19,7 +19,7 @@ export default function PageHeader () {
     <>
       <div className='h-auto w-full bg-[rgba(0,0,0,1)] flex justify-center select-none'>
         <div
-          className='h-auto bg-black w-full max-w-[1920px] header-bg'
+          className='h-auto bg-black w-full max-w-[1920px] header-bg '
           style={{
             backgroundImage: `linear-gradient(to right, 
                       rgba(0, 0, 0, 1) 0%, 
@@ -30,7 +30,8 @@ export default function PageHeader () {
             backgroundSize: 'cover',
             backgroundRepeat: 'no-repeat',
             backgroundPosition: 'center',
-            opacity: bgLoaded ? 1 : 0
+            opacity: bgLoaded ? 1 : 0,
+            transition: 'opacity 0.5s ease-in-out'
           }}
         >
           <NavBar />

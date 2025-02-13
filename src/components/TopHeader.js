@@ -76,8 +76,8 @@ export default function TopHeader ({
         }
         style={{
           ...bgStyle,
-          opacity: bgLoaded ? 1 : 0, // Empieza en 0, luego cambia a 1
-          transition: 'opacity 1.5s ease-in-out' // Duración del fade-in
+          opacity: bgLoaded ? 1 : 0,
+          transition: 'opacity 0.5s ease-in-out'
         }}
       >
         <NavBar />
