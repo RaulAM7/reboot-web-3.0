@@ -28,7 +28,7 @@ const misc = {
     hiring: 'Contrata talento',
     students: 'Nuestros/as Estudiantes',
     choose: 'Escoge tu bootcamp',
-    talent: 'Cuéntanos',
+    talent: 'Háblanos',
     information: 'Infórmate',
     go: 'Ir a'
   },
