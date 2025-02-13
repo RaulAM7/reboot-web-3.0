@@ -22,11 +22,11 @@ const talent = {
     categories: [
       {
         name: 'Desarrollo Web Full-Stack',
-        imgSrc: '/talent_fs.jpeg'
+        imgSrc: '/talent_fs.webp'
       },
       {
         name: 'Diseño UX/UI',
-        imgSrc: '/talent_ux.jpeg'
+        imgSrc: '/talent_ux.jpg'
       },
       {
         name: 'Inteligencia Artifical y Data Science',
@@ -34,11 +34,11 @@ const talent = {
       },
       {
         name: 'Ecommerce',
-        imgSrc: '/talent_ecommerce.jpeg'
+        imgSrc: '/talent_ecommerce.jpg'
       },
       {
         name: 'Desarrollo de Aplicaciones Móviles',
-        imgSrc: '/talent_mobile.jpeg'
+        imgSrc: '/talent_mobile.jpg'
       }
     ],
     form: {
