@@ -152,7 +152,7 @@ const talent = {
     button: "I'm interested in my project"
   },
   testimonials: {
-    title: 'What do our <span style="color:#36E0D6;">clients</span> say?',
+    title: 'What do our clients say?',
     list: [
       {
         photo: 'testimonials/talent/atrineo.png',
@@ -194,7 +194,7 @@ const talent = {
     {
       title: 'Taro Electrolinera',
       logo: '/projectTalent/logo_taro.png',
-      image: '/projectTalent/bg_taro.svg',
+      image: '/projectTalent/bg_taro.png',
       description: [
         'We have developed for El Taro, one of the most innovative service stations in the Canary Islands, a pioneering system for charging electric vehicles with 100% renewable energy.',
         'Thanks to the mobile platform we work on, users can easily manage top-ups by scanning a QR code, connecting in real time to the charger via WebSocket technology',
