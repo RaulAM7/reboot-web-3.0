@@ -194,7 +194,7 @@ const talent = {
     {
       title: 'Taro Electrolinera',
       logo: '/projectTalent/logo_taro.png',
-      image: '/projectTalent/bg_taro.png',
+      image: '/projectTalent/ProjectTaroWeb.png',
       description: [
         'We have developed for El Taro, one of the most innovative service stations in the Canary Islands, a pioneering system for charging electric vehicles with 100% renewable energy.',
         'Thanks to the mobile platform we work on, users can easily manage top-ups by scanning a QR code, connecting in real time to the charger via WebSocket technology',

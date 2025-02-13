@@ -202,7 +202,7 @@ const talent = {
     {
       title: 'Taro Electrolinera',
       logo: '/projectTalent/logo_taro.png',
-      image: '/projectTalent/bg_taro2.png',
+      image: '/projectTalent/ProjectTaroWeb.png',
       description: [
         'Hemos desarrollado para El Taro, una de las estaciones de servicio más innovadoras de Canarias, un sistema pionero para la carga de vehículos eléctricos con energía 100% renovable.',
         'Gracias a la plataforma móvil en la que trabajamos, los usuarios pueden gestionar recargas fácilmente mediante un escaneo de código QR, conectándose en tiempo real al cargador a través de tecnología WebSocket.',
