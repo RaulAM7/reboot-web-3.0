@@ -4,6 +4,7 @@
 import TopHeader from '@/components/TopHeader'
 import TalentSubheader from '@/sections/talent_subheader'
 import TalentAdvantages from '@/sections/talent_advantages'
+import PageTestimonials from '@/sections/page_testimonials.js'
 import MentionJustificationFocus from '@/components/MentionJustificationFocus'
 import { useTranslation } from 'react-i18next'
 import { TalentPartners } from '@/sections/talent_partners'
@@ -17,7 +18,8 @@ export default function ContactForm () {
       <TopHeader {...info.heading} />
       <TalentSubheader />
       <TalentAdvantages />
-      <TalentProjects/>
+      <TalentProjects />
+      <PageTestimonials />
       <TalentPartners />
       <MentionJustificationFocus />
     </>

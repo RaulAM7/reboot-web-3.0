@@ -8,19 +8,14 @@ export default function TestimonialCard ({ testimonial }) {
       className='paddingBody px-6 md:hidden max-md:flex flex-col border-b py-6 gap-2.5'
     >
       <div className='md:basis-2/12 lg:basis-1/12 flex justify-start items-center'>
-        {/* <img
-          className="rounded-full w-20 h-20"
-          src={testimonial.photo}
-          alt={testimonial.name}
-        /> */}
         <Image
           className='rounded-full'
           src={testimonial.photo}
           alt={testimonial.name}
-          width={80} // Tamaño fijo optimizado
-          height={80} // Tamaño fijo optimizado
-          quality={80} // Reduce el peso de la imagen sin perder calidad
-          priority={false} // Lazy loading por defecto (opcional: `true` si la imagen es importante)
+          width={80}
+          height={80}
+          quality={80}
+          priority={false}
         />
       </div>
 
