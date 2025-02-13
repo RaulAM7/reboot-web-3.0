@@ -167,7 +167,7 @@ const talent = {
         name: 'Néstor Rodríguez',
         position: 'Atrineo AG',
         testimony:
-          'Con Reboot Academy recibimos profesionales altamente calificados y motivados para la programación. Desde el primer día se desempeñan con eficacia, aportando valor inmediato y contribuyendo al éxito de cualquier proyecto de desarrollo tecnológico. Muy recomendable.',
+          'Con Reboot Academy recibimos profesionales altamente cualificados y motivados para la programación. Desde el primer día rinden con eficacia, aportando valor inmediato y contribuyendo al éxito de cualquier proyecto de desarrollo tecnológico. Muy recomendable.',
         home: true
       },
       {
