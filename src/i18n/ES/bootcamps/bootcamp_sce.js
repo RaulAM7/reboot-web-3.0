@@ -30,7 +30,7 @@ const bootcamp = {
   imgSrc: '/page_header1.jpeg',
   url: 'full-stack-desempleados',
   mode: 'Full-time / Presencial',
-  background: '/landing_images/heroFS.png',
+  background: '/landing_images/heroFS.webp',
   duration: '760 horas',
   hours: 'L a V 9h00 a 17h00',
   description:

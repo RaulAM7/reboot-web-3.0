@@ -6,7 +6,7 @@ const talent = {
       "Reboot Talent is Reboot Academy's premium solution designed for companies looking for high-level technological talent. We select the best professionals who have gone through our bootcamps to help you develop your projects with a completely customised service."
     ],
     imgSrc: '/reboot8.jpg',
-    background: '/landing_images/headerHome.png'
+    background: '/landing_images/headerHome.jpg'
   },
   subheader: {
     title:

@@ -17,6 +17,7 @@ export default function TopHeader ({
   small
 }) {
   const [bgStyle, setBgStyle] = useState({})
+  const [bgLoaded, setBgLoaded] = useState(false)
   const router = useRouter()
 
   const checkFunction = () => {
@@ -30,6 +31,9 @@ export default function TopHeader ({
 
   useEffect(() => {
     if (background) {
+      const img = new Image()
+      img.src = background
+      img.onload = () => setBgLoaded(true)
       const updateBgStyle = () => {
         if (window.innerWidth > 1940) {
           setBgStyle({
@@ -70,7 +74,11 @@ export default function TopHeader ({
         className={
           'min-h-[610px] sm:min-h-[800px] h-auto w-screen select-none bg-center bg-cover max-w-[1940px]'
         }
-        style={bgStyle}
+        style={{
+          ...bgStyle,
+          opacity: bgLoaded ? 1 : 0, // Empieza en 0, luego cambia a 1
+          transition: 'opacity 1.5s ease-in-out' // Duración del fade-in
+        }}
       >
         <NavBar />
         <main className='flex items-center h-auto w-full min-h-[500px] sm:min-h-[690px] paddingBody px-6 py-8 md:py-10 lg:pb-14'>

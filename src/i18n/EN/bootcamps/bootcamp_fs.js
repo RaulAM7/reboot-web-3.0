@@ -21,7 +21,7 @@ const bootcamp = {
   ],
   des: 'Become a Full-Stack web developer from scratch.Learn to build complete web applications with the most demanded technologies in the market. Master both frontend and backend with a practical approach and real projects that will prepare you for the working world.',
   imgSrc: '/students/fs.png',
-  background: '/landing_images/heroFS.png',
+  background: '/landing_images/heroFS.webp',
   url: 'full-stack',
   faq_key: 'pageBootcamps',
   mode: 'Full-time / In-person',
