@@ -3,9 +3,17 @@ import NavBar from '@/components/NavBar.js'
 import Link from 'next/link'
 import { v4 as id } from 'uuid'
 import { useTranslation } from 'react-i18next'
+import { useEffect, useState } from 'react'
 
 export default function PageHeader () {
   const { t } = useTranslation('index')
+  const [bgLoaded, setBgLoaded] = useState(false)
+
+  useEffect(() => {
+    const img = new Image()
+    img.src = '/landing_images/headerHome.jpg'
+    img.onload = () => setBgLoaded(true)
+  }, [])
 
   return (
     <>
@@ -21,7 +29,8 @@ export default function PageHeader () {
                     url('/landing_images/headerHome.jpg')`,
             backgroundSize: 'cover',
             backgroundRepeat: 'no-repeat',
-            backgroundPosition: 'center'
+            backgroundPosition: 'center',
+            opacity: bgLoaded ? 1 : 0
           }}
         >
           <NavBar />
