@@ -12,9 +12,9 @@ export default function ThanksPage () {
         title={I18N.misc.thanks.title}
         desc={I18N.misc.thanks.descKit}
       />
-      <div className='my-5 flex justify-center'>
+      <div className='my-5 flex justify-center]'>
         <Link href='/' className='w-full flex justify-center'>
-          <Button text={I18N.misc.buttons.back} className='hover:bg-secondary w-1/5 h-16' />
+          <Button text={I18N.misc.buttons.back} className='hover:bg-secondary w-2/5 md:w-1/5 h-16' />
         </Link>
       </div>
     </>

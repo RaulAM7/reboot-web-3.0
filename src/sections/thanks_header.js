@@ -10,7 +10,7 @@ export default function ThanksHeader ({ title, desc }) {
           {title}
         </h1>
       </div>
-      <div className='thanks-container flex flex-col justify-center'>
+      <div className='thanks-container flex flex-col justify-center min-h-[400px]'>
         <div className='w-3/5 mx-auto'>
           <h3 className='my-5 text-lg leading-6 text-gray-600 text-center'>
             {desc}
