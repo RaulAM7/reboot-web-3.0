@@ -2,7 +2,7 @@
 export default function TextInput ({ label, value, name, placeholder, autofocus, handleChange }) {
   return (
     <div className="sm:col-span-3">
-      <label className="block text-xl font-bold font-medium leading-6 text-gray-900 mt-5">
+      <label className="block text-xl font-medium leading-6 text-gray-900 mt-2">
         {label}
       </label>
       <div className="mt-2">

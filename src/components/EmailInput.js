@@ -5,7 +5,7 @@ export default function EmailInput ({ value, placeholder, autofocus, validation,
 
   return (
     <div className='sm:col-span-3'>
-      <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
+      <label className='block text-xl font-medium leading-6 text-gray-900 mt-2'>
         {t('misc.email')}
       </label>
       <div className='mt-2'>

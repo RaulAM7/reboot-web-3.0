@@ -12,7 +12,7 @@ export default function PhoneInput ({
 
   return (
     <div className='sm:col-span-3'>
-      <label className='block text-xl font-medium leading-6 text-gray-900 mt-5'>
+      <label className='block text-xl font-medium leading-6 text-gray-900 mt-2'>
         {t('misc.phone')}
       </label>
       <div className='mt-2 rounded-md shadow-sm flex'>

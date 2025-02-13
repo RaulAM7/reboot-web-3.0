@@ -188,9 +188,9 @@ export default function HiringButton ({ text, light, black, secondary, className
           className='absolute top-0 left-0 w-full h-full bg-black bg-opacity-40 z-50'
           onClick={hideModal}
         >
-          <div id='form-container' className='fixed w-screen h-screen flex'>
-            <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto z-20 overflow-y-scroll max-h-[95%]'>
-              <div className='border-b border-gray-900/10 pb-12 flex-column mb-10'>
+          <div id='form-container' className='top-0 fixed w-screen h-screen flex'>
+            <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto overflow-y-scroll max-h-[95%] z-50'>
+              <div className='border-b border-gray-900/10 pb-8 flex-column'>
                 <div className='flex justify-around'>
                   {isDigitalKit &&
                     t('kitDigital.services.services', { returnObjects: true }).map((s) => (
@@ -213,7 +213,6 @@ export default function HiringButton ({ text, light, black, secondary, className
                       />
                     ))}
                 </div>
-                {
                   <TextInput
                     label={t('misc.company.label')}
                     value={company}
@@ -222,8 +221,7 @@ export default function HiringButton ({ text, light, black, secondary, className
                     autofocus={true}
                     handleChange={handleCompany}
                   />
-                }
-                {company && (
+
                   <TextInput
                     label={t('misc.applyForm.inputNombre')}
                     value={name}
@@ -231,8 +229,6 @@ export default function HiringButton ({ text, light, black, secondary, className
                     placeholder='Reboot'
                     handleChange={handleName}
                   />
-                )}
-                {name && (
                   <TextInput
                     label={t('misc.applyForm.inputApellido')}
                     value={lastName}
@@ -240,15 +236,11 @@ export default function HiringButton ({ text, light, black, secondary, className
                     placeholder='Academy'
                     handleChange={handleLastName}
                   />
-                )}
-                {lastName && (
                   <EmailInput
                     value={email}
                     handleChange={handleEmail}
                     validation={isInvalidEmail}
                   />
-                )}
-                {!isInvalidEmail() && email && (
                   <PhoneInput
                     prefixValue={prefix}
                     phoneValue={phone}
@@ -256,8 +248,6 @@ export default function HiringButton ({ text, light, black, secondary, className
                     handlePrefixChange={handlePrefix}
                     handlePhoneChange={handlePhone}
                   />
-                )}
-                {!isInvalidPhone() && phone && (
                   <TextAreaInput
                     label={t('misc.company.cuenta')}
                     value={description}
@@ -265,10 +255,8 @@ export default function HiringButton ({ text, light, black, secondary, className
                     placeholder={I18N.misc.company.desc}
                     handleChange={handleDescription}
                   />
-                )}
               </div>
-              {description && (
-                <div className='border-b border-gray-900/10 pb-12'>
+                <div>
                   <div className='mt-5 space-y-10'>
                     <div className='mt-6 space-y-6'>
                       <CheckboxInput
@@ -290,13 +278,12 @@ export default function HiringButton ({ text, light, black, secondary, className
                       primary={formValidated()}
                       text={t('misc.buttons.contact')}
                       handleClick={validate}
-                      className={`w-3/5 min-w-2/5 h-16 ${
+                      className={`w-3/5 min-w-2/5 h-16 z-50 ${
                         formValidated() ? 'hover:bg-secondary' : ''
                       }`}
                     />
                   </div>
                 </div>
-              )}
             </form>
           </div>
         </div>
