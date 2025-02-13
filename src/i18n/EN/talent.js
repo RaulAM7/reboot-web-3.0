@@ -22,11 +22,11 @@ const talent = {
     categories: [
       {
         name: 'Full-Stack Web Development',
-        imgSrc: '/talent_fs.jpeg'
+        imgSrc: '/talent_fs.webp'
       },
       {
         name: 'UX/UI Design',
-        imgSrc: '/talent_ux.jpeg'
+        imgSrc: '/talent_ux.jpg'
       },
       {
         name: 'Artificial Intelligence and Data Science',
@@ -34,11 +34,11 @@ const talent = {
       },
       {
         name: 'Ecommerce',
-        imgSrc: '/talent_ecommerce.jpeg'
+        imgSrc: '/talent_ecommerce.jpg'
       },
       {
         name: 'Mobile Application Development',
-        imgSrc: '/talent_mobile.jpeg'
+        imgSrc: '/talent_mobile.jpg'
       }
     ],
     form: {
@@ -204,7 +204,7 @@ const talent = {
     {
       title: 'Edukami',
       logo: '/projectTalent/logo_edukami.png',
-      image: '/projectTalent/bg_edukami.svg',
+      image: '/projectTalent/bg_edukami.png',
       description: [
         'Edukami is an AI-powered corporate training platform that automates course creation, personalises learning and measures its impact in real time.',
         'Companies can train their teams in an efficient and scalable way, optimising resources. The platform assists employees with an AI that acts as a personalised tutor, improving knowledge retention.',

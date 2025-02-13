@@ -3,7 +3,7 @@ const investigo = {
     titleBlue: 'Programa',
     titleWhite: 'Investigo',
     desc: 'Gracias al apoyo del <strong>Plan de Recuperación, Transformación y Resiliencia - Next Generation EU</strong>, podemos apostar por el talento junior, recibiendo financiación para el <strong>Programa Investigo</strong> para la contratación de personas jóvenes demandantes de empleo en la realización de iniciativas de investigación e innovación.',
-    background: '/landing_images/heroInvestigo.png'
+    background: '/landing_images/heroInvestigo.webp'
   },
   introduction: {
     title: 'Información',
