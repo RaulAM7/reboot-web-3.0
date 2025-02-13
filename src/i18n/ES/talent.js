@@ -163,7 +163,7 @@ const talent = {
     title: '¿Qué dicen nuestros clientes?',
     list: [
       {
-        photo: 'testimonials/talent/atrineo.png',
+        photo: '/testimonials/talent/atrineo.png',
         name: 'Néstor Rodríguez',
         position: 'Atrineo AG',
         testimony:
@@ -171,7 +171,7 @@ const talent = {
         home: true
       },
       {
-        photo: 'testimonials/talent/taro.png',
+        photo: '/testimonials/talent/taro.png',
         name: 'Antonio Arbelo',
         position: 'Tarotech Inversiones SL',
         testimony:
@@ -179,7 +179,7 @@ const talent = {
         home: true
       },
       {
-        photo: 'testimonials/talent/evente.png',
+        photo: '/testimonials/talent/evente.png',
         name: 'David Chueca',
         position: 'Evente',
         testimony:

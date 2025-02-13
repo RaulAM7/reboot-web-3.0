@@ -19,8 +19,8 @@ export const ProjectsCard = ({ project, idx }) => {
             h-1/2 lg:h-auto lg:w-1/2 min-h-[400px] '
         >
           <Image
-            src={project.image}
-            alt={project.title}
+            src={project?.image}
+            alt={project?.title}
             className='w-full h-full object-contain object-center'
             width={200}
             height={100}
