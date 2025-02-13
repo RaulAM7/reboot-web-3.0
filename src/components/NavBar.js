@@ -108,8 +108,8 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                           o.href === current
                             ? 'text-primary font-bold border-b-[1px] border-primary'
                             : `${white
-                              ? 'text-black hover:bg-gray-300'
-                              : 'text-gray-400 hover:bg-gray-700 hover:text-white'
+                              ? 'text-black hover:text-primary'
+                              : 'text-gray-400 hover:text-primary'
                             }`,
                           'lg:px-3 py-2 text-lg lg:text-2xl font-medium min-w-fit'
                         )}
@@ -143,8 +143,8 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                               item.href === current
                                 ? 'text-primary font-bold border-b-[1px] border-primary'
                                 : `${white
-                                  ? 'text-black hover:bg-gray-300'
-                                  : 'text-gray-400 hover:bg-gray-700 hover:text-white'
+                                  ? 'text-black hover:text-primary'
+                                  : 'text-gray-400 hover:text-primary'
                                 }`,
                               'lg:px-3 py-2 text-lg lg:text-2xl font-medium'
                             )}

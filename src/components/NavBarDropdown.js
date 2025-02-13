@@ -14,8 +14,8 @@ export default function NavBarDropdown ({ item, current, list, white }) {
     item?.href === current
       ? 'text-primary border-b-[1px] border-primary text-lg lg:text-2xl'
       : white
-        ? 'text-black hover:border-cyan-800 hover:border-b-[1px]'
-        : 'text-gray-400 hover:border-cyan-800 hover:border-b-[1px] hover:text-white'
+        ? 'text-black hover:border-cyan-800 hover:border-b-[1px] hover:text-primary'
+        : 'text-gray-400 hover:border-cyan-800 hover:border-b-[1px] hover:text-primary'
   )
 
   return (
