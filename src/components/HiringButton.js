@@ -16,8 +16,18 @@ import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
 import useLanguage from '@/hooks/useLanguage'
 import { useTranslation } from 'react-i18next'
+import Icon from './Icon'
 
-export default function HiringButton ({ text, light, black, secondary, className, narrow, isDigitalKit = false, consulting }) {
+export default function HiringButton ({
+  text,
+  light,
+  black,
+  secondary,
+  className,
+  narrow,
+  isDigitalKit = false,
+  consulting
+}) {
   // Styling stuff
   if (light) {
     className += ' bg-white'
@@ -36,8 +46,10 @@ export default function HiringButton ({ text, light, black, secondary, className
   /* const { services } = I18N.talent.subheader.form */
 
   const router = useRouter()
-  const ZappierUrlHiring = 'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
-  const ZappierUrlKitDigital = 'https://hooks.zapier.com/hooks/catch/4510970/b84qevt/'
+  const ZappierUrlHiring =
+    'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
+  const ZappierUrlKitDigital =
+    'https://hooks.zapier.com/hooks/catch/4510970/b84qevt/'
 
   const [company, setCompany] = useState('')
   /* const [service, setService] = useState('') */
@@ -84,8 +96,13 @@ export default function HiringButton ({ text, light, black, secondary, className
   }
 
   const isInvalidEmail = () => {
-    const re = /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
-    return email.length !== 0 && email.length && !re.test(String(email).toLowerCase())
+    const re =
+      /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
+    return (
+      email.length !== 0 &&
+      email.length &&
+      !re.test(String(email).toLowerCase())
+    )
   }
 
   const handlePrefix = (e) => {
@@ -113,7 +130,16 @@ export default function HiringButton ({ text, light, black, secondary, className
   }
 
   const formValidated = () => {
-    return name && lastName && email && !isInvalidEmail() && phone && !isInvalidPhone() && description && consent
+    return (
+      name &&
+      lastName &&
+      email &&
+      !isInvalidEmail() &&
+      phone &&
+      !isInvalidPhone() &&
+      description &&
+      consent
+    )
   }
 
   /* Seleccionar el servicio */
@@ -136,17 +162,20 @@ export default function HiringButton ({ text, light, black, secondary, className
             company,
             phone: `${prefix} ${phone}`,
             description
-          }))
+          })
+        )
         router.push('/consultoria/thanks')
       } else if (consulting) {
         console.log('zapier para kit consulting')
-        console.log(services,
+        console.log(
+          services,
           name,
           lastName,
           email,
           company,
           `${prefix} ${phone}`,
-          description)
+          description
+        )
         router.push('/asesor-digital/thanks')
       } else {
         // Here HiringButton for talent
@@ -160,7 +189,8 @@ export default function HiringButton ({ text, light, black, secondary, className
             company,
             phone: `${prefix} ${phone}`,
             description
-          }))
+          })
+        )
         router.push('/talent/thanks')
       }
     }
@@ -188,12 +218,27 @@ export default function HiringButton ({ text, light, black, secondary, className
           className='absolute top-0 left-0 w-full h-full bg-black bg-opacity-40 z-50'
           onClick={hideModal}
         >
-          <div id='form-container' className='top-0 fixed w-screen h-screen flex'>
-            <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto overflow-y-scroll max-h-[95%] z-50'>
+          <div
+            id='form-container'
+            className='top-0 fixed w-screen h-screen 3xl:max-w-[1920px] flex'
+          >
+            <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto overflow-y-scroll lg:overflow-y-hidden max-h-[95%] z-50'>
               <div className='border-b border-gray-900/10 pb-8 flex-column'>
+                <div
+                  className='flex justify-end'
+                  onClick={() => setShowModal(false)}
+                >
+                  <Icon
+                    icon='close'
+                    className='w-6 h-6 self-end cursor-pointer hover:text-primary'
+                  />
+                </div>
+
                 <div className='flex justify-around'>
                   {isDigitalKit &&
-                    t('kitDigital.services.services', { returnObjects: true }).map((s) => (
+                    t('kitDigital.services.services', {
+                      returnObjects: true
+                    }).map((s) => (
                       <CheckboxInput
                         key={id()}
                         id={s.id}
@@ -203,7 +248,9 @@ export default function HiringButton ({ text, light, black, secondary, className
                       />
                     ))}
                   {consulting &&
-                    t('asesorDigital.services.services', { returnObjects: true }).map((s) => (
+                    t('asesorDigital.services.services', {
+                      returnObjects: true
+                    }).map((s) => (
                       <CheckboxInput
                         key={id()}
                         id={s.id}
@@ -213,77 +260,79 @@ export default function HiringButton ({ text, light, black, secondary, className
                       />
                     ))}
                 </div>
-                  <TextInput
-                    label={t('misc.company.label')}
-                    value={company}
-                    name='company'
-                    placeholder='Reboot Academy'
-                    autofocus={true}
-                    handleChange={handleCompany}
-                  />
+                <TextInput
+                  label={t('misc.company.label')}
+                  value={company}
+                  name='company'
+                  placeholder='Reboot Academy'
+                  autofocus={true}
+                  handleChange={handleCompany}
+                />
 
-                  <TextInput
-                    label={t('misc.applyForm.inputNombre')}
-                    value={name}
-                    name='first-name'
-                    placeholder='Reboot'
-                    handleChange={handleName}
-                  />
-                  <TextInput
-                    label={t('misc.applyForm.inputApellido')}
-                    value={lastName}
-                    name='last-name'
-                    placeholder='Academy'
-                    handleChange={handleLastName}
-                  />
-                  <EmailInput
-                    value={email}
-                    handleChange={handleEmail}
-                    validation={isInvalidEmail}
-                  />
-                  <PhoneInput
-                    prefixValue={prefix}
-                    phoneValue={phone}
-                    validation={isInvalidPhone}
-                    handlePrefixChange={handlePrefix}
-                    handlePhoneChange={handlePhone}
-                  />
-                  <TextAreaInput
-                    label={t('misc.company.cuenta')}
-                    value={description}
-                    name='description'
-                    placeholder={I18N.misc.company.desc}
-                    handleChange={handleDescription}
-                  />
+                <TextInput
+                  label={t('misc.applyForm.inputNombre')}
+                  value={name}
+                  name='first-name'
+                  placeholder='Reboot'
+                  handleChange={handleName}
+                />
+                <TextInput
+                  label={t('misc.applyForm.inputApellido')}
+                  value={lastName}
+                  name='last-name'
+                  placeholder='Academy'
+                  handleChange={handleLastName}
+                />
+                <EmailInput
+                  value={email}
+                  handleChange={handleEmail}
+                  validation={isInvalidEmail}
+                />
+                <PhoneInput
+                  prefixValue={prefix}
+                  phoneValue={phone}
+                  validation={isInvalidPhone}
+                  handlePrefixChange={handlePrefix}
+                  handlePhoneChange={handlePhone}
+                />
+                <TextAreaInput
+                  label={t('misc.company.cuenta')}
+                  value={description}
+                  name='description'
+                  placeholder={I18N.misc.company.desc}
+                  handleChange={handleDescription}
+                />
               </div>
-                <div>
-                  <div className='mt-5 space-y-10'>
-                    <div className='mt-6 space-y-6'>
-                      <CheckboxInput
-                        label={t('misc.applyForm.know.consent')}
-                        value={consent}
-                        handleChange={handleConsent}
-                      />
-                      <CheckboxInput
-                        label={t('misc.applyForm.know.advertise')}
-                        value={advertise}
-                        handleChange={handleAdvertise}
-                      />
-                    </div>
-                  </div>
-                  <div className='py-5 flex justify-center'>
-                    <Button
-                      disabled={!formValidated()}
-                      black={!formValidated()}
-                      primary={formValidated()}
-                      text={t('misc.buttons.contact')}
-                      handleClick={validate}
-                      className={`w-3/5 min-w-2/5 h-16 z-50 ${
-                        formValidated() ? 'hover:bg-secondary' : ''
-                      }`}
+              <div>
+                <div className='mt-5 space-y-10'>
+                  <div className='mt-6 space-y-6'>
+                    <CheckboxInput
+                      label={t('misc.applyForm.know.consent')}
+                      label2={t('misc.applyForm.know.consent2')}
+                      route={'/legal/privacy-policy'}
+                      value={consent}
+                      handleChange={handleConsent}
+                    />
+                    <CheckboxInput
+                      label={t('misc.applyForm.know.advertise')}
+                      value={advertise}
+                      handleChange={handleAdvertise}
                     />
                   </div>
                 </div>
+                <div className='py-5 flex justify-center'>
+                  <Button
+                    disabled={!formValidated()}
+                    black={!formValidated()}
+                    primary={formValidated()}
+                    text={t('misc.buttons.contact')}
+                    handleClick={validate}
+                    className={`w-3/5 min-w-2/5 h-16 z-50 ${
+                      formValidated() ? 'hover:bg-secondary' : ''
+                    }`}
+                  />
+                </div>
+              </div>
             </form>
           </div>
         </div>

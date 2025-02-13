@@ -1,4 +1,6 @@
-function CheckboxInput ({ label, value, handleChange, autofocus }) {
+import Link from 'next/link'
+
+function CheckboxInput ({ label, label2, value, handleChange, autofocus, route = null }) {
   return (
     <div className="relative flex gap-x-3">
       <div className="flex h-6 items-center">
@@ -11,8 +13,14 @@ function CheckboxInput ({ label, value, handleChange, autofocus }) {
         />
       </div>
       <div className="">
-        <label htmlFor="consentimiento" className="font-medium text-xs text-gray-900">
+        <label htmlFor="consentimiento" className="font-medium text-md text-gray-900">
           {label}
+          {
+            route &&
+            <Link href={route} className="text-secondary hover:text-primary" target="_blank">
+              {label2}
+            </Link>
+          }
         </label>
       </div>
     </div>

@@ -25,7 +25,8 @@ import {
   SwatchIcon,
   ShoppingCartIcon,
   PresentationChartLineIcon,
-  ChevronLeftIcon
+  ChevronLeftIcon,
+  XMarkIcon
 } from '@heroicons/react/24/outline'
 import { AceleratedLearningIcon, CoinsIcon, FileCodeIcon, FileReadIcon, LaptopCheckIcon, NetworkIcon } from './CustomIcons'
 
@@ -91,6 +92,7 @@ export default function Icon ({
       {icon === 'graduate' && <AcademicCapIcon className={className} />}
       {icon === 'fileCode' && <FileCodeIcon className={className} />}
       {icon === 'coinIcon' && <CoinsIcon className={className} />}
+      {icon === 'close' && (<XMarkIcon className={className} />)}
     </>
   )
 }

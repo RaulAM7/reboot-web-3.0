@@ -78,7 +78,8 @@ const misc = {
       questions:
         ' Si tienes cualquier duda, manda un WhatsApp a +34 722 77 75 05',
       consent:
-        'He leído y estoy conforme con la política de privacidad de Reboot.',
+        'He leído y estoy conforme con la',
+      consent2: ' política privacidad de Reboot.',
       advertise:
         'Quiero recibir comunicaciones informativas sobre otros cursos, formaciones, eventos o acciones convocados por Reboot.',
       basic: 'Información básica sobre la protección de datos',
