@@ -155,7 +155,7 @@ const talent = {
     title: 'What do our clients say?',
     list: [
       {
-        photo: 'testimonials/talent/atrineo.png',
+        photo: '/testimonials/talent/atrineo.png',
         name: 'Néstor Rodríguez',
         position: 'Atrineo AG',
         testimony:
@@ -163,7 +163,7 @@ const talent = {
         home: true
       },
       {
-        photo: 'testimonials/talent/taro.png',
+        photo: '/testimonials/talent/taro.png',
         name: 'Antonio Arbelo',
         position: 'Tarotech Inversiones SL',
         testimony:
@@ -171,7 +171,7 @@ const talent = {
         home: true
       },
       {
-        photo: 'testimonials/talent/evente.png',
+        photo: '/testimonials/talent/evente.png',
         name: 'David Chueca',
         position: 'Evente',
         testimony:
@@ -184,7 +184,7 @@ const talent = {
     {
       title: 'Complex Caos',
       logo: '/projectTalent/logo_ComplexChaos.png',
-      image: '/projectTalent/bg_complexChaos.svg',
+      image: '/projectTalent/bg_complexChaos.png',
       description: [
         'ComplexChaos is an AI-enabled collaboration platform that simplifies and accelerates complex problem solving.',
         'The tool interviews experts, collects information and generates conclusions based on the analysis of the data. Users access summaries that highlight key points, patterns and areas of consensus, ensuring that every voice is heard.',

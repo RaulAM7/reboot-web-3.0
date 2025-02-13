@@ -5,6 +5,7 @@ import { v4 as id } from 'uuid'
 import { useTranslation } from 'react-i18next'
 import HiringButton from '@/components/HiringButton'
 import Heading from '@/components/Heading'
+import Image from 'next/image'
 
 export default function TalentSubheader () {
   const { t } = useTranslation('index')
@@ -38,10 +39,17 @@ export default function TalentSubheader () {
                   key={id()}
                   className='relative flex items-end font-extrabold rounded-2xl w-full h-[292px] sm:w-[48%] md:w-[30%] lg:w-[242px] md:h-[200px] lg:h-[222px] text-xl text-white bg-cover bg-center'
                 >
-                  <div
-                    style={{ backgroundImage: `url(${c.imgSrc})` }}
-                    className='absolute inset-0 bg-cover bg-center rounded-2xl before:absolute before:inset-0 before:bg-gray-900 before:opacity-50 before:rounded-xl'
-                  ></div>
+                  <div className='absolute inset-0'>
+                    <Image
+                      src={c.imgSrc}
+                      alt={c.name}
+                      fill
+                      className='object-cover rounded-2xl'
+                      quality={80}
+                      sizes='(max-width: 640px) 100vw, (max-width: 1024px) 48vw, 242px'
+                    />
+                    <div className='absolute inset-0 bg-gray-900 opacity-50 rounded-2xl'></div>
+                  </div>
                   <span className='relative z-10 p-6'>{c.name}</span>
                 </div>
               ))}

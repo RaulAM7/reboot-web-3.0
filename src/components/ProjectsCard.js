@@ -1,7 +1,8 @@
 import Image from 'next/image'
-import React from 'react'
+import React, { useState } from 'react'
 
 export const ProjectsCard = ({ project, idx }) => {
+  const [loaded, setLoaded] = useState(false)
   return (
     <div
       className='
@@ -16,15 +17,19 @@ export const ProjectsCard = ({ project, idx }) => {
         <div
           className='
             w-full overflow-hidden
-            h-1/2 lg:h-auto lg:w-1/2 min-h-[400px] '
+            h-1/2 lg:h-auto lg:w-1/2 min-h-[400px] lg:min-h-[800px]'
         >
           <Image
             src={project.image}
             alt={project.title}
-            className='w-full h-full object-contain object-center'
+            className={`w-full h-full object-contain object-center transition-opacity duration-500 ${
+              loaded ? 'opacity-100' : 'opacity-0'
+            }`}
             width={200}
             height={100}
+            quality={80}
             sizes='(max-width: 1024px) 100vw, (max-width: 1536px) 50vw, full'
+            onLoadingComplete={() => setLoaded(true)}
           />
         </div>
 

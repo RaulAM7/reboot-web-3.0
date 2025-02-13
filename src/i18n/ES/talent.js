@@ -163,23 +163,23 @@ const talent = {
     title: '¿Qué dicen nuestros clientes?',
     list: [
       {
-        photo: 'testimonials/talent/atrineo.png',
+        photo: '/testimonials/talent/atrineo.png',
         name: 'Néstor Rodríguez',
         position: 'Atrineo AG',
         testimony:
-          'Con Reboot Academy recibimos profesionales altamente calificados y motivados para la programación.Desde el primer día se desempeñan con eficacia, aportando valor inmediato y contribuyendo al éxito de cualquier proyecto de desarrollo tecnológico. Muy recomendable.',
+          'Con Reboot Academy recibimos profesionales altamente calificados y motivados para la programación. Desde el primer día se desempeñan con eficacia, aportando valor inmediato y contribuyendo al éxito de cualquier proyecto de desarrollo tecnológico. Muy recomendable.',
         home: true
       },
       {
-        photo: 'testimonials/talent/taro.png',
+        photo: '/testimonials/talent/taro.png',
         name: 'Antonio Arbelo',
         position: 'Tarotech Inversiones SL',
         testimony:
-          'Desde el primer momento, el equipo de REBOOT  nos ha ayudado con profesionalidad, claridad y un trato inmejorable, haciendo que un desarrollo de una aplicación como la nuestra, que suele ser compleja, se haya convertido en una grata experiencia para nosotros, resolviendo con solvencia todas las incidencias surgidas a lo largo del proceso.Su conocimiento en la materia, combinado con una atención cercana y resolutiva, ha sido clave para que nuestro proyecto haya sido un éxito y estemos plenamente satisfechos.',
+          'Desde el primer momento, el equipo de REBOOT  nos ha ayudado con profesionalidad, claridad y un trato inmejorable, haciendo que un desarrollo de una aplicación como la nuestra, que suele ser compleja, se haya convertido en una grata experiencia para nosotros, resolviendo con solvencia todas las incidencias surgidas a lo largo del proceso. Su conocimiento en la materia, combinado con una atención cercana y resolutiva, ha sido clave para que nuestro proyecto haya sido un éxito y estemos plenamente satisfechos.',
         home: true
       },
       {
-        photo: 'testimonials/talent/evente.png',
+        photo: '/testimonials/talent/evente.png',
         name: 'David Chueca',
         position: 'Evente',
         testimony:
@@ -192,7 +192,7 @@ const talent = {
     {
       title: 'Complex Caos',
       logo: '/projectTalent/logo_ComplexChaos.png',
-      image: '/projectTalent/bg_complexChaos.svg',
+      image: '/projectTalent/bg_complexChaos.png',
       description: [
         'ComplexChaos es una plataforma de colaboración con IA que simplifica y acelera la resolución de problemas complejos.',
         'La herramienta entrevista a expertos, recopila información y genera conclusiones basadas en el análisis de los datos. Los usuarios acceden a resúmenes que destacan puntos clave, patrones y áreas de consenso, asegurando que cada voz sea escuchada.',
@@ -212,7 +212,7 @@ const talent = {
     {
       title: 'Edukami',
       logo: '/projectTalent/logo_edukami.png',
-      image: '/projectTalent/bg_edukami.svg',
+      image: '/projectTalent/bg_edukami.png',
       description: [
         'Edukami es una plataforma de formación corporativa con IA que automatiza la creación de cursos, personaliza el aprendizaje y mide su impacto en tiempo real.',
         'Las empresas pueden formar a sus equipos de manera eficiente y escalable, optimizando recursos. La plataforma asiste a los empleados con una IA que actúa como tutor personalizado, mejorando la retención de conocimientos.',
