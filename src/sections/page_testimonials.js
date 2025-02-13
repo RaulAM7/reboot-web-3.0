@@ -6,18 +6,25 @@ import Heading from '@/components/Heading.js'
 import TestimonialCard from '@/sections/page_testimonials_card.js'
 import { ArrowLeftIcon, ArrowRightIcon } from '@heroicons/react/24/outline'
 import { useTranslation } from 'react-i18next'
+import { usePathname } from 'next/navigation'
 
 export default function PageTestimonials () {
+  const current = usePathname()
+  const isTalent = current.includes('talent')
   const { t } = useTranslation('index')
   const [index, setIndex] = useState(0)
-  const testimonials = t('testimonials', { returnObjects: true })
+  const testimonials = t(
+    isTalent ? 'talent.testimonials.list' : 'testimonials',
+    { returnObjects: true }
+  )
+  console.log(testimonials)
 
   const nextItem = () => setIndex((index + 1) % testimonials.length)
   const prevItem = () => setIndex((index - 1 + testimonials.length) % testimonials.length)
 
   return (
     <>
-      <Heading text={t('misc.buttons.students')} />
+      <Heading text={t(isTalent ? 'talent.testimonials.title' : 'misc.buttons.students')} />
 
       <div className=''>
         {/* View for Mobile -- Carousel  */}
@@ -47,8 +54,9 @@ export default function PageTestimonials () {
                 className='mx-auto rounded-full w-20 h-20'
                 style={{
                   backgroundImage: `url(${testimonial.photo})`,
-                  backgroundSize: 'cover',
-                  backgroundPosition: 'center'
+                  backgroundSize: isTalent ? 'contain' : 'cover',
+                  backgroundPosition: 'center',
+                  backgroundRepeat: 'no-repeat'
                 }}
               />
             </div>

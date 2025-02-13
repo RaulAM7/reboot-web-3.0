@@ -155,27 +155,27 @@ const talent = {
     title: 'What do our <span style="color:#36E0D6;">clients</span> say?',
     list: [
       {
-        photo: 'testimonials/rafa.png',
-        name: 'Steve Jobs',
-        position: 'CEO - Apple Inc.',
+        photo: 'testimonials/talent/atrineo.png',
+        name: 'Néstor Rodríguez',
+        position: 'Atrineo AG',
         testimony:
-          'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
+          'With Reboot Academy, we receive highly qualified and motivated professionals for programming. From day one, they perform efficiently, adding immediate value and contributing to the success of any technology development project. Highly recommended.',
         home: true
       },
       {
-        photo: 'testimonials/rafa.png',
-        name: 'Sundar Pichai',
-        position: 'CEO - Google LLC.',
+        photo: 'testimonials/talent/taro.png',
+        name: 'Antonio Arbelo',
+        position: 'Tarotech Inversiones SL',
         testimony:
-          'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
+          'From the very beginning, the REBOOT team has helped us with professionalism, clarity, and exceptional service, making the development of our application—usually a complex process—a pleasant experience. They have handled every challenge throughout the process with expertise. Their knowledge, combined with a close and solution-oriented approach, has been key to the success of our project, and we are fully satisfied.',
         home: true
       },
       {
-        photo: 'testimonials/rafa.png',
-        name: 'Bill Gates',
-        position: 'CEO - Microsoft Inc.',
+        photo: 'testimonials/talent/evente.png',
+        name: 'David Chueca',
+        position: 'Evente',
         testimony:
-          'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.'
+          'Working with them has been a great experience. They not only develop but also bring ideas and creative solutions to every stage of the project.'
       }
     ]
   },
