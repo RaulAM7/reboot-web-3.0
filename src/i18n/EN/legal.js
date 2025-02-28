@@ -415,6 +415,7 @@ const legal = {
           {
             title: 'Contracts formalized with public entities',
             text: [
+              '2024 - There are no contracts with public entities',
               '2023 - There are no contracts with public entities',
               '2022 - There are no contracts with public entities'
             ]
@@ -422,6 +423,7 @@ const legal = {
           {
             title: 'Modifications of the formalized contracts',
             text: [
+              '2024 - No modifications have been made',
               '2023 - No modifications have been made',
               '2022 - No modifications have been made'
             ]
@@ -429,6 +431,7 @@ const legal = {
           {
             title: 'Withdrawal and waiver of contracts',
             text: [
+              '2024 - There have been no renunciations',
               '2023 - There have been no renunciations',
               '2022 - There have been no renunciations'
             ]
@@ -436,6 +439,7 @@ const legal = {
           {
             title: 'Minor contracts',
             text: [
+              '2024 - There are no minor contracts with public entities',
               '2023 - There are no minor contracts with public entities',
               '2022 - There are no minor contracts with public entities'
             ]
@@ -449,6 +453,7 @@ const legal = {
           {
             title: 'Agreements with public entities',
             text: [
+              '2024 - The company does not have any agreement/management assignment with public entities',
               '2023 - The company does not have any agreement/management assignment with public entities',
               '2022 - The company does not have any agreement/management assignment with public entities'
             ]
@@ -456,22 +461,46 @@ const legal = {
           {
             title: 'Modifications made during the term',
             text: [
+              '2024 - No modifications have been made',
               '2023 - No modifications have been made',
               '2022 - No modifications have been made'
             ]
           }
         ],
-        updated: '18/03/2024'
+        updated: '28/02/2025'
       },
       {
         title: 'Aids and subsidies',
         subSections: [
           {
+            title: 'Año 2024',
+            isSubventions: true,
+            text: [
+              {
+                text: 'Call for grants to the promotion of disruptive innovation projects in the Canary Islands - Grant date: 24/04/2024 - 50.000€',
+                link: '/transparency/2024/STARS_2024.pdf'
+              },
+              {
+                text: 'Grants aimed at financing training programs with a hiring commitment for unemployed individuals for the 2024-2025 period - Grant date: 29/04/2024 - 229.762,30€',
+                link: '/transparency/2024/IA_ECOMMERCE_2024.pdf'
+              },
+              {
+                text: 'Grants aimed at financing training programs with a hiring commitment for unemployed individuals for the 2024-2025 period - Grant date: 12/12/2024 - 124.908€',
+                link: '/transparency/2024/IA2_2024.pdf'
+              },
+              {
+                text: 'GC call for incentives aimed at hiring unemployed individuals belonging to hard-to-employ groups 2024 - Grant date: 2024 - 42.000€',
+                link: '/transparency/2024/Resolución CGC_2024_5019, EXP 40 Y 41.pdf'
+              }
+            ]
+          },
+          {
             title: 'Year 2023',
             text: [
               'Call for grants to the promotion of disruptive innovation projects in the Canary Islands - Grant date: 17/7/2023',
               'Projects for the external promotion and internationalization of SMEs in the Canary Islands and projects for digital internationalization - Grant date: 28/12/2023'
-            ]
+            ],
+            link: '/transparency/subvenciones.pdf'
           },
           {
             title: 'Year 2022',
@@ -482,7 +511,8 @@ const legal = {
               'GC call for incentives aimed at hiring people in unemployment situations belonging to groups that are difficult to integrate (Annual 2022) - Grant date: 17/10/2022',
               'Call for training actions with a commitment to hiring AFCC 2022 - Grant date: 22/11/2022',
               'Canary Islands Enterprise Internationalization Program (CA2022) - Grant date: 14/12/2022'
-            ]
+            ],
+            link: '/transparency/subvenciones.pdf'
           },
           {
             title: 'Year 2021',
@@ -497,7 +527,8 @@ const legal = {
               by the ICO on behalf of the
               Ministry. Article 1 RDL
               25/2020 - Grant date: 27/9/2021`
-            ]
+            ],
+            link: '/transparency/subvenciones.pdf'
           },
           {
             title: 'Year 2020',
@@ -511,11 +542,11 @@ const legal = {
               by the ICO on behalf of the
               Ministry. Article 29
               RDL 8/2020. - Grant date: 10/9/2020`
-            ]
+            ],
+            link: '/transparency/subvenciones.pdf'
           }
         ],
-        link: '/transparency/subvenciones.pdf',
-        updated: '18/03/2024'
+        updated: '28/02/2025'
       },
       {
         title: 'Annual Transparency Reports',

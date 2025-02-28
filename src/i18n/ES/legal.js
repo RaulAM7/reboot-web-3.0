@@ -399,12 +399,12 @@ const legal = {
           {
             title: 'Auditorías',
             linkText: ['La empresa se encuentra excenta de realizar auditorías de cuentas según se especifica en el artículo 263 del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" style="color:blue" target="_blank">Real Decreto Legislativo 1/2010, de 2 de julio</a>, por el que se aprueba el texto refundido de la Ley de Sociedades de Capital:',
-            `"Las cuentas anuales y, en su caso, el informe de gestión deberá ser revisados por auditor de cuentas.
+              `"Las cuentas anuales y, en su caso, el informe de gestión deberá ser revisados por auditor de cuentas.
             Se exceptúa de esta obligación a las sociedades que durante dos ejercicios consecutivos reúnan, a la fecha de cierre de cada uno de ellos, al menos dos de las circunstancias siguientes:`,
-            'a) Que el total de las partidas del activo no supere los dos millones ochocientos cincuenta mil euros.',
-            'b) Que el importe neto de su cifra anual de negocios no supere los cinco millones setecientos mil euros.',
-            'c) Que el número medio de trabajadores empleados durante el ejercicio no sea superior a cincuenta."',
-            'La empresa no reúne ninguna de las circunstancias reflejadas en los apartados anteriores.']
+              'a) Que el total de las partidas del activo no supere los dos millones ochocientos cincuenta mil euros.',
+              'b) Que el importe neto de su cifra anual de negocios no supere los cinco millones setecientos mil euros.',
+              'c) Que el número medio de trabajadores empleados durante el ejercicio no sea superior a cincuenta."',
+              'La empresa no reúne ninguna de las circunstancias reflejadas en los apartados anteriores.']
           }
         ],
         updated: '18/03/2024'
@@ -415,6 +415,7 @@ const legal = {
           {
             title: 'Contratos formalizados con entidades públicas',
             text: [
+              '2024 - No se cuenta con ningún contrato con entidades públicas',
               '2023 - No se cuenta con ningún contrato con entidades públicas',
               '2022 - No se cuenta con ningún contrato con entidades públicas'
             ]
@@ -422,6 +423,7 @@ const legal = {
           {
             title: 'Modificaciones de los contratos formalizados',
             text: [
+              '2024 - No se han realizado modificaciones',
               '2023 - No se han realizado modificaciones',
               '2022 - No se han realizado modificaciones'
             ]
@@ -429,6 +431,7 @@ const legal = {
           {
             title: 'Desistimiento y renuncia de contratos',
             text: [
+              '2024 - No ha habido renuncias',
               '2023 - No ha habido renuncias',
               '2022 - No ha habido renuncias'
             ]
@@ -436,12 +439,13 @@ const legal = {
           {
             title: 'Contratos menores',
             text: [
+              '2024 - No se cuenta con ningún contrato menor con entidades públicas',
               '2023 - No se cuenta con ningún contrato menor con entidades públicas',
               '2022 - No se cuenta con ningún contrato menor con entidades públicas'
             ]
           }
         ],
-        updated: '18/03/2024'
+        updated: '28/02/2025'
       },
       {
         title: 'Convenios y encomiendas de gestión',
@@ -449,6 +453,7 @@ const legal = {
           {
             title: 'Convenios con entidades públicas',
             text: [
+              '2024 - La empresa no cuenta con ningún convenio/encomienda de gestión con entidades públicas',
               '2023 - La empresa no cuenta con ningún convenio/encomienda de gestión con entidades públicas',
               '2022 - La empresa no cuenta con ningún convenio/encomienda de gestión con entidades públicas'
             ]
@@ -456,16 +461,39 @@ const legal = {
           {
             title: 'Modificaciones realizadas durante la vigencia',
             text: [
+              '2024 - No se han realizado modificaciones',
               '2023 - No se han realizado modificaciones',
               '2022 - No se han realizado modificaciones'
             ]
           }
         ],
-        updated: '18/03/2024'
+        updated: '28/02/2025'
       },
       {
         title: 'Ayudas y subvenciones',
         subSections: [
+          {
+            title: 'Año 2024',
+            isSubventions: true,
+            text: [
+              {
+                text: 'Convocatoria de subvenciones al impulso de proyectos de innovación disruptiva en Canarias - Fecha de concesión: 24/04/2024 - 50.000€',
+                link: '/transparency/2024/STARS_2024.pdf'
+              },
+              {
+                text: 'Subvenciones destinadas a la financiación de programas formativos con compromiso de contratación dirigidos a personas desempleadas para los ejercicios 2024-2025 - Fecha de concesión: 29/04/2024 - 229.762,30€',
+                link: '/transparency/2024/IA_ECOMMERCE_2024.pdf'
+              },
+              {
+                text: 'Subvenciones destinadas a la financiación de programas formativos con compromiso de contratación dirigidos a personas desempleadas para los ejercicios 2024-2025 - Fecha de concesión: 12/12/2024 - 124.908€',
+                link: '/transparency/2024/IA2_2024.pdf'
+              },
+              {
+                text: 'GC convocatoria de incentivos destinados a la contratación de personas en situación de desempleo pertenecientes a colectivos de difícil inserción 2024 - Fecha de concesión: 2024 - 42.000€',
+                link: '/transparency/2024/Resolución CGC_2024_5019, EXP 40 Y 41.pdf'
+              }
+            ]
+          },
           {
             title: 'Año 2023',
             text: [
@@ -474,7 +502,8 @@ const legal = {
               'Convocatoria de acciones formativas con compromiso de contratación AFCC 2023 - Fecha de concesión: 2023 - 110.600,00€',
               'Programa Investigo para la contratación de desempleados inscritos en el SCE menores de 30 años en la realización de iniciativas de investigación e innovación - Fecha de concesión: 2023 - 179.247,36€',
               'GC convocatoria de incentivos destinados a la contratación de personas en situación de desempleo pertenecientes a colectivos de difícil inserción - Fecha de concesión: 2023 - 35.000€'
-            ]
+            ],
+            link: '/transparency/subvenciones.pdf'
           },
           {
             title: 'Año 2022',
@@ -483,7 +512,8 @@ const legal = {
               'GC convocatoria de incentivos destinados a la contratación de personas en situación de desempleo pertenecientes a colectivos de difícil inserción - Fecha de concesión: 17/10/2022 - 21.000,00€',
               'Convocatoria de acciones formativas con compromiso de contratación AFCC 2022 - Fecha de concesión: 22/11/2022 - 82.953,00€',
               'Programa de internacionalización de empresas Canarias (CA2022) - Fecha de concesión: 14/12/2022 - 53.000,00€'
-            ]
+            ],
+            link: '/transparency/subvenciones.pdf'
           },
           {
             title: 'Año 2021',
@@ -499,7 +529,8 @@ const legal = {
               por el ICO por cuenta del
               Ministerio. Artículo 1 RDL
               25/2020 - Fecha de concesión: 27/9/2021`
-            ]
+            ],
+            link: '/transparency/subvenciones.pdf'
           },
           {
             title: 'Año 2020',
@@ -514,11 +545,11 @@ const legal = {
               por el ICO por cuenta del
               Ministerio. Artículo 29
               RDL 8/2020. - Fecha de concesión: 10/9/2020`
-            ]
+            ],
+            link: '/transparency/subvenciones.pdf'
           }
         ],
-        link: '/transparency/subvenciones.pdf',
-        updated: '18/03/2024'
+        updated: '28/02/2025'
       },
       {
         title: 'Informes anuales de transparencia',

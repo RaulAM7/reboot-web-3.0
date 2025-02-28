@@ -50,15 +50,34 @@ export default function Accordion ({ items }) {
                             : 'border-transparent'
                         }`}
                       >
-                        {i.text &&
-                          i.text.map((t) => (
-                            <p
-                              key={id()}
-                              className='text-base mb-4 last:mb-0 lg:text-2xl text-black'
-                            >
-                              {t}
-                            </p>
-                          ))}
+                        {/* HAY DOS CASOS: EL PRIMERO ES PARA AÑOS DONDE TODAS LAS SUBVENCIONES ESTÁN EN UN SOLO PDF, Y EL SEGUNDO CASO PARA LOS DESGLOSES DE SUBVENCIONES EN UN AÑO DONDE HAY UN PDF FOR SUBVENCIÓN */}
+                        {i.text && (
+                          !i.isSubventions
+                            ? i.text.map(t => (
+                              <p
+                                key={id()}
+                                className='text-base mb-4 last:mb-0 lg:text-2xl text-black'
+                              >
+                                {t}
+                              </p>
+                            ))
+                            : i.text?.map(s => (
+                            <div key={id()}>
+                              <span
+                                className='text-base last:mb-0 lg:text-2xl text-black'
+                              >
+                                {s.text}
+                              </span>
+                              <a
+                                href={s.link}
+                                className='px-7 text-blue-700 text-xl'
+                                download
+                              >
+                                {t('misc.buttons.download')}
+                              </a>
+                            </div>
+                            )))
+                        }
                         {i.linkText &&
                           i.linkText.map((d) => (
                             <p
