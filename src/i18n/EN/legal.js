@@ -321,7 +321,7 @@ const legal = {
       img: '/transparencia.png',
       alt: 'Logo Commissioner of Transparency'
     },
-    updated: '18/03/2024',
+    updated: '28/02/2025',
     sections: [
       {
         title: 'Organization',
