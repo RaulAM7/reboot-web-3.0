@@ -16,14 +16,12 @@ export default function BootcampInfoCard ({ isDigitalKit = false }) {
             {t('misc.kitD.boot.text')}
           </div>
           <div className='text-xl'>
-            <div>
-              {/* <Button black text={t('misc.buttons.choose')} /> */}
-            </div>
+            <div>{/* <Button black text={t('misc.buttons.choose')} /> */}</div>
           </div>
         </div>
       )}
       {isDigitalKit && (
-        <div className='hidden lg:flex flex-col p-8 w-full lg:w-1/2 bg-primary'>
+        <div className='hidden lg:flex flex-col px-6 md:px-12 py-12 w-full lg:w-1/2 bg-primary'>
           <div className='text-black text-3xl md:text-5xl font-extrabold'>
             {t('misc.kitD.kit.title')}
           </div>

@@ -8,10 +8,10 @@ import KitDigitalSubHeader from '@/sections/kit_digital_subheader'
 import KitDigitalServices from '@/sections/kit_digital_services'
 import KitDigitalLogos from '@/sections/kit_digital_logos'
 import KitDigitalSegments from '@/sections/kit_digital_segments'
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 export default function AsesorDigital() {
-  const { I18N } = useLanguage()
-  const info = I18N.asesorDigital
+  const { t } = useTranslation('index')
+  const info = t('asesorDigital', { returnObjects: true })
   return (
     <>
       <TopHeader {...info.heading} />

@@ -8,7 +8,7 @@ export default function KitDigitalSegments ({ segments, segmentHeader, segmentTi
   return (
     <>
       <Heading text={segmentHeader} className="my-12" />
-      <div className="wrapper">
+      <div className="paddingBody px-6">
         <h1
           className="text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mt-6"
           dangerouslySetInnerHTML={{ __html: segmentTitle }}

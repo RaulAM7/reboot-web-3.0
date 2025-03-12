@@ -3,6 +3,7 @@ const asesorDigital = {
     titleBlue: 'Asesor',
     titleWhite: 'Digital',
     imgSrc: '/kit_digital_logo.jpg',
+    background: '/landing_images/headerHome.jpg',
     desc: [
       `Diseña tu hoja de ruta para la transformación digital de tu negocio con el programa de ayudas Kit Consulting del Gobierno de España, gracias a los fondos europeos "<strong>Next Generation EU</strong>".
       Consigue hasta 24.000€ en ayudas para la contratación de servicios de asesoramiento para la transformación digital de tu empresa.`

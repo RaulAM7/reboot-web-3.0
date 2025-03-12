@@ -7,10 +7,10 @@ import KitDigitalServices from '@/sections/kit_digital_services'
 import KitDigitalLogos from '@/sections/kit_digital_logos'
 import KitDigitalFAQ from '@/sections/kit_digital_faqs'
 import KitDigitalSegments from '@/sections/kit_digital_segments'
-import useLanguage from '@/hooks/useLanguage'
+import { useTranslation } from 'react-i18next'
 export default function KitDigital() {
-  const { I18N } = useLanguage()
-  const info = I18N.kitDigital
+  const { t } = useTranslation('index')
+  const info = t('kitDigital', { returnObjects: true })
   return (
     <>
       <TopHeader {...info.heading} />

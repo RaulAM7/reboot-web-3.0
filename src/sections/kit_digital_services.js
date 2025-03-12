@@ -9,22 +9,24 @@ export default function KitDigitalServices ({ title, moreInfo, textButton, servi
   return (
     <>
       <Heading text={title} />
-      <div className="wrapper flex flex-wrap sm-max:gap-10 justify-start px-6 lg:p-0">
-        {
-          services.map((service) => {
-            return (
-              consulting
-                ? <KitConsultingServiceCard
-                  key={id()}
-                  {...service}
-                  moreInfo={moreInfo}
-                  textButton={textButton}
-                />
-                : <KitDigitalServicecard key={id()} service={service} />
-            )
-          })
-        }
-        { services.length % 2 === 1 && <BootcampInfoCard key={id()} isDigitalKit={true} /> }
+      <div className=' flex flex-wrap mx-auto max-w-[1920px] sm-max:gap-10 justify-start '>
+        {services.map((service) => {
+          return consulting
+            ? (
+            <KitConsultingServiceCard
+              key={id()}
+              {...service}
+              moreInfo={moreInfo}
+              textButton={textButton}
+            />
+              )
+            : (
+            <KitDigitalServicecard key={id()} service={service} />
+              )
+        })}
+        {services.length % 2 === 1 && (
+          <BootcampInfoCard key={id()} isDigitalKit={true} />
+        )}
       </div>
     </>
   )

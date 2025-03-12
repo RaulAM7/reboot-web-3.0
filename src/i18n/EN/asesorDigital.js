@@ -3,6 +3,7 @@ const asesorDigital = {
     titleBlue: 'Digital',
     titleWhite: 'Advisor',
     imgSrc: '/kit_digital_logo.jpg',
+    background: '/landing_images/headerHome.jpg',
     kitDigitalImageSVG: '/CONBANDERA_KITDIGITAL.svg',
     desc: [
       'Start your journey towards digitalization with the Digital Kit 2025, supported by the "Next Generation EU" funds.',
