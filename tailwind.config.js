@@ -15,7 +15,8 @@ module.exports = {
         sans: ['Darker Grotesque', 'sans-serif']
       },
       screens: {
-        '3xl': '1920px'
+        '3xl': '1920px',
+        '2xl': '1200px'
       },
       maskImage: {
         'gradient-mask':

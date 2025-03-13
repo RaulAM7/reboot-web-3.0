@@ -53,7 +53,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
           <div className={dark ? 'bg-black max-width-full' : 'w-full '}>
             <div
               className={`${dark ? 'bg-black max-width-full' : ''
-                } flex h-16 justify-between`}
+                } flex h-16 justify-between md:flex-wrap 2xl:flex-nowrap`}
             >
               <div className='flex justify-between w-full md:w-fit px-6 md:px-0'>
                 {/* LOGO REBOOT */}
@@ -97,7 +97,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                 </div>
               </div>
 
-              <div className='flex items-center w-fit'>
+              <div className='flex items-center justify-between md:w-full w-fit'>
                 <div className='hidden md:flex items-center min-w-fit gap-4'>
                   {
                     talentOrAcademy.map(o =>
@@ -111,7 +111,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                               ? 'text-black hover:text-primary'
                               : 'text-gray-400 hover:text-primary'
                             }`,
-                          'lg:px-3 py-2 text-lg lg:text-2xl font-medium min-w-fit'
+                          'lg:px-1 py-2 text-lg lg:text-2xl font-medium min-w-fit'
                         )}
                         aria-current={
                           o.href === current ? 'page' : undefined
@@ -146,7 +146,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                                   ? 'text-black hover:text-primary'
                                   : 'text-gray-400 hover:text-primary'
                                 }`,
-                              'lg:px-3 py-2 text-lg lg:text-2xl font-medium'
+                              'lg:px-1 py-2 text-lg lg:text-2xl font-medium'
                             )}
                             aria-current={
                               item.href === current ? 'page' : undefined
@@ -157,27 +157,29 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                         )
                     )}
                 </div>
-                <ToggleLanguage
-                  handleButton={handleClick}
-                  checkStyle={checkLang}
-                  extraStyles='hidden md:flex'
-                />
+                <div className="flex w-fit items-center">
+                  <ToggleLanguage
+                    handleButton={handleClick}
+                    checkStyle={checkLang}
+                    extraStyles='hidden md:flex'
+                  />
 
-                <div className='hidden md:flex flex-col lg:flex-row gap-2 '>
-                  {current === '/talent'
-                    ? (
-                      <HiringButton text={t('misc.buttons.talent')} />
-                      )
-                    : (
-                      <>
-                        <Link href='/applyForm'>
-                          <Button
-                            text={t('misc.buttons.register')}
-                            className={'w-full'}
-                          />
-                        </Link>
-                      </>
-                      )}
+                  <div className='hidden md:flex flex-col lg:flex-row gap-2 '>
+                    {current === '/talent'
+                      ? (
+                        <HiringButton text={t('misc.buttons.talent')} />
+                        )
+                      : (
+                        <>
+                          <Link href='/applyForm'>
+                            <Button
+                              text={t('misc.buttons.register')}
+                              className={'w-full'}
+                            />
+                          </Link>
+                        </>
+                        )}
+                  </div>
                 </div>
               </div>
             </div>

@@ -10,7 +10,7 @@ import { classNames } from '@/utils/'
 export default function NavBarDropdown ({ item, current, list, white }) {
   const [dropdown, setDropdown] = useState(false)
   const classes = classNames(
-    'lg:px-3 py-2 text-lg lg:text-2xl font-medium',
+    'lg:px-1 py-2 text-lg lg:text-2xl font-medium',
     item?.href === current
       ? 'text-primary border-b-[1px] border-primary text-lg lg:text-2xl'
       : white

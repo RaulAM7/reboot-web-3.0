@@ -234,7 +234,7 @@ export default function HiringButton ({
                   />
                 </div>
 
-                <div className='flex justify-around'>
+                <div className='flex flex-col'>
                   {isDigitalKit &&
                     t('kitDigital.services.services', {
                       returnObjects: true
