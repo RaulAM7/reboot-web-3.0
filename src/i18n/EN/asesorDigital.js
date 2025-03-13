@@ -3,7 +3,7 @@ const asesorDigital = {
     titleBlue: 'Digital',
     titleWhite: 'Advisor',
     imgSrc: '/kit_digital_logo.jpg',
-    background: '/landing_images/headerHome.jpg',
+    background: '/landing_images/kit_consulting.png',
     kitDigitalImageSVG: '/CONBANDERA_KITDIGITAL.svg',
     desc: [
       'Start your journey towards digitalization with the Digital Kit 2025, supported by the "Next Generation EU" funds.',
@@ -28,7 +28,8 @@ const asesorDigital = {
   services: {
     title: 'Digital solutions',
     includes: 'Includes',
-    more: '+ Information',
+    moreInfo: '+ Information',
+    textButton: 'Request Information',
     segmentHeader: 'Segments',
     segmentTitle: '<span style="color:#36E0D6;">Who</span> can benefit?',
     segmentText: [
@@ -56,207 +57,152 @@ const asesorDigital = {
     ],
     services: [
       {
-        title: 'Website and digital presence',
-        category: 'Website and Basic Internet Presence',
-        price: 'Up to €2,000',
-        segments: [
-          {
-            title: 'Segment I | 10 < 50 employees',
-            price: 'Funding limit up to €2,000'
-          },
-          {
-            title: 'Segment II | 3 < 10 employees',
-            price: 'Funding limit up to €2,000'
-          },
-          {
-            title: 'Segment III | 0 < 3 employees',
-            price: 'Funding limit up to €2,000'
-          }
-        ],
-        duration: 'For a period of 12 months from the start of implementation.',
-        description:
-          'Expand your business presence on the Internet through a website tailored to you.',
-        including:
-          'Domain, Hosting, Website design, Responsive web, Accessibility, Basic internet positioning (SEO), Self-manageable, Multilingual',
+        title: 'Artificial Intelligence Advisory Service',
+        typeTitle: 'Type of advisement',
+        type: 'Basic',
+        priceTitle: 'Price',
+        price: '€6000',
+        duration: 'For a period of 3 months from the date of agreement validation.',
+        description: 'A plan aimed at SMEs that do not have an existing Artificial Intelligence (AI) strategy, establishing the required investment and the necessary measures for AI adoption. It focuses on advising the SME on the use and application of AI techniques such as machine learning, automated text processing and transcription, or expert systems, as well as the development of a business-adapted use case related to the application of artificial intelligence techniques.',
+        activitiesTitle: 'Activities',
         more: [
           {
-            heading: 'Domain',
-            text: 'The solution includes the domain of your website for a minimum period of twelve months. The ownership of the domain will be entirely yours.'
+            text: 'Identification of relevant datasets for the implementation of AI algorithms, with a view to enhancing information comprehension through these advanced techniques.'
           },
           {
-            heading: 'Hosting',
-            text: 'You will also have at your disposal the hosting of the website for a minimum period of twelve months.'
+            text: 'Advisory on creating data governance protocols that include AI regulations, ensuring the validity and veracity of data where AI applies.'
           },
           {
-            heading: 'Website design',
-            text: 'As part of the service, you will have the structure of the website, with a minimum of 3 sections. Considered pages or sections of a website are elements such as: home page (Landing Page), company presentation, contact form, product description, contact information, site map, etc.'
+            text: 'Analysis of AI tools for data management, providing recommendations based on the company\'s reality and investment capacity.'
           },
           {
-            heading: 'Responsive web',
-            text: 'Your website will adapt perfectly to any type of device.'
+            text: 'Guidance on how AI techniques can derive valuable insights from existing data to drive strategic decision-making.'
           },
           {
-            heading: 'Accessibility',
-            text: 'Your website design will meet the level AA conformity criteria of the WCAG-2.1 Guidelines.'
+            text: 'Training in the strategic use of AI techniques for data management.'
           },
           {
-            heading: 'Basic internet positioning',
-            text: 'The information of your SME will be indexable by the main search engines (On-Page).'
-          },
-          {
-            heading: 'Self-manageable',
-            text: 'You will also have a content management platform so you can modify the contents of your website without needing help.'
-          },
-          {
-            heading: 'Search engine optimization (Basic SEO)',
-            text: 'Keyword analysis, On-Page SEO of 2 pages or sections, indexing and ranking of content.'
-          },
-          {
-            heading: 'Multilingual',
-            text: 'You will have the option to have your website ready for multilingual and translated into one language, in addition to Spanish.'
+            text: 'Development and execution of a use case tailored to the business, related to the application of artificial intelligence.'
           }
         ]
       },
       {
-        title: 'E-commerce',
-        category: 'E-commerce',
-        price: 'Up to €2,000',
-        duration: 'For a period of 12 months from the start of implementation.',
-        segments: [
-          {
-            title: 'Segment I | 10 < 50 employees',
-            price: 'Funding limit up to €2,000'
-          },
-          {
-            title: 'Segment II | 3 < 10 employees',
-            price: 'Funding limit up to €2,000'
-          },
-          {
-            title: 'Segment III | 0 < 3 employees',
-            price: 'Funding limit up to €2,000'
-          }
-        ],
-        description:
-          'Sell your products or services online from your own online store.',
-        including:
-          'Online store, Payment methods, Responsive design, Accessibility, Basic internet positioning (SEO), Self-manageable, Shipping methods',
-        img: 'mdi-eye',
+        title: 'Data Analysis Advisory Service (Basic)',
+        typeTitle: 'Type of advisement',
+        type: 'Basic',
+        priceTitle: 'Price',
+        price: '€6000',
+        duration: 'For a period of 3 months from the date of agreement validation.',
+        description: 'A plan aimed at SMEs that do not have a data analysis plan adapted to their business, determining the required investment and the necessary measures for adoption, prioritizing the establishment and learning of processes for data extraction and analysis to benefit the SME.',
+        activitiesTitle: 'Activities',
         more: [
           {
-            heading:
-              'Creation of the online store or E-Commerce and high product catalog',
-            text: 'You will have at your disposal a catalog in your online store, where your products will be available, through their high, import, or load. The solution includes loading at least 100 references of your products, unless you do not have this number, in which case it may be less.'
+            text: 'Identification of the SME\'s data to improve understanding of the available information.'
           },
           {
-            heading: 'Payment methods',
-            text: 'The Digital Agent you have selected will configure and integrate the payment methods in your online store.'
+            text: 'Analysis of various AI tool options for exploiting and visualizing data, recommending the one best suited to the company\'s current situation and the investment required for its adoption.'
           },
           {
-            heading: 'Responsive Design',
-            text: 'Your E-Commerce will be usable on all types of devices.'
+            text: 'Establishing valuable information from data processing using AI algorithms.'
           },
           {
-            heading: 'Accessibility',
-            text: 'The design of your website will comply with the level AA conformity criteria of the WCAG-2.1 Guidelines.'
+            text: 'Specific advisory on data exploitation through the chosen tool.'
           },
           {
-            heading: 'Basic internet positioning',
-            text: 'The information of your SME will be indexable by the main search engines (On-Page).'
+            text: 'Development and execution of a business-adapted use case in basic-level data analysis.'
           },
           {
-            heading: 'Self-manageable',
-            text: 'You will also have a content management platform so you can modify the contents of your online store without needing help.'
-          },
-          {
-            heading: 'Shipping methods',
-            text: 'You will have configured and integrated digital and physical product shipping methods for your online store.'
+            text: 'Identification of opportunities or possible uses of AI in the field of data analysis.'
           }
         ]
       },
       {
-        title: 'Electronic billing',
-        category: 'Electronic billing',
-        price: 'Up to €2,000',
-        duration: 'For a period of 12 months from the start of implementation.',
-        segments: [
-          {
-            title: 'Segment I | 10 < 50 employees (includes 3 users)',
-            price: 'Funding limit up to €2,000'
-          },
-          {
-            title: 'Segment II | 3 < 10 employees (includes 3 users)',
-            price: 'Funding limit up to €2,000'
-          },
-          {
-            title: 'Segment III | 0 < 3 employees (includes 1 user)',
-            price: 'Funding limit up to €1,000'
-          }
-        ],
-        description:
-          'Digitalize the issuance and receipt of invoices from customers and suppliers, ensuring the digitalization and security of your business processes.',
-        including:
-          'Electronic Billing System, Payment and Collection Management, Secure Storage, Technical Support and Training',
-        img: 'mdi-eye',
+        title: '“360” Digital Transformation Advisory Service',
+        typeTitle: 'Type of advisement',
+        type: 'Basic',
+        priceTitle: 'Price',
+        price: '€6,000',
+        duration: 'For a period of 3 months from the date of agreement validation.',
+        description: 'A service aimed at companies seeking to achieve a digital transformation adapted to their business, clearly defining the necessary investment and strategic measures to evolve digitally across all areas of the organization. It leverages innovative technologies such as Artificial Intelligence to identify opportunities for improvement and optimization within the transformation process. It also includes the development of a business-adapted use case to evaluate the company’s digitization level and propose a general improvement plan through the use of AI techniques and digital tools.',
+        activitiesTitle: 'Activities',
         more: [
           {
-            heading: 'Invoices in structured format',
-            text: 'You will have the ability to issue invoices in structured formats, at least in E-INVOICE format, to facilitate their automated processing.'
+            text: 'Analyze existing business processes to identify areas of the company that could benefit from digitization.'
           },
           {
-            heading: 'Unlimited invoices',
-            text: 'You will be able to issue and receive an unlimited number of invoices.'
+            text: 'Design and implement awareness programs to educate employees on the strategic importance of digital transformation.'
           },
           {
-            heading: 'Unlimited clients',
-            text: 'You will have the capacity to send invoices to an unlimited number of clients.'
+            text: 'Evaluate the tools and technologies already in use, offering advisory to optimize their performance and align them with digital transformation goals.'
           },
           {
-            heading: 'Unlimited products or services',
-            text: 'You will be able to create an unlimited number of billable products and/or services within the catalog.'
+            text: 'Develop a clear, personalized strategy that outlines the objectives, timelines, and specific steps for digital transformation.'
           },
           {
-            heading: 'Sending and receiving invoices',
-            text: 'The solution implemented by the Digital Agent of your choice will enable you to send and receive electronic invoices directly, at least by email.'
+            text: 'Establish a framework for continuous innovation and adaptability as digital technologies evolve.'
           },
           {
-            heading: 'Customizable invoices',
-            text: 'Invoices will be customizable, including the selection of your logo.'
+            text: 'Develop and execute a use case adapted to the business, using appropriate techniques, to demonstrate the advantages of using digital tools.'
           },
           {
-            heading: 'Periodic backups',
-            text: 'You will be able to perform backups, with the possibility of daily frequency.'
+            text: 'Identification of opportunities or potential uses of AI within the scope of Digital Transformation.'
+          }
+        ]
+      },
+      {
+        title: 'Digital Sales Advisory Service',
+        typeTitle: 'Type of advisement',
+        type: 'Basic',
+        priceTitle: 'Price',
+        price: '€6000',
+        duration: 'For a period of 3 months from the date of agreement validation.',
+        description: 'An advisory service focused on defining the required investment and digital marketing techniques, including leveraging AI technologies, to enhance the company’s online sales performance, along with the development of a use case adapted to the business in the area of digital sales.',
+        activitiesTitle: 'Activities',
+        more: [
+          {
+            text: 'Analyze the company\'s current situation in digital sales, social media positioning, and online presence.'
           },
           {
-            heading: '1GB Storage / Invoice History',
-            text: 'You will have storage of at least 1GB for invoices.'
+            text: 'Raise awareness among employees about the importance of and techniques for online sales and digital marketing.'
           },
           {
-            heading: 'Integration into other solutions',
-            text: 'The solution must have APIs or Web Services for integration with other tools, as well as allowing manual data upload.'
+            text: 'Define a medium- and long-term online sales strategy and digital presence (social media, search engine positioning, Google Analytics, etc.) using AI-based predictive models.'
           },
           {
-            heading: 'Invoice expiration control',
-            text: 'You will have a system to control the expiration of invoices.'
+            text: 'Develop and execute a use case adapted to the business using appropriate AI techniques, in the area of digital sales.'
           },
           {
-            heading: 'Generation of a billing record',
-            text: 'The solution will allow you to generate a billing record, simultaneously or immediately prior to the issuance of each invoice.'
+            text: 'Identify opportunities or potential uses of AI in the field of digital sales.'
+          }
+        ]
+      },
+      {
+        title: 'Business Strategy and Performance Advisory Service',
+        typeTitle: 'Type of advisement',
+        type: 'Basic',
+        priceTitle: 'Price',
+        price: '€6000',
+        duration: 'For a period of 3 months from the date of agreement validation.',
+        description: 'A plan aimed at companies seeking to implement a business strategy to enhance their competitive positioning, defining the necessary investment and selecting the right tools. It leverages AI technologies to boost analytical capabilities and includes the development of a use case tailored to improving business performance and strategy by identifying needs and gaps, as well as opportunities to strengthen their position relative to competitors.',
+        activitiesTitle: 'Activities',
+        more: [
+          {
+            text: 'Analyze the company\'s current business intelligence situation to assess needs, identify gaps in BI technology usage, and detect improvement opportunities.'
           },
           {
-            heading: 'Issuance of verifiable invoices',
-            text: 'The solution must enable the issuance of invoices, both on paper and electronically, that can be verified with the Tax Agency by the buyer.'
+            text: 'Propose recommendations to develop analytical skills and foster a data-driven decision-making culture using AI algorithms in the current competitive environment.'
           },
           {
-            heading: 'In-person verification',
-            text: 'The solution must allow in-person verification of the billing record by the competent authorities.'
+            text: 'Provide advisory on integrating advanced machine learning, AI, and data mining techniques and tools, taking into account the company\'s specifics and aligning them with business objectives.'
           },
           {
-            heading: 'Responsible declaration',
-            text: 'The solution must have a responsible declaration by the manufacturer or developer certifying that the software complies with the current tax regulations.'
+            text: 'Jointly define a medium- and long-term strategy for implementing and optimizing business intelligence aimed at improving performance.'
           },
           {
-            heading: 'Compliance',
-            text: 'You will be able to ensure compliance with the applicable regulations, specifically the Regulation on invoicing obligations of Royal Decree 1619/2012, the requirements of article 29.2.j) of Law 58/2003, of December 17, General Tax, and its development regulations, as well as any applicable regulations.'
+            text: 'Design and execute a use case demonstrating the effectiveness of competitive analysis techniques to enhance business strategy and performance.'
+          },
+          {
+            text: 'Identify opportunities or potential uses of AI in the realm of business strategy and performance.'
           }
         ]
       }

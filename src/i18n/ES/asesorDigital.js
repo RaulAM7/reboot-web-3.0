@@ -3,7 +3,7 @@ const asesorDigital = {
     titleBlue: 'Asesor',
     titleWhite: 'Digital',
     imgSrc: '/kit_digital_logo.jpg',
-    background: '/landing_images/headerHome.jpg',
+    background: '/landing_images/kit_consulting.png',
     desc: [
       `Diseña tu hoja de ruta para la transformación digital de tu negocio con el programa de ayudas Kit Consulting del Gobierno de España, gracias a los fondos europeos "<strong>Next Generation EU</strong>".
       Consigue hasta 24.000€ en ayudas para la contratación de servicios de asesoramiento para la transformación digital de tu empresa.`
@@ -55,6 +55,68 @@ const asesorDigital = {
     ],
     services: [
       {
+        title: 'Servicio de Asesoramiento en Inteligencia Artificial',
+        typeTitle: 'Tipología de asesoramiento',
+        type: 'Básico',
+        priceTitle: 'Precio',
+        price: '6000 €',
+        duration: 'Durante un plazo de 3 meses desde la validación del acuerdo.',
+        description:
+          'Plan enfocado a PYMEs que no cuentan con un plan de inteligencia artificial (IA), estableciendo la inversión requerida y las medidas necesarias para su adopción, centrando el asesoramiento a la pyme en torno al uso y aplicación de técnicas de IA tales como el aprendizaje automático, procesamiento y transcripción automática de textos o sistemas expertos, y realización de un caso de uso adaptado al negocio relacionado con la aplicación de técnicas de inteligencia artificial.',
+        activitiesTitle: 'Actividades',
+        more: [
+          {
+            text: 'Identificación de conjuntos de datos relevantes para la implementación de algoritmos de IA, con miras a mejorar la comprensión de la información a través de estas técnicas avanzadas.'
+          },
+          {
+            text: 'Asesoría para la creación de protocolos de gobernanza de datos con normativas de IA, garantizando la validez y la veracidad de los mismos cuando aplique la IA.'
+          },
+          {
+            text: 'Análisis de herramientas de IA para la gestión de datos, realizando recomendaciones basadas en la realidad de la empresa y su capacidad de inversión.'
+          },
+          {
+            text: 'Orientación sobre cómo las técnicas de IA pueden derivar información valiosa a partir de los datos existentes para impulsar la toma de decisiones estratégicas.'
+          },
+          {
+            text: 'Capacitación en el uso estratégico de las técnicas de IA en el manejo de datos.'
+          },
+          {
+            text: 'Desarrollo y ejecución de un caso de uso adaptado al negocio, relacionado con la aplicación de la inteligencia artificial.'
+          }
+        ]
+      },
+      {
+        title: 'Servicio de Asesoramiento en Análisis de Datos (Básico)',
+        typeTitle: 'Tipología de asesoramiento',
+        type: 'Básico',
+        priceTitle: 'Precio',
+        price: '6000 €',
+        duration: 'Durante un plazo de 3 meses desde la validación del acuerdo.',
+        description:
+          'Plan enfocado a PYMEs que no cuentan con un plan de análisis de datos adaptado al negocio, determinando la inversión requerida y las medidas necesarias para su adopción, priorizando el establecimiento y aprendizaje de procesos para la extracción de datos y su análisis en beneficio de la pyme.',
+        activitiesTitle: 'Actividades',
+        more: [
+          {
+            text: 'Identificación de los datos de la pyme que mejore el entendimiento de la información disponible.'
+          },
+          {
+            text: 'Analizar las distintas opciones de herramientas de inteligencia artificial para explotar y visualizar los datos, recomendando la que mejor se adapte a la situación actual de la empresa y la inversión necesaria para su adopción.'
+          },
+          {
+            text: 'Establecer información de valor a partir del tratado de datos con algoritmos de inteligencia artificial.'
+          },
+          {
+            text: 'Asesoramiento específico sobre la explotación de los datos a través de la herramienta elegida.'
+          },
+          {
+            text: 'Desarrollo y ejecución de un caso de uso adaptado al negocio en análisis de datos (nivel básico).'
+          },
+          {
+            text: 'Identificación de oportunidades o posibles usos de la IA en el ámbito del análisis de datos.'
+          }
+        ]
+      },
+      {
         title: 'Servicio de Asesoramiento "360" en Tranformación Digital',
         typeTitle: 'Tipología de asesoramiento',
         type: 'Básico',
@@ -62,17 +124,17 @@ const asesorDigital = {
         price: '6000 €',
         duration: 'Durante un plazo de 3 meses desde la validación del acuerdo.',
         description:
-          'Identifica las áreas de mejora y optimización en los procesos empresariales actuales de tu pyme. En lugar de un proceso empresarial, este servicio de asesoramiento puede orientarse a la optimización de alguno de los procesos de producción o fabricación.',
+          'Prestación de un servicio enfocado a empresas que buscan realizar una transformación digital adaptada a su negocio, definiendo claramente la inversión necesaria y las medidas estratégicas requeridas para evolucionar digitalmente en todas las áreas de impacto de la organización, aprovechando tecnologías innovadoras como la inteligencia artificial para identificar oportunidades de mejora y optimización en el proceso de transformación, y realización de un caso de uso adaptado al negocio que analice el nivel de digitalización de la empresa y realice una propuesta de mejora de ámbito general a través de la utilización de técnicas de inteligencia artificial y herramientas digitales.',
         activitiesTitle: 'Actividades',
         more: [
           {
-            text: 'Analizar los procesos comerciales existentes para identificar aquellas áreas de tu pyme que podrían beneficiarse de la digitalización.'
+            text: 'Analizar los procesos comerciales existentes para identificar áreas de la empresa que podrían beneficiarse de la digitalización.'
           },
           {
-            text: 'Diseñar e implementar programas de concienciación para educar a tus empleados sobre la importancia estratégica de la transformación digital.'
+            text: 'Diseñar e implementar programas de concienciación para educar a los empleados sobre la importancia estratégica de la transformación digital.'
           },
           {
-            text: 'Evaluar las herramientas y tecnologías ya en uso, ofreciéndote un asesoramiento para optimizar su rendimiento y alinearlas con tus objetivos de transformación digital.'
+            text: 'Evaluar las herramientas y tecnologías ya en uso, ofreciendo asesoramiento para optimizar su rendimiento y alinearlas con los objetivos de transformación digital.'
           },
           {
             text: 'Desarrollar una estrategia clara y personalizada que articule los objetivos, plazos y pasos específicos para la transformación digital.'
@@ -84,7 +146,7 @@ const asesorDigital = {
             text: 'Desarrollo y ejecución de un caso de uso adaptado al negocio, utilizando las técnicas apropiadas, que permita conocer las ventajas de la utilización de herramientas digitales.'
           },
           {
-            text: 'Identificación de oportunidades o posibles usos de la IA en el ámbito de la transformación digital.'
+            text: 'Identificación de oportunidades o posibles usos de la IA en el ámbito de la Transformación Digital.'
           }
         ]
       },
@@ -96,23 +158,23 @@ const asesorDigital = {
         price: '6000 €',
         duration: 'Durante un plazo de 3 meses desde la validación del acuerdo.',
         description:
-          'Establecer la inversión necesaria y las técnicas de marketing digital, incluyendo el aprovechamiento de tecnologías de inteligencia artificial, para mejorar el rendimiento de tus ventas en línea.',
+          'Prestación de un servicio de asesoramiento centrado en establecer la inversión necesaria y las técnicas de marketing digital, incluyendo el aprovechamiento de tecnologías de inteligencia artificial, para mejorar el rendimiento de ventas en línea de la empresa, y realización de un caso de uso adaptado al negocio en el área de ventas digitales.',
         activitiesTitle: 'Actividades',
         more: [
           {
-            text: 'Analizar la situación actual de tu pyme en ventas digitales, posicionamiento en RRSS y presencia en internet. '
+            text: 'Analizar la situación actual de la empresa en ventas digitales, posicionamiento en RRSS y presencia en internet'
           },
           {
-            text: 'Concienciar a tus empleados sobre la importancia y las técnicas de venta online y marketing digital. '
+            text: 'Concienciar a los empleados sobre la importancia y las técnicas de venta online y marketing digital.'
           },
           {
-            text: 'Definir una estrategia de ventas online y presencia digital (RRSS, posicionamiento en motores de búsqueda, Google Analytics, etc.) a medio y largo plazo, utilizando modelos predictivos basados en IA.'
+            text: 'Definición de una estrategia de ventas online y presencia digital (RRSS, posicionamiento en motores de búsqueda, Google Analytics, etc.) a medio y largo plazo, utilizando modelos predictivos basados en IA.'
           },
           {
-            text: 'Desarrollar y ejecutar un caso de uso adaptado a tu pyme utilizando las técnicas apropiadas de inteligencia artificial, en el área de ventas digitales.'
+            text: 'Desarrollo y ejecución de un caso de uso adaptado al negocio utilizando las técnicas apropiadas de inteligencia artificial, en el área de ventas digitales.'
           },
           {
-            text: 'Identificación de oportunidades o posibles usos de la IA en el ámbito de las ventas digitales. '
+            text: 'Identificación de oportunidades o posibles usos de la IA en el ámbito de las ventas digitales.'
           }
         ]
       },
@@ -124,20 +186,20 @@ const asesorDigital = {
         price: '6000 €',
         duration: 'Durante un plazo de 3 meses desde la validación del acuerdo.',
         description:
-          'Obtén un plan de estrategia de negocio para mejorar el posicionamiento competitivo de tu pyme. Este plan recogerá la inversión necesaria y las herramientas adecuadas, además, aprovechará las tecnologías de inteligencia artificial para mejorar la capacidad de análisis.',
+          'Plan enfocado para empresas que buscan implementar una estrategia de negocio para mejorar su posicionamiento competitivo, definiendo la inversión necesaria, y seleccionando las herramientas adecuadas, aprovechando tecnologías de inteligencia artificial para potenciar la capacidad de análisis, y realización de un caso de uso adaptado a mejorar el rendimiento y la estrategia del negocio en términos de identificar necesidades y brechas, así como las oportunidades para mejorar su situación en relación a la competencia.',
         activitiesTitle: 'Actividades',
         more: [
           {
-            text: 'Analizar tu situación actual en inteligencia de negocio para evaluar necesidades, identificar brechas en el uso de tecnologías de inteligencia de negocio y detectar oportunidades de mejora.'
+            text: 'Analizar la situación actual de la empresa en inteligencia de negocio para evaluar necesidades, identificar brechas en el uso de tecnologías de inteligencia de negocio y detectar oportunidades de mejora.'
           },
           {
-            text: 'Plantear recomendaciones para desarrollar habilidades analíticas y fomentar una cultura de toma de decisiones basada en el tratamiento de datos con algoritmos de inteligencia artificial en el escenario competitivo actual.'
+            text: 'Planteamiento de recomendaciones para desarrollar habilidades analíticas y fomentar una cultura de toma de decisiones basada en el tratamiento de datos con algoritmos de inteligencia artificial en el escenario competitivo actual.'
           },
           {
-            text: 'Asesorarte en la incorporación de técnicas y herramientas avanzadas de aprendizaje automático, inteligencia artificial y minería de datos, entendiendo las especificidades de tu pyme y alineándolas a los objetivos del negocio.'
+            text: 'Asesoramiento en la incorporación de técnicas y herramientas avanzadas de aprendizaje automático, inteligencia artificial y minería de datos, entendiendo las especificidades de la empresa y alineándolas a los objetivos del negocio.'
           },
           {
-            text: 'Definir junto a ti una estrategia a medio y largo plazo para la implementación y optimización de la inteligencia de negocio basada en mejorar el rendimiento.'
+            text: 'Definición conjunta de una estrategia a medio y largo plazo para la implementación y optimización de la inteligencia de negocio basada en mejorar el rendimiento.'
           },
           {
             text: 'Diseño y ejecución de un caso de uso que demuestre la efectividad de las técnicas de análisis de la competencia para mejorar la estrategia y el rendimiento del negocio.'
