@@ -21,6 +21,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
   const { setLanguage: setI18NLanguage, currentLang } = useLanguage()
 
   const current = usePathname()
+
   const talentOrAcademy = t('talentOrAcademy', { returnObjects: true })
     .filter(option =>
       current !== '/talent'
@@ -165,9 +166,13 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                   />
 
                   <div className='hidden md:flex flex-col lg:flex-row gap-2 '>
-                    {current === '/talent'
+                    {(current === '/talent' ||
+                      current === '/asesor-digital')
                       ? (
-                        <HiringButton text={t('misc.buttons.talent')} />
+                        <HiringButton
+                          text={t('misc.buttons.talent')}
+                          consulting={current === '/asesor-digital'}
+                        />
                         )
                       : (
                         <>
@@ -230,9 +235,13 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
               extraStyles='flex mt-3 mb-5'
             />
             <div className='flex flex-row justify-center w-full px-10 md:hidden gap-6 mt-4'>
-              {current === '/talent'
+              {(current === '/talent' ||
+                current === '/asesor-digital')
                 ? (
-                  <HiringButton text={t('misc.buttons.talent')} />
+                  <HiringButton
+                    text={t('misc.buttons.talent')}
+                    consulting={current === '/asesor-digital'}
+                  />
                   )
                 : (
                   <>

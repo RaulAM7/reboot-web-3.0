@@ -20,7 +20,7 @@ export default function KitDigitalSubHeader ({
         <div className=' max-w-[1920px] mx-auto flex flex-col lg:flex-row'>
           {/* TEXT LEFT */}
           <div
-            className='paddingBody px-6 py-12 lg:py-20 lg:pr-4 z-50
+            className='paddingBody px-6 py-12 lg:py-20 lg:pr-4
           lg:flex-1 overflow-y-auto'
           >
             <div className='max-w-2xl lg:mx-0'>
