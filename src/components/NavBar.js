@@ -98,7 +98,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                 </div>
               </div>
 
-              <div className='flex items-center justify-between md:w-full w-fit'>
+              <div className='flex items-center md:justify-between 2xl:justify-end md:w-full w-fit'>
                 <div className='hidden md:flex items-center min-w-fit gap-4'>
                   {
                     talentOrAcademy.map(o =>
