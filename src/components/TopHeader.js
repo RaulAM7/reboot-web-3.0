@@ -72,7 +72,7 @@ export default function TopHeader ({
     >
       <div
         className={
-          'min-h-[610px] sm:min-h-[800px] h-auto w-screen select-none bg-center bg-cover max-w-[1940px]'
+          'min-h-[610px] h-auto w-screen select-none bg-center bg-cover max-w-[1940px]'
         }
         style={{
           ...bgStyle,
@@ -81,7 +81,7 @@ export default function TopHeader ({
         }}
       >
         <NavBar />
-        <main className='flex items-center h-auto w-full min-h-[500px] sm:min-h-[690px] paddingBody px-6 py-8 md:py-10 lg:pb-14'>
+        <main className='flex items-center h-auto w-full min-h-[500px]  paddingBody px-6 py-8 md:py-10 lg:pb-14'>
           <div className='flex flex-col justify-center items-center md:items-start md:gap-8'>
             {/* TEXT LEFT */}
             <div className='lg:w-[65%] text-white'>
