@@ -113,7 +113,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
               </div>
 
               <div className='flex items-center md:justify-between 2xl:justify-end w-fit xl:w-full '>
-                <div className='hidden xl:flex items-center min-w-fit gap-4'>
+                <div className='hidden xl:flex items-center min-w-fit gap-6'>
                   {talentOrAcademy.map((o) => (
                     <Link
                       key={id()}
@@ -126,7 +126,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                                 ? 'text-black hover:text-primary'
                                 : 'text-gray-400 hover:text-primary'
                             }`,
-                        'lg:px-1 py-2 text-lg lg:text-2xl font-medium min-w-fit'
+                        'py-2 text-lg lg:text-2xl font-medium min-w-fit'
                       )}
                       aria-current={o.href === current ? 'page' : undefined}
                     >
@@ -159,7 +159,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                                       ? 'text-black hover:text-primary'
                                       : 'text-gray-400 hover:text-primary'
                                   }`,
-                              'lg:px-1 py-2 text-lg lg:text-2xl font-medium'
+                              'py-2 text-lg lg:text-2xl font-medium'
                             )}
                             aria-current={
                               item.href === current ? 'page' : undefined

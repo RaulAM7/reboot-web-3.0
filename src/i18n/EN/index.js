@@ -34,14 +34,10 @@ export const I18NENG = {
   ],
   navigation: [
     {name: 'Bootcamps', href: '/cursos', current: true},
-    // {name: 'Talent', href: '/talent', current: false},
     // { name: 'Digital Kit', href: '/kit-digital', current: false },
-    {name: 'Kit Consulting', href: '/asesor-digital', current: false},
-
-    // edtech: [{name: 'Edtech', href: '/edtech', current: false}],
+    // {name: 'Kit Consulting', href: '/asesor-digital', current: false},
     {name: 'Investigo', href: '/investigo', current: false},
     {name: 'Contact', href: '/contacto', current: false}
-    // { name: 'Team', href: '/equipo', current: false },
   ],
 
   landing: {
