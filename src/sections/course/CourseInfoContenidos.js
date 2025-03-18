@@ -28,17 +28,6 @@ export default function CourseInfoContenidos ({ items = {} }) {
             {tab}
           </div>
         ))}
-        {/*         <select
-          onChange={(e) => setCurrentTab(e.target.selectedIndex)}
-          className='bg-secondary w-full text-xl font-semibold'
-          value={currentTab}
-        >
-          {tabs.map((tab, idx) => (
-            <option key={id()} value={idx}>
-              {tab.charAt(0).toUpperCase() + tab.slice(1).toLowerCase()}
-            </option>
-          ))}
-        </select> */}
       </div>
 
       <div className='hidden sm:flex sm:flex-col gap-6 col-span-3 text-left text-2xl'>
@@ -52,7 +41,7 @@ export default function CourseInfoContenidos ({ items = {} }) {
               ${
                 idx === currentTab
                   ? 'bg-secondary font-bold text-white w-fit'
-                  : 'bg-gray-200 font-thin w-fit'
+                  : 'bg-gray-200 font-bold w-fit'
               }`}
           >
             {tab}
