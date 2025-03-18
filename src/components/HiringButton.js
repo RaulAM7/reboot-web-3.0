@@ -203,38 +203,38 @@ export default function HiringButton ({
       setShowModal(false)
     }
   }
-
+  // leading-8 flex items-center text-center text-lg md:text-[24px] font-bold rounded-md text-black min-w-[115px]
   return (
     <>
       <button
-        type='button'
-        className={`${className} text-center text-lg md:text-[24px] font-bold rounded-md shadow-sm text-black min-w-[115px]`}
+        type="button"
+        className={`${className} text-center text-lg md:text-[24px] pb-1 font-bold rounded-md text-black min-w-[115px]`}
         onClick={() => setShowModal(!showModal)}
       >
         {text}
       </button>
       {showModal && (
         <div
-          className='absolute top-0 left-0 w-full h-full bg-black bg-opacity-40 z-50'
+          className="absolute top-0 left-0 w-full h-full bg-black bg-opacity-40 z-50"
           onClick={hideModal}
         >
           <div
-            id='form-container'
-            className='top-0 fixed w-screen h-screen 3xl:max-w-[1920px] flex'
+            id="form-container"
+            className="top-0 fixed w-screen h-screen 3xl:max-w-[1920px] flex"
           >
-            <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto overflow-y-scroll lg:overflow-y-hidden max-h-[95%] z-50'>
-              <div className='border-b border-gray-900/10 pb-8 flex-column'>
+            <form className="bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto overflow-y-scroll lg:overflow-y-hidden max-h-[95%] z-50">
+              <div className="border-b border-gray-900/10 pb-8 flex-column">
                 <div
-                  className='flex justify-end'
+                  className="flex justify-end"
                   onClick={() => setShowModal(false)}
                 >
                   <Icon
-                    icon='close'
-                    className='w-6 h-6 self-end cursor-pointer hover:text-primary'
+                    icon="close"
+                    className="w-6 h-6 self-end cursor-pointer hover:text-primary"
                   />
                 </div>
 
-                <div className='flex flex-col'>
+                <div className="flex flex-col">
                   {isDigitalKit &&
                     t('kitDigital.services.services', {
                       returnObjects: true
@@ -263,8 +263,8 @@ export default function HiringButton ({
                 <TextInput
                   label={t('misc.company.label')}
                   value={company}
-                  name='company'
-                  placeholder='Reboot Academy'
+                  name="company"
+                  placeholder="Reboot Academy"
                   autofocus={true}
                   handleChange={handleCompany}
                 />
@@ -272,15 +272,15 @@ export default function HiringButton ({
                 <TextInput
                   label={t('misc.applyForm.inputNombre')}
                   value={name}
-                  name='first-name'
-                  placeholder='Reboot'
+                  name="first-name"
+                  placeholder="Reboot"
                   handleChange={handleName}
                 />
                 <TextInput
                   label={t('misc.applyForm.inputApellido')}
                   value={lastName}
-                  name='last-name'
-                  placeholder='Academy'
+                  name="last-name"
+                  placeholder="Academy"
                   handleChange={handleLastName}
                 />
                 <EmailInput
@@ -298,14 +298,14 @@ export default function HiringButton ({
                 <TextAreaInput
                   label={t('misc.company.cuenta')}
                   value={description}
-                  name='description'
+                  name="description"
                   placeholder={I18N.misc.company.desc}
                   handleChange={handleDescription}
                 />
               </div>
               <div>
-                <div className='mt-5 space-y-10'>
-                  <div className='mt-6 space-y-6'>
+                <div className="mt-5 space-y-10">
+                  <div className="mt-6 space-y-6">
                     <CheckboxInput
                       label={t('misc.applyForm.know.consent')}
                       label2={t('misc.applyForm.know.consent2')}
@@ -320,7 +320,7 @@ export default function HiringButton ({
                     />
                   </div>
                 </div>
-                <div className='py-5 flex justify-center'>
+                <div className="py-5 flex justify-center">
                   <Button
                     disabled={!formValidated()}
                     black={!formValidated()}
