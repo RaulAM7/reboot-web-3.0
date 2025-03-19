@@ -392,6 +392,7 @@ const legal = {
           {
             title: 'Cuentas Anuales',
             linkText: [
+              '<a href="/transparency/cuentas2024.pdf" style="color:blue" download>Año 2024</a>',
               '<a href="/transparency/cuentas2023.pdf" style="color:blue" download>Año 2023</a>',
               '<a href="/transparency/cuentas2022.pdf" style="color:blue" download>Año 2022</a>'
             ]
@@ -407,7 +408,7 @@ const legal = {
               'La empresa no reúne ninguna de las circunstancias reflejadas en los apartados anteriores.']
           }
         ],
-        updated: '18/03/2024'
+        updated: '19/03/2025'
       },
       {
         title: 'Contratos',

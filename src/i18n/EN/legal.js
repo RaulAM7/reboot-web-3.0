@@ -392,6 +392,7 @@ const legal = {
           {
             title: 'Annual Accounts',
             linkText: [
+              '<a href="/transparency/cuentas2024.pdf" style="color:blue" download>Year 2024</a>',
               '<a href="/transparency/cuentas2023.pdf" style="color:blue" download>Year 2023</a>',
               '<a href="/transparency/cuentas2022.pdf" style="color:blue" download>Year 2022</a>'
             ]
@@ -407,7 +408,7 @@ const legal = {
             'The company does not meet any of the circumstances reflected in the above sections.']
           }
         ],
-        updated: '18/03/2024'
+        updated: '19/03/2025'
       },
       {
         title: 'Contracts',
@@ -473,7 +474,7 @@ const legal = {
         title: 'Aids and subsidies',
         subSections: [
           {
-            title: 'Año 2024',
+            title: 'Year 2024',
             isSubventions: true,
             text: [
               {
