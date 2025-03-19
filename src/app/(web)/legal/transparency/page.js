@@ -71,24 +71,24 @@ function Transparency () {
     <>
       <NavBar white />
 
-      <div className='pt-6 md:pt-20 text-xl leading-[1]'>
-        <header className='paddingBody px-6 flex flex-col md:flex-row w-full h-1/6 justify-between'>
-          <h1 className='font-extrabold sm:text-[80px]/[65px] text-5xl mb-7'>
+      <div className="pt-6 md:pt-20 text-xl leading-[1]">
+        <header className="paddingBody px-6 flex flex-col md:flex-row w-full h-1/6 justify-between">
+          <h1 className="font-extrabold sm:text-[80px]/[65px] text-5xl mb-7">
             {transparency.title}
           </h1>
           <img
-            className='w-2/5 md:w-1/6 h-auto mt-4 md:mt-0'
+            className="w-2/5 md:w-1/6 h-auto mt-4 md:mt-0"
             src={logo.img}
             alt={logo.alt}
             style={{ objectFit: 'contain' }}
           />
         </header>
-        <section className='paddingBody px-6 my-8'>
+        <section className="paddingBody px-6 my-8">
           <p
             dangerouslySetInnerHTML={{ __html: transparency.introduction }}
           ></p>
-          <p className=' my-8 text-gray-500'>
-            Fecha de última actualización: {transparency.updated}
+          <p className=" my-8 text-gray-500">
+            {`${t('misc.buttons.date')} ${transparency.updated}`}
           </p>
           <SearchBar searchValue={handleChange} />
         </section>
