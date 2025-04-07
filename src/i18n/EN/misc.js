@@ -77,7 +77,8 @@ const misc = {
       questions:
         'If you have any questions, send a WhatsApp message to +34 722 77 75 05',
       placeholder: 'Tell us a bit!',
-      consent: "I have read and agree to Reboot's privacy policy.",
+      consent: 'I have read and agree to',
+      consent2: " Reboot's privacy policy.",
       advertise:
         'I would like to receive information about other courses, training, events or actions organised by Reboot.',
       basic: 'Basic information about data protection',
@@ -89,8 +90,14 @@ const misc = {
       dest: 'Recipients',
       rights: 'Rights',
       info: 'Additional information',
-      textPrivacyPolicy:
-        'The personal data provided when completing this form will be processed by Reboot Academy, S.L., to manage your application for registration to our courses, as well as to contact you in relation to the same or to the call for an interview. Also, if you consent, we may send you information about other courses, training, events and actions in general organised by Reboot. You can exercise your rights of access, rectification and deletion, among others, and learn more about how we treat your data, by visiting the additional information contained in our ',
+      textPrivacyPolicyTitle: 'Basic information about data protection',
+      textPrivacyPolicyResponsible: 'Data controller: Reboot Academy, S.L.',
+      textPrivacyPolicyContactPurpose:
+        'Purpose: to manage and answer your queries and requests; to send you quotes or economic evaluations; if you so request, to receive offers and other informative or interesting communications about Reboot Academy, by different means of contact, including electronic means (SMS, email, apps).',
+      textPrivacyPolicyCoursePurpose:
+      'The personal data provided when completing this form will be processed by Reboot Academy, S.L., to manage your application for registration to our courses, as well as to contact you in relation to the same or to the call for an interview. Also, if you consent, we may send you information about other courses, training, events and actions in general organised by Reboot. You can exercise your rights of access, rectification and deletion, among others, and learn more about how we treat your data, by visiting the additional information contained in our ',
+      textPrivacyPolicyRights:
+        'You can exercise your rights of access, rectification and deletion, among others, and learn more about how we treat your data, by visiting the additional information contained in our ',
       linkPrivacyPolicy: 'privacy policy'
     },
     contact: 'Leave us your details so we can get in touch with you.',

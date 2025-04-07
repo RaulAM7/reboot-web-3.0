@@ -77,8 +77,7 @@ const misc = {
       placeholder: 'Cuéntanos un poco!',
       questions:
         ' Si tienes cualquier duda, manda un WhatsApp a +34 722 77 75 05',
-      consent:
-        'He leído y estoy conforme con la',
+      consent: 'He leído y estoy conforme con la',
       consent2: ' política privacidad de Reboot.',
       advertise:
         'Quiero recibir comunicaciones informativas sobre otros cursos, formaciones, eventos o acciones convocados por Reboot.',
@@ -91,7 +90,15 @@ const misc = {
       dest: 'Destinatarios',
       rights: 'Derechos',
       info: 'Información adicional',
-      textPrivacyPolicy: 'Los datos personales proporcionados al cumplimentar este formulario serán tratados por Reboot Academy, S.L., para gestionar tu solicitud de inscripción a nuestros cursos, así como para ponernos en contacto contigo en relación a los mismos o a la convocatoria de una entrevista. También, si así lo consientes, podremos enviarte comunicaciones informativas sobre otros cursos, formaciones, eventos y acciones en general convocadas por Reboot. Puedes ejercitar tus derechos de acceso, rectificación y supresión, entre otros, y saber más sobre cómo tratamos tus datos, visitando la información adicional que consta en nuestra ',
+      textPrivacyPolicyTitle:
+      'Información básica sobre la protección de datos personales',
+      textPrivacyPolicyResponsible:
+        'Responsable del tratamiento: Reboot Academy, S.L.',
+      textPrivacyPolicyContactPurpose:
+        'Finalidad: gestionar y contestar tus consultas y solicitudes; remitirte presupuestos o valoraciones económicas; si así lo solicitas, recibir ofertas y otras comunicaciones informativas o de interés sobre Reboot Academy, por distintos medios de contacto, incluidos los electrónicos (SMS, Correo, apps)',
+      textPrivacyPolicyCoursePurpose:
+        'Los datos personales proporcionados al cumplimentar este formulario serán tratados por Reboot Academy, S.L., para gestionar tu solicitud de inscripción a nuestros cursos, así como para ponernos en contacto contigo en relación a los mismos o a la convocatoria de una entrevista. También, si así lo consientes, podremos enviarte comunicaciones informativas sobre otros cursos, formaciones, eventos y acciones en general convocadas por Reboot. Puedes ejercitar tus derechos de acceso, rectificación y supresión, entre otros, y saber más sobre cómo tratamos tus datos, visitando la información adicional que consta en nuestra ',
+      textPrivacyPolicyRights: 'Derechos: puede ejercitar su derecho de acceso, rectificación, supresión y otros, tal como aparece en la información ampliada que puede conocer visitando nuestra política deprivacidad. ',
       linkPrivacyPolicy: 'política de privacidad'
     },
     contact: 'Déjanos tus datos para poder ponernos en contacto contigo.',

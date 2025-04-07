@@ -17,7 +17,7 @@ import TextAreaInput from '@/components/TextAreaInput'
 import CheckboxInput from '@/components/CheckboxInput'
 import useLanguage from '@/hooks/useLanguage'
 import { useTranslation } from 'react-i18next'
-import Link from 'next/link'
+import { ContactBasicInfo } from '@/components/ContactBasicInfo'
 
 export default function ApplyForm () {
   const { I18N } = useLanguage()
@@ -477,17 +477,14 @@ export default function ApplyForm () {
             )}
           </div>
           {know && (
-            <div className='border-b border-gray-900/10 pb-12'>
+            <div className='pb-16'>
               <div className='mt-5 space-y-10'>
-                <div className='border-2 border-black p-3 text-sm'>
-                  {t('misc.applyForm.know.textPrivacyPolicy')}
-                  <Link href='/legal/policy-privacy' className='underline text-blue-600'>
-                    {t('misc.applyForm.know.linkPrivacyPolicy')}
-                  </Link>
-                </div>
-                <div className='mt-6 space-y-6'>
+                <ContactBasicInfo isTalentForm={false} />
+                <div className='mt-4 space-y-6'>
                   <CheckboxInput
                     label={t('misc.applyForm.know.consent')}
+                    label2={t('misc.applyForm.know.consent2')}
+                    route={'/legal/privacy-policy'}
                     value={consent}
                     handleChange={(e) => {
                       setConsent(e.target.checked)
@@ -503,7 +500,7 @@ export default function ApplyForm () {
                   />
                 </div>
               </div>
-              <div className='py-5 flex justify-center'>
+              <div className='py-6 mt-12 flex justify-center'>
                 <Button
                   disabled={!formValidated()}
                   black={!formValidated()}
