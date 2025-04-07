@@ -16,6 +16,7 @@ import CheckboxInput from '@/components/CheckboxInput'
 
 import useLanguage from '@/hooks/useLanguage'
 import { useTranslation } from 'react-i18next'
+import { BasicInfo } from '@/components/BasicInfo'
 
 export default function ContactForm () {
   const { I18N } = useLanguage()
@@ -210,55 +211,7 @@ export default function ContactForm () {
               </div>
             )}
           </form>
-          <div className='wrapper pb-10 max-w-2xl m-auto text-[10px] text-gray-500 text-left'>
-            <h2 className='mb-3 text-[16px] font-bold  mt-16'>
-              {t('misc.applyForm.know.basic')}
-            </h2>
-            <p>
-              <strong className='mt-2'>
-                {t('misc.applyForm.know.responsible')}
-              </strong>{' '}
-              {t('misc.company.name')}
-            </p>
-
-            <p>
-              <strong className='mt-2'>
-                {t('misc.applyForm.know.direccion')}
-              </strong>{' '}
-              {t('misc.company.address')}
-            </p>
-
-            <p>
-              <strong className='mt-2'>{t('misc.applyForm.know.end')}</strong>{' '}
-              {t('I18N.misc.data.d1')}
-            </p>
-            <p>
-              <strong className='mt-2'>{t('misc.applyForm.know.publi')}</strong>{' '}
-              {t('I18N.misc.data.d2')}
-            </p>
-
-            <p>
-              <strong className='mt-2'>{t('misc.applyForm.know.legal')}</strong>{' '}
-              {t('I18N.misc.data.d3')}
-            </p>
-
-            <p>
-              <strong className='mt-2'>{t('misc.applyForm.know.dest')}</strong>{' '}
-              {t('I18N.misc.data.d4')}
-            </p>
-
-            <p>
-              <strong className='mt-2'>
-                {t('misc.applyForm.know.rights')}
-              </strong>{' '}
-              {t('I18N.misc.data.d5')}
-            </p>
-
-            <p>
-              <strong className='mt-2'>{t('misc.applyForm.know.info')}</strong>{' '}
-              {t('I18N.misc.data.d6')}
-            </p>
-          </div>
+          <BasicInfo />
         </>
       }
     </div>
