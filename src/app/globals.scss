@@ -205,6 +205,10 @@ body, html {
   animation: AnimationName 30s ease infinite;
 }
 
+.privacy-link {
+  @apply text-[#264d98] underline hover:text-[#038d68];
+}
+
 @-webkit-keyframes AnimationName {
   0% {
     background-position: 0% 19%

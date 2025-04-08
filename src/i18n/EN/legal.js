@@ -296,111 +296,224 @@ const legal = {
     title: 'Privacy policy',
     texts: [
       {
-        title:
-          'Information in compliance with personal data protection regulations',
+        title: '',
         texts: [
-          'In Europe and Spain, there are Data Protection norms designed to protect your personal information that are mandatory for our entity.',
-          'Therefore, it is very important for us that you perfectly understand what we are going to do with the personal data we ask you for. Thus, we will be transparent and will give you control of your data, with simple language and clear options that will allow you to decide what we do with your personal information.',
-          'Please, if after reading this information you have any questions, do not hesitate to ask us.',
-          'Thank you very much for your cooperation.'
-        ]
-      },
-      {
-        title: 'Who are we?',
-        texts: [
-          '•  Our name: REBOOT ACADEMY, S.L.',
-          '•  Our CIF / NIF: B76355965',
-          '•  Our main activity: R&D+I, Non-regulated training, consultancy, and development.',
-          '•  Our address: C/ LUIS MOROTE, Nº6, 1º, OFFICE. 8, ZIP 35007, LAS PALMAS DE GRAN CANARIA (Las Palmas)',
-          '•  Our contact telephone: 610.00.70.91 / 622.45.02.93 / 685.81.06.90',
-          '•  Our contact email address: nisa@reboot.academy',
-          '•  Our website: www.reboot.academy',
-          '•  For your confidence and security, we inform you that we are an entity registered in the Mercantile Registry of Las Palmas de Gran Canaria on October 1, 2019, Volume 2226, Book 0, Page 80, Section 8, Sheet GC 56076.',
-          // '•  Contact address of our Data Protection Officer: ilopez@grupoaudidat.com',
-          'We are at your disposal, do not hesitate to contact us.'
-        ]
-      },
-      {
-        title: 'What are we going to use your data for?',
-        texts: [
-          'Generally, your personal data will be used to relate to you and to provide you with our services.',
-          'Likewise, they can also be used for other activities, such as sending you advertising or promoting our activities.'
-        ]
-      },
-      {
-        title: 'Why do we need to use your data?',
-        texts: [
-          'Your personal data are necessary to be able to relate to you and to provide you with our services. In this sense, we will provide you with a series of boxes that will allow you to make a clear and simple decision about the use of your personal information.'
-        ]
-      },
-      {
-        title: 'Who will know the information we ask for?',
-        texts: [
-          'Generally, only the personnel of our entity who are duly authorized may have knowledge of the information we ask for.',
-          'Similarly, those entities that need to have access to your personal information so that we can provide our services may have knowledge of your personal information. Thus, for example, our bank will know your data if the payment of our services is made by card or bank transfer.',
-          'Likewise, those public or private entities to which we are obliged to provide your personal data due to the compliance with any law will have knowledge of your information. To give you an example, the Tax Law requires providing the Tax Agency with certain information about economic transactions that exceed a certain amount.',
-          'In the event that, apart from the aforementioned cases, we need to disclose your personal information to other entities, we will previously ask for your permission through clear options that will allow you to decide in this regard.'
-        ]
-      },
-      {
-        title: 'How are we going to protect your data?',
-        texts: [
-          'We will protect your data with effective security measures based on the risks involved in the use of your information.',
-          'For this, our entity has approved a Data Protection Policy and annual controls and audits are carried out to verify that your personal data are secure at all times.'
-        ]
-      },
-      {
-        title: 'Will we send your data to other countries?',
-        texts: [
-          'In the world there are countries that are safe for your data and others that are not so much. For example, the European Union is a safe environment for your data. Our policy is not to send your personal information to any country that is not safe from the point of view of data protection.',
-          'In the event that, in order to provide you with the service, it is essential to send your data to a country that is not as safe as Spain, we will always ask for your permission beforehand and apply effective security measures that reduce the risks of sending your personal information to another country.'
-        ]
-      },
-      {
-        title: 'How long will we keep your data?',
-        texts: [
-          'We will keep your data during our relationship and as long as the laws require. Once the applicable legal deadlines have expired, we will proceed to safely and respectfully dispose of them.'
-        ]
-      },
-      {
-        title: 'What are your data protection rights?',
-        texts: [
-          'You can contact us at any time to find out what information we have about you, rectify it if it is incorrect, and delete it once our relationship has ended, if that is legally possible.',
-          'You also have the right to request the transfer of your information to another entity. This right is called "portability" and can be useful in certain situations.',
-          'To request any of these rights, you must make a written request to our address, along with a photocopy of your ID, to be able to identify you.',
-          'To learn more about your data protection rights, you can consult the website of the Spanish Data Protection Agency (www.aepd.es).'
-        ]
-      },
-      {
-        title: 'Can you withdraw your consent if you change your mind later?',
-        texts: [
-          'You can withdraw your consent if you change your mind about the use of your data at any time.',
-          'For example, if you were once interested in receiving advertising for our products or services, but no longer wish to receive more advertising, you can let us know through the opposition form to processing available in the emails you receive.'
+          'In compliance with Article 13, as well as the principles of lawfulness, loyalty and transparency established in the EU Regulation 2016/679, General Data Protection Regulation -hereinafter GDPR-,we inform you that:',
+          'The person responsible for the processing of personal data that may be collected through the means of contact made available on this website is Reboot Academy, S.L., with NIF. B76355965, and domiciled at C. Luis Morote, 6, planta 1, oficina 8, 35007 Las Palmas de Gran Canaria, Las Palmas. You can contact the person in charge by telephone at 722 777 505 or by email at nisa@reboot.academy. Hereinafter, Reboot Academy.'
         ]
       },
       {
         title:
-          'In case you feel that your rights have been neglected, where can you make a complaint?',
+          '1. Data protection information on the processing carried out within the scope of the website.',
         texts: [
-          'In case you feel that your rights have been neglected by our entity, you can make a complaint at the Spanish Data Protection Agency, through one of the following means:',
-          '- Electronic headquarters: www.aepd.es',
-          '- Postal address: Spanish Data Protection Agency C/ Jorge Juan, 6, 28001-Madrid',
-          '- By phone: Tel. 901 100 099 – Tel. 91 266 35 17',
-          'Making a complaint at the Spanish Data Protection Agency does not entail any cost and the assistance of a lawyer or solicitor is not necessary.'
+          'The personal data that you provide to Reboot Academy through this website, or any of the means of contact that it makes available, may be processed for the purpose that corresponds to the reason for which you provided them.',
+          'Thus, the data provided may be used for the following purposes, depending on the reason for which you provide them:'
+        ],
+        listItems: [
+          {
+            title: 'Information requests',
+            itemsText: [
+              'Description: manage the information requests, as well as to answer the queries that could be sent to us.',
+              'Legal basis: consent of the interested party, art. 6.1.a RGPD.',
+              'Conservation: the data will be used exclusively to answer the queries raised, then they will be deleted. The deadline for deletion will be no later than 6 months after the last contact with the requesting user.',
+              'Recipients: the data will not be disclosed to third parties except under legal obligation.'
+            ]
+          },
+          {
+            title: 'Requests for Quotations or Economic Valuations',
+            itemsText: [
+              'Description: To contact the applicant, prepare, deliver/transmit the quotation, and carry out follow-up actions and commercial prospecting, either by telephone, electronic means, or in person.',
+              'Legal basis: Application of pre-contractual measures, Art. 6.1(b) of the GDPR.',
+              'Data retention: Until the end of the legally established terms for the retention of tax and accounting data.',
+              'Recipients: Data will not be shared with third parties unless required by law.'
+            ]
+          },
+          {
+            title:
+              'Users registered in the newsletter or in commercial communications',
+            itemsText: [
+              'Purpose: to send you information about offers and promotions, training courses and similar, as well as advertising information from Reboot Academy, via email.',
+              'Legal basis: consent of the interested party, art. 6.1.a RGPD.',
+              'Conservation: until the user requests cancellation of the newsletter or information sending service.',
+              'Recipients: the data will not be disclosed to third parties unless legally required.',
+              "International transfer of data to the USA. For HubSpot's use for sending commercial communications, more information in section 5 of this privacy policy.', 'For HubSpot's use for sending commercial communications, more information in section 5 of this privacy policy."
+            ]
+          },
+          {
+            title: 'Customer service',
+            itemsText: [
+              'Description: management of the data provided through the chat made available for the purpose of customer service or commercial support.',
+              'Legal basis: consent of the data subject, art. 6.1.a RGPD; or execution of a contract or application of pre-contractual measures as appropriate, art. 6.1.b RGPD.',
+              'Conservation: in case of pre-contractual consultations the data will be used exclusively to answer the queries raised, then they will be deleted. In cases of after-sales service, the data may be stored until the end of the obligations acquired between the parties.',
+              'Recipients: the data will not be disclosed to third parties unless legally required.'
+            ]
+          },
+          {
+            title: 'Registration for courses, training and other similar',
+            itemsText: [
+              'Description: management of registration for courses, training and other similar for the provision of our teaching services, in technical and practical matters; management of the pre/post contractual relationship, and for our administrative management. Issuance of the corresponding certificates or diplomas',
+              "Legal basis: art. 6.1.b. 'execution of a contract/the application of precontractual measures' and art. 6.1.c 'compliance with the legal obligations that apply to us",
+              'Conservation: for the time required by the current legal regulations at any given time, in relation to the filing and storage of educational records and academic history.',
+              'Recipients: the data will not be communicated to third parties, except in those cases where there is a legal obligation to do so, or in cases where these are known to third parties necessary for the provision of our services.'
+            ]
+          }
         ]
       },
       {
-        title: 'Will we create profiles about you?',
+        title:
+          '2. Processing of data collected through forms, media or documents that redirect to the privacy policy of Reboot Academy:',
         texts: [
-          'Our policy is not to create profiles about the users of our services.',
-          'However, there may be situations in which, for purposes of providing the service, commercial or otherwise, we need to create information profiles about you. An example could be the use of your history of purchases or services in order to offer you products or services tailored to your tastes or needs.',
-          'In such cases, we will apply effective security measures that protect your information at all times from unauthorized persons who intend to use it for their own benefit.'
+          'Purposes of data processing. The personal data collected in the various documents, media or forms that redirect to this privacy policy, as extended information on data protection, may be processed for the purpose that applies, depending on one of the following cases:'
+        ],
+        listItems: [
+          {
+            title: 'Invoicing',
+            itemsText: [
+              'Purpose: to manage the contractual or pre-contractual relationship between you and Reboot Academy, as well as for its administrative, fiscal and accounting management.',
+              'Legal basis: execution of a contract or application of pre-contractual measures, art. 6.1.b RGPD.',
+              'Conservation: for the time required by current legislation on civil, financial and tax matters.',
+              'Recipients: the data may be communicated to the competent AAPP, banks and savings banks as appropriate.'
+            ]
+          },
+          {
+            title: 'Management of budgets, offers and projects',
+            itemsText: [
+              'Purpose: to prepare, deliver/transmit the budget, as well as to carry out follow-up actions and commercial prospecting, by telephone, telematic or in person.',
+              'Legal basis: consent of the interested party, as well as the application, at his request, of pre-contractual measures, art. 6.1.b RGPD.',
+              'Conservation: during the time required by the current legislation in civil, commercial, financial and tax matters. The term will be counted from the end of the budget management.',
+              'Recipients: the data will not be disclosed to third parties, unless required by law.'
+            ]
+          },
+          {
+            title: 'Authorization to capture and publish images',
+            itemsText: [
+              'Purpose: to capture images of the signatory or his/her representative, as well as their publication in social networks, websites, and other media, for the purpose of disseminating the activities of Reboot Academy, as well as its products or services. ',
+              'Legal basis: consent of the data subject, art. 6.1.a. RGPD.',
+              'Retention: until you request the removal of the published content.',
+              'Recipients: the images captured will be published on the website and on the various social media profiles of Reboot Academy.',
+              'International transfer of data to the USA. For use of social networks, more information in section 5 of this privacy policy.'
+            ]
+          },
+          {
+            title: 'Receipt of CVs',
+            itemsText: [
+              'Purpose: to manage your job application, and take you into account in the recruitment process.',
+              'Legal basis: consent of the data subject, art. 6.1.a. RGPD.',
+              'Conservation: until you request the deletion of the published content.',
+              'Conservation: the data will be kept for a maximum of 2 years.',
+              'Recipients: the data will not be disclosed to third parties unless legally required.'
+            ]
+          },
+          {
+            title: 'Management of mail and contact agenda',
+            itemsText: [
+              'Purposes: to respond to specific requests for information, via email or telephone; to manage the contact agenda; execution of contracts or pre-contractual measures.',
+              'Legal basis: consent of the data subject in the case of requests for information or consultations (art. 6.1. a RGPD), application of pre-contractual or execution of a contract (art. 6.1.b RGPD), and legitimate interest in the processing of data of contact persons (art. 6.1.f RGPD).',
+              'Conservation: the data will be kept insofar as necessary for the fulfillment of legal obligations arising from the existing relationship. Once they are terminated, the data will be deleted.',
+              'Recipients: the data will not be disclosed to third parties, unless legally obliged to do so.'
+            ]
+          },
+          {
+            title: 'Sending informative emails',
+            itemsText: [
+              'Purposes: to send you information about events and activities, offers, promotions and other commercial actions, blog posts, and other information of interest about Reboot Academy.',
+              'Legal basis: may be, as appropriate: Consent of the person concerned, art. 6.1.a. RGPD, in case you have granted it through any of our contact forms, or through the website. Or, in the case of Reboot Academy clients, the sending of advertising information is legitimized by the legitimate interest of the responsible party as set forth in article 21.2 of the LSSI 34/2002.',
+              'Conservation: until you request its deletion, or cancellation of the advertising information service.',
+              'Recipients: the data will not be disclosed to third parties, unless legally obliged to.'
+            ]
+          },
+          {
+            title: 'Contracts (data of contact persons and signatories)',
+            itemsText: [
+              'Purpose: The personal data of the signatories of the contracts, in cases where they are a natural person or in the case of representatives of a legal person will be processed in order to formalize the contract and to carry out the contract. The data of employees of the parties will also be processed for the latter purpose.',
+              'Legal basis: execution of a contract art. 6.1.b RGPD, and legitimate interest of Reboot Academy to process data of contact persons according to art. 19 LOPD 3/2018.',
+              'Conservation: for the time required by current legislation on civil, commercial, financial and tax matters.',
+              'Recipients: the data will not be disclosed to third parties, unless legally required.'
+            ]
+          },
+          {
+            title: 'Forms and requests made on behalf of companies',
+            itemsText: [
+              'Purpose: The personal data of contact persons and legal representatives when acting on behalf of legal persons or other organizations to make requests for information, registration in calls, or participation in events and activities organized by Reboot Academy, will be processed exclusively for that purpose.',
+              'Legal basis: legitimate interest of Reboot Academy to process data of contact persons and legal representatives according to art. 19 LOPD 3/2018.',
+              'Retention: for the time required by current legislation on civil, commercial, and administrative matters applicable to Reboot Academy.',
+              'Recipients: The data will not be transferred to third parties, except for legal obligation. In any case, all calls for applications will be governed by their own conditions.'
+            ]
+          }
         ]
       },
       {
-        title: 'Will we use your data for other purposes?',
+        title: '3. Third party data.',
         texts: [
-          'Our policy is not to use your data for purposes other than those we have explained. If, nevertheless, we need to use your data for different activities, we will always previously ask for your permission through clear options that will allow you to decide in this regard.'
+          'If during your communications with Reboot Academy you provide third party data, we inform you that:'
+        ],
+        listItems: [
+          {
+            itemsText: [
+              'You can only provide us with data of third parties if you have their express consent. Therefore, by sending us data of third parties, you declare that you have the aforementioned consent, or that you have the legal capacity to express such consent for them.',
+              'All persons from whom you send us data must be aware of the contents of this section. You declare that you have informed them and made them aware of its contents.',
+              'Reboot Academy is not responsible in the event that the user who fills out the forms or applications does not comply with the above points.'
+            ]
+          }
+        ]
+      },
+      {
+        title:
+          '4. Optional nature of the completion of forms and veracity of the data provided',
+        texts: [
+          'The various forms made available to you request all the data necessary to manage your query or request, so it is essential that you answer all sections. If you do not answer these sections, we will not be able to deal with your request correctly.'
+        ]
+      },
+      {
+        title: '5. International data transfers',
+        texts: [
+          'Reboot Academy uses services that due to the location of the servers where they store the information, or due to the location of their headquarters, the EU considers that by using them an international transfer of data to countries outside the European Union is made.',
+          'It sounds complex, but in reality it is an action performed in the day to day of any company or person using social networks, or applications in the cloud, emails from major technology companies, etc... In the context of this clarification, we inform you that Reboot Academy performs the following international data transfers, when you use:',
+          'Social networks: by giving consent to publish your personal data in the profiles of social networks in which Reboot Academy has corporate profiles, you authorize the realization of the international transfer of data to the USA. We recommend you visit the privacy sections of the various social networks mentioned in the consents',
+          '<li>Instagram: <a class="privacy-link" target="u_blank" href="https://www.facebook. com/help/instagram/155833707900388">Instagram Data Policy</a></li>',
+          '<li>Linkedin: <a class="privacy-link" target="u_blank" href="https://es.linkedin.com/legal/cookie-policy">Linkedin Cookie Policy</a></li>',
+          'This consent may be revoked at any time.',
+          'In addition to the above, Reboot Academy uses different tools that, although they store data on servers hosted in the European Union, are based in the United States, so there is an international transfer of data. The tools that we use, and their purposes, are:'
+        ],
+        listItems: [
+          {
+            itemsText: [
+              'Google Drive: email, management, and sharing of files in the cloud. More information in the <a class="privacy-link" target="u_blank" href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.',
+              'Discord: instant messaging and voice chat. More information: <a class="privacy-link" target="u_blank" href="https://support.discord.com/hc/es/articles/4469943799319-Actualizaciones-de-la-Pol%C3%ADtica-de-Privacidad" >Discord Privacy Policy</a>.',
+              'WhatsApp: instant messaging management. More information: <a class="privacy-link" target="u_blank" href="https://www.whatsapp.com/legal/privacy-policy?lang=en">WhatsApp Privacy Policy</a>.',
+              'Calendly: calendar management, timetables and appointments. More information: <a class="privacy-link" target="u_blank" href="https://calendly.com/legal/privacy-notice">Calendly Privacy Policy</a>.',
+              'HubSpot: tool used for CRM functions and for sending commercial communications. More information: <a class="privacy-link" target="u_blank" href="https://legal.hubspot.com/es/privacy-policy" >HubSpot Privacy Policy</a>.',
+              'Cloudinary: storage of multimedia files. More information:  <a class="privacy-link" target="u_blank" href="https://cloudinary.com/privacy" >Cloudinary Privacy Policy</a>.',
+              'Usersnap: application error management. More information: <a class="privacy-link" target="u_blank" href="https://usersnap.com/privacy-policy" >Usersnap Privacy Policy</a>.',
+              'Graphenedb: database for applications. More information:   <a class="privacy-link" target="u_blank" href="https://graphenedb.com/legal/privacy-policy/" >Graphenedb Privacy Policy</a>.',
+              'Fathom: AI assistant used for preparing and sending summaries, reports and note-taking during meetings. More information:  <a class="privacy-link" target="u_blank" href="https://fathom.video/privacy" >Fanthom Privacy Policy</a>.'
+            ]
+          }
+        ],
+        subtext:
+          'You can also check which of these tools are covered by the EU-US Data Privacy Framework by visiting this link: <a class="privacy-link" target="u_blank" href="https://www.dataprivacyframework.gov/" >Here.</a>.'
+      },
+      {
+        title: '6. User rights',
+        texts: [
+          '<p style="font-weight: bold;">Consent and revocation</p>',
+          'The user may revoke the consents given, at any time, without affecting the lawfulness of the processing of the data during the effective, prior, period of such authorisation.'
+        ]
+      },
+      {
+        title: '',
+        texts: [
+          '<p style="font-weight: bold;">Rights of access, rectification, deletion, limitation, opposition and portability</p>',
+          'The user or visitor may request the exercise of their rights of access, rectification or deletion, as well as in certain cases, if applicable, to limit the processing or portability of their data, as well as to oppose the processing thereof. All of this in accordance with the aforementioned data protection regulations.',
+          'You can exercise your data protection rights by sending your request to Reboot Academy, by email to nisa@reboot.academy, or to the contact address indicated at the beginning of this document. If you wish, you can use the forms available at the Spanish Data Protection Agency, or request a copy of them via email',
+          'Requests for the exercise of rights made by users will be processed within a maximum period of one month. In the event of not being satisfied with the response given, the user may lodge a complaint with the aforementioned supervisory authority. Your request will be dealt with within a period not exceeding 30 days.',
+          'You may exercise your rights under the RGPD at any time'
+        ]
+      },
+      {
+        title: '',
+        texts: [
+          'At Reboot Academy we are committed to respecting and upholding the right to the protection of personal data, our students, customers, users and visitors.'
         ]
       }
     ]
