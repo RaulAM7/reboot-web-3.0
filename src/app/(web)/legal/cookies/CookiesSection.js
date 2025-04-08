@@ -10,9 +10,9 @@ function CookiesSection ({ sections }) {
           <h2
             className='font-bold text-[25px]/[25px] sm:text-[30px]/[30px] md:text-3xl mt-7'
             key={id()}
-          >
-            {section.title}
-          </h2>
+            dangerouslySetInnerHTML={{ __html: section.title }}
+
+          />
           {section.texts.map((point) => {
             if (Array.isArray(point)) {
               return (

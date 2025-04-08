@@ -138,74 +138,59 @@ const legal = {
       ]
     },
     title: 'Cookies policy',
+    subtitle: 'Basic data protection information',
+    responsable: [
+      'Responsible: Reboot Academy, S.L. <a class="privacy-link">(+ Info)</a>',
+      'Purpose: management of browsing data and analysis of website visits.<a class="privacy-link">(+ Info)</a>',
+      'Rights: You can exercise your right of access, rectification, deletion and others, as shown in the extended information that you can find by visiting our <a href="/legal/privacy-policy" class="privacy-link">privacy policy</a>.'
+    ],
     texts: [
       {
-        title:
-          'Information in compliance with personal data protection regulations',
+        title: '',
         texts: [
+          'In compliance with the provisions of art. 22.2 of Law 34/2002 of Services of the Information Society (LSSI), from Reboot Academy we inform you that for the correct navigation and use of this website requires the installation of cookies.'
+        ]
+      },
+      {
+        title: 'Data protection information. Article 13 GDPR:',
+        texts: [
+          "The data collected through cookie technology will be processed with the legitimacy of the interested party's consent, in those cases where it is necessary (it will not be necessary for technical and personalization cookies), and the purpose of the installation and therefore processing of personal data associated with the use of this technology will be:",
+          '<ol style="margin-left: 20px"> <li>1. The configuration of technical security measures, personalization, form completion, and in general basic operation of the website, through the installation of technical cookies. </li> <li style="margin-top: 12px; margin-bottom: 12px">2. Facilitate users\' access to the official accounts of the website owner on the different social networks, or their arrival at the facilities through online map services; provide information and multimedia content from third parties, all through the installation of both technical and analytical cookies from third parties. </li> <li>3. The configuration and display of personalized or non-personalized advertising, through the installation of basic advertising cookies, or as specifically reported on the Reboot Academy website, in the section on installed cookies, behavioral advertising cookies.</li></ol>',
+          'The retention period for the data collected by cookies will generally be that indicated in the table that appears later in this document. The information in this document will be updated periodically. The retention period will begin at the end of each user session on the website.',
           '<strong>What are cookies and why do we use them?</strong>',
-          'A cookie is a small information file that is saved in your browser each time you visit our website.',
-          'Basically, a cookie is harmless: it does not contain viruses, trojans, worms, etc. that could damage your terminal, but it does have some impact on your right to the protection of your personal data, as it collects certain information about you (browsing habits, identity, preferences, etc.).',
-          'That is why, based on the regulations in force (LSSI and current regulations on personal data protection), the activation of certain types of cookies will need your prior authorization.',
-          'Before that, we will give you some additional information that will help you make better decisions in this regard:',
-          '1. Cookies can be of various types depending on their purpose:',
-          '- Technical cookies are necessary for our website to function, they do not need your authorization and are the only ones we have activated by default.',
-          '- The rest of the cookies are used to improve our page, to personalize it based on your preferences, or to be able to show you advertising adjusted to your searches, tastes, and personal interests. You can accept all these cookies by pressing the "Accept Cookies" button, configure them or reject their use by clicking on the "Configure Cookies" section.',
-          '2. Some cookies are our own (we will call them own cookies) and others belong to external companies that provide services for our website (we will call them third-party cookies: an example could be cookies from external providers such as Google). In this regard, it is important that you know that some of these external providers may be located outside of Spain. Globally, not all countries have the same level of data protection, with some countries being safer than others (for example, the European Union is a safe environment for your data). Our policy is to use reliable providers who, whether or not they are located in the European Union, have adopted adequate guarantees for the protection of your personal information. However, in the section called WHAT TYPES OF COOKIES ARE CURRENTLY USED ON OUR WEBSITE?, you can consult the various Privacy and Data Protection Policies of each of the mentioned external providers, in order to make a conscious decision about the activation or not of the third-party cookies used by our website.',
-          '3. Finally, depending on the length of time they remain active, cookies can be of two types:',
-          '- Session cookies: they expire automatically when you end the session on your computer, smartphone, or tablet. They are usually used to keep the necessary information while a service is being provided to you on a single occasion.',
-          '- Persistent cookies: remain stored on your computer, smartphone, or tablet for a certain period of time, which can vary from a few minutes to several years.',
-          '<strong>What information does a cookie store?</strong>',
-          'Cookies do not usually collect special categories of personal data (sensitive data). The data they store are of a technical nature, personal preferences, content personalization, etc.'
+          "Cookies are small text files that store user information and are stored on the user's device, whether PC, tablet, or mobile phone, and then send this information to the servers of the websites from which they were downloaded.",
+          'Where applicable, you can choose whether or not to consent to the installation of Reboot Academy cookies. If you do not accept or block them, your browsing experience may be impaired. Among the most common errors caused by the non-installation of cookies are errors in loading multimedia content, the inability to access the customer area, or the inability to configure website usage preferences.'
         ]
       },
       {
         title: 'What types of cookies are there?',
         texts: [
-          'In general, there are five types of cookies:',
-          '<strong>Technical cookies:</strong>',
-          'Technical cookies are strictly necessary for our website to function and for you to be able to navigate through it. This type of cookies is what, for example, allows us to identify you, give you access to certain restricted parts of the site if necessary, or remember different options or services you have already selected, such as your privacy preferences. Therefore, they are activated by default, and your authorization is not necessary.',
-          'Through your browser settings, you can block or alert the presence of this type of cookies, although such blocking will affect the correct operation of the various features of our website.',
-          '<strong>Analysis cookies:</strong>',
-          'Analysis cookies allow us to study the navigation of the users of our website in general (for example, which sections of the page are the most visited, what services are used the most and if they work correctly, etc.).',
-          'Based on the statistical information on navigation on our website, we can improve both the operation of the site itself and the various services it offers. Therefore, these cookies do not have an advertising purpose, but only serve to make our website work better, adapting to our users in general. By activating them, you will contribute to this continuous improvement.',
-          '<strong>You can activate or deactivate these cookies by checking the corresponding box, being deactivated by default.</strong>',
-          '<strong>Personalization cookies:</strong>',
-          'Functionality cookies allow us to remember your preferences, to personalize our website specifically for you with certain features and general options each time you access it (for example, the language in which the information is presented to you, the sections marked as favorites, your browser type, etc.).',
-          'Therefore, this type of cookies does not have an advertising purpose, but by activating them you will improve the functionality of the website (for example, adapting it to your type of browser) and the personalization of it based on your preferences (for example, presenting the information in the language you have chosen on previous occasions), which will contribute to the ease, usability, and comfort of our page during your navigation.',
-          "They are those that allow the user to access the service with some general characteristics predefined based on a series of criteria in the user's terminal such as would be the language, the type of browser through which the service is accessed, the regional configuration from where access the service, etc.",
-          '<strong>You can activate or deactivate these cookies by checking the corresponding box, being deactivated by default.</strong>',
-          '<strong>Advertising cookies:</strong>',
-          'Advertising cookies allow us to manage the advertising spaces included on our website based on criteria such as the content displayed or the frequency in which the ads are shown.',
-          'So for example, if the same ad has been shown several times on our website, and you have not shown a personal interest by clicking on it, it will not appear again. In summary, by activating this type of cookies, the advertising displayed on our website will be more useful and diverse, and less repetitive.',
-          '<strong>You can activate or deactivate these cookies by checking the corresponding box, being deactivated by default.</strong>',
-          '<strong>Behavioral advertising cookies:</strong>',
-          'Behavioral advertising cookies allow us to obtain information based on the observation of your habits and browsing behaviors on the web, in order to show you advertising content that is better suited to your tastes and personal interests.',
-          'To put it very simply, we will give you a fictitious example: if your last searches on the web were related to suspense literature, we would show you advertising about suspense books.',
-          'Therefore, by activating this type of cookies, the advertising that we show you on our website will not be generic, but will be oriented to your searches, tastes, and interests, thus being exclusively adjusted to you.',
-          '<strong>You can activate or deactivate these cookies by checking the corresponding box, being deactivated by default.</strong>',
-          '<strong>What are own and third-party cookies?</strong>',
-          [
-            '<strong>Own cookies:</strong> Own cookies are those that are generated and managed by the person responsible for providing the service requested by the user.',
-            '<strong>Third-party cookies:</strong> These are those that are generated by other entities other than the responsible person (external services or providers, such as Google, for example).'
-          ],
-          '<strong>What can I do with cookies?</strong>',
-          '- When you first access our website, a window is displayed informing you that cookies can be of various types:',
-          '- Technical cookies are necessary for our website to function, they do not need your authorization and are the only ones we have activated by default.',
-          '- The rest of the cookies are used to improve our page, to personalize it based on your preferences, or to be able to show you advertising adjusted to your searches, tastes, and personal interests. You can accept all these cookies by pressing the ACCEPT button, reject them by pressing the REJECT button or configure them by clicking on the COOKIE SETTINGS section.',
-          'We also inform you that, once you have activated any type of cookies, you have the possibility to deactivate them at any time, with the simple step of unchecking the corresponding box in the COOKIE SETTINGS section of our website. It will always be as easy for you to activate our own cookies as it is to deactivate them.',
-          'We also remind you that, through your browser settings, you can block or alert the presence of cookies, although such blocking may affect the correct operation of the various features of our website in the case of necessary technical cookies.',
-          'Finally, we indicate that, if you activate third-party cookies (external companies that provide services for our website) and later wish to deactivate them, you can do so in two ways: using the cookie deactivation tools of your browser or through the systems enabled by these external providers themselves.',
-          'Below, we provide you with the links for the management and blocking of cookies depending on the browser you use:',
-          [
-            '<strong>Internet Explorer: </strong>http://windows.microsoft.com/es-xl/internet-explorer/delete-manage-cookies#ie=ie-10',
-            '<strong>FireFox: </strong>http://support.mozilla.org/es/kb/habilitar-y-deshabilitar-cookies-que-los-sitios-web',
-            '<strong>Chrome: </strong>https://support.google.com/chrome/answer/95647?hl=es',
-            '<strong>Safari: </strong>https://www.apple.com/legal/privacy/es/cookies/'
-          ],
-          'You can also delete the cookies you have saved in your browser by going to the settings options of the same.',
-          '<strong>What type of cookies does our website store?</strong>',
-          'Next, we proceed to list the type of cookies that our website stores and their purpose:'
+          'Cookies can be classified according to 3 criteria:',
+          '<ol style="margin-left: 20px"><li>1. Entity that manages them: they can be the owner of the website (own) or other partners or collaborators, large internet platforms, and a long etcetera (third parties).</li><li style="margin-top: 12px; margin-bottom: 12px">2. Period of time they remain active: Cookies can last only as long as the user\'s session on the website (session cookies) or remain for longer than the session (persistent cookies).</li><li>3. According to their purpose.<ol style="margin-left: 20px"><li style="margin-top:10px">a. Technical cookies and personalization cookies. They are installed for security purposes, technical configuration, personalization of the website by the user, and in general basic operation of the website. Without them, the website may not function properly, and therefore they do not require the consent of the interested party.</li><li style="margin-top:10px">b. Analysis cookies. These cookies collect statistical information about the use and utilization of the website. They require the user\'s consent to their installation.</li><li style="margin-top:10px">c. Advertising cookies. These cookies show users third-party advertising through frames, pop-ups, bars, or any other means, through the website and the browser. They require the user\'s consent to their installation.</li><li style="margin-top:10px">d. Behavioral advertising cookies. The same as in the previous case, but collecting more information from the user, both about their use of the website and other actions performed in the browser or other websites. They require the user\'s consent to their installation.</li></ol ></li ></ol>'
+        ]
+      },
+      {
+        title: 'How do I manage cookies on my devices?',
+        texts: [
+          'You choose whether or not to accept the installation of cookies from this website on your devices. You can choose to block the installation of cookies directly from your browser, as well as choose to install some and delete others.'
+        ]
+      },
+      {
+        title: 'How to configure cookies according to your browser:',
+        texts: [
+          '<li>Internet Explorer: Tools > Internet Options > Privacy > Settings. For more information, you can consult <a class="privacy-link" href="https://support.microsoft.com/en-us/windows" target="u_blank">Microsoft support</a> or your browser\'s Help.</li>',
+          '<li>Firefox: Tools > Options > Privacy > History > Custom Settings. For more information, you can consult <a class="privacy-link" href="https://support.mozilla.org/en-US/" target="u_blank">Mozilla Support</a> or the browser\'s Help.</li>',
+          '<li>Chrome: Settings > Show advanced settings > Privacy > Content settings. For more information, you can consult <a class="privacy-link" href="https://support.google.com/chrome/?hl=en#topic=7439538" target="u_blank">Google support/a> or the browser\'s Help.</li>',
+          '<li>Safari: Preferences > Security. For more information, you can consult <a class="privacy-link" href="https://support.apple.com/es-es/safari" target="u_blank">Apple Support</a> or the browser Help.</li>',
+          '<li>Opera: Settings > Options > Advanced > For more information, you can consult <a class="privacy-link" href="https://help.opera.com/en/latest/web-preferences/#cookies" target="u_blank">Opera Support</a> or the browser Help.</li>',
+          '*These settings may not be available on mobile devices such as tablets or smartphones.',
+          '*If you use a browser other than those mentioned above, please check its policy for installing, using, and blocking cookies.'
+        ]
+      },
+      {
+        title: 'Information about cookies used on this website',
+        texts: [
+          'The following is a list of the cookies used on this website. This list is not exhaustive and its content will be updated periodically.'
         ]
       }
     ],
@@ -283,14 +268,26 @@ const legal = {
       {
         name: '_fbp',
         time: '3 months',
-        use: 'Used by Facebook to deliver a series of advertising products such as real-time bidding from third party advertisers.'
+        use: 'This cookie is set by Facebook to deliver advertising when you are on Facebook or a digital platform powered by Facebook advertising after visiting this website.'
       },
       {
         name: 'viewed_cookie_policy',
         time: '1 year',
         use: 'Internal use cookies necessary for the operation of the display of the cookie policy on the website.'
+      },
+      {
+        name: 'prism_',
+        time: '1 month',
+        use: 'Collects information about user preferences and/or interaction with third-party content. Web campaigns – This is used by the CRM campaign platform, used by website owners to promote events or products.'
       }
-    ]
+    ],
+    updatedCookies: {
+      title: 'Cookie Policy Update and Use of Other Cookies.',
+      text: [
+        'Web platforms and all online tools are constantly evolving, and with them, the technology they use to maximize the performance of their services. Therefore, it is very possible that in the future there will be changes associated with both the type of cookies and the partners we work with, or retention periods or legal grounds for processing. Reboot Academy is committed to keeping this privacy policy, as well as the information provided through the installed cookie management tool, as up-to-date as possible.',
+        'If any of the changes introduced require your consent, we will inform you of this situation beforehand or upon accessing the website.'
+      ]
+    }
   },
   privacy_policy: {
     title: 'Privacy policy',

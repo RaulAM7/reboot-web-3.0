@@ -138,74 +138,59 @@ const legal = {
       ]
     },
     title: 'Política de cookies',
+    subtitle: 'Información básica de protección de datos',
+    responsable: [
+      'Responsable: Reboot Academy, S.L. <a class="privacy-link">(+ Info)</a>',
+      'Finalidad: gestión de datos de navegación y análisis de las visitas de la web. <a class="privacy-link">(+ Info)</a>',
+      'Derechos: puede ejercitar su derecho de acceso, rectificación, supresión y otros, tal como aparece en la información ampliada que puede conocer visitando nuestra <a href="/legal/privacy-policy" class="privacy-link">política de privacidad</a>.'
+    ],
     texts: [
       {
-        title:
-          'Información en cumplimiento de la normativa de protección de datos personales',
+        title: '',
         texts: [
+          'En cumplimiento de lo establecido el art. 22.2 de la Ley 34/2002 de Servicios de la Sociedad de la información (LSSI), desde Reboot Academy le informamos que para la correcta navegación y uso de esta página web se requiere de la instalación de cookies.'
+        ]
+      },
+      {
+        title: 'Información sobre protección de datos. Artículo 13 RGPD:',
+        texts: [
+          'Los datos recabados a través de la tecnología cookie serán tratados con la legitimación del consentimiento del interesado, en aquellos casos en que sea necesario (no lo será para las cookies técnicas y de personalización), y la finalidad de la instalación y por ende tratamiento de datos personales asociados al uso de esta tecnología será:',
+          '<ol style="margin-left: 20px"> <li>1. La configuración de medidas técnicas de seguridad, personalización, cumplimentación de formularios, y en general funcionamiento básico de la web, a través de la instalación de cookies técnicas. </li> <li style="margin-top: 12px; margin-bottom: 12px">2. Facilitar a los usuarios el acceso a las cuentas oficiales del titular de la web en las distintas redes sociales, o su llegada a las dependencias a través de servicios de mapas online; facilitar información y contenidos multimedia de terceros, todo ello a través de la instalación de cookies tanto técnicas como analíticas, de terceros. </li> <li> 3. La configuración y muestra de publicidad personalizada o no, a través de la instalación de cookies publicitarias básicas, o según se informe específicamente en la web de Reboot Academy, en el apartado de cookies instaladas, de cookies de publicidad comportamental.</li></ol>',
+          'El plazo de conservación de los datos recogidos por las cookies será por regla general el que se indica en la tabla que aparece más adelante en este mismo documento. La información de este documento se actualizará periódicamente. El plazo de conservación contará a partir de la finalización de cada sesión del usuario en la página web.',
           '<strong>¿Qué son las cookies y para qué las usamos?</strong>',
-          'Una cookie o galleta informática es un pequeño archivo de información que se guarda en su navegador cada vez que visita nuestra página web.',
-          'En principio, una cookie es inofensiva: no contiene virus, troyanos, gusanos, etc. que puedan dañar tu terminal, pero sí tiene cierto impacto sobre tu derecho a la protección de tus datos personales, pues recoge determinada información concerniente a tu persona (hábitos de navegación, identidad, preferencias, etc.).',
-          'Es por ello que, en base a lo establecido en la normativa aplicable (LSSI y normativa vigente de protección de datos personales), la activación de determinados tipos de cookies necesitará de tu autorización previa.',
-          'Antes de ello, te daremos alguna información adicional que te ayudará a una mejor toma de decisiones al respecto:',
-          '1. Las cookies pueden ser de varios tipos en función de su finalidad:',
-          '- Las cookies técnicas son necesarias para que nuestra página web pueda funcionar, no necesitan de tu autorización y son las únicas que tenemos activadas por defecto.',
-          '- El resto de cookies sirven para mejorar nuestra página, para personalizarla en base a tus preferencias, o para poder mostrarte publicidad ajustada a tus búsquedas, gustos e intereses personales. Puedes aceptar todas estas cookies pulsando el botón "Aceptar Cookies" o configurarlas o rechazar su uso clicando en el apartado "Configurar Cookies".',
-          '2. Algunas cookies son nuestras (las denominaremos cookies propias) y otras pertenecen a empresas externas que prestan servicios para nuestra página web (las denominaremos cookies de terceros: un ejemplo podrían ser las cookies de proveedores externos como Google). En este sentido, es importante que sepas que algunos de dichos proveedores externos pueden estar ubicados fuera de España. A nivel mundial, no todos los países tienen un mismo nivel de protección de datos, existiendo algunos países más seguros que otros (por ejemplo, la Unión Europea es un entorno seguro para tus datos). Nuestra política es recurrir a proveedores confiables que, con independencia de que se encuentren o no ubicados en la Unión Europea, hayan adoptado las garantías adecuadas para la protección de tu información personal. No obstante, en el apartado denominado ¿QUÉ TIPO DE COOKIES SE UTILIZAN ACTUALMENTE EN NUESTRA PÁGINA WEB?, puedes consultar las distintas Políticas de privacidad y protección de datos de cada uno de los referidos proveedores externos, a fin de tomar una decisión consciente sobre la activación o no de las cookies de terceros que utiliza nuestra página web.',
-          '3. Finalmente, indicarte que, en función del plazo de tiempo que permanecen activas, las cookies pueden ser de dos tipos:',
-          '- Cookies de sesión: expiran automáticamente cuando terminas la sesión en tu ordenador, “smartphone” o tableta. Suelen emplearse para conservar la información necesaria mientras se te presta un servicio en una sola ocasión.',
-          '- Cookies persistentes: permanecen almacenadas en tu ordenador, “smartphone” o tableta durante un periodo determinado, que puede variar desde unos minutos hasta varios años.',
-          '<strong>¿Qué información guarda una cookie?</strong>',
-          'Las cookies no suelen recoger categorías especiales de datos personales (datos sensibles). Los datos que guardan son de carácter técnico, preferencias personales, personalización de contenidos, etc.'
+          'Las cookies son pequeños ficheros de texto, que guardan información del usuario y se almacenan de su propio dispositivo bien sea PC, Tablet o móvil, para luego remitir dicha información a los servidores de las páginas web desde donde han sido descargadas.',
+          'En los casos que corresponda, usted puede elegir prestar o no su consentimiento a la instalación de las cookies de Reboot Academy. En el caso de no aceptarlas, o de bloquearlas, su navegación por la página puede no ser correcta. Entre los fallos más habituales por la no instalación de las cookies se encuentra el error en la carga de contenidos multimedia, la imposibilidad de entrar en la zona cliente o de configurar las preferencias de uso de la página.'
         ]
       },
       {
         title: '¿Qué tipo de cookies existen?',
         texts: [
-          'Con carácter general, existen cinco tipos de cookies:',
-          '<strong>Cookies técnicas:</strong>',
-          'Las cookies técnicas son estrictamente necesarias para que nuestra página web funcione y puedas navegar por la misma. Este tipo de cookies son las que, por ejemplo, nos permiten identificarte, darte acceso a determinadas partes restringidas de la página si fuese necesario, o recordar diferentes opciones o servicios ya seleccionados por ti, como tus preferencias de privacidad. Por ello, están activadas por defecto, no siendo necesaria tu autorización al respecto.',
-          'A través de la configuración de tu navegador, puedes bloquear o alertar de la presencia de este tipo de cookies, si bien dicho bloqueo afectará al correcto funcionamiento de las distintas funcionalidades de nuestra página web.',
-          '<strong>Cookies de análisis:</strong>',
-          'Las cookies de análisis nos permiten estudiar la navegación de los usuarios de nuestra página web en general (por ejemplo, qué secciones de la página son las más visitadas, qué servicios se usan más y si funcionan correctamente, etc.).',
-          'A partir de la información estadística sobre la navegación en nuestra página web, podemos mejorar tanto el propio funcionamiento de la página como los distintos servicios que ofrece. Por tanto, estas cookies no tienen una finalidad publicitaria, sino que únicamente sirven para que nuestra página web funcione mejor, adaptándose a nuestros usuarios en general. Activándolas contribuirás a dicha mejora continua.',
-          '<strong>Puedes activar o desactivar estas cookies marcando la casilla correspondiente, estando desactivadas por defecto.</strong>',
-          '<strong>Cookies de personalización:</strong>',
-          'Las cookies de funcionalidad nos permiten recordar tus preferencias, para personalizar a tu medida determinadas características y opciones generales de nuestra página web, cada vez que accedas a la misma (por ejemplo, el idioma en que se te presenta la información, las secciones marcadas como favoritas, tu tipo de navegador, etc.).',
-          'Por tanto, este tipo de cookies no tienen una finalidad publicitaria, sino que activándolas mejorarás la funcionalidad de la página web (por ejemplo, adaptándose a tu tipo de navegador) y la personalización de la misma en base a tus preferencias (por ejemplo, presentando la información en el idioma que hayas escogido en anteriores ocasiones), lo cual contribuirá a la facilidad, usabilidad y comodidad de nuestra página durante tu navegación',
-          'Son aquéllas que permiten al usuario acceder al servicio con algunas características de carácter general predefinidas en función de una serie de criterios en el terminal del usuario como por ejemplo serian el idioma, el tipo de navegador a través del cual accede al servicio, la configuración regional desde donde accede al servicio, etc.',
-          '<strong>Puedes activar o desactivar estas cookies marcando la casilla correspondiente, estando desactivadas por defecto.</strong>',
-          '<strong>Cookies publicitarias:</strong>',
-          'Las cookies de publicidad nos permiten la gestión de los espacios publicitarios incluidos en nuestra página web en base a criterios como el contenido mostrado o la frecuencia en la que se muestran los anuncios.',
-          'Así por ejemplo, si se te ha mostrado varias veces un mismo anuncio en nuestra página web, y no has mostrado un interés personal haciendo clic sobre él, este no volverá a aparecer. En resumen, activando este tipo de cookies, la publicidad mostrada en nuestra página web será más útil y diversa, y menos repetitiva.',
-          '<strong>Puedes activar o desactivar estas cookies marcando la casilla correspondiente, estando desactivadas por defecto.</strong>',
-          '<strong>Cookies de publicidad comportamental:</strong>',
-          'Las cookies de publicidad comportamental nos permiten obtener información basada en la observación de tus hábitos y comportamientos de navegación en la web, a fin de poder mostrarte contenidos publicitarios que se ajusten mejor a tus gustos e intereses personales.',
-          'Para que lo entiendas de manera muy sencilla, te pondremos un ejemplo ficticio: si tus últimas búsquedas en la web estuviesen relacionadas con literatura de suspense, te mostraríamos publicidad sobre libros de suspense.',
-          'Por tanto, activando este tipo de cookies, la publicidad que te mostremos en nuestra página web no será genérica, sino que estará orientada a tus búsquedas, gustos e intereses, ajustándose por tanto exclusivamente a ti.',
-          '<strong>Puedes activar o desactivar estas cookies marcando la casilla correspondiente, estando desactivadas por defecto.</strong>',
-          '<strong>¿Qué son las cookies propias y las de terceros?</strong>',
-          [
-            '<strong>Cookies propias:</strong> Las cookies propias son aquellas que se generan y gestionan por el propio responsable que presta el servicio solicitado por el usuario.',
-            '<strong>Cookies de terceros:</strong> Son aquellas que se generan por otras entidades distintas al propio responsable (servicios o proveedores externos, como por ejemplo Google).'
-          ],
-          '<strong>¿Qué puedo hacer con las cookies?</strong>',
-          '-Cuando accedes por primera vez a nuestra página web, se te muestra una ventana en la que te informamos que las cookies pueden ser de varios tipos:',
-          '- Las cookies técnicas son necesarias para que nuestra página web pueda funcionar, no necesitan de tu autorización y son las únicas que tenemos activadas por defecto.',
-          '- El resto de cookies sirven para mejorar nuestra página, para personalizarla en base a tus preferencias, o para poder mostrarte publicidad ajustada a tus búsquedas, gustos e intereses personales.Puedes aceptar todas estas cookies pulsando el botón ACEPTAR, rechazarlas pulsando el botón RECHAZAR o configurarlas clicando en el apartado CONFIGURACIÓN DE COOKIES.',
-          'Informarte también que, una vez que hayas activado cualquier tipo de cookies, tienes la posibilidad de desactivarlas en el momento que desees, con el simple paso de desmarcar la casilla correspondiente en el apartado CONFIGURACIÓN DE COOKIES de nuestra página web. Siempre será tan sencillo para ti activar nuestras cookies propias como desactivarlas.',
-          'Recordarte asimismo que, a través de la configuración de tu navegador, puedes bloquear o alertar de la presencia de cookies, si bien dicho bloqueo puede afectar al correcto funcionamiento de las distintas funcionalidades de nuestra página web en el caso de las cookies técnicas necesarias.',
-          'Por último, indicarte que, si activas cookies de terceros (empresas externas que prestan servicios para nuestra página web) y posteriormente deseas desactivarlas, podrás hacerlo de dos formas: usando las herramientas de desactivación de cookies de tu navegador o a través de los propios sistemas habilitados por dichos proveedores externos.',
-          'A continuación, le facilitamos los enlaces para la gestión y bloqueo de cookies dependiendo del navegador que utilice:',
-          [
-            '<strong>Internet Explorer: </strong>http://windows.microsoft.com/es-xl/internet-explorer/delete-manage-cookies#ie=ie-10',
-            '<strong>FireFox: </strong>http://support.mozilla.org/es/kb/habilitar-y-deshabilitar-cookies-que-los-sitios-web',
-            '<strong>Chrome: </strong>https://support.google.com/chrome/answer/95647?hl=es',
-            '<strong>Safari: </strong>https://www.apple.com/legal/privacy/es/cookies/'
-          ],
-          'También puede borrar las cookies que tenga guardadas en su navegador acudiendo a las opciones de configuración del mismo',
-          '<strong>¿Qué tipo de cookies guarda nuestra página web?</strong>',
-          'A continuación, procedemos a relacionar el tipo de cookies que guarda nuestra página web y la finalidad de las mismas:'
+          'Las cookies pueden catalogarse según 3 criterios:',
+          '<ol style="margin-left: 20px"><li>1. Entidad que las gestiona: pueden ser del titular de la web (propias) o de otros socios o colaboradores, grandes plataformas de internet, y un largo etcétera de (terceros).</li><li style="margin-top: 12px; margin-bottom: 12px">2. Plazo en que permanecen activas: Las cookies pueden durar solo lo que dure la sesión del usuario en la página web (de sesión) o permanecer por más tiempo que la sesión (cookies persistentes).</li><li>3. Según su finalidad.<ol style="margin-left: 20px"><li style="margin-top:10px">a. Cookies técnicas y cookies de personalización. Se instalan con fines de seguridad, configuración técnica, personalización de la web por parte del usuario, y en general funcionamiento básico de la web. Sin ellas la web puede no funcionar adecuadamente, y por lo tanto no requieren consentimiento del interesado.</li><li style="margin-top:10px">b. Cookies de análisis. Son cookies que recaban información sobre datos estadísticos de uso y utilización de la web. Requieren que el usuario consienta su instalación.</li><li style="margin-top:10px">c. Cookies publicitarias. Son cookies que muestran a los usuarios publicidad de terceros a través de marcos, pop ups, barras o cualquier otra modalidad, a través de la web, así como del navegador. Requieren que el usuario consienta su instalación.</li><li style="margin-top:10px">d. Cookies de publicidad comportamental. Igual que en el caso anterior, pero recabando mayor información del usuario, tanto del uso de la web, como de otras acciones realizadas en el navegador u otras webs. Requieren que el usuario consienta su instalación.</li></ol ></li ></ol>'
+        ]
+      },
+      {
+        title: '¿Cómo administro las cookies de mis dispositivos?',
+        texts: [
+          'Usted elige si acepta o no la instalación de cookies de esta página web en sus dispositivos. Puede elegir el bloqueo directo de la instalación de las cookies desde su navegador, así como también puede elegir la instalación de unas y el borrado de otras.'
+        ]
+      },
+      {
+        title: 'Cómo configurar las cookies según su navegador:',
+        texts: [
+          '<li>Internet Explorer: Herramientas > Opciones de Internet > Privacidad > Configuración.Para más información, puede consultar el <a class="privacy-link" href="https://support.microsoft.com/es-es/windows" target="u_blank">soporte de Microsoft</a> o la Ayuda del navegador.</li>',
+          '<li>Firefox: Herramientas > Opciones > Privacidad > Historial > Configuración Personalizada. Para más información, puede consultar el <a class="privacy-link" href="https://support.mozilla.org/es/" target="u_blank">soporte de Mozilla</a> o la Ayuda del navegador. </li>',
+          '<li>Chrome: Configuración > Mostrar opciones avanzadas > Privacidad > Configuración de contenido. Para más información, puede consultar el <a class="privacy-link" href="https://support.google.com/chrome/?hl=es#topic=7439538" target="u_blank">soporte de Google</a> o la Ayuda del navegador.</li>',
+          '<li>Safari: Preferencias > Seguridad. Para más información, puede consultar el <a class="privacy-link" href="https://support.apple.com/es-es/safari" target="u_blank">soporte de Apple</a>o la Ayuda del navegador.</li>',
+          '<li>Opera: Configuración > Opciones > Avanzado > Para más información, puede consultar el <a class="privacy-link" href="https://help.opera.com/en/latest/web-preferences/#cookies" target="u_blank">soporte de Opera</a> o la Ayuda del navegador.</li>',
+          '*Estas configuraciones pueden no estar disponibles en dispositivos móviles tales como tablets o smartphones.',
+          '*Si usa otro navegador distinto a los anteriores, consulte su política de instalación, uso y bloqueo de cookies.'
+        ]
+      },
+      {
+        title: 'Información sobre cookies utilizadas en esta web',
+        texts: [
+          'La siguiente es una relación de las cookies usadas en esta página web. Esta lista no tiene carácter limitativo y su contenido se actualizará periódicamente.'
         ]
       }
     ],
@@ -283,14 +268,26 @@ const legal = {
       {
         name: '_fbp',
         time: '3 meses',
-        use: 'Utilizada por Facebook para proporcionar una serie de productos publicitarios como pujas en tiempo real de terceros anunciantes.'
+        use: 'Facebook configura esta cookie para entregar publicidad cuando están en Facebook o en una plataforma digital impulsada por publicidad de Facebook después de visitar este sitio web.'
       },
       {
         name: 'viewed_cookie_policy',
         time: '1 año',
         use: 'Cookies de uso interno necesaria para el funcionamiento de la visualización de la política de cookies de la web.'
+      },
+      {
+        name: 'prism_',
+        time: '1 mes',
+        use: 'Recoge información de las preferencias y/o interacción del usuario con contenido de terceros. campañas web – Esto se usa en la plataforma de campaña CRM, utilizada para propietarios de webs para promover eventos o productos.'
       }
-    ]
+    ],
+    updatedCookies: {
+      title: 'Actualización de la política de cookies y uso de otras cookies.',
+      text: [
+        'Las plataformas web y todas las herramientas online evolucionan continuamente y con ellas la tecnología que aplican para maximizar el rendimiento de sus servicios, por tanto, es muy posible que a futuro existan cambios asociados tanto a la tipología de cookies, como de los partners con los que trabajamos, o de plazos de conservación o legitimaciones para los tratamientos realizados. Reboot Academy se compromete a mantener lo más actualizada posible esta política de privacidad, así como la información facilitada a través de la herramienta de gestión de cookies instalada.',
+        'Si algún cambio de los introducidos requiere de su consentimiento, le informaremos de dicha situación previamente, o bien durante su acceso a la propia web.'
+      ]
+    }
   },
   privacy_policy: {
     title: 'Política de privacidad',
