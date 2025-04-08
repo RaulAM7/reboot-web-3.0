@@ -31,7 +31,7 @@ function Cookies () {
         <h3 className='font-bold mb-4 text-xl md:text-2xl'>
           {cookies.subtitle}
         </h3>
-        <div className='border-2 border-gray-300 rounded-lg p-4'>
+        <div className='border-[0.5px] border-gray-300 rounded-lg p-4 lg:w-2/3'>
           {cookies.responsable.map((responsable, index) => (
             <p
               className='mb-2'

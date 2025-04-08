@@ -180,7 +180,7 @@ const legal = {
         texts: [
           '<li>Internet Explorer: Tools > Internet Options > Privacy > Settings. For more information, you can consult <a class="privacy-link" href="https://support.microsoft.com/en-us/windows" target="u_blank">Microsoft support</a> or your browser\'s Help.</li>',
           '<li>Firefox: Tools > Options > Privacy > History > Custom Settings. For more information, you can consult <a class="privacy-link" href="https://support.mozilla.org/en-US/" target="u_blank">Mozilla Support</a> or the browser\'s Help.</li>',
-          '<li>Chrome: Settings > Show advanced settings > Privacy > Content settings. For more information, you can consult <a class="privacy-link" href="https://support.google.com/chrome/?hl=en#topic=7439538" target="u_blank">Google support/a> or the browser\'s Help.</li>',
+          '<li>Chrome: Settings > Show advanced settings > Privacy > Content settings. For more information, you can consult <a class="privacy-link" href="https://support.google.com/chrome/?hl=en#topic=7439538" target="u_blank">Google support</a> or the browser\'s Help.</li>',
           '<li>Safari: Preferences > Security. For more information, you can consult <a class="privacy-link" href="https://support.apple.com/es-es/safari" target="u_blank">Apple Support</a> or the browser Help.</li>',
           '<li>Opera: Settings > Options > Advanced > For more information, you can consult <a class="privacy-link" href="https://help.opera.com/en/latest/web-preferences/#cookies" target="u_blank">Opera Support</a> or the browser Help.</li>',
           '*These settings may not be available on mobile devices such as tablets or smartphones.',
