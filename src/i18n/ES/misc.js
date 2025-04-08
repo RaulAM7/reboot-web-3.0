@@ -91,14 +91,15 @@ const misc = {
       rights: 'Derechos',
       info: 'Información adicional',
       textPrivacyPolicyTitle:
-      'Información básica sobre la protección de datos personales',
+        'Información básica sobre la protección de datos personales',
       textPrivacyPolicyResponsible:
         'Responsable del tratamiento: Reboot Academy, S.L.',
       textPrivacyPolicyContactPurpose:
         'Finalidad: gestionar y contestar tus consultas y solicitudes; remitirte presupuestos o valoraciones económicas; si así lo solicitas, recibir ofertas y otras comunicaciones informativas o de interés sobre Reboot Academy, por distintos medios de contacto, incluidos los electrónicos (SMS, Correo, apps)',
       textPrivacyPolicyCoursePurpose:
         'Los datos personales proporcionados al cumplimentar este formulario serán tratados por Reboot Academy, S.L., para gestionar tu solicitud de inscripción a nuestros cursos, así como para ponernos en contacto contigo en relación a los mismos o a la convocatoria de una entrevista. También, si así lo consientes, podremos enviarte comunicaciones informativas sobre otros cursos, formaciones, eventos y acciones en general convocadas por Reboot. Puedes ejercitar tus derechos de acceso, rectificación y supresión, entre otros, y saber más sobre cómo tratamos tus datos, visitando la información adicional que consta en nuestra ',
-      textPrivacyPolicyRights: 'Derechos: puede ejercitar su derecho de acceso, rectificación, supresión y otros, tal como aparece en la información ampliada que puede conocer visitando nuestra política deprivacidad. ',
+      textPrivacyPolicyRights:
+        'Derechos: puede ejercitar su derecho de acceso, rectificación, supresión y otros, tal como aparece en la información ampliada que puede conocer visitando nuestra política deprivacidad. ',
       linkPrivacyPolicy: 'política de privacidad'
     },
     contact: 'Déjanos tus datos para poder ponernos en contacto contigo.',
@@ -142,9 +143,10 @@ const misc = {
     accept: 'Aceptar Cookies',
     revoke: 'Rechazar Cookies',
     select: 'Aceptar Selección',
+    advice: 'Aviso Legal',
     politica: 'Politica de Cookies',
     privacy: 'Política de Privacidad',
-    transp: 'Transparencia',
+    transp: 'Portal de Transparencia',
     data: {
       title: 'Sus datos seguros',
       intro:

@@ -20,6 +20,94 @@ const legal = {
       'This Policy will be reviewed by the Management / Governing Body of <strong>REBOOT ACADEMY, S.L.</strong> as often as deemed necessary, to adapt, at all times, to the provisions in force concerning the protection of personal data.'
     ]
   },
+  notice: {
+    title: 'Legal Notice',
+    sections: [
+      {
+        title: 'I. PURPOSE',
+        texts: [
+          'These legal conditions are established by Reboot Academy, S.L., hereinafter Reboot Academy, in order to define the criteria and terms of use for the website: www.reboot.academy.'
+        ],
+        titleData: 'Owner Information',
+        titleDataText:
+          'In accordance with the provisions of the Information Society Services and Electronic Commerce Act (LSSICE) 34/2002, Reboot Academy provides the ownership details of this website:',
+        identificationData: {
+          title: 'Identification and Contact',
+          texts: [
+            'Reboot Academy, S.L.',
+            'NIF: B76355965',
+            'Address: C. Luis Morote, 6, 1st floor, office 8, 35007 Las Palmas de Gran Canaria, Las Palmas',
+            'Phone: 722 777 505',
+            'Email: nisa@reboot.academy'
+          ],
+          subText:
+            'By entering this website, the visitor acquires the status of user. By accessing, using, and browsing this site, the user accepts the terms outlined in this section, in the version published at the time of access. Reboot Academy reserves the right to modify its legal terms at any time, as well as to make any technical or visual improvements it deems appropriate. If the modifications affect user privacy, prior notice will be given before the changes take effect.'
+        }
+      },
+      {
+        title: 'II. PRIVACY POLICY',
+        texts: [
+          'You can view our privacy policy by visiting the following link: <a href="/legal/privacy-policy" target="_blank" style="text-decoration: underline; color:hsl(220, 98%, 74%)">Privacy Policy</a>'
+        ]
+      },
+      {
+        title: 'III. LINK POLICY',
+        texts: [
+          'This website may include links to third-party pages in order to provide additional information about our products and services; to include information about our providers and trusted websites; and to facilitate user access to Reboot Academy’s profiles on various social media and internet platforms.',
+          'Reboot Academy only manages and is responsible for the website www.reboot.academy. The links included on the website have been selected in good faith and with due care, but under no circumstances is it responsible for the content, offers and/or products and services users may find on the pages to which the links redirect.'
+        ]
+      },
+      {
+        title: 'IV. INTELLECTUAL PROPERTY',
+        texts: [
+          'REBOOT ACADEMY is a registered trademark at the Spanish Patent and Trademark Office (OEPM) by Reboot Academy, S.L. It may not be used by anyone other than its owner unless authorized.',
+          'Reboot Academy only manages and is responsible for the website www.reboot.academy. The links included on the website have been selected in good faith and with due care, but under no circumstances is it responsible for the content, offers and/or products and services users may find on the pages to which the links redirect.',
+          'Likewise, all website content — design, applications, graphic and multimedia content, blog posts, written content of different sections, web development, logos, brands, products, and any other object subject to intellectual or industrial property rights (whether mentioned in this list or not, which is illustrative and not limiting) — are the property of Reboot Academy, S.L. or third parties. Total or partial reproduction, copying, distribution, disclosure, transformation, commercialization, or any other activity that undermines the rights of the website owner or the holders of intellectual or industrial property rights is not permitted. Users may only make private use of this website.'
+        ]
+      },
+      {
+        title: 'V. USER OBLIGATIONS',
+        texts: [
+          'By accessing and using this website, the user implicitly accepts the following general terms:'
+        ],
+        listText: [
+          {
+            titleList:
+              '<strong>Intellectual Property:</strong> The user may not use the information contained herein, nor the design or graphic content, without the authorization of the website owner or the holders of intellectual or industrial property rights. Otherwise, it would constitute an infringement of those rights.',
+            itemList: [
+              'Total or partial reproduction of the website content is not permitted.',
+              'The use of the trade name, brand, image, or logo of Reboot Academy, S.L. is not allowed without the website owner’s authorization.',
+              'If you want to reproduce or use blog publications, you must request the website owner’s consent.'
+            ]
+          },
+          {
+            titleList:
+              'The user is responsible for the accuracy of the information they provide and agrees to report any changes.'
+          },
+          {
+            titleList:
+              'Acceptance of cookies installation is voluntary; the user must block them or exit the site before they are installed, which will occur after a reasonable period upon accessing the site.'
+          }
+        ]
+      },
+      {
+        title: 'VI. LIABILITY EXCLUSIONS',
+        texts: [
+          '<strong>Data Protection:</strong> Reboot Academy has implemented the necessary technical and organizational measures to ensure the security of users’ personal data and to prevent its alteration, loss, processing and/or unauthorized access, considering the state of technology, the nature of the data, and the risks they are exposed to, whether from human action or natural/physical sources.',
+          '<strong>Cookies:</strong> Users who block cookies or similar technologies should be aware that such blocking may result in impaired navigation and use of this website. In this regard, Reboot Academy shall not be held responsible, in whole or in part, for such issues. You can view our <a href="/legal/privacy-policy" target="_blank"  style="text-decoration: underline; color:hsl(220, 98%, 74%)">Privacy Policy</a>.',
+          '<strong>Comments:</strong> Reboot Academy is not responsible for the content of comments left by users on the website and/or blog. Active monitoring of comments is not performed, therefore, Reboot Academy is not responsible for how long an inappropriate comment may remain online. If the website owner or a user finds a comment that infringes on third-party rights or violates safety, integrity, or public morality, it may be removed.'
+        ]
+      },
+      {
+        title: 'VII. APPLICABLE LAW AND JURISDICTION',
+        texts: [
+          'The applicable regulations are those of the Spanish legal system.',
+          '<span style="text-decoration: underline">Consumers and users:</span> In the event of a dispute, the Courts and Tribunals that will have jurisdiction will be those established by the applicable legal regulations: the buyer’s domicile or the place where the obligation is fulfilled.',
+          '<span style="text-decoration: underline">Professional buyer or company: </span> In the event of a dispute between the parties, both parties, expressly waiving their own jurisdiction, submit to the Courts and Tribunals of Las Palmas de Gran Canaria.'
+        ]
+      }
+    ]
+  },
   cookies: {
     banner: {
       title: 'Cookies Information',
@@ -52,7 +140,8 @@ const legal = {
     title: 'Cookies policy',
     texts: [
       {
-        title: 'Information in compliance with personal data protection regulations',
+        title:
+          'Information in compliance with personal data protection regulations',
         texts: [
           '<strong>What are cookies and why do we use them?</strong>',
           'A cookie is a small information file that is saved in your browser each time you visit our website.',
@@ -84,7 +173,7 @@ const legal = {
           '<strong>Personalization cookies:</strong>',
           'Functionality cookies allow us to remember your preferences, to personalize our website specifically for you with certain features and general options each time you access it (for example, the language in which the information is presented to you, the sections marked as favorites, your browser type, etc.).',
           'Therefore, this type of cookies does not have an advertising purpose, but by activating them you will improve the functionality of the website (for example, adapting it to your type of browser) and the personalization of it based on your preferences (for example, presenting the information in the language you have chosen on previous occasions), which will contribute to the ease, usability, and comfort of our page during your navigation.',
-          'They are those that allow the user to access the service with some general characteristics predefined based on a series of criteria in the user\'s terminal such as would be the language, the type of browser through which the service is accessed, the regional configuration from where access the service, etc.',
+          "They are those that allow the user to access the service with some general characteristics predefined based on a series of criteria in the user's terminal such as would be the language, the type of browser through which the service is accessed, the regional configuration from where access the service, etc.",
           '<strong>You can activate or deactivate these cookies by checking the corresponding box, being deactivated by default.</strong>',
           '<strong>Advertising cookies:</strong>',
           'Advertising cookies allow us to manage the advertising spaces included on our website based on criteria such as the content displayed or the frequency in which the ads are shown.',
@@ -164,7 +253,7 @@ const legal = {
       {
         name: 'NID',
         time: '6 months',
-        use: 'The NID cookie contains a unique ID that Google uses to remember your preferences and other information, such as your preferred language (e.g., Spanish), the number of search results you wish to be displayed per page (e.g., 10 or 20), and whether you want Google\'s SafeSearch filter to be on or off.'
+        use: "The NID cookie contains a unique ID that Google uses to remember your preferences and other information, such as your preferred language (e.g., Spanish), the number of search results you wish to be displayed per page (e.g., 10 or 20), and whether you want Google's SafeSearch filter to be on or off."
       },
       {
         name: 'ANID',
@@ -184,7 +273,7 @@ const legal = {
       {
         name: '1P_JAR',
         time: '1 month',
-        use: 'To personalize ads according to the user\'s interests.'
+        use: "To personalize ads according to the user's interests."
       },
       {
         name: '_cfduid',
@@ -207,7 +296,8 @@ const legal = {
     title: 'Privacy policy',
     texts: [
       {
-        title: 'Information in compliance with personal data protection regulations',
+        title:
+          'Information in compliance with personal data protection regulations',
         texts: [
           'In Europe and Spain, there are Data Protection norms designed to protect your personal information that are mandatory for our entity.',
           'Therefore, it is very important for us that you perfectly understand what we are going to do with the personal data we ask you for. Thus, we will be transparent and will give you control of your data, with simple language and clear options that will allow you to decide what we do with your personal information.',
@@ -289,7 +379,8 @@ const legal = {
         ]
       },
       {
-        title: 'In case you feel that your rights have been neglected, where can you make a complaint?',
+        title:
+          'In case you feel that your rights have been neglected, where can you make a complaint?',
         texts: [
           'In case you feel that your rights have been neglected by our entity, you can make a complaint at the Spanish Data Protection Agency, through one of the following means:',
           '- Electronic headquarters: www.aepd.es',
@@ -316,7 +407,8 @@ const legal = {
   },
   transparency: {
     title: 'Transparency',
-    introduction: 'Through this transparency portal, you can access all the public information of the company. This portal has been created according to the instructions of the <a href="https://transparenciacanarias.org/evaluacion/entidades-privadas/" style="color:blue" target="_blank">Transparency Commissioner</a> of the Government of the Canary Islands, in compliance with the <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2015-1114" style="color:blue" target="_blank">Law 12/2014 of December 26</a>, on transparency and access to public information of the Government of the Canary Islands and the <a href="https://boe.es/buscar/act.php?id=BOE-A-2013-12887" style="color:blue" target="_blank">Law 19/2013 of December 9</a> on transparency, access to public information and good governance.',
+    introduction:
+      'Through this transparency portal, you can access all the public information of the company. This portal has been created according to the instructions of the <a href="https://transparenciacanarias.org/evaluacion/entidades-privadas/" style="color:blue" target="_blank">Transparency Commissioner</a> of the Government of the Canary Islands, in compliance with the <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2015-1114" style="color:blue" target="_blank">Law 12/2014 of December 26</a>, on transparency and access to public information of the Government of the Canary Islands and the <a href="https://boe.es/buscar/act.php?id=BOE-A-2013-12887" style="color:blue" target="_blank">Law 19/2013 of December 9</a> on transparency, access to public information and good governance.',
     logo: {
       img: '/transparencia.png',
       alt: 'Logo Commissioner of Transparency'
@@ -328,9 +420,10 @@ const legal = {
         subSections: [
           {
             title: 'General information',
-            text: ['Reboot Academy S.L is a company founded on 18/09/2019. Expert in technological training through the bootcamp model, an innovative training system that provides people without prior knowledge with all the skills to become a technological professional (programming, Data Engineering, designers, and experts in UX/UI, etc.) prepared to enter the job market.',
+            text: [
+              'Reboot Academy S.L is a company founded on 18/09/2019. Expert in technological training through the bootcamp model, an innovative training system that provides people without prior knowledge with all the skills to become a technological professional (programming, Data Engineering, designers, and experts in UX/UI, etc.) prepared to enter the job market.',
               'The mission of Reboot Academy is to help the Canary Islands improve their situation of vulnerability and unemployment, by training our talent in the most demanded digital professions, thus accelerating access to the global job market.',
-              'Reboot Academy\'s mission is to educate our population in digital matters, as well as to recycle and update current professionals, keeping our community in a continuous, adapted, and personalized learning system. It is an open and collaborative project with other public and private entities, with the common goal of sharing knowledge and creating employment.',
+              "Reboot Academy's mission is to educate our population in digital matters, as well as to recycle and update current professionals, keeping our community in a continuous, adapted, and personalized learning system. It is an open and collaborative project with other public and private entities, with the common goal of sharing knowledge and creating employment.",
               'Reboot Academy is tax domiciled at Calle Luis Morote Nº8, with postal code 35007. We are registered in the Mercantile Registry of Las Palmas, with CIF B76355965.'
             ],
             link: '/transparency/general.txt'
@@ -379,7 +472,8 @@ const legal = {
         subSections: [
           {
             title: 'Internal information channel',
-            linkText: ['The company does not have an internal information procedure as it is not obliged by the <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2023-4513" style="color:blue" target="_blank">Law 2/2023, of February 20</a>',
+            linkText: [
+              'The company does not have an internal information procedure as it is not obliged by the <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2023-4513" style="color:blue" target="_blank">Law 2/2023, of February 20</a>',
               '"In the private sector, following the forecast of the Directive, all those companies that have more than fifty workers will be required to configure an Internal Information System."'
             ]
           }
@@ -399,13 +493,15 @@ const legal = {
           },
           {
             title: 'Audits',
-            linkText: ['The company is exempt from conducting account audits as specified in article 263 of the <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" style="color:blue" target="_blank">Royal Legislative Decree 1/2010, of July 2</a>, which approves the consolidated text of the Capital Companies Law:',
-            `"The annual accounts and, where appropriate, the management report must be reviewed by an auditor.
+            linkText: [
+              'The company is exempt from conducting account audits as specified in article 263 of the <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" style="color:blue" target="_blank">Royal Legislative Decree 1/2010, of July 2</a>, which approves the consolidated text of the Capital Companies Law:',
+              `"The annual accounts and, where appropriate, the management report must be reviewed by an auditor.
             This obligation is exempted for societies that meet at least two of the following circumstances for two consecutive years at the date of closure of each of them:`,
-            'a) That the total of the asset items does not exceed two million eight hundred fifty thousand euros.',
-            'b) That the net amount of its annual turnover does not exceed five million seven hundred thousand euros.',
-            'c) That the average number of workers employed during the year is not more than fifty."',
-            'The company does not meet any of the circumstances reflected in the above sections.']
+              'a) That the total of the asset items does not exceed two million eight hundred fifty thousand euros.',
+              'b) That the net amount of its annual turnover does not exceed five million seven hundred thousand euros.',
+              'c) That the average number of workers employed during the year is not more than fifty."',
+              'The company does not meet any of the circumstances reflected in the above sections.'
+            ]
           }
         ],
         updated: '19/03/2025'

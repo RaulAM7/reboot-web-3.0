@@ -20,6 +20,94 @@ const legal = {
       'Esta Política será revisada por la Dirección / Órgano de Gobierno de <strong>REBOOT ACADEMY, S.L.</strong>, tantas veces como se considere necesario, para adecuarse, en todo momento, a las disposiciones vigentes en materia de protección de datos de carácter personal.'
     ]
   },
+  notice: {
+    title: 'Aviso legal',
+    sections: [
+      {
+        title: 'I. OBJETO',
+        texts: [
+          'Las presentes condiciones legales son establecidas por Reboot Academy, S.L. en adelante Reboot Academy, con el fin de determinar los criterios y condiciones de uso de la página web: www.reboot.academy.'
+        ],
+        titleData: 'Datos del titular',
+        titleDataText:
+          'Según lo establecido en la Ley de Servicios de la Sociedad de la información y Comercio Electrónico LSSICE 34/2002, Reboot Academy, pone a disposición los datos del titular de la presente página web:',
+        identificationData: {
+          title: 'Identificación y contacto',
+          texts: [
+            'Reboot Academy, S.L.',
+            'NIF: B76355965',
+            'Domicilio en: C. Luis Morote, 6, planta 1, oficina 8, 35007 Las Palmas de Gran Canaria, Las Palmas',
+            'Teléfono: 722 777 505',
+            'Correo electrónico: nisa@reboot.academy'
+          ],
+          subText:
+            'Al ingresar a esta página web, el navegante adquiere la condición de usuario. Con el acceso, uso y disfrute de esta página web, el usuario acepta las condiciones planteadas en el presente apartado, en la versión publicada en el momento en que el acceda al mismo. Reboot Academy se reserva el derecho a modificar en cualquier momento, sus condiciones legales, así como a realizar cuanta mejora técnica o visual considere oportuno. En caso de que las modificaciones infieran en la privacidad de los usuarios, se avisará con antelación a la entrada en vigor de los cambios.'
+        }
+      },
+      {
+        title: 'II. POLÍTICA DE PRIVACIDAD',
+        texts: [
+          'Puede conocer nuestra política de privacidad visitando el siguiente enlace: <a href="/legal/privacy-policy" target="_blank" style="text-decoration: underline; color:hsl(220, 98%, 74%)">Política de privacidad</a>'
+        ]
+      },
+      {
+        title: 'III. POLÍTICA DE ENLACES',
+        texts: [
+          'En esta web pueden existir enlaces a páginas de terceros, con la finalidad de facilitar información adicional sobre nuestros productos y servicios; incluir información sobre nuestros proveedores y páginas de confianza; facilitar el acceso de los usuarios a los perfiles con los que cuenta Reboot Academy en las distintas redes sociales y servicios de plataformas en internet.',
+          'Reboot Academy solo gestiona y es responsable de la página web www.reboot.academy. Los enlaces que ha puesto en su web han sido elegidos con buena fe, poniendo el cuidado debido, pero bajo ningún concepto es responsable de los contenidos, ofertas y/o productos y servicios que pueda encontrar el usuario en las páginas a los que redirigen.'
+        ]
+      },
+      {
+        title: 'IV. PROPIEDAD INTELECTUAL',
+        texts: [
+          'REBOOT ACADEMY es una marca registrada en la Oficina Española de Patente y Marcas – OEPM. por Reboot Academy, S.L. No puede ser utilizada por nadie distinto a su titular salvo que tenga el consentimiento del mismo.',
+          'Reboot Academy solo gestiona y es responsable de la página web www.reboot.academy. Los enlaces que ha puesto en su web han sido elegidos con buena fe, poniendo el cuidado debido, pero bajo ningún concepto es responsable de los contenidos, ofertas y/o productos y servicios que pueda encontrar el usuario en las páginas a los que redirigen.',
+          'Así mismo, todo el contenido de la web, diseño, aplicaciones, contenido gráfico y multimedia, publicaciones en el blog, contenido escrito de los distintos apartados, desarrollo web, logos, marcas, productos, y cualquier otro objeto sujeto de portar derechos de propiedad intelectual e industrial, mencionado o no en el anterior listado que es a título enunciativo, no limitativo, son propiedad de Reboot Academy, S.L., o de terceros. No se permite la reproducción total ni parcial, la copia, distribución, divulgación, transformación, comercialización, o cualquier otra actividad que menoscabe los derechos del titular de la web, o titulares de los derechos de propiedad intelectual o industrial. Los usuarios solo pueden hacer un uso privado de esta web.'
+        ]
+      },
+      {
+        title: 'V. OBLIGACIONES DEL USUARIO',
+        texts: [
+          'Al ingresar y hacer uso de esta página web, el usuario acepta implícitamente las siguientes condiciones generales:'
+        ],
+        listText: [
+          {
+            titleList:
+              '<strong>Propiedad Intelectual:</strong> El usuario no podrá utilizar la información aquí contenida, ni el diseño, ni su contenido gráfico sin la autorización de los titulares de la web, o de los titulares de los derechos de propiedad intelectual e industrial. En caso de lo contrario estaría faltando a los derechos de propiedad intelectual e industrial.',
+            itemList: [
+              'No se permite la reproducción total, ni parcial de los contenidos de la web.',
+              'No se permite el uso del nombre comercial, marca, imagen, ni del logotipo de Reboot Academy, S.L. sin la autorización del titular de la web.',
+              'Si usted quiere reproducir o utilizar las publicaciones del blog, deberá solicitar el consentimiento del titular de la web.'
+            ]
+          },
+          {
+            titleList:
+              'El usuario se hará responsable de la veracidad de los datos que suministra y se compromete a comunicar cualquier cambio que surja en ellos.'
+          },
+          {
+            titleList:
+              'La aceptación de la instalación de cookies es voluntaria, el usuario deberá bloquearlas o salir de la página antes de su instalación, la cuál será un pasado un tiempo prudencial luego de su acceso a la web.'
+          }
+        ]
+      },
+      {
+        title: 'VI. EXCLUSIONES DE RESPONSABILIDAD',
+        texts: [
+          '<strong>Protección De Datos:</strong> Reboot Academy, ha establecido e implantado las medidas de índole técnica y organizativas necesarias que garanticen la seguridad de los datos de carácter personal suministrados por el usuario, de tal manera que eviten su alteración, pérdida, tratamiento y/o acceso no autorizado, habida cuenta del estado de la tecnología, la naturaleza de los datos almacenados y los riesgos a que están expuestos, ya provengan de la acción humana o del medio físico o natural.',
+          '<strong>Cookies:</strong> El usuario que tenga bloqueo de cookies o tecnologías similares, debe saber que dicho bloqueo puede acarrear deficiencias en la navegación y uso de esta web. En este sentido Reboot Academy no será responsable ni en todo ni en parte de dicha incidencia. Puedes conocer nuestra <a href="/legal/privacy-policy" target="_blank" style="text-decoration: underline;color:hsl(220, 98%, 74%)">política de privacidad</a>.',
+          '<strong>Comentarios:</strong> Reboot Academy no es responsable de los contenidos de los comentarios que dejan los usuarios en su web y/o su blog. No se realiza seguimiento activo de los comentarios y por lo tanto, Reboot Academy, no es responsable del tiempo que un comentario inadecuado permanezca publicado en esta web/blog. En caso de que el titular de la web, o un usuario encuentre un comentario que lesione derechos de terceros, o que atente contra la seguridad, integridad, o la moral de la colectividad, podrá ser eliminado.'
+        ]
+      },
+      {
+        title: 'VII. LEY APLICABLE Y JURISDICCIÓN',
+        texts: [
+          'Serán aplicables las normas del Ordenamiento jurídico español.',
+          '<span style="text-decoration: underline">Consumidores y usuarios:</span> En caso de controversia, los Juzgados y Tribunales que conocerán del asunto, serán lo que dispone la normativa legal aplicable: el domicilio del comprador o el lugar del cumplimiento de la obligación.',
+          '<span style="text-decoration: underline">Comprador profesional o empresa:</span> En caso de controversia entre las partes, ambas, con renuncia expresa a su propio fuero se someten a la jurisdicción de los Tribunales y Juzgados de Las Palmas de Gran Canaria.'
+        ]
+      }
+    ]
+  },
   cookies: {
     banner: {
       title: 'Información sobre Cookies',
@@ -52,7 +140,8 @@ const legal = {
     title: 'Política de cookies',
     texts: [
       {
-        title: 'Información en cumplimiento de la normativa de protección de datos personales',
+        title:
+          'Información en cumplimiento de la normativa de protección de datos personales',
         texts: [
           '<strong>¿Qué son las cookies y para qué las usamos?</strong>',
           'Una cookie o galleta informática es un pequeño archivo de información que se guarda en su navegador cada vez que visita nuestra página web.',
@@ -207,7 +296,8 @@ const legal = {
     title: 'Política de privacidad',
     texts: [
       {
-        title: 'Información en cumplimiento de la normativa de protección de datos personales',
+        title:
+          'Información en cumplimiento de la normativa de protección de datos personales',
         texts: [
           'En Europa y en España existen normas de Protección de Datos pensadas para proteger su información personal de obligado cumplimiento para nuestra entidad.',
           'Por ello, es muy importante para nosotros que entienda perfectamente qué vamos a hacer con los datos personales que le pedimos. Así, seremos transparentes y le daremos el control de sus datos, con un lenguaje sencillo y opciones claras que le permitirán decidir qué haremos con su información personal.',
@@ -282,14 +372,16 @@ const legal = {
         ]
       },
       {
-        title: '¿Puede retirar su consentimiento si cambia de opinión en un momento posterior?',
+        title:
+          '¿Puede retirar su consentimiento si cambia de opinión en un momento posterior?',
         texts: [
           'Usted puede retirar su consentimiento si cambia de opinión sobre el uso de sus datos en cualquier momento.',
           'Así por ejemplo, si usted en su día estuvo interesado/a en recibir publicidad de nuestros productos o servicios, pero ya no desea recibir más publicidad, puede hacérnoslo constar a través del formulario de oposición al tratamiento disponible en los mails que reciba.'
         ]
       },
       {
-        title: 'En caso de que entienda que sus derechos han sido desatendidos, ¿dónde puede formular una reclamación?',
+        title:
+          'En caso de que entienda que sus derechos han sido desatendidos, ¿dónde puede formular una reclamación?',
         texts: [
           'En caso de que entienda que sus derechos han sido desatendidos por nuestra entidad, puede formular una reclamación en la Agencia Española de Protección de Datos, a través de alguno de los medios siguientes:',
           '- Sede electrónica: www.aepd.es',
@@ -316,7 +408,8 @@ const legal = {
   },
   transparency: {
     title: 'Transparencia',
-    introduction: 'A través de este portal de transparencia se puede acceder a toda la información pública de la empresa. Este portal ha sido creado de acuerdo a las indicaciones del <a href="https://transparenciacanarias.org/evaluacion/entidades-privadas/" style="color:blue" target="_blank">Comisionado de Transparencia</a> del Gobierno de Canarias, en cumplimiento con la <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2015-1114" style="color:blue" target="_blank">Ley 12/2014 del 26 de diciembre</a>, de transparencia y de acceso a la información pública del Gobierno de Canarias y la <a href="https://boe.es/buscar/act.php?id=BOE-A-2013-12887" style="color:blue" target="_blank">Ley 19/2013 del 9 de diciembre</a> de transparencia, acceso a la información pública y buen gobierno.',
+    introduction:
+      'A través de este portal de transparencia se puede acceder a toda la información pública de la empresa. Este portal ha sido creado de acuerdo a las indicaciones del <a href="https://transparenciacanarias.org/evaluacion/entidades-privadas/" style="color:blue" target="_blank">Comisionado de Transparencia</a> del Gobierno de Canarias, en cumplimiento con la <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2015-1114" style="color:blue" target="_blank">Ley 12/2014 del 26 de diciembre</a>, de transparencia y de acceso a la información pública del Gobierno de Canarias y la <a href="https://boe.es/buscar/act.php?id=BOE-A-2013-12887" style="color:blue" target="_blank">Ley 19/2013 del 9 de diciembre</a> de transparencia, acceso a la información pública y buen gobierno.',
     logo: {
       img: '/transparencia.png',
       alt: 'Logo Comisionado de Transparencia'
@@ -328,7 +421,8 @@ const legal = {
         subSections: [
           {
             title: 'Información general',
-            text: ['Reboot Academy S.L es una empresa fundada el 18/09/2019. Experta en formación tecnológica mediante el modelo bootcamp, un innovador sistema de formacion que dota a las personas sin conocimientos previos de todas as habilidades para convertirse en un profesional tecnológico(programación, Ingenieria de datos, diseñadores y diseñadoras expertos enUX / UI, etc.) preparados para incluirse en el mercado laboral.',
+            text: [
+              'Reboot Academy S.L es una empresa fundada el 18/09/2019. Experta en formación tecnológica mediante el modelo bootcamp, un innovador sistema de formacion que dota a las personas sin conocimientos previos de todas as habilidades para convertirse en un profesional tecnológico(programación, Ingenieria de datos, diseñadores y diseñadoras expertos enUX / UI, etc.) preparados para incluirse en el mercado laboral.',
               'La misión de Reboot Academy es ayudar a Canarias a mejorar su situación de vulnerabilidad y desempleo, formando a nuestro talento en las profesiones digitales más demandadas, acelerando así el acceso al mercado laboral global.',
               'Reboot Academy tiene como misión educar a nuestra población en materia digital, así como reciclar y actualizar a los profesionales actuales, manteniendo a nuestra comunidad en un sistema de aprendizaje continuo, adaptado y personalizado.Se trata de un proyecto abierto y colaborativo con otras entidades públicas y privadas, con el objetivo común de compartir conocimiento y crear empleo.',
               'Reboot Academy tiene domicilio fiscal en Calle Luis Morote Nº8, con código postal 35007. Estamos inscritos en el Registro Mercantil de Las Palmas, con CIF es B76355965.'
@@ -379,7 +473,8 @@ const legal = {
         subSections: [
           {
             title: 'Canal interno de información',
-            linkText: ['La empresa no dispone de prodecimiento interno de información al no estar obligada por la <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2023-4513" style="color:blue" target="_blank">Ley 2/2023, de 20 de febrero</a>',
+            linkText: [
+              'La empresa no dispone de prodecimiento interno de información al no estar obligada por la <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2023-4513" style="color:blue" target="_blank">Ley 2/2023, de 20 de febrero</a>',
               '"En el ámbito privado, siguiendo la previsión de la Directiva, estarán obligadas a configurar un Sistema interno de información todas aquellas empresas que tengan más de cincuenta trabajadores."'
             ]
           }
@@ -399,13 +494,15 @@ const legal = {
           },
           {
             title: 'Auditorías',
-            linkText: ['La empresa se encuentra excenta de realizar auditorías de cuentas según se especifica en el artículo 263 del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" style="color:blue" target="_blank">Real Decreto Legislativo 1/2010, de 2 de julio</a>, por el que se aprueba el texto refundido de la Ley de Sociedades de Capital:',
+            linkText: [
+              'La empresa se encuentra excenta de realizar auditorías de cuentas según se especifica en el artículo 263 del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" style="color:blue" target="_blank">Real Decreto Legislativo 1/2010, de 2 de julio</a>, por el que se aprueba el texto refundido de la Ley de Sociedades de Capital:',
               `"Las cuentas anuales y, en su caso, el informe de gestión deberá ser revisados por auditor de cuentas.
             Se exceptúa de esta obligación a las sociedades que durante dos ejercicios consecutivos reúnan, a la fecha de cierre de cada uno de ellos, al menos dos de las circunstancias siguientes:`,
               'a) Que el total de las partidas del activo no supere los dos millones ochocientos cincuenta mil euros.',
               'b) Que el importe neto de su cifra anual de negocios no supere los cinco millones setecientos mil euros.',
               'c) Que el número medio de trabajadores empleados durante el ejercicio no sea superior a cincuenta."',
-              'La empresa no reúne ninguna de las circunstancias reflejadas en los apartados anteriores.']
+              'La empresa no reúne ninguna de las circunstancias reflejadas en los apartados anteriores.'
+            ]
           }
         ],
         updated: '19/03/2025'
@@ -556,7 +653,8 @@ const legal = {
         title: 'Informes anuales de transparencia',
         subSections: [
           {
-            title: 'Informe de Cumplimiento de la Información Obligatoria 2023 y 2022',
+            title:
+              'Informe de Cumplimiento de la Información Obligatoria 2023 y 2022',
             link: '/transparency/informe_obligaciones.pdf'
           },
           {
