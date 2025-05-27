@@ -29,7 +29,7 @@ const misc = {
     choose: 'Choose your bootcamp',
     applyMinus: 'Apply',
     information: 'Get informed',
-    talent: "Let's talk",
+    talent: 'Contact',
     go: 'Go to'
   },
   applyForm: {

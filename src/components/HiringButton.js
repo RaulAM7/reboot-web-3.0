@@ -236,7 +236,7 @@ export default function HiringButton ({
                   />
                 </div>
 
-                <div className='flex flex-col'>
+                <div className='flex flex-wrap justify-between gap-2'>
                   {isDigitalKit &&
                     t('kitDigital.services.services', {
                       returnObjects: true
