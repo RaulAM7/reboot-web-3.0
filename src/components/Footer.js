@@ -97,6 +97,13 @@ export default function Footer () {
               >
                 {t('footer.faq.contact_title')}
               </Link>
+              <Link
+                href={'/legal/transparency'}
+                key={id()}
+                className='block font-[300] my-2 hover:text-primary border-transparent capitalize border-2 hover:border-l-primary'
+              >
+                {t('misc.cookie.transp')}
+              </Link>
             </div>
           </div>
 
@@ -104,9 +111,16 @@ export default function Footer () {
           <div className='w-screen md:w-fit px-6 md:px-12 lg:px-[60px] grow'>
             <div className='py-6 md:py-8 max-md:ml-4'>
               <Link
-                href={'/legal/cookies'}
+                href={'/legal/notice'}
                 key={id()}
                 className='block font-[300] hover:text-primary border-transparent capitalize border-2 hover:border-l-primary'
+              >
+                {t('misc.cookie.advice')}
+              </Link>
+              <Link
+                href={'/legal/cookies'}
+                key={id()}
+                className='block font-[300] hover:text-primary border-transparent capitalize border-2 my-2 hover:border-l-primary'
               >
                 {t('misc.cookie.politica')}
               </Link>
@@ -116,13 +130,6 @@ export default function Footer () {
                 className='block font-[300] my-2 hover:text-primary border-transparent capitalize border-2 hover:border-l-primary'
               >
                 {t('misc.cookie.privacy')}
-              </Link>
-              <Link
-                href={'/legal/transparency'}
-                key={id()}
-                className='block font-[300] my-2 hover:text-primary border-transparent capitalize border-2 hover:border-l-primary'
-              >
-                {t('misc.cookie.transp')}
               </Link>
               <div className='font-bold'>
                 &copy; {t('footer.copyright.title')}

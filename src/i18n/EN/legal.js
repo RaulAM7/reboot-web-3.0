@@ -20,6 +20,94 @@ const legal = {
       'This Policy will be reviewed by the Management / Governing Body of <strong>REBOOT ACADEMY, S.L.</strong> as often as deemed necessary, to adapt, at all times, to the provisions in force concerning the protection of personal data.'
     ]
   },
+  notice: {
+    title: 'Legal Notice',
+    sections: [
+      {
+        title: 'I. PURPOSE',
+        texts: [
+          'These legal conditions are established by Reboot Academy, S.L., hereinafter Reboot Academy, in order to define the criteria and terms of use for the website: www.reboot.academy.'
+        ],
+        titleData: 'Owner Information',
+        titleDataText:
+          'In accordance with the provisions of the Information Society Services and Electronic Commerce Act (LSSICE) 34/2002, Reboot Academy provides the ownership details of this website:',
+        identificationData: {
+          title: 'Identification and Contact',
+          texts: [
+            'Reboot Academy, S.L.',
+            'NIF: B76355965',
+            'Address: C. Luis Morote, 6, 1st floor, office 8, 35007 Las Palmas de Gran Canaria, Las Palmas',
+            'Phone: 722 777 505',
+            'Email: nisa@reboot.academy'
+          ],
+          subText:
+            'By entering this website, the visitor acquires the status of user. By accessing, using, and browsing this site, the user accepts the terms outlined in this section, in the version published at the time of access. Reboot Academy reserves the right to modify its legal terms at any time, as well as to make any technical or visual improvements it deems appropriate. If the modifications affect user privacy, prior notice will be given before the changes take effect.'
+        }
+      },
+      {
+        title: 'II. PRIVACY POLICY',
+        texts: [
+          'You can view our privacy policy by visiting the following link: <a href="/legal/privacy-policy" target="_blank" style="text-decoration: underline; color:hsl(220, 98%, 74%)">Privacy Policy</a>'
+        ]
+      },
+      {
+        title: 'III. LINK POLICY',
+        texts: [
+          'This website may include links to third-party pages in order to provide additional information about our products and services; to include information about our providers and trusted websites; and to facilitate user access to Reboot Academy’s profiles on various social media and internet platforms.',
+          'Reboot Academy only manages and is responsible for the website www.reboot.academy. The links included on the website have been selected in good faith and with due care, but under no circumstances is it responsible for the content, offers and/or products and services users may find on the pages to which the links redirect.'
+        ]
+      },
+      {
+        title: 'IV. INTELLECTUAL PROPERTY',
+        texts: [
+          'REBOOT ACADEMY is a registered trademark at the Spanish Patent and Trademark Office (OEPM) by Reboot Academy, S.L. It may not be used by anyone other than its owner unless authorized.',
+          'Reboot Academy only manages and is responsible for the website www.reboot.academy. The links included on the website have been selected in good faith and with due care, but under no circumstances is it responsible for the content, offers and/or products and services users may find on the pages to which the links redirect.',
+          'Likewise, all website content — design, applications, graphic and multimedia content, blog posts, written content of different sections, web development, logos, brands, products, and any other object subject to intellectual or industrial property rights (whether mentioned in this list or not, which is illustrative and not limiting) — are the property of Reboot Academy, S.L. or third parties. Total or partial reproduction, copying, distribution, disclosure, transformation, commercialization, or any other activity that undermines the rights of the website owner or the holders of intellectual or industrial property rights is not permitted. Users may only make private use of this website.'
+        ]
+      },
+      {
+        title: 'V. USER OBLIGATIONS',
+        texts: [
+          'By accessing and using this website, the user implicitly accepts the following general terms:'
+        ],
+        listText: [
+          {
+            titleList:
+              '<strong>Intellectual Property:</strong> The user may not use the information contained herein, nor the design or graphic content, without the authorization of the website owner or the holders of intellectual or industrial property rights. Otherwise, it would constitute an infringement of those rights.',
+            itemList: [
+              'Total or partial reproduction of the website content is not permitted.',
+              'The use of the trade name, brand, image, or logo of Reboot Academy, S.L. is not allowed without the website owner’s authorization.',
+              'If you want to reproduce or use blog publications, you must request the website owner’s consent.'
+            ]
+          },
+          {
+            titleList:
+              'The user is responsible for the accuracy of the information they provide and agrees to report any changes.'
+          },
+          {
+            titleList:
+              'Acceptance of cookies installation is voluntary; the user must block them or exit the site before they are installed, which will occur after a reasonable period upon accessing the site.'
+          }
+        ]
+      },
+      {
+        title: 'VI. LIABILITY EXCLUSIONS',
+        texts: [
+          '<strong>Data Protection:</strong> Reboot Academy has implemented the necessary technical and organizational measures to ensure the security of users’ personal data and to prevent its alteration, loss, processing and/or unauthorized access, considering the state of technology, the nature of the data, and the risks they are exposed to, whether from human action or natural/physical sources.',
+          '<strong>Cookies:</strong> Users who block cookies or similar technologies should be aware that such blocking may result in impaired navigation and use of this website. In this regard, Reboot Academy shall not be held responsible, in whole or in part, for such issues. You can view our <a href="/legal/privacy-policy" target="_blank"  style="text-decoration: underline; color:hsl(220, 98%, 74%)">Privacy Policy</a>.',
+          '<strong>Comments:</strong> Reboot Academy is not responsible for the content of comments left by users on the website and/or blog. Active monitoring of comments is not performed, therefore, Reboot Academy is not responsible for how long an inappropriate comment may remain online. If the website owner or a user finds a comment that infringes on third-party rights or violates safety, integrity, or public morality, it may be removed.'
+        ]
+      },
+      {
+        title: 'VII. APPLICABLE LAW AND JURISDICTION',
+        texts: [
+          'The applicable regulations are those of the Spanish legal system.',
+          '<span style="text-decoration: underline">Consumers and users:</span> In the event of a dispute, the Courts and Tribunals that will have jurisdiction will be those established by the applicable legal regulations: the buyer’s domicile or the place where the obligation is fulfilled.',
+          '<span style="text-decoration: underline">Professional buyer or company: </span> In the event of a dispute between the parties, both parties, expressly waiving their own jurisdiction, submit to the Courts and Tribunals of Las Palmas de Gran Canaria.'
+        ]
+      }
+    ]
+  },
   cookies: {
     banner: {
       title: 'Cookies Information',
@@ -50,73 +138,59 @@ const legal = {
       ]
     },
     title: 'Cookies policy',
+    subtitle: 'Basic data protection information',
+    responsable: [
+      'Responsible: Reboot Academy, S.L. <a class="privacy-link">(+ Info)</a>',
+      'Purpose: management of browsing data and analysis of website visits.<a class="privacy-link">(+ Info)</a>',
+      'Rights: You can exercise your right of access, rectification, deletion and others, as shown in the extended information that you can find by visiting our <a href="/legal/privacy-policy" class="privacy-link">privacy policy</a>.'
+    ],
     texts: [
       {
-        title: 'Information in compliance with personal data protection regulations',
+        title: '',
         texts: [
+          'In compliance with the provisions of art. 22.2 of Law 34/2002 of Services of the Information Society (LSSI), from Reboot Academy we inform you that for the correct navigation and use of this website requires the installation of cookies.'
+        ]
+      },
+      {
+        title: 'Data protection information. Article 13 GDPR:',
+        texts: [
+          "The data collected through cookie technology will be processed with the legitimacy of the interested party's consent, in those cases where it is necessary (it will not be necessary for technical and personalization cookies), and the purpose of the installation and therefore processing of personal data associated with the use of this technology will be:",
+          '<ol style="margin-left: 20px"> <li>1. The configuration of technical security measures, personalization, form completion, and in general basic operation of the website, through the installation of technical cookies. </li> <li style="margin-top: 12px; margin-bottom: 12px">2. Facilitate users\' access to the official accounts of the website owner on the different social networks, or their arrival at the facilities through online map services; provide information and multimedia content from third parties, all through the installation of both technical and analytical cookies from third parties. </li> <li>3. The configuration and display of personalized or non-personalized advertising, through the installation of basic advertising cookies, or as specifically reported on the Reboot Academy website, in the section on installed cookies, behavioral advertising cookies.</li></ol>',
+          'The retention period for the data collected by cookies will generally be that indicated in the table that appears later in this document. The information in this document will be updated periodically. The retention period will begin at the end of each user session on the website.',
           '<strong>What are cookies and why do we use them?</strong>',
-          'A cookie is a small information file that is saved in your browser each time you visit our website.',
-          'Basically, a cookie is harmless: it does not contain viruses, trojans, worms, etc. that could damage your terminal, but it does have some impact on your right to the protection of your personal data, as it collects certain information about you (browsing habits, identity, preferences, etc.).',
-          'That is why, based on the regulations in force (LSSI and current regulations on personal data protection), the activation of certain types of cookies will need your prior authorization.',
-          'Before that, we will give you some additional information that will help you make better decisions in this regard:',
-          '1. Cookies can be of various types depending on their purpose:',
-          '- Technical cookies are necessary for our website to function, they do not need your authorization and are the only ones we have activated by default.',
-          '- The rest of the cookies are used to improve our page, to personalize it based on your preferences, or to be able to show you advertising adjusted to your searches, tastes, and personal interests. You can accept all these cookies by pressing the "Accept Cookies" button, configure them or reject their use by clicking on the "Configure Cookies" section.',
-          '2. Some cookies are our own (we will call them own cookies) and others belong to external companies that provide services for our website (we will call them third-party cookies: an example could be cookies from external providers such as Google). In this regard, it is important that you know that some of these external providers may be located outside of Spain. Globally, not all countries have the same level of data protection, with some countries being safer than others (for example, the European Union is a safe environment for your data). Our policy is to use reliable providers who, whether or not they are located in the European Union, have adopted adequate guarantees for the protection of your personal information. However, in the section called WHAT TYPES OF COOKIES ARE CURRENTLY USED ON OUR WEBSITE?, you can consult the various Privacy and Data Protection Policies of each of the mentioned external providers, in order to make a conscious decision about the activation or not of the third-party cookies used by our website.',
-          '3. Finally, depending on the length of time they remain active, cookies can be of two types:',
-          '- Session cookies: they expire automatically when you end the session on your computer, smartphone, or tablet. They are usually used to keep the necessary information while a service is being provided to you on a single occasion.',
-          '- Persistent cookies: remain stored on your computer, smartphone, or tablet for a certain period of time, which can vary from a few minutes to several years.',
-          '<strong>What information does a cookie store?</strong>',
-          'Cookies do not usually collect special categories of personal data (sensitive data). The data they store are of a technical nature, personal preferences, content personalization, etc.'
+          "Cookies are small text files that store user information and are stored on the user's device, whether PC, tablet, or mobile phone, and then send this information to the servers of the websites from which they were downloaded.",
+          'Where applicable, you can choose whether or not to consent to the installation of Reboot Academy cookies. If you do not accept or block them, your browsing experience may be impaired. Among the most common errors caused by the non-installation of cookies are errors in loading multimedia content, the inability to access the customer area, or the inability to configure website usage preferences.'
         ]
       },
       {
         title: 'What types of cookies are there?',
         texts: [
-          'In general, there are five types of cookies:',
-          '<strong>Technical cookies:</strong>',
-          'Technical cookies are strictly necessary for our website to function and for you to be able to navigate through it. This type of cookies is what, for example, allows us to identify you, give you access to certain restricted parts of the site if necessary, or remember different options or services you have already selected, such as your privacy preferences. Therefore, they are activated by default, and your authorization is not necessary.',
-          'Through your browser settings, you can block or alert the presence of this type of cookies, although such blocking will affect the correct operation of the various features of our website.',
-          '<strong>Analysis cookies:</strong>',
-          'Analysis cookies allow us to study the navigation of the users of our website in general (for example, which sections of the page are the most visited, what services are used the most and if they work correctly, etc.).',
-          'Based on the statistical information on navigation on our website, we can improve both the operation of the site itself and the various services it offers. Therefore, these cookies do not have an advertising purpose, but only serve to make our website work better, adapting to our users in general. By activating them, you will contribute to this continuous improvement.',
-          '<strong>You can activate or deactivate these cookies by checking the corresponding box, being deactivated by default.</strong>',
-          '<strong>Personalization cookies:</strong>',
-          'Functionality cookies allow us to remember your preferences, to personalize our website specifically for you with certain features and general options each time you access it (for example, the language in which the information is presented to you, the sections marked as favorites, your browser type, etc.).',
-          'Therefore, this type of cookies does not have an advertising purpose, but by activating them you will improve the functionality of the website (for example, adapting it to your type of browser) and the personalization of it based on your preferences (for example, presenting the information in the language you have chosen on previous occasions), which will contribute to the ease, usability, and comfort of our page during your navigation.',
-          'They are those that allow the user to access the service with some general characteristics predefined based on a series of criteria in the user\'s terminal such as would be the language, the type of browser through which the service is accessed, the regional configuration from where access the service, etc.',
-          '<strong>You can activate or deactivate these cookies by checking the corresponding box, being deactivated by default.</strong>',
-          '<strong>Advertising cookies:</strong>',
-          'Advertising cookies allow us to manage the advertising spaces included on our website based on criteria such as the content displayed or the frequency in which the ads are shown.',
-          'So for example, if the same ad has been shown several times on our website, and you have not shown a personal interest by clicking on it, it will not appear again. In summary, by activating this type of cookies, the advertising displayed on our website will be more useful and diverse, and less repetitive.',
-          '<strong>You can activate or deactivate these cookies by checking the corresponding box, being deactivated by default.</strong>',
-          '<strong>Behavioral advertising cookies:</strong>',
-          'Behavioral advertising cookies allow us to obtain information based on the observation of your habits and browsing behaviors on the web, in order to show you advertising content that is better suited to your tastes and personal interests.',
-          'To put it very simply, we will give you a fictitious example: if your last searches on the web were related to suspense literature, we would show you advertising about suspense books.',
-          'Therefore, by activating this type of cookies, the advertising that we show you on our website will not be generic, but will be oriented to your searches, tastes, and interests, thus being exclusively adjusted to you.',
-          '<strong>You can activate or deactivate these cookies by checking the corresponding box, being deactivated by default.</strong>',
-          '<strong>What are own and third-party cookies?</strong>',
-          [
-            '<strong>Own cookies:</strong> Own cookies are those that are generated and managed by the person responsible for providing the service requested by the user.',
-            '<strong>Third-party cookies:</strong> These are those that are generated by other entities other than the responsible person (external services or providers, such as Google, for example).'
-          ],
-          '<strong>What can I do with cookies?</strong>',
-          '- When you first access our website, a window is displayed informing you that cookies can be of various types:',
-          '- Technical cookies are necessary for our website to function, they do not need your authorization and are the only ones we have activated by default.',
-          '- The rest of the cookies are used to improve our page, to personalize it based on your preferences, or to be able to show you advertising adjusted to your searches, tastes, and personal interests. You can accept all these cookies by pressing the ACCEPT button, reject them by pressing the REJECT button or configure them by clicking on the COOKIE SETTINGS section.',
-          'We also inform you that, once you have activated any type of cookies, you have the possibility to deactivate them at any time, with the simple step of unchecking the corresponding box in the COOKIE SETTINGS section of our website. It will always be as easy for you to activate our own cookies as it is to deactivate them.',
-          'We also remind you that, through your browser settings, you can block or alert the presence of cookies, although such blocking may affect the correct operation of the various features of our website in the case of necessary technical cookies.',
-          'Finally, we indicate that, if you activate third-party cookies (external companies that provide services for our website) and later wish to deactivate them, you can do so in two ways: using the cookie deactivation tools of your browser or through the systems enabled by these external providers themselves.',
-          'Below, we provide you with the links for the management and blocking of cookies depending on the browser you use:',
-          [
-            '<strong>Internet Explorer: </strong>http://windows.microsoft.com/es-xl/internet-explorer/delete-manage-cookies#ie=ie-10',
-            '<strong>FireFox: </strong>http://support.mozilla.org/es/kb/habilitar-y-deshabilitar-cookies-que-los-sitios-web',
-            '<strong>Chrome: </strong>https://support.google.com/chrome/answer/95647?hl=es',
-            '<strong>Safari: </strong>https://www.apple.com/legal/privacy/es/cookies/'
-          ],
-          'You can also delete the cookies you have saved in your browser by going to the settings options of the same.',
-          '<strong>What type of cookies does our website store?</strong>',
-          'Next, we proceed to list the type of cookies that our website stores and their purpose:'
+          'Cookies can be classified according to 3 criteria:',
+          '<ol style="margin-left: 20px"><li>1. Entity that manages them: they can be the owner of the website (own) or other partners or collaborators, large internet platforms, and a long etcetera (third parties).</li><li style="margin-top: 12px; margin-bottom: 12px">2. Period of time they remain active: Cookies can last only as long as the user\'s session on the website (session cookies) or remain for longer than the session (persistent cookies).</li><li>3. According to their purpose.<ol style="margin-left: 20px"><li style="margin-top:10px">a. Technical cookies and personalization cookies. They are installed for security purposes, technical configuration, personalization of the website by the user, and in general basic operation of the website. Without them, the website may not function properly, and therefore they do not require the consent of the interested party.</li><li style="margin-top:10px">b. Analysis cookies. These cookies collect statistical information about the use and utilization of the website. They require the user\'s consent to their installation.</li><li style="margin-top:10px">c. Advertising cookies. These cookies show users third-party advertising through frames, pop-ups, bars, or any other means, through the website and the browser. They require the user\'s consent to their installation.</li><li style="margin-top:10px">d. Behavioral advertising cookies. The same as in the previous case, but collecting more information from the user, both about their use of the website and other actions performed in the browser or other websites. They require the user\'s consent to their installation.</li></ol ></li ></ol>'
+        ]
+      },
+      {
+        title: 'How do I manage cookies on my devices?',
+        texts: [
+          'You choose whether or not to accept the installation of cookies from this website on your devices. You can choose to block the installation of cookies directly from your browser, as well as choose to install some and delete others.'
+        ]
+      },
+      {
+        title: 'How to configure cookies according to your browser:',
+        texts: [
+          '<li>Internet Explorer: Tools > Internet Options > Privacy > Settings. For more information, you can consult <a class="privacy-link" href="https://support.microsoft.com/en-us/windows" target="u_blank">Microsoft support</a> or your browser\'s Help.</li>',
+          '<li>Firefox: Tools > Options > Privacy > History > Custom Settings. For more information, you can consult <a class="privacy-link" href="https://support.mozilla.org/en-US/" target="u_blank">Mozilla Support</a> or the browser\'s Help.</li>',
+          '<li>Chrome: Settings > Show advanced settings > Privacy > Content settings. For more information, you can consult <a class="privacy-link" href="https://support.google.com/chrome/?hl=en#topic=7439538" target="u_blank">Google support</a> or the browser\'s Help.</li>',
+          '<li>Safari: Preferences > Security. For more information, you can consult <a class="privacy-link" href="https://support.apple.com/es-es/safari" target="u_blank">Apple Support</a> or the browser Help.</li>',
+          '<li>Opera: Settings > Options > Advanced > For more information, you can consult <a class="privacy-link" href="https://help.opera.com/en/latest/web-preferences/#cookies" target="u_blank">Opera Support</a> or the browser Help.</li>',
+          '*These settings may not be available on mobile devices such as tablets or smartphones.',
+          '*If you use a browser other than those mentioned above, please check its policy for installing, using, and blocking cookies.'
+        ]
+      },
+      {
+        title: 'Information about cookies used on this website',
+        texts: [
+          'The following is a list of the cookies used on this website. This list is not exhaustive and its content will be updated periodically.'
         ]
       }
     ],
@@ -164,7 +238,7 @@ const legal = {
       {
         name: 'NID',
         time: '6 months',
-        use: 'The NID cookie contains a unique ID that Google uses to remember your preferences and other information, such as your preferred language (e.g., Spanish), the number of search results you wish to be displayed per page (e.g., 10 or 20), and whether you want Google\'s SafeSearch filter to be on or off.'
+        use: "The NID cookie contains a unique ID that Google uses to remember your preferences and other information, such as your preferred language (e.g., Spanish), the number of search results you wish to be displayed per page (e.g., 10 or 20), and whether you want Google's SafeSearch filter to be on or off."
       },
       {
         name: 'ANID',
@@ -184,7 +258,7 @@ const legal = {
       {
         name: '1P_JAR',
         time: '1 month',
-        use: 'To personalize ads according to the user\'s interests.'
+        use: "To personalize ads according to the user's interests."
       },
       {
         name: '_cfduid',
@@ -194,129 +268,257 @@ const legal = {
       {
         name: '_fbp',
         time: '3 months',
-        use: 'Used by Facebook to deliver a series of advertising products such as real-time bidding from third party advertisers.'
+        use: 'This cookie is set by Facebook to deliver advertising when you are on Facebook or a digital platform powered by Facebook advertising after visiting this website.'
       },
       {
         name: 'viewed_cookie_policy',
         time: '1 year',
         use: 'Internal use cookies necessary for the operation of the display of the cookie policy on the website.'
+      },
+      {
+        name: 'prism_',
+        time: '1 month',
+        use: 'Collects information about user preferences and/or interaction with third-party content. Web campaigns – This is used by the CRM campaign platform, used by website owners to promote events or products.'
       }
-    ]
+    ],
+    updatedCookies: {
+      title: 'Cookie Policy Update and Use of Other Cookies.',
+      text: [
+        'Web platforms and all online tools are constantly evolving, and with them, the technology they use to maximize the performance of their services. Therefore, it is very possible that in the future there will be changes associated with both the type of cookies and the partners we work with, or retention periods or legal grounds for processing. Reboot Academy is committed to keeping this privacy policy, as well as the information provided through the installed cookie management tool, as up-to-date as possible.',
+        'If any of the changes introduced require your consent, we will inform you of this situation beforehand or upon accessing the website.'
+      ]
+    }
   },
   privacy_policy: {
     title: 'Privacy policy',
     texts: [
       {
-        title: 'Information in compliance with personal data protection regulations',
+        title: '',
         texts: [
-          'In Europe and Spain, there are Data Protection norms designed to protect your personal information that are mandatory for our entity.',
-          'Therefore, it is very important for us that you perfectly understand what we are going to do with the personal data we ask you for. Thus, we will be transparent and will give you control of your data, with simple language and clear options that will allow you to decide what we do with your personal information.',
-          'Please, if after reading this information you have any questions, do not hesitate to ask us.',
-          'Thank you very much for your cooperation.'
+          'In compliance with Article 13, as well as the principles of lawfulness, loyalty and transparency established in the EU Regulation 2016/679, General Data Protection Regulation -hereinafter GDPR-,we inform you that:',
+          'The person responsible for the processing of personal data that may be collected through the means of contact made available on this website is Reboot Academy, S.L., with NIF. B76355965, and domiciled at C. Luis Morote, 6, planta 1, oficina 8, 35007 Las Palmas de Gran Canaria, Las Palmas. You can contact the person in charge by telephone at 722 777 505 or by email at nisa@reboot.academy. Hereinafter, Reboot Academy.'
         ]
       },
       {
-        title: 'Who are we?',
+        title:
+          '1. Data protection information on the processing carried out within the scope of the website.',
         texts: [
-          '•  Our name: REBOOT ACADEMY, S.L.',
-          '•  Our CIF / NIF: B76355965',
-          '•  Our main activity: R&D+I, Non-regulated training, consultancy, and development.',
-          '•  Our address: C/ LUIS MOROTE, Nº6, 1º, OFFICE. 8, ZIP 35007, LAS PALMAS DE GRAN CANARIA (Las Palmas)',
-          '•  Our contact telephone: 610.00.70.91 / 622.45.02.93 / 685.81.06.90',
-          '•  Our contact email address: nisa@reboot.academy',
-          '•  Our website: www.reboot.academy',
-          '•  For your confidence and security, we inform you that we are an entity registered in the Mercantile Registry of Las Palmas de Gran Canaria on October 1, 2019, Volume 2226, Book 0, Page 80, Section 8, Sheet GC 56076.',
-          // '•  Contact address of our Data Protection Officer: ilopez@grupoaudidat.com',
-          'We are at your disposal, do not hesitate to contact us.'
+          'The personal data that you provide to Reboot Academy through this website, or any of the means of contact that it makes available, may be processed for the purpose that corresponds to the reason for which you provided them.',
+          'Thus, the data provided may be used for the following purposes, depending on the reason for which you provide them:'
+        ],
+        listItems: [
+          {
+            title: 'Information requests',
+            itemsText: [
+              'Description: manage the information requests, as well as to answer the queries that could be sent to us.',
+              'Legal basis: consent of the interested party, art. 6.1.a RGPD.',
+              'Conservation: the data will be used exclusively to answer the queries raised, then they will be deleted. The deadline for deletion will be no later than 6 months after the last contact with the requesting user.',
+              'Recipients: the data will not be disclosed to third parties except under legal obligation.'
+            ]
+          },
+          {
+            title: 'Requests for Quotations or Economic Valuations',
+            itemsText: [
+              'Description: To contact the applicant, prepare, deliver/transmit the quotation, and carry out follow-up actions and commercial prospecting, either by telephone, electronic means, or in person.',
+              'Legal basis: Application of pre-contractual measures, Art. 6.1(b) of the GDPR.',
+              'Data retention: Until the end of the legally established terms for the retention of tax and accounting data.',
+              'Recipients: Data will not be shared with third parties unless required by law.'
+            ]
+          },
+          {
+            title:
+              'Users registered in the newsletter or in commercial communications',
+            itemsText: [
+              'Purpose: to send you information about offers and promotions, training courses and similar, as well as advertising information from Reboot Academy, via email.',
+              'Legal basis: consent of the interested party, art. 6.1.a RGPD.',
+              'Conservation: until the user requests cancellation of the newsletter or information sending service.',
+              'Recipients: the data will not be disclosed to third parties unless legally required.',
+              "International transfer of data to the USA. For HubSpot's use for sending commercial communications, more information in section 5 of this privacy policy.', 'For HubSpot's use for sending commercial communications, more information in section 5 of this privacy policy."
+            ]
+          },
+          {
+            title: 'Customer service',
+            itemsText: [
+              'Description: management of the data provided through the chat made available for the purpose of customer service or commercial support.',
+              'Legal basis: consent of the data subject, art. 6.1.a RGPD; or execution of a contract or application of pre-contractual measures as appropriate, art. 6.1.b RGPD.',
+              'Conservation: in case of pre-contractual consultations the data will be used exclusively to answer the queries raised, then they will be deleted. In cases of after-sales service, the data may be stored until the end of the obligations acquired between the parties.',
+              'Recipients: the data will not be disclosed to third parties unless legally required.'
+            ]
+          },
+          {
+            title: 'Registration for courses, training and other similar',
+            itemsText: [
+              'Description: management of registration for courses, training and other similar for the provision of our teaching services, in technical and practical matters; management of the pre/post contractual relationship, and for our administrative management. Issuance of the corresponding certificates or diplomas',
+              "Legal basis: art. 6.1.b. 'execution of a contract/the application of precontractual measures' and art. 6.1.c 'compliance with the legal obligations that apply to us",
+              'Conservation: for the time required by the current legal regulations at any given time, in relation to the filing and storage of educational records and academic history.',
+              'Recipients: the data will not be communicated to third parties, except in those cases where there is a legal obligation to do so, or in cases where these are known to third parties necessary for the provision of our services.'
+            ]
+          }
         ]
       },
       {
-        title: 'What are we going to use your data for?',
+        title:
+          '2. Processing of data collected through forms, media or documents that redirect to the privacy policy of Reboot Academy:',
         texts: [
-          'Generally, your personal data will be used to relate to you and to provide you with our services.',
-          'Likewise, they can also be used for other activities, such as sending you advertising or promoting our activities.'
+          'Purposes of data processing. The personal data collected in the various documents, media or forms that redirect to this privacy policy, as extended information on data protection, may be processed for the purpose that applies, depending on one of the following cases:'
+        ],
+        listItems: [
+          {
+            title: 'Invoicing',
+            itemsText: [
+              'Purpose: to manage the contractual or pre-contractual relationship between you and Reboot Academy, as well as for its administrative, fiscal and accounting management.',
+              'Legal basis: execution of a contract or application of pre-contractual measures, art. 6.1.b RGPD.',
+              'Conservation: for the time required by current legislation on civil, financial and tax matters.',
+              'Recipients: the data may be communicated to the competent AAPP, banks and savings banks as appropriate.'
+            ]
+          },
+          {
+            title: 'Management of budgets, offers and projects',
+            itemsText: [
+              'Purpose: to prepare, deliver/transmit the budget, as well as to carry out follow-up actions and commercial prospecting, by telephone, telematic or in person.',
+              'Legal basis: consent of the interested party, as well as the application, at his request, of pre-contractual measures, art. 6.1.b RGPD.',
+              'Conservation: during the time required by the current legislation in civil, commercial, financial and tax matters. The term will be counted from the end of the budget management.',
+              'Recipients: the data will not be disclosed to third parties, unless required by law.'
+            ]
+          },
+          {
+            title: 'Authorization to capture and publish images',
+            itemsText: [
+              'Purpose: to capture images of the signatory or his/her representative, as well as their publication in social networks, websites, and other media, for the purpose of disseminating the activities of Reboot Academy, as well as its products or services. ',
+              'Legal basis: consent of the data subject, art. 6.1.a. RGPD.',
+              'Retention: until you request the removal of the published content.',
+              'Recipients: the images captured will be published on the website and on the various social media profiles of Reboot Academy.',
+              'International transfer of data to the USA. For use of social networks, more information in section 5 of this privacy policy.'
+            ]
+          },
+          {
+            title: 'Receipt of CVs',
+            itemsText: [
+              'Purpose: to manage your job application, and take you into account in the recruitment process.',
+              'Legal basis: consent of the data subject, art. 6.1.a. RGPD.',
+              'Conservation: until you request the deletion of the published content.',
+              'Conservation: the data will be kept for a maximum of 2 years.',
+              'Recipients: the data will not be disclosed to third parties unless legally required.'
+            ]
+          },
+          {
+            title: 'Management of mail and contact agenda',
+            itemsText: [
+              'Purposes: to respond to specific requests for information, via email or telephone; to manage the contact agenda; execution of contracts or pre-contractual measures.',
+              'Legal basis: consent of the data subject in the case of requests for information or consultations (art. 6.1. a RGPD), application of pre-contractual or execution of a contract (art. 6.1.b RGPD), and legitimate interest in the processing of data of contact persons (art. 6.1.f RGPD).',
+              'Conservation: the data will be kept insofar as necessary for the fulfillment of legal obligations arising from the existing relationship. Once they are terminated, the data will be deleted.',
+              'Recipients: the data will not be disclosed to third parties, unless legally obliged to do so.'
+            ]
+          },
+          {
+            title: 'Sending informative emails',
+            itemsText: [
+              'Purposes: to send you information about events and activities, offers, promotions and other commercial actions, blog posts, and other information of interest about Reboot Academy.',
+              'Legal basis: may be, as appropriate: Consent of the person concerned, art. 6.1.a. RGPD, in case you have granted it through any of our contact forms, or through the website. Or, in the case of Reboot Academy clients, the sending of advertising information is legitimized by the legitimate interest of the responsible party as set forth in article 21.2 of the LSSI 34/2002.',
+              'Conservation: until you request its deletion, or cancellation of the advertising information service.',
+              'Recipients: the data will not be disclosed to third parties, unless legally obliged to.'
+            ]
+          },
+          {
+            title: 'Contracts (data of contact persons and signatories)',
+            itemsText: [
+              'Purpose: The personal data of the signatories of the contracts, in cases where they are a natural person or in the case of representatives of a legal person will be processed in order to formalize the contract and to carry out the contract. The data of employees of the parties will also be processed for the latter purpose.',
+              'Legal basis: execution of a contract art. 6.1.b RGPD, and legitimate interest of Reboot Academy to process data of contact persons according to art. 19 LOPD 3/2018.',
+              'Conservation: for the time required by current legislation on civil, commercial, financial and tax matters.',
+              'Recipients: the data will not be disclosed to third parties, unless legally required.'
+            ]
+          },
+          {
+            title: 'Forms and requests made on behalf of companies',
+            itemsText: [
+              'Purpose: The personal data of contact persons and legal representatives when acting on behalf of legal persons or other organizations to make requests for information, registration in calls, or participation in events and activities organized by Reboot Academy, will be processed exclusively for that purpose.',
+              'Legal basis: legitimate interest of Reboot Academy to process data of contact persons and legal representatives according to art. 19 LOPD 3/2018.',
+              'Retention: for the time required by current legislation on civil, commercial, and administrative matters applicable to Reboot Academy.',
+              'Recipients: The data will not be transferred to third parties, except for legal obligation. In any case, all calls for applications will be governed by their own conditions.'
+            ]
+          }
         ]
       },
       {
-        title: 'Why do we need to use your data?',
+        title: '3. Third party data.',
         texts: [
-          'Your personal data are necessary to be able to relate to you and to provide you with our services. In this sense, we will provide you with a series of boxes that will allow you to make a clear and simple decision about the use of your personal information.'
+          'If during your communications with Reboot Academy you provide third party data, we inform you that:'
+        ],
+        listItems: [
+          {
+            itemsText: [
+              'You can only provide us with data of third parties if you have their express consent. Therefore, by sending us data of third parties, you declare that you have the aforementioned consent, or that you have the legal capacity to express such consent for them.',
+              'All persons from whom you send us data must be aware of the contents of this section. You declare that you have informed them and made them aware of its contents.',
+              'Reboot Academy is not responsible in the event that the user who fills out the forms or applications does not comply with the above points.'
+            ]
+          }
         ]
       },
       {
-        title: 'Who will know the information we ask for?',
+        title:
+          '4. Optional nature of the completion of forms and veracity of the data provided',
         texts: [
-          'Generally, only the personnel of our entity who are duly authorized may have knowledge of the information we ask for.',
-          'Similarly, those entities that need to have access to your personal information so that we can provide our services may have knowledge of your personal information. Thus, for example, our bank will know your data if the payment of our services is made by card or bank transfer.',
-          'Likewise, those public or private entities to which we are obliged to provide your personal data due to the compliance with any law will have knowledge of your information. To give you an example, the Tax Law requires providing the Tax Agency with certain information about economic transactions that exceed a certain amount.',
-          'In the event that, apart from the aforementioned cases, we need to disclose your personal information to other entities, we will previously ask for your permission through clear options that will allow you to decide in this regard.'
+          'The various forms made available to you request all the data necessary to manage your query or request, so it is essential that you answer all sections. If you do not answer these sections, we will not be able to deal with your request correctly.'
         ]
       },
       {
-        title: 'How are we going to protect your data?',
+        title: '5. International data transfers',
         texts: [
-          'We will protect your data with effective security measures based on the risks involved in the use of your information.',
-          'For this, our entity has approved a Data Protection Policy and annual controls and audits are carried out to verify that your personal data are secure at all times.'
+          'Reboot Academy uses services that due to the location of the servers where they store the information, or due to the location of their headquarters, the EU considers that by using them an international transfer of data to countries outside the European Union is made.',
+          'It sounds complex, but in reality it is an action performed in the day to day of any company or person using social networks, or applications in the cloud, emails from major technology companies, etc... In the context of this clarification, we inform you that Reboot Academy performs the following international data transfers, when you use:',
+          'Social networks: by giving consent to publish your personal data in the profiles of social networks in which Reboot Academy has corporate profiles, you authorize the realization of the international transfer of data to the USA. We recommend you visit the privacy sections of the various social networks mentioned in the consents',
+          '<li>Instagram: <a class="privacy-link" target="u_blank" href="https://www.facebook. com/help/instagram/155833707900388">Instagram Data Policy</a></li>',
+          '<li>Linkedin: <a class="privacy-link" target="u_blank" href="https://es.linkedin.com/legal/cookie-policy">Linkedin Cookie Policy</a></li>',
+          'This consent may be revoked at any time.',
+          'In addition to the above, Reboot Academy uses different tools that, although they store data on servers hosted in the European Union, are based in the United States, so there is an international transfer of data. The tools that we use, and their purposes, are:'
+        ],
+        listItems: [
+          {
+            itemsText: [
+              'Google Drive: email, management, and sharing of files in the cloud. More information in the <a class="privacy-link" target="u_blank" href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.',
+              'Discord: instant messaging and voice chat. More information: <a class="privacy-link" target="u_blank" href="https://support.discord.com/hc/es/articles/4469943799319-Actualizaciones-de-la-Pol%C3%ADtica-de-Privacidad" >Discord Privacy Policy</a>.',
+              'WhatsApp: instant messaging management. More information: <a class="privacy-link" target="u_blank" href="https://www.whatsapp.com/legal/privacy-policy?lang=en">WhatsApp Privacy Policy</a>.',
+              'Calendly: calendar management, timetables and appointments. More information: <a class="privacy-link" target="u_blank" href="https://calendly.com/legal/privacy-notice">Calendly Privacy Policy</a>.',
+              'HubSpot: tool used for CRM functions and for sending commercial communications. More information: <a class="privacy-link" target="u_blank" href="https://legal.hubspot.com/es/privacy-policy" >HubSpot Privacy Policy</a>.',
+              'Cloudinary: storage of multimedia files. More information:  <a class="privacy-link" target="u_blank" href="https://cloudinary.com/privacy" >Cloudinary Privacy Policy</a>.',
+              'Usersnap: application error management. More information: <a class="privacy-link" target="u_blank" href="https://usersnap.com/privacy-policy" >Usersnap Privacy Policy</a>.',
+              'Graphenedb: database for applications. More information:   <a class="privacy-link" target="u_blank" href="https://graphenedb.com/legal/privacy-policy/" >Graphenedb Privacy Policy</a>.',
+              'Fathom: AI assistant used for preparing and sending summaries, reports and note-taking during meetings. More information:  <a class="privacy-link" target="u_blank" href="https://fathom.video/privacy" >Fanthom Privacy Policy</a>.'
+            ]
+          }
+        ],
+        subtext:
+          'You can also check which of these tools are covered by the EU-US Data Privacy Framework by visiting this link: <a class="privacy-link" target="u_blank" href="https://www.dataprivacyframework.gov/" >Here.</a>.'
+      },
+      {
+        title: '6. User rights',
+        texts: [
+          '<p style="font-weight: bold;">Consent and revocation</p>',
+          'The user may revoke the consents given, at any time, without affecting the lawfulness of the processing of the data during the effective, prior, period of such authorisation.'
         ]
       },
       {
-        title: 'Will we send your data to other countries?',
+        title: '',
         texts: [
-          'In the world there are countries that are safe for your data and others that are not so much. For example, the European Union is a safe environment for your data. Our policy is not to send your personal information to any country that is not safe from the point of view of data protection.',
-          'In the event that, in order to provide you with the service, it is essential to send your data to a country that is not as safe as Spain, we will always ask for your permission beforehand and apply effective security measures that reduce the risks of sending your personal information to another country.'
+          '<p style="font-weight: bold;">Rights of access, rectification, deletion, limitation, opposition and portability</p>',
+          'The user or visitor may request the exercise of their rights of access, rectification or deletion, as well as in certain cases, if applicable, to limit the processing or portability of their data, as well as to oppose the processing thereof. All of this in accordance with the aforementioned data protection regulations.',
+          'You can exercise your data protection rights by sending your request to Reboot Academy, by email to nisa@reboot.academy, or to the contact address indicated at the beginning of this document. If you wish, you can use the forms available at the Spanish Data Protection Agency, or request a copy of them via email',
+          'Requests for the exercise of rights made by users will be processed within a maximum period of one month. In the event of not being satisfied with the response given, the user may lodge a complaint with the aforementioned supervisory authority. Your request will be dealt with within a period not exceeding 30 days.',
+          'You may exercise your rights under the RGPD at any time'
         ]
       },
       {
-        title: 'How long will we keep your data?',
+        title: '',
         texts: [
-          'We will keep your data during our relationship and as long as the laws require. Once the applicable legal deadlines have expired, we will proceed to safely and respectfully dispose of them.'
-        ]
-      },
-      {
-        title: 'What are your data protection rights?',
-        texts: [
-          'You can contact us at any time to find out what information we have about you, rectify it if it is incorrect, and delete it once our relationship has ended, if that is legally possible.',
-          'You also have the right to request the transfer of your information to another entity. This right is called "portability" and can be useful in certain situations.',
-          'To request any of these rights, you must make a written request to our address, along with a photocopy of your ID, to be able to identify you.',
-          'To learn more about your data protection rights, you can consult the website of the Spanish Data Protection Agency (www.aepd.es).'
-        ]
-      },
-      {
-        title: 'Can you withdraw your consent if you change your mind later?',
-        texts: [
-          'You can withdraw your consent if you change your mind about the use of your data at any time.',
-          'For example, if you were once interested in receiving advertising for our products or services, but no longer wish to receive more advertising, you can let us know through the opposition form to processing available in the emails you receive.'
-        ]
-      },
-      {
-        title: 'In case you feel that your rights have been neglected, where can you make a complaint?',
-        texts: [
-          'In case you feel that your rights have been neglected by our entity, you can make a complaint at the Spanish Data Protection Agency, through one of the following means:',
-          '- Electronic headquarters: www.aepd.es',
-          '- Postal address: Spanish Data Protection Agency C/ Jorge Juan, 6, 28001-Madrid',
-          '- By phone: Tel. 901 100 099 – Tel. 91 266 35 17',
-          'Making a complaint at the Spanish Data Protection Agency does not entail any cost and the assistance of a lawyer or solicitor is not necessary.'
-        ]
-      },
-      {
-        title: 'Will we create profiles about you?',
-        texts: [
-          'Our policy is not to create profiles about the users of our services.',
-          'However, there may be situations in which, for purposes of providing the service, commercial or otherwise, we need to create information profiles about you. An example could be the use of your history of purchases or services in order to offer you products or services tailored to your tastes or needs.',
-          'In such cases, we will apply effective security measures that protect your information at all times from unauthorized persons who intend to use it for their own benefit.'
-        ]
-      },
-      {
-        title: 'Will we use your data for other purposes?',
-        texts: [
-          'Our policy is not to use your data for purposes other than those we have explained. If, nevertheless, we need to use your data for different activities, we will always previously ask for your permission through clear options that will allow you to decide in this regard.'
+          'At Reboot Academy we are committed to respecting and upholding the right to the protection of personal data, our students, customers, users and visitors.'
         ]
       }
     ]
   },
   transparency: {
     title: 'Transparency',
-    introduction: 'Through this transparency portal, you can access all the public information of the company. This portal has been created according to the instructions of the <a href="https://transparenciacanarias.org/evaluacion/entidades-privadas/" style="color:blue" target="_blank">Transparency Commissioner</a> of the Government of the Canary Islands, in compliance with the <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2015-1114" style="color:blue" target="_blank">Law 12/2014 of December 26</a>, on transparency and access to public information of the Government of the Canary Islands and the <a href="https://boe.es/buscar/act.php?id=BOE-A-2013-12887" style="color:blue" target="_blank">Law 19/2013 of December 9</a> on transparency, access to public information and good governance.',
+    introduction:
+      'Through this transparency portal, you can access all the public information of the company. This portal has been created according to the instructions of the <a href="https://transparenciacanarias.org/evaluacion/entidades-privadas/" style="color:blue" target="_blank">Transparency Commissioner</a> of the Government of the Canary Islands, in compliance with the <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2015-1114" style="color:blue" target="_blank">Law 12/2014 of December 26</a>, on transparency and access to public information of the Government of the Canary Islands and the <a href="https://boe.es/buscar/act.php?id=BOE-A-2013-12887" style="color:blue" target="_blank">Law 19/2013 of December 9</a> on transparency, access to public information and good governance.',
     logo: {
       img: '/transparencia.png',
       alt: 'Logo Commissioner of Transparency'
@@ -328,9 +530,10 @@ const legal = {
         subSections: [
           {
             title: 'General information',
-            text: ['Reboot Academy S.L is a company founded on 18/09/2019. Expert in technological training through the bootcamp model, an innovative training system that provides people without prior knowledge with all the skills to become a technological professional (programming, Data Engineering, designers, and experts in UX/UI, etc.) prepared to enter the job market.',
+            text: [
+              'Reboot Academy S.L is a company founded on 18/09/2019. Expert in technological training through the bootcamp model, an innovative training system that provides people without prior knowledge with all the skills to become a technological professional (programming, Data Engineering, designers, and experts in UX/UI, etc.) prepared to enter the job market.',
               'The mission of Reboot Academy is to help the Canary Islands improve their situation of vulnerability and unemployment, by training our talent in the most demanded digital professions, thus accelerating access to the global job market.',
-              'Reboot Academy\'s mission is to educate our population in digital matters, as well as to recycle and update current professionals, keeping our community in a continuous, adapted, and personalized learning system. It is an open and collaborative project with other public and private entities, with the common goal of sharing knowledge and creating employment.',
+              "Reboot Academy's mission is to educate our population in digital matters, as well as to recycle and update current professionals, keeping our community in a continuous, adapted, and personalized learning system. It is an open and collaborative project with other public and private entities, with the common goal of sharing knowledge and creating employment.",
               'Reboot Academy is tax domiciled at Calle Luis Morote Nº8, with postal code 35007. We are registered in the Mercantile Registry of Las Palmas, with CIF B76355965.'
             ],
             link: '/transparency/general.txt'
@@ -379,7 +582,8 @@ const legal = {
         subSections: [
           {
             title: 'Internal information channel',
-            linkText: ['The company does not have an internal information procedure as it is not obliged by the <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2023-4513" style="color:blue" target="_blank">Law 2/2023, of February 20</a>',
+            linkText: [
+              'The company does not have an internal information procedure as it is not obliged by the <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2023-4513" style="color:blue" target="_blank">Law 2/2023, of February 20</a>',
               '"In the private sector, following the forecast of the Directive, all those companies that have more than fifty workers will be required to configure an Internal Information System."'
             ]
           }
@@ -399,13 +603,15 @@ const legal = {
           },
           {
             title: 'Audits',
-            linkText: ['The company is exempt from conducting account audits as specified in article 263 of the <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" style="color:blue" target="_blank">Royal Legislative Decree 1/2010, of July 2</a>, which approves the consolidated text of the Capital Companies Law:',
-            `"The annual accounts and, where appropriate, the management report must be reviewed by an auditor.
+            linkText: [
+              'The company is exempt from conducting account audits as specified in article 263 of the <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" style="color:blue" target="_blank">Royal Legislative Decree 1/2010, of July 2</a>, which approves the consolidated text of the Capital Companies Law:',
+              `"The annual accounts and, where appropriate, the management report must be reviewed by an auditor.
             This obligation is exempted for societies that meet at least two of the following circumstances for two consecutive years at the date of closure of each of them:`,
-            'a) That the total of the asset items does not exceed two million eight hundred fifty thousand euros.',
-            'b) That the net amount of its annual turnover does not exceed five million seven hundred thousand euros.',
-            'c) That the average number of workers employed during the year is not more than fifty."',
-            'The company does not meet any of the circumstances reflected in the above sections.']
+              'a) That the total of the asset items does not exceed two million eight hundred fifty thousand euros.',
+              'b) That the net amount of its annual turnover does not exceed five million seven hundred thousand euros.',
+              'c) That the average number of workers employed during the year is not more than fifty."',
+              'The company does not meet any of the circumstances reflected in the above sections.'
+            ]
           }
         ],
         updated: '19/03/2025'

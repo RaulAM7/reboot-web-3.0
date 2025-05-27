@@ -140,9 +140,10 @@ const misc = {
     accept: 'Accept Cookies',
     revoke: 'Reject Cookies',
     select: 'Accept Selection',
+    advice: 'Legal Notice',
     politica: 'Cookie Policy',
     privacy: 'Privacy Policy',
-    transp: 'Transparency',
+    transp: 'Transparency Portal',
     data: {
       title: 'Your Data Secure',
       intro:
