@@ -35,7 +35,7 @@ export const I18NENG = {
   navigation: [
     {name: 'Bootcamps', href: '/cursos', current: true},
     // { name: 'Digital Kit', href: '/kit-digital', current: false },
-    // {name: 'Kit Consulting', href: '/asesor-digital', current: false},
+    {name: 'Kit Consulting', href: '/asesor-digital', current: false},
     {name: 'Investigo', href: '/investigo', current: false},
     {name: 'Contact', href: '/contacto', current: false}
   ],

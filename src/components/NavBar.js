@@ -79,14 +79,14 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                       }
                       height='50'
                       width='250'
-                      priority
+                      priority2xl
                       alt='Reboot Academy Logo'
                     />
                   </Link>
                 </div>
 
                 {/* Mobile menu button */}
-                <div className='flex items-center xl:hidden'>
+                <div className='flex items-center 1xl:hidden'>
                   <Disclosure.Button
                     className={`inline-flex items-center justify-center rounded-md p-2 ${
                       white
@@ -112,8 +112,8 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                 </div>
               </div>
 
-              <div className='flex items-center md:justify-between 2xl:justify-end w-fit xl:w-full '>
-                <div className='hidden xl:flex items-center min-w-fit gap-6'>
+              <div className='flex items-center md:justify-between 2xl:justify-end w-fit 1xl:w-full '>
+                <div className='hidden 1xl:flex items-center min-w-fit gap-6'>
                   {talentOrAcademy.map((o) => (
                     <Link
                       key={id()}
@@ -174,10 +174,10 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
                   <ToggleLanguage
                     handleButton={handleClick}
                     checkStyle={checkLang}
-                    extraStyles='hidden xl:flex'
+                    extraStyles='hidden 1xl:flex'
                   />
 
-                  <div className='hidden xl:flex flex-col lg:flex-row gap-2 '>
+                  <div className='hidden 1xl:flex flex-col lg:flex-row gap-2 '>
                     {current === '/talent' || current === '/asesor-digital'
                       ? (
                       <HiringButton
@@ -205,7 +205,7 @@ export default function NavBar ({ hidden, dark, white, fn, btnText }) {
 
           <Disclosure.Panel
             className='flex flex-col items-center
-           absolute w-full top-[110px] z-10 border-b-[0.4px] border-b-[#FFFFFF] xl:hidden bg-black py-8'
+           absolute w-full top-[110px] z-10 border-b-[0.4px] border-b-[#FFFFFF] 1xl:hidden bg-black py-8'
           >
             <div
               className='space-y-1 w-full flex flex-col items-center

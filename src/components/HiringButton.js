@@ -51,6 +51,7 @@ export default function HiringButton ({
     'https://hooks.zapier.com/hooks/catch/4510970/oz6q9mo/'
   const ZappierUrlKitDigital =
     'https://hooks.zapier.com/hooks/catch/4510970/b84qevt/'
+  const ZappierKitConsulting = 'https://hooks.zapier.com/hooks/catch/4510970/2jfcmq4/'
 
   const [company, setCompany] = useState('')
   /* const [service, setService] = useState('') */
@@ -138,7 +139,6 @@ export default function HiringButton ({
       !isInvalidEmail() &&
       phone &&
       !isInvalidPhone() &&
-      description &&
       consent
     )
   }
@@ -167,16 +167,17 @@ export default function HiringButton ({
         )
         router.push('/consultoria/thanks')
       } else if (consulting) {
-        console.log('zapier para kit consulting')
-        console.log(
-          services,
-          name,
-          lastName,
-          email,
-          company,
-          `${prefix} ${phone}`,
-          description
-        )
+        await axios.post(
+          ZappierKitConsulting,
+          JSON.stringify({
+            services,
+            name,
+            lastName,
+            email,
+            company,
+            phone: `${prefix} ${phone}`,
+            description
+          }))
         router.push('/asesor-digital/thanks')
       } else {
         // Here HiringButton for talent
@@ -223,7 +224,7 @@ export default function HiringButton ({
             id='form-container'
             className='top-0 fixed w-screen h-screen 3xl:max-w-[1920px] flex'
           >
-            <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto overflow-y-scroll lg:overflow-y-hidden max-h-[95%] z-50'>
+            <form className='bg-white p-[20px] rounded-lg flex-column w-full sm:w-4/5 lg:w-3/5 max-w-[800px] lg:min-w-[800px] m-auto overflow-y-scroll lg:overflow-y-scroll max-h-[95%] z-50'>
               <div className='border-b border-gray-900/10 pb-6 flex-column'>
                 <div
                   className='flex justify-end'

@@ -16,7 +16,8 @@ module.exports = {
       },
       screens: {
         '3xl': '1920px',
-        '2xl': '1250px'
+        '2xl': '1250px',
+        '1xl': '1350px'
       },
       maskImage: {
         'gradient-mask':
