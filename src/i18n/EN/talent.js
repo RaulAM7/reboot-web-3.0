@@ -201,7 +201,7 @@ const talent = {
         'In addition, we integrate blockchain to ensure a secure and immutable record of energy consumption, reinforcing our commitment to sustainability.'
       ]
     },
-    {
+    /*     {
       title: 'Edukami',
       logo: '/projectTalent/logo_edukami.png',
       image: '/projectTalent/bg_edukami.png',
@@ -210,7 +210,7 @@ const talent = {
         'Companies can train their teams in an efficient and scalable way, optimising resources. The platform assists employees with an AI that acts as a personalised tutor, improving knowledge retention.',
         'It also provides accurate metrics to assess training progress and results.'
       ]
-    },
+    }, */
     {
       title: 'Hi Card',
       logo: '/projectTalent/logo_hiCard.png',

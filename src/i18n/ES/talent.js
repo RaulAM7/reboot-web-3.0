@@ -209,7 +209,7 @@ const talent = {
         'Además, integramos blockchain para garantizar un registro seguro e inmutable del consumo energético, reforzando así el compromiso con la sostenibilidad.'
       ]
     },
-    {
+    /*     {
       title: 'Edukami',
       logo: '/projectTalent/logo_edukami.png',
       image: '/projectTalent/bg_edukami.png',
@@ -218,7 +218,7 @@ const talent = {
         'Las empresas pueden formar a sus equipos de manera eficiente y escalable, optimizando recursos. La plataforma asiste a los empleados con una IA que actúa como tutor personalizado, mejorando la retención de conocimientos.',
         'Además, ofrece métricas precisas para evaluar el progreso y los resultados de la capacitación.'
       ]
-    },
+    }, */
     {
       title: 'Hi Card',
       logo: '/projectTalent/logo_hiCard.png',
